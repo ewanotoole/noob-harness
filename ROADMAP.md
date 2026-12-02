@@ -90,4 +90,3 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
-| 2026-12-02 | “Can you firstly work to update the harness so for future projects critical harness information won't be overwritten like has happened in mealmind?” | Preserve critical instructions and project records; [criteria](modules/document-preservation/SPEC.md). | Material — operating rules | [DB-028](docs/decisions/DB-028-document-preservation.md) |
