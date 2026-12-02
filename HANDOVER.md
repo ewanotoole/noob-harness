@@ -1,6 +1,7 @@
 # Handover
-DB-026 approved; implementation and independent review complete for 1.21 policy/name changes.
-GitHub owner ewanotoole verified through existing Git Credential Manager, with credentials kept in memory. noob-harness absent before creation. Owner authorised stopping harness dashboard for rename; prior process already gone. Proceed with approved folder rename and GitHub creation/upload, no further product approval needed.
-Active branch maintenance/DB-026-git-migration. Main must receive only clean starter tip; public-safe development history preserved as ancestors. Full results and cumulative preparation issues in modules/harness-git-migration. No remote backup yet.
-Rename coding-harness to noob-harness before upload; current Codex project still references old folder, reopen new folder afterward. Do not overwrite any existing destination. Existing old archives remain untouched/excluded.
-Publish clean main with neutral startup records and no maintenance module or decision. Keep active publication records on maintenance branch until verified, then record completion there and leave physical checkout on clean main. Verify remote hashes and recoverability before claiming backup. No paid features, Actions workflows or unrelated changes.
+
+Fresh project template; no project has been initialised. STATUS.md owns the next action.
+Use plan-project when the owner supplies a project idea. No product approval, build,
+release, operational installation or backup verification is inherited from this template.
+Verify actual files, operational use and recovery arrangements through harness/LOADING.md.
+Optional Auto Build limitations and adoption requirements are in ORCHESTRATION_BOLT-ON.md.

@@ -93,4 +93,3 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
-| 2026-12-02 | "Can we sever all references to the external archive, then start using git and upload to a new github project? I want to change the project name from coding-harness before we do the github upload" | N.O.O.B Harness; public noob-harness; Git-preserved history and clean starter | Material | DB-026 approved in docs/decisions/DB-026-noob-harness-git-migration.md |
