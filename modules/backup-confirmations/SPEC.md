@@ -1,7 +1,7 @@
 # Routine backup confirmations — proposed amendment
 
-Status: Draft for DB-030; none of this wording is active policy.
-Originating skill: change-feature, assessment phase. No build-next handoff until approval.
+Status: Approved under DB-030; installation and verification are tracked in STATE.md.
+Originating skill: change-feature; build-next single-session handoff is in IMPLEMENTATION_PLAN.md.
 
 ## Outcome and scope
 Separate an already-authorised routine backup's platform consent from a new project decision.

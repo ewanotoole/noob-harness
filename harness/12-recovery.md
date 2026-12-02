@@ -112,11 +112,13 @@ state the backup status at every session start. Backing up application data (suc
 separate from backing up code; see `TESTING_STRATEGY.md` and the maintenance routine.
 
 When an existing approval covers recurring backups, check the current snapshot against the approved
-destination, data scope, privacy exclusions and conditions. If it fits, submit the upload under that
-approval and follow the project's recovery-verification procedure. A previous platform rejection
-applies to the transfer it blocked. Seek owner confirmation if the proposed transfer falls outside
-the approval or the platform requires confirmation for this upload. Changed files or a new checkpoint
-alone do not require another Decision Brief.
+destination, refs, data/history scope, privacy exclusions and conditions. If it fits, submit the upload
+under that approval and follow the project's recovery-verification procedure. Changed files or a new
+checkpoint alone do not require another Decision Brief. A previous platform rejection applies to the
+transfer it blocked; it does not establish a permanent requirement to ask before every future backup.
+If the platform requires confirmation for this covered backup, use the narrow short-confirmation and
+evidence procedure in [section 3](03-approvals.md#platform-confirmation-and-existing-authority).
+If permission is missing or scope falls outside approval, obtain the ordinary Decision Brief first.
 
 If Git is unavailable, explain the limitation and use another recoverable approach where possible.
 Never imply a commit or a backup exists if it does not.

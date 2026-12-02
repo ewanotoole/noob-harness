@@ -6,6 +6,11 @@
 > technical detail in linked annexes; do not duplicate it. Split only genuinely separable decisions
 > if the owner-facing explanation still cannot fit; do not split one outcome into approval-sized tasks.
 > Apply the [brief necessity test](../harness/03-approvals.md#before-creating-a-brief) before creating this file.
+>
+> A platform-only confirmation of an already-approved routine backup uses section 3's narrow
+> confirmation procedure and existing task evidence, not this template. Missing permission or another
+> unmet approval checkpoint still uses the ordinary brief procedure.
+>
 > Choice mode compares viable approaches. Permission-request mode needs no artificial Option B.
 >
 > *Blocked brief:* Section 1 = what is stuck and what you were trying to do. Section 4 options normally

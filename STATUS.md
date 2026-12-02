@@ -6,15 +6,15 @@
 - **Project and purpose:** [Name and one plain-English sentence]
 - **Updated:** 2026-12-02
 - **Stage / overall status:** Initialisation; Not started
-- **Active milestone / task:** Harness maintenance proposal: routine backup confirmations; product template remains uninitialised
+- **Active milestone / task:** Routine backup confirmation amendment installed; product template remains uninitialised
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
 - **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** [Routine backup confirmations (DB-030)](DECISION_BRIEF.md), awaiting approval
-- **Single next action:** Owner review of DB-030; implementation in both copies only after approval
-- **Verification:** Draft preparation only; [evidence and outstanding checks](modules/backup-confirmations/STATE.md)
+- **Pending decision:** None; DB-030 implemented
+- **Single next action:** No further implementation pending; live observation awaits the next separately authorised backup
+- **Verification:** Local amendment installed; [evidence and outstanding checks](modules/backup-confirmations/STATE.md)
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

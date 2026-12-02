@@ -1,5 +1,11 @@
 # Harness revision history
 
+## 1.24 - Routine backup confirmations - 2 December 2026
+
+Fully covered routine backups use short platform confirmation and existing task evidence when
+required, without a duplicate decision brief. Missing authority, changed scope, platform denials
+and all other gates remain binding. No upload permission or reviewer-setting change. DB-030.
+
 ## 1.23 - Aligned backup defaults and compatible upgrades - 2 December 2026
 
 New projects default to one reviewed local/remote history, privacy before commits, verified covered

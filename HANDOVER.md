@@ -1,14 +1,11 @@
-# Handover
+# Handover — Routine backup confirmations
 
-2 December 2026. Routine backup confirmation amendment prepared under change-feature;
-[DB-030](DECISION_BRIEF.md) awaits approval. STATUS owns the next action.
-[SPEC](modules/backup-confirmations/SPEC.md) owns exact proposed wording, installation boundaries
-and acceptance scenarios; [STATE](modules/backup-confirmations/STATE.md) owns preparation evidence.
-No active rules, MealMind files or platform settings were changed. No upload was attempted.
-Work is on codex/backup-confirmation-amendment; original summaries are recoverable at 80c3be0.
-Draft remains local-only. After approval, use build-next with originating change-feature constraints,
-recheck both working trees, preserve originals and prepare selective candidates before installation.
-Reviewer-setting investigation and live-backup validation are separate outstanding work, not proven fixes.
-
-Product template remains uninitialised. No product approval, release, operational installation or
-backup permission is inherited. Keep existing Auto Build limitations in ORCHESTRATION_BOLT-ON.md.
+2 December 2026. DB-030 implemented in the bare harness and selectively in MealMind (local DB-093).
+STATE owns checks, independent review, limitations and recovery evidence; REPORT is the owner summary.
+SPEC owns approved wording and scenarios; IMPLEMENTATION_PLAN owns scope/return. Earlier handover
+is preserved in Git at 12225ab and .local/db030/bare/record-original.
+No application changes, reviewer settings, uploads or release. Local-only checkpoints; maintenance
+branch remains active and no cleanup/default-branch publication was performed. Actual platform
+prompt behaviour awaits a separately authorised backup. STATUS owns the next action.
+Product template remains uninitialised; no project permission is inherited. Existing Auto Build
+limitations remain in ORCHESTRATION_BOLT-ON.md. Returned to change-feature with report.

@@ -90,4 +90,4 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
-| 2026-12-02 | “Okay please prepare the amendment” | Prepare a narrow routine-backup platform-confirmation exception for both harness copies; no active rule change yet. | Material: operating rules | [DB-030](DECISION_BRIEF.md), awaiting approval; [specification](modules/backup-confirmations/SPEC.md) |
+| 2026-12-02 | “Okay please prepare the amendment” | Prepared and subsequently installed the approved narrow routine-backup platform-confirmation exception in both harness copies. | Material: operating rules | [DB-030](docs/decisions/DB-030-routine-backup-confirmations.md), approved and installed; [specification](modules/backup-confirmations/SPEC.md) |

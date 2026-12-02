@@ -21,6 +21,10 @@ Before a material proposal, read [documentation policy](harness/02-documentation
 
 Every section 10 trigger, or other explicitly required checkpoint, needs a Decision Brief. Check complete existing approval evidence first; no duplicate approval for unchanged covered scope. Silence or a request for changes is not approval. One current decision at a time; one-page recommendation with viable alternatives when applicable, costs, reversibility and observable success. Before creating a brief, identify the exact trigger and authority gap; use the approval procedure's choice or permission-request mode. Approve coherent bounded outcomes, not individual engineering steps; existing exclusions and safety gates remain binding. Clarify product intent normally; investigate technical uncertainty safely rather than asking the owner to solve it.
 
+A platform-only confirmation for an already-approved routine backup uses the narrow procedure in
+[Platform confirmation and existing authority](harness/03-approvals.md#platform-confirmation-and-existing-authority)
+without a new Decision Brief. This does not establish missing project permission or waive any other checkpoint.
+
 Before preparing, recording, superseding or archiving a decision, read the full [approval procedure](harness/03-approvals.md). Preserve replies verbatim except labelled sensitive/secret redactions, never a raw copy; ambiguous approval needs clarification. Never edit archived decisions except the permitted Superseded pointer. Standing approvals cover only named routine categories and never spending, a new data destination, deployment, destructive action or force-pushing.
 
 ## 4. Operating model
@@ -108,6 +112,10 @@ whether they are "significant".
 11. **Any change to `AGENTS.md` or the harness's operating rules.** Routine factual/evidence
     updates under approved rules are not changes to the rules themselves.
 12. **Unresolved permission for a gated action.** If safe investigation cannot establish the owner's permission for a proposed approval-gated action, ask a focused question and obtain a brief before acting. Clarify missing product intent through an ordinary question; clarification by itself is not an approval checkpoint. Apply the approval rules to the action identified by the answer. Ordinary technical uncertainty is investigated autonomously within scope, subject to section 13.
+
+Where complete project permission is established and only platform confirmation of a covered routine
+backup remains, use section 3's platform-confirmation procedure instead of creating a duplicate brief.
+Uncertain project permission, changed scope and any other unmet approval checkpoint still require a brief.
 
 The retained list's "defined below" and "Scope changes" references resolve to
 [dependency definitions](harness/10-autonomy.md#routine-and-non-routine-dependencies) and
