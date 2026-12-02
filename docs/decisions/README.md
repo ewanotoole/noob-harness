@@ -6,7 +6,7 @@ the options considered, your response with wording preserved except labelled red
 `AGENTS.md` section 3, and what the agent understood you to approve. Never archive raw secrets or
 unnecessary sensitive information; secret protection takes precedence over verbatim recording.
 
-- For explicitly approved bare-template cleanup only, see the [maintenance-archive exception](../../harness/05-records.md#bare-template-maintenance-archive).
+- For approved bare-template maintenance cleanup only, see the [Git maintenance-history exception](../../harness/05-records.md#bare-template-maintenance-history).
 - Do not edit or delete archived briefs. If a decision is replaced, the old brief is marked
   *Superseded* and points to the newer one.
 - `DECISION_BRIEF.md` in the project root holds only the **current** request.

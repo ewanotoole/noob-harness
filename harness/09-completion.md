@@ -33,7 +33,7 @@ the task is the next session's entry check; items 10 and 11 apply to the whole p
 completion session. A completed task does not make anything releasable, and its availability is at
 most Ready to try locally.
 
-For explicitly approved bare-template cleanup, apply the narrow [maintenance-archive exception](05-records.md#bare-template-maintenance-archive) to record locations and retained history; all other duties remain.
+For approved bare-template maintenance cleanup, apply the narrow [Git maintenance-history exception](05-records.md#bare-template-maintenance-history) to record locations and retained history; all other duties remain.
 
 ### Reconcile current records with delivered work
 

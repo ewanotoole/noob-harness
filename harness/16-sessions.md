@@ -37,7 +37,7 @@ These updates apply to sessions that changed the project, not a read-only status
    review; no particular checker script is required, and never report an unrun check as passed.
 6. Leave the repository in a clear, recoverable state.
 
-For explicitly approved bare-template cleanup, apply the narrow [maintenance-archive exception](05-records.md#bare-template-maintenance-archive) to record locations and retained history; all other duties remain.
+For approved bare-template maintenance cleanup, apply the narrow [Git maintenance-history exception](05-records.md#bare-template-maintenance-history) to record locations and retained history; all other duties remain.
 
 Do not load historical chat logs by default. If information is missing from project records, ask the
 user or inspect the relevant repository history; do not invent it.

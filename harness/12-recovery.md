@@ -26,7 +26,11 @@ Commits stored only on one machine are lost if that machine is lost. During init
 brief must address a **remote backup**: a private repository on an account the user owns, how access
 is granted (credentials never in chat, documents or source control; use the provider's own login flow
 or the machine's credential store), and what will be pushed. After approval, push verified checkpoints
-to that remote. If the user declines, record the accepted risk and date in `PROJECT_RULES.md` and
+to that remote. An explicitly approved public bare-harness distribution may use its public repository
+instead: review every outgoing commit for secrets, personal/private data and unrelated material.
+This exception does not make public backup the default for new projects or import old archives.
+For that distribution, keep active work on a maintenance branch and advance the published default
+branch only to a verified clean starter under section 5's Git maintenance-history exception. If the user declines, record the accepted risk and date in `PROJECT_RULES.md` and
 state the backup status at every session start. Backing up application data (such as a database) is
 separate from backing up code; see `TESTING_STRATEGY.md` and the maintenance routine.
 

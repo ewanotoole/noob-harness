@@ -28,5 +28,8 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Local maintenance working files; durable archives belong outside the starter
+# Local scratch files; preserve safe durable evidence in Git before cleanup
 .local/
+
+# Machine-specific agent settings are not part of the distribution
+.codex/

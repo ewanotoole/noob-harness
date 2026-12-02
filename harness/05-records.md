@@ -48,26 +48,48 @@ decision, single next action and concise evidence pointers. Detailed counters, t
 completed follow-up narratives stay in their authoritative records. HANDOVER is a resumption
 snapshot, not another current procedure or next-action list.
 
-### Bare-template maintenance archive
+### Bare-template maintenance history
 
-Only for an explicitly approved cleanup of a verified bare reusable harness, the
-[clean-harness skill](../.agents/skills/clean-harness/SKILL.md) may separate harness-development
-records from the starter. Preserve a complete, hash-verified local archive outside the starter
-before removing any reviewed history. Archived decisions remain immutable in that archive;
-the exception permits removing their starter copies, not destroying the archive.
+For a verified bare reusable harness, the [clean-harness skill](../.agents/skills/clean-harness/SKILL.md)
+may keep the current template clean while preserving completed harness development records in Git.
+This exception permits removal of current-tree copies only after their exact content, approvals,
+evidence, cumulative attempts and final report are committed and recovery is verified. Archived
+approval content remains immutable in retained Git history. Do not rewrite history to clean a starter.
 
-Keep maintenance approval, plan, evidence, report, cumulative attempts and recovery pointers
-in the separate archive. These satisfy ordinary record/closeout duties for this cleanup;
-do not recreate maintenance modules or approval history in the cleaned starter. Retain current
-limitations in reusable guidance and revision summaries in CHANGELOG. Maintain decision numbering
-across the maintenance archive when continuing harness development; a genuinely new product has
-its own decision lineage and inherits no old product or service permission. If that maintenance
-archive cannot be located, treat authority/attempt history as unknown before further maintenance.
+Routine closeout cleanup is included in an approved harness-maintenance outcome when records belong
+only to that completed outcome, the exact remove/reset manifest has been checked, recovery is verified,
+and no active task, unresolved obligation, exhausted retry allowance, user data or unknown ownership is
+hidden. No second cleanup approval is needed for that covered outcome. Anything outside these conditions
+uses the ordinary approval procedure; folder names alone never establish permission to remove content.
+This is not standing authority to delete working data or established-project records.
 
-Each cleanup needs approval covering its exact outcome and removal scope; this exception grants
-no standing deletion permission. It does not apply to an established project's modules, decisions,
-source, working data or unresolved product obligations. Protect those records and prepare a
-separate export proposal instead. Do not use template reset to erase a blocker or retry allowance.
+Commit durable, public-safe evidence from scratch work into normal maintenance records before cleaning
+it; ignored .local files are not Git backups. Never force-add secrets, private data or unknown recovery
+material. Leave such files untouched and resolve their disposition separately. Inspect all outgoing
+Git history before a first public upload: removing a file later does not remove its earlier contents.
+Verify the approved remote commit before claiming off-machine recovery; local commits alone are not backup.
+Missing Git or failed recovery blocks removal, not safe read-only investigation.
+
+Work on a maintenance branch while records are active. Keep the published default branch at its
+last verified clean starter commit; do not push an active maintenance checkpoint to that branch.
+A maintenance branch may be backed up only within the approved destination and privacy scope.
+Advance the default branch only to a reviewed clean starter commit, preserving ancestor evidence.
+Keep active records until complete. After the evidence checkpoint, reset only reviewed harness-specific
+startup content and remove only manifested completed maintenance records. Keep reusable procedures,
+placeholders, current limitations and changelog revision summaries. A separate clean export may omit
+active maintenance records while the development workspace retains them; do not pretend active work is done.
+Keep backup/account configuration for this harness in Git-local configuration and retained maintenance
+history, not in new-project defaults. Preserve still-needed obligations in current records until closed.
+
+For later harness maintenance, locate decisions and cumulative attempts with Git history, including
+removed paths (for example git log --all -- docs/decisions modules). Use the next unused decision ID
+in that lineage. An export without Git retains version summaries only and carries no historical approval;
+obtain the source repository history before resuming an old maintenance task. Pre-Git evidence is not
+claimed as migrated; unknown historical attempts remain unknown. New projects start their own lineage
+and inherit no maintenance, spending, service, transfer or release permission.
+
+This exception never resets an established project's records or gates. For an established project,
+prepare a separate template export without altering its source, data or history.
 
 ### Project tiers
 

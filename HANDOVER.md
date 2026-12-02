@@ -1,14 +1,6 @@
 # Handover
-
-Harness maintenance preparation under change-feature: see DECISION_BRIEF.md (DB-026).
-Owner selected N.O.O.B Harness and public noob-harness repository. Replacement of archive
-rules with Git-preserved maintenance history and bounded routine cleanup awaits approval.
-Git main initialised, no commits/remote; no verified off-machine backup. GitHub CLI absent;
-plugin available but not connected. Identify owner account before creating repository.
-No policy, branding or cleanup implementation yet. Existing archives untouched and excluded
-from upload. Current modules only .gitkeep, .local absent. Exclude machine-specific .codex.
-Startup originals preserved in system temporary directory
-noob-harness-DB-026-d2ee6eb971fd4a0592a3b5c0090f4ba6.
-Use an isolated candidate; protect any running dashboard. STATUS owns next action.
-Completed maintenance evidence should be committed before restoring neutral starter records
-under the proposed exception, once approved. New products inherit no maintenance permissions.
+DB-026 approved verbatim "Approve"; decision in docs/decisions. Implementation under build-next from change-feature; return there for closeout.
+Revision 1.21 policies/name applied and independently reviewed; evidence in modules/harness-git-migration. Main baseline 1b82174; active branch maintenance/DB-026-git-migration. No remote/off-machine backup.
+Clean ZIP/folder in .local/DB-026 contains neutral startup records, modules placeholder and no Git/machine/scratch files. Source retains active records because publication/rename remain open. No premature cleanup.
+Outstanding: GitHub owner/access (question pending), physical folder rename and Codex project-path reconciliation, public-history review/upload/remote verification, final evidence commit then exact approved neutral reset. Running python dashboard uses relative dashboard.py and unknown working directory: do not rename a possibly operational folder or stop it blindly.
+Old archives untouched/excluded. Prior sandbox TEMP snapshot is no longer available; Git baseline preserves source/proposal state. Export startup defaults reconstructed from observed original/template. Cumulative preparation/checker issues in STATE; no behavioral correction failures. Preserve review/check results before scratch cleanup. Existing DB-026 authority remains valid; no duplicate approval needed.

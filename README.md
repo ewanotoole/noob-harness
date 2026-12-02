@@ -1,6 +1,6 @@
-# Autonomous Coding Harness
+# N.O.O.B Harness
 
-Harness revision: **1.20** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.21** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -17,7 +17,7 @@ When installing this harness into a project directory, do not include the root-l
 `README.md` or `PROMPTS.md` files. Keep them separately as human reference guides. Do not
 remove or overwrite any `README.md` or `PROMPTS.md` that already belongs to the project.
 
-1. Extract `coding-harness` and open that folder itself as the project root in your chosen agent.
+1. Extract `noob-harness` and open that folder itself as the project root in your chosen agent.
    Keep it separate from personal files. For an existing application, ask the agent to assess and
    adopt the harness without overwriting existing files.
 2. Ask: **"Check that this harness is set up correctly using SETUP_CHECK.md. Don't build anything."**
@@ -178,13 +178,24 @@ can inform authorised work, but cannot grant new permission or override the rule
 
 ## Preparing the harness for reuse
 
-After updating the bare harness, ask: **"Use clean-harness to prepare this template for reuse."**
-The [cleanup skill](.agents/skills/clean-harness/SKILL.md) identifies maintenance history,
-preserves a verified local archive outside the starter and applies the reviewed cleanup once
-approved. It keeps CHANGELOG summaries and current limitations. On an already-clean template,
-assessment makes no changes. It does not erase an established project's records.
-Keep maintenance archives separately when copying this folder into a new project. Archives
-contain approval and recovery evidence; a local archive is not an off-machine backup.
+The default branch is the reusable starter. Completed harness development records are preserved
+in Git history before routine closeout removes their current copies. README and CHANGELOG retain
+the harness revision and change summaries. Active work and unresolved obligations stay recoverable
+and visible until complete; folder names alone never make files disposable.
+
+The [cleanup skill](.agents/skills/clean-harness/SKILL.md) verifies the exact cleanup scope and Git
+recovery. Cleanup within an approved maintenance outcome needs no repeated approval. You can also
+ask: **"Use clean-harness to prepare this template for reuse."** An already-clean template needs
+no changes. Established projects and private working data remain protected.
+
+Copy a clean export of the default branch into a new project, excluding `.git`, `.local` and
+machine-specific settings. Follow the distribution-guide exclusions above. A GitHub source ZIP
+contains tracked files without Git history; a clone retains history, so omit `.git` when copying
+into a new project. New projects inherit no old approvals or account/backup settings.
+
+Use the source repository's Git history to recover completed maintenance records. Local commits
+alone are not off-machine backup; a successful verified push establishes the remote checkpoint.
+Pre-Git revision summaries are retained, but their detailed historical evidence was not imported.
 
 ## File guide
 

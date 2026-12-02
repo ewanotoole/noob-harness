@@ -119,7 +119,7 @@ when available. Do not reuse an identifier merely because its file is absent fro
 Do not treat setup examples
 DB-001, DB-002 and DB-003 as fixed IDs. Rejected proposals do not update approved baselines.
 
-For explicitly approved bare-template cleanup, apply the narrow [maintenance-archive exception](05-records.md#bare-template-maintenance-archive) to record locations and retained history; all other duties remain.
+For approved bare-template maintenance cleanup, apply the narrow [Git maintenance-history exception](05-records.md#bare-template-maintenance-history) to record locations and retained history; all other duties remain.
 
 ### Standing approvals
 
