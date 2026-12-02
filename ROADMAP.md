@@ -90,3 +90,4 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-02 | “Okay please prepare the amendment” | Prepare a narrow routine-backup platform-confirmation exception for both harness copies; no active rule change yet. | Material: operating rules | [DB-030](DECISION_BRIEF.md), awaiting approval; [specification](modules/backup-confirmations/SPEC.md) |
