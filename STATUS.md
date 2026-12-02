@@ -12,8 +12,8 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** DB-026 â€” N.O.O.B Harness Git migration; approved; implementation in progress.
-- **Single next action:** Establish GitHub owner/access and dashboard folder, then finish approved rename/publication and clean closeout.
+- **Pending decision:** None; DB-026 approved, GitHub owner verified as ewanotoole.
+- **Single next action:** Rename folder, publish reviewed clean main to ewanotoole/noob-harness, verify backup and finish maintenance closeout.
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** Zero spending; local Git baseline and maintenance branch; no remote or verified off-machine backup.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
