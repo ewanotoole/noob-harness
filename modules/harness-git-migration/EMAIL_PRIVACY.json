@@ -1,0 +1,11 @@
+{
+  "rewritten_commits": 3,
+  "preserved_tree_hashes": true,
+  "email": "29798736+ewanotoole@users.noreply.github.com",
+  "originals_retained_in": "coding-harness",
+  "commit_mapping": {
+    "1b82174762cee739877a8d280b0e10a2e8c489a8": "fd9f53d0a84ad70cd318c5e02d7d926dd3694215",
+    "0b760419b59ff27484e280186451d5f943bd2908": "84b3698b42228afee1d4534b39bbfca12cb07db2",
+    "a77113318fe35905306d8185db9d70e36df31f19": "1c7ea8d56d9d9fcab8a3f2ad85850b49c82ed109"
+  }
+}
