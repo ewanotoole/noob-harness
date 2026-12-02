@@ -1,23 +1,9 @@
-# Project Status
-
-> Maintained during authorised work; read-only reports do not update it.
-> Owns the single next action and concise owner-facing position. Detailed evidence stays linked.
-
-- **Project and purpose:** [Name and one plain-English sentence]
-- **Updated:** 2026-12-02
-- **Stage / overall status:** Harness migration; local policy implementation checked, publication pending
-- **Active milestone / task:** DB-026 — N.O.O.B Harness Git migration
-- **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
-- **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
-- **Actual use:** Uninitialised template; verify actual use at entry
-- **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
-- **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None; DB-026 approved, GitHub owner verified as ewanotoole.
-- **Single next action:** Rename folder, publish reviewed clean main to ewanotoole/noob-harness, verify backup and finish maintenance closeout.
-- **Verification:** [Setup and verification evidence, or Not yet run]
-- **Limits and backup:** Zero spending; local Git baseline and maintenance branch; no remote or verified off-machine backup.
-- **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
-- **Resumption:** [HANDOVER.md]
-- **Maintenance:** [MAINTENANCE.md or Not applicable; a date is not a scheduled reminder]
-
-
+# Harness maintenance status (maintenance branch only)
+- Project: N.O.O.B Harness; revision 1.21.
+- Status: migration complete; source published and remote backup verified.
+- Availability: Ready to try locally; no application deployment claimed.
+- Single next action: none required; owner can reopen noob-harness and retire the old locked copy when safe.
+- Pending decisions: none; DB-026 and DB-027 approved.
+- Backup: GitHub ewanotoole/noob-harness main 9936179b66b114ed7c9d765d7afbed964d996434 verified on 2026-12-02.
+- Evidence: modules/harness-git-migration/STATE.md and MODULE_REPORT.md.
+- This branch retains maintenance evidence; main remains the neutral reusable starter.

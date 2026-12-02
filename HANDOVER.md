@@ -1,6 +1,5 @@
-# Handover
-DB-026 approved; implementation and independent review complete for 1.21 policy/name changes.
-GitHub owner ewanotoole verified through existing Git Credential Manager, with credentials kept in memory. noob-harness absent before creation. Owner authorised stopping harness dashboard for rename; prior process already gone. Proceed with approved folder rename and GitHub creation/upload, no further product approval needed.
-Active branch maintenance/DB-026-git-migration. Main must receive only clean starter tip; public-safe development history preserved as ancestors. Full results and cumulative preparation issues in modules/harness-git-migration. No remote backup yet.
-Rename coding-harness to noob-harness before upload; current Codex project still references old folder, reopen new folder afterward. Do not overwrite any existing destination. Existing old archives remain untouched/excluded.
-Publish clean main with neutral startup records and no maintenance module or decision. Keep active publication records on maintenance branch until verified, then record completion there and leave physical checkout on clean main. Verify remote hashes and recoverability before claiming backup. No paid features, Actions workflows or unrelated changes.
+# Maintenance closeout
+DB-026/DB-027 complete. Public source and verified backup at ewanotoole/noob-harness, clean main 9936179b66b114ed7c9d765d7afbed964d996434. All review/check results in modules/harness-git-migration. Main contains neutral starter; this branch preserves evidence.
+Use C:/Users/ewano/Documents/ChatGPT/noob-harness for future maintenance. Original coding-harness remained locked, so independent clone provided requested name without losing history. Original left intact; optional owner retirement after lock clears. Reopen new folder in app. Existing external archives untouched/excluded.
+Git credentials via existing Credential Manager; no credential values retained. Public commit emails use no-reply; original private-email history remains only in original local repository. No paid services, runtime restart or application deployment.
+No defined next development task. Future maintenance loads relevant Git decision/attempt history, works on a maintenance branch and publishes only clean default-branch checkpoints. New projects inherit no permissions.
