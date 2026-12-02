@@ -20,6 +20,83 @@ During work:
 - Do not force-push, rewrite shared history, delete branches or discard user changes without
   explicit approval.
 
+### Aligned history default for new projects
+
+Use one reviewed project history in local Git and on the approved private GitHub repository (or
+another explicitly approved remote). A covered push copies the same commits; do not routinely
+create a second sanitised history or edit files only in the backup copy. This default selects no
+provider/account and grants no spending, transfer or publication permission by itself.
+
+Before the first commit, review intended files, ignore rules and author metadata. Keep credentials,
+private runtime input, working data and machine-only configuration outside tracked history; prefer
+portable paths/configuration over embedding a personal installation path in executable files.
+Keep required durable evidence in its proper record or arrange approved protected storage; ignoring
+it is not a backup. Before the first push, inspect all outgoing history, not just the current tree.
+If private/suspected-secret history is found, stop the affected transfer, preserve it locally and
+follow section 15. Do not silently rewrite history, publish it, or create a transformed backup fork
+to get past the check. Prepare the explicit exception/migration decision below if necessary.
+
+At a verified backup checkpoint, record the intended source commit and approved remote branch/ref,
+verify that ref actually resolves to the same commit, and account for any other required branches,
+tags, uncommitted or untracked work. Push only approved refs, never blindly all refs or mirror.
+Commit equality covers committed content/history; it does not cover later edits, ignored files or
+unpublished refs. Normal checkout line-ending differences do not create a second Git history.
+
+### Coverage and recovery beyond Git
+
+During setup and when new data/artifacts are introduced, maintain the coverage inventory in
+PROJECT_RULES: code/required history; important untracked/ignored assets and evidence; operational
+data; account/key recovery access. For each category identify its owner, approved destination,
+retention or recovery method, evidence pointer, and explicit exclusions/gaps. Mark Not applicable
+only with a reason; unknown coverage is not permission to discard or upload it. Build caches may
+be reproducible, but inspect their purpose before treating an ignored directory as disposable.
+
+Agree what loss window is acceptable and when backup/recovery checks run. Protect irreplaceable
+material not covered by Git through an approved off-machine route; sensitive archives need suitable
+encryption and owner-controlled recovery access held independently of the lost machine. Never put
+keys in chat/records, assume a second folder on the same disk is off-machine protection, or create
+an external account/destination without approval. Losing one account or device must be considered
+when agreeing recovery, not silently assumed solved by an additional local copy.
+
+Test a fresh retrieval and Git/file integrity at initial backup, after a recovery-route/tool change,
+and at the agreed interval. Separately establish whether dependencies/configuration can rebuild a
+working installation, whether data can be restored (synthetic first), and whether the owner can
+recover account/decryption access. Use isolated runtime/data under section 9 and verify private
+access without exposing secret values. Record each level as passed, not run, blocked or not
+applicable; a successful clone is not proof of a functioning app or complete machine-loss recovery.
+
+### Session-closeout verification
+
+After each substantial authorised work session, checkpoint safe in-scope work and perform the
+backup covered by existing approval, including its scope, refs, exclusions and privacy conditions.
+Verify the remote result; do not infer success from a configured remote or a local tracking ref.
+If approval, review, access or verification prevents it, preserve local recovery and record the
+unprotected source checkpoint, affected coverage and next action in STATE/STATUS. Never weaken a
+check or silently skip a backup to claim completion. Follow debugging/approval rules for retries.
+Read-only sessions do not write or push. A cadence is an agent closeout duty, not a scheduled
+automation; configure a timer/reminder only if requested and authorised.
+
+Keep approved limits/settings in PROJECT_RULES, detailed results in STATE (operational results in
+MAINTENANCE as applicable), and concise coverage pointers in STATUS. State the source/remote
+commits, date, verification method, exclusions and outstanding recovery gaps. Any subsequent edit
+invalidates a claim that the earlier checkpoint covers the whole current working directory.
+
+### Approved exceptions and migration
+
+An existing approved separate-snapshot or other backup scheme remains binding. New projects may
+use an alternative only through a concrete approved decision stating why alignment cannot safely
+be used, exact included/excluded history and data, privacy transformations, original-history
+protection, upkeep/verification burden and the trigger/plan for revisiting or migrating it. If two
+histories remain, keep source-to-backup provenance, canonical manifest and receipt consistent;
+never claim they share commit IDs or that excluded originals are off-machine protected.
+
+Migration is separate from refreshing an approved backup. Prepare it in isolation; preserve
+originals and approval references; test any executable-path/configuration changes and prove recovery
+before adoption. History rewriting, branch deletion, force pushes, new destinations/data disclosure
+and key-custody changes retain their approval gates. Do not activate a proposed migration merely
+because a new harness version recommends alignment. Apply
+[upgrade compatibility](01-authority.md#updating-an-established-projects-harness) to every installation.
+
 ### Backup
 
 Commits stored only on one machine are lost if that machine is lost. During initialisation, a decision

@@ -8,6 +8,11 @@ Exercise interruption, stale-instruction, exhausted-allowance and outstanding-cl
 against the changed guidance. Record results and limitations; no particular checker is required.
 These checks do not replace product baselines or independent review.
 
+For backup-policy or upgrade changes, exercise aligned new-project setup and an established approved
+snapshot exception. Check remote mismatch, uncommitted/unpushed work, ignored irreplaceable evidence,
+unavailable recovery keys, original-history gaps and concurrent upgrade edits. Verify policy consumers
+preserve the correct approval boundary; these scenarios do not prove live agent enforcement.
+
 ## Purpose
 
 Define how the application will be checked, so that completion claims are supported by evidence.
@@ -64,6 +69,7 @@ and what they saw. A manual check is evidence only if it was actually performed.
 - **Owner-guide startup/stop verification:** [Environment and method; operating commands live in `OWNER_GUIDE.md`]
 - **Release verification:** [Safe checks in the approved target; results in module `STATE.md`]
 - **Backup/restore check (how and how often):**
+- **Recovery levels and evidence:** [Fresh Git/file retrieval; clean runtime rebuild; synthetic/real-data restore as authorised; owner account/key recovery. Track each separately under recovery policy; no secret values.]
 
 Do not invent commands. Verify them against the project configuration.
 

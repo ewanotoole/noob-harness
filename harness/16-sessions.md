@@ -37,7 +37,7 @@ These updates apply to sessions that changed the project, not a read-only status
    Update order alone does not guarantee consistency: after interruption reconcile actual files,
    Git/runtime evidence and records before dependent action. Use available focused checks and
    review; no particular checker script is required, and never report an unrun check as passed.
-6. Leave the repository in a clear, recoverable state.
+6. Leave the repository in a clear, recoverable state. Apply [session-closeout backup verification](12-recovery.md#session-closeout-verification): verify a covered remote checkpoint or explicitly record local-only coverage and the next recovery action. Do not imply ignored evidence or working data is backed up by a code push.
 
 For approved bare-template maintenance cleanup, apply the narrow [Git maintenance-history exception](05-records.md#bare-template-maintenance-history) to record locations and retained history; all other duties remain.
 

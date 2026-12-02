@@ -1,5 +1,13 @@
 # Harness revision history
 
+## 1.23 - Aligned backup defaults and compatible upgrades - 2 December 2026
+
+New projects default to one reviewed local/remote history, privacy before commits, verified covered
+session backups and explicit coverage/recovery levels. Exceptions retain their approved limits and
+record original-history gaps, upkeep and migration conditions. Established-project upgrades require
+comparison and selective merging of project adaptations, never automatic backup migration or new
+transfer permission. No background automation or live workflow enforcement is implied. DB-029.
+
 ## 1.22 - Preserve critical document content - 2 December 2026
 
 Require targeted record updates and before/after preservation checks, with explicit handling of

@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.22** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.23** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -16,6 +16,8 @@ Over a period of about a year, I developed a sort of hobbie of watching YouTube 
 When installing this harness into a project directory, do not include the root-level
 `README.md` or `PROMPTS.md` files. Keep them separately as human reference guides. Do not
 remove or overwrite any `README.md` or `PROMPTS.md` that already belongs to the project.
+
+For established projects, use [upgrade compatibility](harness/01-authority.md#updating-an-established-projects-harness): selectively merge improvements while preserving approved backup arrangements, privacy exclusions and unresolved recovery work. New aligned-backup defaults do not authorise a project migration.
 
 1. Extract `noob-harness` and open that folder itself as the project root in your chosen agent.
    Keep it separate from personal files. For an existing application, ask the agent to assess and

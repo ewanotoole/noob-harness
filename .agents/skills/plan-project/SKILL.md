@@ -20,6 +20,7 @@ For an existing application or partly initialised project, assess and preserve i
 records and archive IDs; never recreate them from blank templates or reset the roadmap. Use the
 change-request procedure for re-scoping an approved project. The three decisions below are topics,
 not fixed decision numbers; skip only topics already covered by valid approvals.
+For adoption or upgrades, apply [upgrade compatibility](../../../harness/01-authority.md#updating-an-established-projects-harness), including approved backup exceptions and unresolved recovery work. New-project defaults do not authorise migrating an established repository.
 Apply [record preservation](../../../harness/05-records.md#preserving-records-during-updates)
 before populating any control record, including first setup. Customisation must retain reusable
 policy links, applicable gates and existing substantive content; template replacement is not setup.
@@ -30,6 +31,7 @@ any write-capable action, including when adopting a local application with no fo
 
 Before recording the first approval, initialise local Git if absent, after checking the folder is
 correct. Confirm the baseline ignore file excludes secrets and local data before staging anything.
+Before the first commit, apply [privacy and aligned-history preparation](../../../harness/12-recovery.md#aligned-history-default-for-new-projects), including author metadata and machine-only configuration. Preserve important excluded evidence through an agreed recovery route.
 This authorises no remote, account, service, installation or application code. If Git is unavailable
 or declined, explain the limitation and agree another local recovery method.
 
@@ -110,6 +112,10 @@ checkpoints using `LITE_TRIAL.md`. Do not add a separate compulsory trial or cla
 
 Prepare a brief for a private remote on an account the owner controls, safe access, what will be
 pushed, and the application-data backup approach. Offer no remote backup with its explicit risk.
+For new projects recommend one reviewed local/remote Git history; resolve the coverage inventory,
+loss window, cadence and separate recovery levels in [recovery policy](../../../harness/12-recovery.md).
+Explicitly describe any exception and original-history gap. Retain an established project's approved
+scheme; changing it requires the concrete migration assessment, not a fresh-template overwrite.
 Do not create the account/remote or push before approval. After approval, configure and verify the
 agreed backup; record ownership and evidence in `PROJECT_RULES.md`. If it cannot be verified, record
 a blocker rather than declaring it backed up. An accepted no-remote risk must be recorded and dated.

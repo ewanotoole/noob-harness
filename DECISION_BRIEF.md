@@ -2,7 +2,7 @@
 
 **Status:** No decision pending.
 
-**Last decision recorded:** None yet. Approved and rejected briefs are archived in `docs/decisions/`.
+**Last decision recorded:** [DB-029 — Aligned backups and safe upgrades](docs/decisions/DB-029-aligned-backups.md).
 
 The agent replaces this file with a new brief (from `templates/DECISION_BRIEF.md`) when it needs
 your approval. Approved or rejected briefs are archived and this text is restored. A request for

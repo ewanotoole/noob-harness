@@ -26,6 +26,28 @@ If these are not filled in, the limit is **zero**: nothing that costs money happ
 - **Application data backup (database/files):** [Approved approach, or Not applicable]
 - **Last verified code backup:** [Successful push date and commit/evidence, or Not verified]
 - **Data backup/restore evidence:** [Pointer to module STATE and maintenance log when created]
+- **History model and approval:** [Aligned reviewed local/remote history for a new project / approved exception and its decision; preserve existing arrangements]
+- **Approved refs and outgoing scope:** [Branches/tags, included history, privacy conditions and exclusions]
+- **Acceptable loss window and cadence:** [Agreed tolerance; covered backups at substantial session closeout; recovery-test interval and responsible owner]
+- **Backup procedure / exception upkeep:** [Procedure link; source-to-backup mapping if needed; migration trigger and pending decision, or Not applicable]
+
+### Recovery coverage inventory
+
+Record settings/coverage here; link detailed results rather than copying them. These placeholders
+are not approvals or proof of recovery. Follow [coverage and recovery](harness/12-recovery.md#coverage-and-recovery-beyond-git).
+
+| Category | Owner and approved destination/method | Retention / reproducibility | Evidence and exclusions / gap |
+|---|---|---|---|
+| Code and required Git history/refs | [To agree] | [To agree] | [Not verified] |
+| Important ignored/untracked assets and evidence | [Inventory before excluding] | [To agree] | [Not verified / justified Not applicable] |
+| Working application data | [To agree before operational use] | [To agree] | [Synthetic restore before real use] |
+| Account and decryption recovery access | [Owner-controlled independent recovery; no secrets here] | [To agree] | [Verify access without exposing values] |
+
+### Installed harness adaptations
+
+[For an established project: affected policy/setting, approval and retained constraints; source/installed
+revision, merge/defer result and pending migration. An upgrade must not overwrite this information.
+Use the existing project procedure and linked decisions; new projects inherit no prior permissions.]
 
 ## Account ownership
 

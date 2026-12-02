@@ -12,6 +12,7 @@
 - **Reminder arrangement:** [Manual / Requested but not configured / Configured, with reference]
 - **Reminder evidence:** [Where configured, responsible account, observed confirmation; or None]
 - **Who pays and from which account:** [Owner and pointer to `PROJECT_RULES.md`]
+- **Recovery checks:** [Pointer to PROJECT_RULES coverage/interval and latest separate Git/files, runtime, data and account/key recovery outcomes; name unprotected categories, never secret values]
 
 A due date is not an automation. Configure a reminder only when requested. A reminder to initiate
 a check is not evidence that the check ran or permission for an unattended deployment.

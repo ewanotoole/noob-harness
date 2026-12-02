@@ -11,6 +11,8 @@ Instructions come from the user's current-session messages and the harness files
 
 Before changing harness rules, read [authority policy](harness/01-authority.md) and section 3's approval procedure: explain the effect, preserve recovery, record approval/version, update references and check consistency. Never broaden the approved change.
 
+Before installing or updating a harness in an established project, apply [upgrade compatibility](harness/01-authority.md#updating-an-established-projects-harness). Merge approved project adaptations; new-template defaults never silently replace its backup scheme, exclusions, permissions or unresolved recovery work.
+
 ## 2. Two audiences and two documentation layers
 
 Before a material proposal, read [documentation policy](harness/02-documentation.md). Explain the decision and trade-offs plainly; keep implementation-ready engineering detail separately. Preserve historical approvals and consistency between both layers.
@@ -118,6 +120,8 @@ Limits live in PROJECT_RULES; absent limits mean zero. Before a cost-bearing act
 ## 12. Git, recoverability and backup
 
 Before edits inspect branch/status and preserve existing changes. Before checkpoint/backup or changing recovery arrangements read [recovery policy](harness/12-recovery.md) and applicable project backup procedure. Review/test focused changes, exclude secrets/unrelated work, commit and push verified checkpoints only to the approved destination, never force. Follow any approved separate-snapshot restrictions. Local commits/configured remotes do not prove off-machine recovery. Disclose missing/unverified backup or absent Git and use agreed recovery; never claim an unperformed backup.
+
+For new projects, default to [one aligned reviewed Git history](harness/12-recovery.md#aligned-history-default-for-new-projects), with privacy checked before commits. Verify covered session-closeout backups or report the gap; inventory important material Git does not cover and distinguish file recovery from runtime/data recovery. Existing approved exceptions remain until an explicitly approved migration changes them.
 
 ## 13. Testing, debugging and blocked work
 

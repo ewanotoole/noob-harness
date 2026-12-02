@@ -10,6 +10,7 @@ This is a setup procedure, not a skill. Use `plan-project` to initialise a new p
    or modify a parent folder. Identify whether this is a fresh template or an established application.
    Establish actual operational use and real working data, including local previews, under section 9.
    Report unknowns; before any later write-capable action, protect the working installation/data.
+   For an established-project installation/upgrade, use [upgrade compatibility](harness/01-authority.md#updating-an-established-projects-harness); inspect project-specific backup approvals/exclusions and pending recovery work before merging any new default.
 2. Read `AGENTS.md`, identify the actual mechanism by which this environment loads instructions,
    and state whether automatic loading is verified, explicit loading is needed, or it is unknown.
    Verify platform-specific advice using the environment's help or current official documentation;
@@ -43,8 +44,9 @@ This is a setup procedure, not a skill. Use `plan-project` to initialise a new p
    requested build make that build Not ready even if discovery works. Never claim the application
    or Auto Build is ready just because the core setup passed.
 
-During authorised setup, record these results in `HANDOVER.md` (setup evidence) and blockers/next
-action in `STATUS.md`. During a read-only request, report results in chat without updating records.
+During authorised setup, record lasting verification results in the responsible setup module's
+`STATE.md`, with pointers in `HANDOVER.md` and blockers/next action in `STATUS.md`. A rolling handover
+must not be the only home of recovery/setup evidence. During a read-only request, report results in chat without updating records.
 The status exercise itself writes nothing; later setup recording is a separate authorised action.
 
 ## Optional Auto Build checks
