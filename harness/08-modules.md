@@ -1,0 +1,45 @@
+## 8. Modular development and contracts
+
+- Break work into coherent user-facing capabilities or vertical slices where practical. A slice may
+  include interface, logic, data handling and tests needed to deliver one usable capability.
+- Deliver a **thinnest working slice** first (roadmap milestone M1): the smallest end-to-end version
+  of the most important workflow that the user can actually see and try, before the rest of the plan
+  is committed.
+- Define module responsibilities, dependencies, inputs, outputs and interfaces before implementation.
+- Store contracts in `docs/contracts/`. Contracts define exact field names, types, required/optional
+  status, validation, error behaviour and compatibility expectations.
+- Modules must not make undocumented breaking changes to established contracts.
+- Prefer clear, small interfaces and avoid unnecessary abstraction.
+- **Build tasks.** Work that needs more than one session (a planned milestone, a larger feature or a
+  connection) is divided into ordered build tasks in a task ledger in its implementation plan;
+  `build-next` holds the procedure. A task is a working, tested increment that advances named
+  acceptance criteria and leaves the application working; it is not a horizontal layer built in
+  isolation. Start with the thinnest end-to-end path. A task must be buildable and checkable in one
+  session without compaction; split it if it is not. Detail tasks just in time: outline the whole
+  piece of work, detail the next task fully and refine later ones as evidence arrives.
+- If the outline is large (more than about eight tasks) or the first result the owner can check is
+  far off, propose a thinner slice under section 7 rather than proceeding.
+- **Bounded trials.** Before requesting execution approval, reconcile the whole trial's named
+  acceptance checks with its proposed resource allowance: setup/preflight, client and downstream
+  calls, owner-assisted/device steps, repeated prerequisite checks across planned sessions,
+  interruption/recovery handling, finite justified contingency, verification and cleanup.
+  Link the allocation from the plan; separate estimates from hard limits and retain cleanup
+  headroom. Unknown fan-out or an allocation shortfall needs resolution before dependent work,
+  not an assumed cap increase, refunded uncertain request or weakened check. Reconcile remaining
+  capacity before later phases within existing approval; a changed approved limit needs a brief.
+- Choose the source-code layout to suit the selected framework. Do not force application code into
+  the `modules/` documentation folders.
+
+### Task identifiers
+
+For new task ledgers, use T1, T2, ... for tasks and **Completion review (TC)** for the final
+whole-piece review/completion session. A split task retains its original number with a/b suffixes
+(for example T2a and T2b); preserve stable references when refining a plan. IDs are scoped to their
+owning module/plan, so qualify them when discussing more than one plan.
+
+Each plan includes a short identifier legend distinguishing work tasks, completion and acceptance
+criteria. Keep acceptance criteria in their established requirements convention and map tasks to
+them in the ledger; do not create a universal replacement for existing criterion IDs. Preserve
+existing task IDs (including legacy prefixes) and explain them in the plan legend rather than
+renumbering history, archived decisions or evidence. Owner-facing references follow the
+[communication policy](17-communication.md#descriptive-names-and-identifiers-in-summaries).

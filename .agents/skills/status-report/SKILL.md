@@ -1,0 +1,53 @@
+---
+name: status-report
+description: Give a read-only report of project progress, availability, backup status, pending decisions and the next action, including at the start of a new chat. Always stop after reporting.
+---
+
+# Status Report
+
+The rules in `AGENTS.md` apply. This skill is strictly read-only. Apply the [descriptive identifier guidance](../../../harness/17-communication.md#descriptive-names-and-identifiers-in-summaries) to each report; explain legacy task/check IDs without renumbering or editing them.
+
+## When to use
+
+Use when the owner asks where things stand, opens a new chat without asking for work, or wants to
+know what to do next. Other action skills load context themselves; this skill is optional before them.
+
+## Procedure
+
+1. Read `AGENTS.md`, `PROJECT_RULES.md`, `STATUS.md`, `ROADMAP.md`, `HANDOVER.md` and
+   `DECISION_BRIEF.md`. Read the relevant module `SPEC.md` / `STATE.md`, and technology or testing
+   records only as needed. If the project is uninitialised, say so and recommend `plan-project`.
+   Apply `harness/LOADING.md`: load governing/current sections and all open-obligation pointers,
+   then the evidence needed for this report. Scan headings and broaden the read for legacy records
+   with no reliable current index. Do not load every historical task or decision by default.
+2. Inspect local Git branch, changes and recent history without altering the working tree or index.
+   Check existing backup evidence. Local commits or a configured remote do not prove a successful
+   push; say when the last successful backup cannot be verified. Do not fetch/push Git or run application
+   tests here. Read-only public documentation lookups for current model advice are permitted; do not
+   upload project content or change model settings to make a recommendation.
+3. Compare records with actual files and available verification evidence. Report inconsistencies;
+   do not repair records or invent missing progress.
+4. Check the current brief, blocked dependencies, defects and M1 owner checkpoint. A revised brief
+   still awaiting approval is a pending decision. Read `MAINTENANCE.md` if it exists and mention a
+   due check-up; report the current verified live version separately from unreleased work.
+   Check actual local/hosted operational use under section 9; flag a missing handover or unknown
+   installation/data protection without changing records, stopping services or running write-capable checks.
+5. Give a short plain-English report: what works and where to open it (pointer to `OWNER_GUIDE.md`),
+   what is built versus live, what was last verified, backup status, blockers or decisions, and one
+   recommended next action naming the skill. If a task ledger exists, add one line of task progress (done, active
+   and next task). If `STATUS.md` is stale, explain the proposed correction.
+   End every owner-facing status report with the existing four-part reminder in section 4,
+   including when the owner asked only for status or the report is short. Read the selection guidance
+   in `harness/18-model-selection.md`. Recommend the model, reasoning level and skill for the next
+   activity identified in the report, with a concise reason. Keep ACTIVITY consistent with the body,
+   including any evidenced correction to stale STATUS wording. Use the existing conditional,
+   blocked-work and no-next-task handling. Cite relevant model evidence and uncertainty in the
+   response. The report remains read-only and ends after this advisory block.
+   Report existing handover readiness or gaps; do not write or
+   repair a handover. An opening prompt may point only to records that actually exist.
+6. **Stop.** Do not edit any file (including status or handover), install, build, commit, push, deploy,
+   schedule maintenance or start another skill. An approved roadmap does not override this boundary.
+
+If the owner separately authorises work after the report, use the appropriate action skill and its
+approval rules. A combined request such as "tell me where we are, then build the next milestone"
+authorises a separate action after this skill finishes; a request for a status report alone does not.

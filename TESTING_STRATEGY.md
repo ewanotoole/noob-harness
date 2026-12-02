@@ -1,0 +1,107 @@
+# Testing Strategy
+
+## Harness checks
+
+Check affected local links/anchors, nine skill identities/routes and core/policy/template
+consistency using available tooling or manual inspection (see SETUP_CHECK.md and harness/16-sessions.md).
+Exercise interruption, stale-instruction, exhausted-allowance and outstanding-cleanup scenarios
+against the changed guidance. Record results and limitations; no particular checker is required.
+These checks do not replace product baselines or independent review.
+
+## Purpose
+
+Define how the application will be checked, so that completion claims are supported by evidence.
+This file holds the **approach and commands**. Results and evidence are recorded in each module's
+`STATE.md`, not here.
+
+## Scale the testing to the project
+
+- **Lite tier:** unit tests; one end-to-end check of the main workflow; regression (re-run existing
+  tests after changes). Add other levels only where a risk justifies them.
+- **Standard tier:** all levels below as relevant.
+
+State which levels apply to this project in "Project-specific test setup".
+
+## Test levels
+
+### 1. Unit tests
+Check small pieces of logic in isolation.
+- **Required for:** business rules, calculations, validation and other testable logic.
+
+### 2. Contract tests (Standard tier)
+Check that components agree on the structure and behaviour of their interfaces: field names, types,
+required values, error responses, compatibility. Test both sides of important boundaries where practical.
+
+### 3. Integration tests
+Check that connected components work together, including databases, APIs, files and external
+services. Use isolated test data and safe test services. Avoid production data.
+
+### 4. End-to-end tests
+Check important user workflows through the application as a user would experience them. Identify a
+small set of critical journeys, including success and important failure paths.
+
+### 5. Regression tests
+Re-run relevant existing tests after changes to detect unintended breakage.
+
+### 6. Non-functional checks
+As appropriate: performance, accessibility, security, reliability, backup/restore and compatibility.
+
+### 7. Manual checks
+Where automation is not practical, write numbered steps a person can follow and record who ran them
+and what they saw. A manual check is evidence only if it was actually performed.
+
+## Project-specific test setup
+
+- **Levels that apply to this project:**
+- **Test framework(s):**
+- **Install/setup command:**
+- **Unit test command:**
+- **Contract test command:**
+- **Integration test command:**
+- **End-to-end test command:**
+- **Lint/format/static analysis command:**
+- **Build command:**
+- **Owner-guide startup/stop verification:** [Environment and method; operating commands live in `OWNER_GUIDE.md`]
+- **Release verification:** [Safe checks in the approved target; results in module `STATE.md`]
+- **Backup/restore check (how and how often):**
+
+Do not invent commands. Verify them against the project configuration.
+
+## Test data
+
+- Use synthetic or anonymised data.
+- Document fixtures and reset procedures.
+- Do not use real personal or confidential data unless explicitly authorised and appropriately protected.
+
+## Completion thresholds
+
+- All acceptance-critical tests pass.
+- No unresolved critical/high-severity defects.
+- Any skipped, flaky or unavailable tests are disclosed with rationale and risk.
+- Execution date, command, environment and result are recorded in the module `STATE.md`.
+- For checks used to support an acceptance criterion, build completion or release, keep a concise
+  trace of the observed result in the module verification log: a redacted output excerpt, a pointer
+  to an existing test report, or who performed a manual check and what they saw. Identify the
+  candidate/version where it matters. If no safe trace can be retained, record that evidence gap
+  and its effect on the completion or release claim; do not present the log entry as independently
+  inspectable evidence. Do not retain full logs by default or copy secrets or personal data.
+
+## Defect severity
+
+- **Critical:** Data loss, major security exposure, or core application unusable.
+- **High:** Important workflow unavailable or serious incorrect behaviour.
+- **Medium:** Material inconvenience with a workaround.
+- **Low:** Minor issue or cosmetic defect.
+
+## Where evidence lives
+
+- Per-module results and defects: `modules/<module>/STATE.md` (verification log).
+- Whole-system results from final integration: `modules/<module>/STATE.md` for each module, plus the
+  summary in the Release brief. Deployment attempts, outcomes and resulting verified live version
+  live in `MAINTENANCE.md`; do not infer deployment success from local test results.
+- `STATUS.md` carries only the overall outcome and a pointer.
+
+The optional independent whole-release review in `go-live` uses a fresh reviewer context, approved
+requirements and the exact candidate. Its choice/coverage/findings live in the lead module STATE.
+Distinguish inspected test results from tests actually rerun; record gaps and confirm coverage again
+if the candidate changes. It adds to, rather than replaces, required build review and release checks.

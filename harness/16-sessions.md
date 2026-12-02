@@ -1,0 +1,43 @@
+## 16. Session start and end
+
+At session start (including when going straight to an action skill):
+
+1. Read this file, `PROJECT_RULES.md` and the root status/roadmap records.
+2. Inspect repository and Git state.
+3. Identify the active stage and relevant module.
+   Establish actual operational use and protected installation/data under section 9, even if a local
+   application is labelled only Ready to try locally. Read-only requests report gaps without repairs.
+4. Read only the specifications, contracts, source files and decisions needed for the task.
+5. Summarise current status, backup status, and the next safe action.
+6. Give fresh-chat advice where section 4 calls for it, without starting a new chat. Preserve existing
+   attempts and approvals before continuing work.
+
+For `status-report`, these checks, the summary and section 4's filled-in reminder are the entire
+task. Include the reminder for the next activity, then stop. Do not alter files or proceed to work. Describe stale or conflicting records and recommend a correction without making it.
+
+At the end of a meaningful session:
+
+These updates apply to sessions that changed the project, not a read-only status or review request.
+
+1. Update the module `STATE.md` with work completed, commands run and actual test outcomes,
+   defects and blockers.
+2. Update `STATUS.md` (position, next action, one-line verification pointer).
+3. Replace `HANDOVER.md` with the latest concise narrative and current resumption notes. Carry
+   forward unresolved context only after checking that it remains true; move lasting facts to their
+   authoritative records before removing them from the handover.
+4. Update `ROADMAP.md` accurately.
+5. Apply [record reconciliation](09-completion.md#reconcile-current-records-with-delivered-work)
+   to affected specifications, requirements, contracts and plans as well as progress records.
+   Check current instructions and evidence across the active card, module STATE obligations,
+   STATUS, ROADMAP and HANDOVER: task status, blockers, applicable approvals/limits, availability,
+   actual use and cleanup/recovery duties must agree. Label superseded directions as historical;
+   preserve evidence and attempts. Follow links to verify meaning, not just file existence.
+   Update order alone does not guarantee consistency: after interruption reconcile actual files,
+   Git/runtime evidence and records before dependent action. Use available focused checks and
+   review; no particular checker script is required, and never report an unrun check as passed.
+6. Leave the repository in a clear, recoverable state.
+
+For explicitly approved bare-template cleanup, apply the narrow [maintenance-archive exception](05-records.md#bare-template-maintenance-archive) to record locations and retained history; all other duties remain.
+
+Do not load historical chat logs by default. If information is missing from project records, ask the
+user or inspect the relevant repository history; do not invent it.

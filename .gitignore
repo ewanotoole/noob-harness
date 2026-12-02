@@ -1,0 +1,32 @@
+# Baseline. Initialisation extends this for the chosen stack.
+# Remove an entry only with a stated reason.
+
+# Secrets and credentials: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+*.secret
+
+# Local data that may contain personal information
+*.sqlite
+*.sqlite3
+*.db
+data/local/
+
+# Logs
+*.log
+
+# Operating system and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local maintenance working files; durable archives belong outside the starter
+.local/

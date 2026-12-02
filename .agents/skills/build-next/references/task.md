@@ -1,0 +1,36 @@
+# Task entry and checkpoint
+
+### 2A. Task session start: baseline and entry check
+
+Read the ledger table, the active card, and the previous task's card and commits. Before changing any file:
+
+1. **Baseline.** Run the existing checks in `TESTING_STRATEGY.md` (none yet: record Not applicable). If they fail
+   or cannot run, do not build on them: reopen the previous task (for the first task, treat it as a blocker) and
+   apply `AGENTS.md` section 13 with the cumulative history.
+2. **Entry check.** First task: re-run the coverage check in 3A and read the plan as a reviewer (oversized tasks,
+   horizontal layers, criteria without a check, unscheduled gates). Later task: re-run the previous task's named
+   checks and compare its diff with its card, asking whether tests would still pass if the feature were broken,
+   criteria lack tests, or changes exceed scope (step 9's review questions), plus stubs shown as working and
+   traces that do not show what they claim. Record reviewer, findings and resolution in `STATE.md` (Task entry
+   checks). It is independent only in a fresh session that did not write the code; otherwise record structured
+   self-review. Critical or high findings reopen the task and block the active one.
+3. **Readiness.** The card is complete, its dependencies are Done, its open product details are settled (ask one
+   focused question per gap; never guess) and its gated triggers have approval evidence. If only this task is
+   blocked, offer the next unblocked task.
+
+### 10A. End of a task session
+
+1. Mark the task Done only with its evidence trace in `STATE.md` (by task ID); a ticked box is not evidence.
+   Otherwise reopen or block it.
+2. Replace `HANDOVER.md` with what the next session must know: relevant decision pointers, unresolved
+   assumptions, deviations from the card and why, and fragile areas. Preserve lasting facts in their
+   authoritative records and the previous handover in Git or a verified local copy.
+3. Write the next task's card in full and adjust later outlines within approved boundaries; repeat the 3A size
+   check if the outline grew.
+4. Update `STATUS.md` (active task; next action naming the next task, or the completion session) and, where they
+   changed, `ROADMAP.md`, contracts, ADRs and the owner guide.
+5. Commit as a verified checkpoint, excluding secrets and unrelated user changes, and push to the approved remote
+   if configured (never force); record the result.
+6. Tell the owner in plain sentences what now works, how to check it (or that there is nothing to try yet), anything
+   needing their decision, and the next action naming the skill. This is not a Module Report. End with the
+   fresh-chat reminder.
