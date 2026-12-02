@@ -30,6 +30,78 @@ For example: record a test result once, in the module's `STATE.md`. `STATUS.md` 
 carry only the overall outcome and a pointer. Do not append earlier handovers or use the latest
 handover as a second home for lasting constraints, approvals, debugging history or the next action.
 
+### Preserving records during updates
+
+Apply this procedure before any project-record edit, replacement, move or removal, including
+initialisation, harness installation/upgrades, Lite simplification and session closeout. A template
+is a starting structure, not permission to discard content already in a project. File extensions,
+headings or a clean Git status do not establish that text is disposable boilerplate.
+
+1. **Read and classify before writing.** Read the complete affected section with its governing
+   context. Before a whole-file replacement, read the entire existing file; a truncated read,
+   remembered summary or template is insufficient. Distinguish reusable instructions, approved
+   project constraints/criteria, historical evidence, unresolved duties, current summary values
+   and genuinely unused placeholders. Inspect inbound references when moving/removing content
+   or replacing a summary that other records cite.
+2. **Preserve the actual original.** Inspect Git and existing user edits under section 12. Ensure
+   the content being changed is recoverable in Git or a verified local copy, including uncommitted
+   content; HEAD alone is not a copy of unsaved changes. Never copy secrets into tracked evidence.
+   Missing original content, uncertain ownership or an incomplete read stops the affected mutation
+   until safely resolved. Read-only reviews report the gap without repairs.
+3. **Edit narrowly by default.** Populate placeholders and update affected entries in place. A
+   whole-file rewrite is allowed only with a before/after accounting of protected content: retained,
+   moved to a named durable home with references updated, or superseded under identified authority.
+   Do not silently drop unfamiliar headings, legends, gates, exclusions or old entries. Preserve
+   meaning, not necessarily identical formatting. Routine factual updates within approved scope
+   need no additional owner approval; changing an operating rule or approved baseline still does.
+4. **Keep authority and evidence available.** Preserve archived decisions under section 3; do not
+   delete them or move them out of an established project's current records merely because Git
+   can recover them. Preserve prior results, cumulative attempts and unresolved obligations in
+   their authoritative records. Mark superseded directions historical and link the current version.
+   Git recovery is a fallback, not permission to remove required information. The bare-template
+   maintenance exception below applies only to its verified scope, never an established project.
+5. **Verify the diff and the readers.** Compare against the actual pre-edit content, explicitly
+   reviewing deletions as well as additions. Check instructions, limits, criteria, history, gates
+   and unresolved duties for unexplained loss; follow changed/inbound references to the relevant
+   content, not merely an existing file. A heading/link checker alone cannot prove preservation.
+   Resolve unexplained loss before accepting the edit or claiming completion. At a meaningful
+   checkpoint record the checked scope, relocations/supersessions and remaining gaps concisely in
+   the existing module STATE. After interruption, reconcile actual saved files and originals first;
+   do not replay a whole-file write from stale context.
+
+**Durable rules and project content.** Reusable definitions and operating instructions belong in
+`harness/` or the owning skill. Editable records link to them and hold project-specific facts.
+Roadmap notation is defined below; defect severity is defined in
+[debugging policy](13-debugging.md#defect-severity). When adopting legacy records, retain embedded
+instructions until their complete meaning is preserved in a durable home and readers are updated;
+do not remove them solely because this newer convention exists. Moving/changing harness rules
+remains subject to section 10(11).
+
+**Replaceable summaries.** STATUS may refresh its current position; HANDOVER may be replaced under
+section 4; DECISION_BRIEF may reset only after resolution and archiving under section 3. These are
+bounded exceptions for current presentation, not deletion authority for lasting facts. Before
+replacement, relocate any sole evidence/constraint into its proper durable record and update
+inbound citations. A completed roadmap check must not cite a rolling handover as its only proof.
+Preserve the prior snapshot for recovery. Keep pending brief response history until resolved.
+
+**Initialisation and Lite.** Unfilled examples and genuinely unused optional sections may be adapted
+or omitted. Required controls, populated records, approval conditions and evidence are not unused
+placeholders. Preserve project-specific requirements even when an incoming template lacks them.
+
+### Roadmap status definitions
+
+- `[ ]` Not started
+- `[~]` In progress
+- `[x]` Complete with evidence
+- `[!]` Blocked
+- `[-]` Deferred or removed, with rationale and applicable approval
+
+A checkbox is a summary, not evidence. Link completed checks to the authoritative module STATE
+or other durable evidence record. A status change does not waive acceptance criteria, owner
+checkpoints or release approval. Keep milestone dependencies, the M1 owner checkpoint, release
+scope/gates and scope-change history when customising a roadmap. Other task/criterion status
+schemes keep their own defined meanings; explain legacy notation rather than silently reinterpreting it.
+
 ### Current guidance and retained history
 
 Keep one current executable procedure per active task. When a plan changes, reconcile that

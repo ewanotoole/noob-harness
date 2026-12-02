@@ -88,10 +88,10 @@ Do not invent commands. Verify them against the project configuration.
 
 ## Defect severity
 
-- **Critical:** Data loss, major security exposure, or core application unusable.
-- **High:** Important workflow unavailable or serious incorrect behaviour.
-- **Medium:** Material inconvenience with a workaround.
-- **Low:** Minor issue or cosmetic defect.
+Use the authoritative [defect-severity scale](harness/13-debugging.md#defect-severity).
+Project examples may clarify it without weakening it. Preserve baseline/named checks and
+completion controls when customising this strategy under
+[record preservation](harness/05-records.md#preserving-records-during-updates).
 
 ## Where evidence lives
 

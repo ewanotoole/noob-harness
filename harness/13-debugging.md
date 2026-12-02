@@ -2,6 +2,20 @@
 
 Follow `TESTING_STRATEGY.md`. Use the smallest relevant test first, then broader regression checks.
 
+### Defect severity
+
+This shared scale remains authoritative when project-specific testing records are customised.
+
+- **Critical:** Data loss, major security exposure, or core application unusable.
+- **High:** Important workflow unavailable or serious incorrect behaviour.
+- **Medium:** Material inconvenience with a workaround.
+- **Low:** Minor issue or cosmetic defect.
+
+Project examples may clarify this scale without weakening it. Critical/high defects block completion
+under section 9; status labels alone do not prove a defect resolved.
+
+### Diagnosis and correction
+
 When a defect occurs (the `fix-bug` skill runs this procedure, adding triage and a failing test first):
 
 1. Reproduce it and capture the exact error or failing behaviour.

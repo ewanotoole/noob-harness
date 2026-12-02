@@ -6,13 +6,10 @@
 
 ## Status definitions
 
-- `[ ]` Not started
-- `[~]` In progress
-- `[x]` Complete with evidence
-- `[!]` Blocked
-- `[-]` Deferred or removed, with rationale
-
-A checkbox is a summary, not evidence. Link to the module `STATE.md`.
+Use the [roadmap status definitions](harness/05-records.md#roadmap-status-definitions).
+Apply [record preservation](harness/05-records.md#preserving-records-during-updates) when filling
+or updating this plan. Keep its applicable gates, criteria, dependencies and history; link completed
+checks to durable evidence rather than a replaceable handover.
 
 ## Milestones
 
@@ -93,3 +90,4 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-02 | “Can you firstly work to update the harness so for future projects critical harness information won't be overwritten like has happened in mealmind?” | Preserve critical instructions and project records; [criteria](modules/document-preservation/SPEC.md). | Material — operating rules | [DB-028](docs/decisions/DB-028-document-preservation.md) |

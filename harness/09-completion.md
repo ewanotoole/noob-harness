@@ -37,6 +37,10 @@ For approved bare-template maintenance cleanup, apply the narrow [Git maintenanc
 
 ### Reconcile current records with delivered work
 
+Apply [record preservation](05-records.md#preserving-records-during-updates) before these updates.
+Completion requires accounting for removed/moved content and checking affected readers; a correct
+new summary does not compensate for erased instructions, historical evidence or unresolved duties.
+
 Before marking a task, feature or milestone complete, and at meaningful checkpoints in sessions
 that changed the project, compare the affected current requirements, SPECs, contracts, implementation
 plans/task cards and progress records with approved intent and observed implementation/test evidence.

@@ -13,7 +13,7 @@
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None
-- **Single next action:** Awaiting a project idea; use plan-project when requested
+- **Single next action:** Finish DB-028 clean-starter recovery checks and checkpoint; implementation and independent review passed. See modules/document-preservation/CLEANUP.md.
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

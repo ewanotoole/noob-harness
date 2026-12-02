@@ -44,6 +44,7 @@ Before a new phase or action, re-evaluate the reading set. In particular:
 
 | Trigger | Read before proceeding |
 |---|---|
+| Any project-record edit, rewrite, move or removal (including setup/summary refresh) | Section 5 record-preservation procedure, actual affected content and recovery; whole-file replacement requires a complete original read and before/after accounting |
 | New or changed scope, another module, shared behaviour | Affected requirements/contracts/callers, change procedure and applicable approval evidence |
 | New external action, dependency, spending or sensitive data | Full applicable authority/limits, core approval triggers and relevant approval/spending/security procedure |
 | Failure, previous-task baseline failure or retry | Existing defect history and debugging procedure; reopen/block under the build procedure, never reset attempts |

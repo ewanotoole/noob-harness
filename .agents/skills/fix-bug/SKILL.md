@@ -39,7 +39,8 @@ secret.
 
 - **Bug or amendment?** Compare with `REQUIREMENTS.md` and the module `SPEC.md`. If the application does
   what was agreed and the user wants something different, say so and switch to `change-feature`.
-- **Severity,** using the scale in `TESTING_STRATEGY.md` (critical, high, medium, low).
+- **Severity,** using the [shared defect-severity scale](../../../harness/13-debugging.md#defect-severity)
+  (critical, high, medium, low), with any project-specific examples in `TESTING_STRATEGY.md`.
   - **Critical** (data loss, major security exposure, core application unusable): tell the user in plain
     English **before** fixing anything. If it involves an exposed secret or personal data, follow
     `AGENTS.md` section 15.

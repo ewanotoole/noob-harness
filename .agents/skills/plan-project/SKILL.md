@@ -20,6 +20,9 @@ For an existing application or partly initialised project, assess and preserve i
 records and archive IDs; never recreate them from blank templates or reset the roadmap. Use the
 change-request procedure for re-scoping an approved project. The three decisions below are topics,
 not fixed decision numbers; skip only topics already covered by valid approvals.
+Apply [record preservation](../../../harness/05-records.md#preserving-records-during-updates)
+before populating any control record, including first setup. Customisation must retain reusable
+policy links, applicable gates and existing substantive content; template replacement is not setup.
 Establish actual operational use and protect the working installation/data under section 9 before
 any write-capable action, including when adopting a local application with no formal release record.
 

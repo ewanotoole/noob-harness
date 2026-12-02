@@ -49,6 +49,8 @@ At substantial milestone completion, each ledger session end and the end of ever
 
 Keep facts once, elsewhere use links. STATUS owns the single next action; module STATE owns results/defects/attempts; the plan owns task cards; archived decisions own approvals; PROJECT_RULES owns limits; HANDOVER holds current resumption only. Read [record ownership and tier policy](harness/05-records.md) before creating/reorganising records or resolving ownership/tier questions. Never hide required evidence under Lite simplification. For conflicts, establish the newest approved authority against actual state; ask if permission remains unclear. Do not silently guess.
 
+Before any project-record edit, replacement, move or removal, read and apply [record preservation](harness/05-records.md#preserving-records-during-updates). Prefer targeted edits; account for removed content and check references before accepting a rewrite. Initialisation, summarisation and Git recoverability do not authorise loss of instructions, approved constraints, evidence or unresolved duties. Keep durable rules in policies and lasting evidence out of replaceable summaries.
+
 For approved bare-template maintenance cleanup only, the [Git maintenance-history exception](harness/05-records.md#bare-template-maintenance-history) permits preserving completed harness records in verified Git history and removing their current-tree copies as part of approved maintenance closeout. Its bounded routine cleanup does not cover established projects, unresolved work or unpreserved data. `clean-harness` is an auxiliary maintenance skill, not a project lifecycle entry point.
 
 ## 6. Requirements and scope

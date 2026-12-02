@@ -25,7 +25,9 @@ These updates apply to sessions that changed the project, not a read-only status
 3. Replace `HANDOVER.md` with the latest concise narrative and current resumption notes. Carry
    forward unresolved context only after checking that it remains true; move lasting facts to their
    authoritative records before removing them from the handover.
-4. Update `ROADMAP.md` accurately.
+4. Update `ROADMAP.md` accurately using [record preservation](05-records.md#preserving-records-during-updates).
+   Check removed content and inbound evidence references as well as current status; do not replace
+   an established plan with a fresh template or leave proof pointing only to an old handover.
 5. Apply [record reconciliation](09-completion.md#reconcile-current-records-with-delivered-work)
    to affected specifications, requirements, contracts and plans as well as progress records.
    Check current instructions and evidence across the active card, module STATE obligations,

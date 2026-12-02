@@ -1,5 +1,13 @@
 # Harness revision history
 
+## 1.22 - Preserve critical document content - 2 December 2026
+
+Require targeted record updates and before/after preservation checks, with explicit handling of
+whole-file rewrites, legacy instructions, immutable decisions, lasting evidence and replaceable
+summaries. Keep roadmap status and defect-severity definitions in durable policies; update setup,
+triage and closeout readers. Existing approval gates and the bounded bare-template cleanup exception
+remain. These are agent procedures, not filesystem enforcement. Maintenance decision DB-028.
+
 ## 1.21 - N.O.O.B Harness and Git maintenance history - 2 December 2026
 
 Rename the distribution to N.O.O.B Harness (noob-harness). Preserve completed harness development evidence in verified Git history and clean current-tree maintenance records as part of approved closeout. Keep active work, product safeguards, current limitations and reusable placeholders. Public repository setup is tracked in maintenance decision DB-026; this entry alone does not claim an upload.

@@ -25,6 +25,8 @@ a task session uses 10A.
 - Replace `HANDOVER.md` with the latest resumption snapshot; update `OWNER_GUIDE.md` where operation
   or owner checks changed.
 - Perform the cross-record consistency check in AGENTS section 16.
+- Apply [record preservation](../../../../harness/05-records.md#preserving-records-during-updates):
+  inspect removed content and evidence references, including links into replaced summaries.
 - Review the changes for the checkpoint, excluding secrets and unrelated user changes. Save the
   report and internal return result in step 11 before the final commit/push so they are recoverable too.
 
