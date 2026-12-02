@@ -90,4 +90,3 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
-| 2026-12-02 | “Let's make those changes to the harness. When i make subsequent changes to the harness and to apply these to mealmind, will you make sure that these specific backup changes won't clash with the unique changes you've had to apply to the MealMind project?” | Aligned backup defaults and established-project upgrade compatibility; [criteria](modules/aligned-backups/SPEC.md). | Material — operating rules | [DB-029](docs/decisions/DB-029-aligned-backups.md) |

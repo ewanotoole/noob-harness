@@ -1,8 +1,7 @@
 # Handover
 
-2 December2026: DB-029 implements aligned-backup defaults and established-project upgrade
-compatibility on codex/aligned-backup-defaults, baseline19e9792. Criteria/results/manifest are in
-modules/aligned-backups; STATUS owns the next action.63 links,12 skill identities,61 protected
-hashes and independent policy review passed. Final clean-candidate recovery/checkpoint remains.
-No installed-project/runtime/data or remote action. Three pre-existing ROADMAP punctuation fixes
-remain unstaged; original startup bytes are preserved locally. Durable facts live in STATE/approval.
+Fresh project template; no project has been initialised. STATUS.md owns the next action.
+Use plan-project when the owner supplies a project idea. No product approval, build,
+release, operational installation or backup verification is inherited from this template.
+Verify actual files, operational use and recovery arrangements through harness/LOADING.md.
+Optional Auto Build limitations and adoption requirements are in ORCHESTRATION_BOLT-ON.md.
