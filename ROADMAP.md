@@ -13,7 +13,7 @@ checks to durable evidence rather than a replaceable handover.
 
 ## Milestones
 
-### M0 â€” Discovery and project setup
+### M0 — Discovery and project setup
 
 - [ ] Requirements documented, prioritised and approved.
 - [ ] Project tier, spending limits and regulation flags recorded in `PROJECT_RULES.md`.
@@ -25,7 +25,7 @@ checks to durable evidence rather than a replaceable handover.
 - [ ] `OWNER_GUIDE.md` created; any not-yet-runnable instructions labelled honestly.
 - [ ] Remote backup and account ownership decided (approved, or risk accepted and recorded).
 
-### M1 â€” Thinnest working slice
+### M1 — Thinnest working slice
 
 - **Outcome:** The smallest end-to-end version of the most important workflow, running for real
   (it may be rough), so the owner can see and try it.
@@ -43,7 +43,7 @@ checks to durable evidence rather than a replaceable handover.
   - **Lite usability observations, if trialled:** [Use `LITE_TRIAL.md`; actual participant feedback, help needed and friction; Not run until observed]
   - **Intended use after M1:** [Continue preview / Request local handover or hosted release before operational use]
 
-### M2 â€” [Name] (provisional)
+### M2 — [Name] (provisional)
 
 - **Outcome:** [User-visible outcome]
 - **Dependencies:** [Milestone or contract dependencies]
