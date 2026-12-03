@@ -40,3 +40,12 @@ All12 instruction criteria passed static/scenario review; live model switching, 
 Preservation checks cover complete original DB-031/095 bytes plus permitted pointers and MealMind STATUS/ROADMAP/HANDOVER original byte prefixes. The latter retains CP1252 encoding. Two preparation-helper issues (wrong working directory, UTF-8-only decode) were corrected before installation. A keyword guard initially expected synonyms absent from correct prose; it was corrected to the actual required wording without changing controls. These are preparation/checker issues, not product correction attempts.
 
 Returned to change-feature with REPORT.md and IMPLEMENTATION_PLAN.md reconciled. Local Git checkpoints and backup outcome follow below; no successful new backup is inferred from installation. Original manifests, candidates and review/check traces are retained in the bare harness's ignored .local/subagents-db036. They remain same-machine recovery, not off-machine protection.
+
+
+## Verified checkpoint and recovery — 3 December 2026
+
+Scoped implementation checkpoint 1f24811 committed21 reviewed amendment files with a clean working tree. Independent final read-only review confirmed all operative installed hashes match the reviewed candidates, factual updates are confined to expected records, MealMind product records retain complete original prefixes, and no live model/capacity test is falsely claimed. Bare Git connectivity passed.
+
+MealMind checkpoint3e9ac1b passed the existing DB-087 private main-only backup and fresh recovery:699 exact tracked working/commit/restored files, zero path/byte differences, clean clone and full strict Git integrity. Private owner-only access with zero invitations/deploy keys was verified. Original refs are preserved; no force, tag/original-history transfer or ignored/private-data upload. The final factual closeout is resealed and recovered under the same procedure; its exact final HEAD coverage belongs to the existing ignored receipt, not this self-changing record.
+
+The bare checkpoint remains local-only because the existing public-history privacy blocker is unresolved. No bare upload or default-branch publication was attempted. Ignored originals/staging and MealMind original-history/runtime/data recovery gaps remain separate. No new run, parent/worker message, archived-chat reopening or product activity occurred. The return to change-feature is complete; a live Auto Build trial needs its own explicit invocation and fresh-report confirmation.

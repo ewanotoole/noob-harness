@@ -1,4 +1,4 @@
-# Proposed Auto Build subagent and model-adherence amendment
+# Auto Build subagent and model-adherence specification
 
 Status: approved under [DB-036](../../docs/decisions/DB-036-subagent-auto-build.md). These requirements govern the amendment; implementation evidence is in STATE.md. Applies to the bare harness and a selective MealMind installation. No product requirements are changed.
 
@@ -10,7 +10,7 @@ Owner request, 3 December 2026, verbatim (no redactions):
 
 The owner approved the concrete proposal on 3 December 2026 with “Approve”. Installation is authorised within its boundaries. This replaces the earlier unpersisted sidebar adherence draft, which was never installed or approved. Supersede only affected execution/model clauses of DB-031 / MealMind DB-095 after approval, preserving their historical text. Preserve later no-adoption, short-entry, explicit-skill, quiet-parent, consistency and bounded-replanning amendments. Do not restore the old 1.10 files wholesale.
 
-## Candidate behavior
+## Approved behavior
 
 1. **Activation.** Auto Build remains optional and needs no separate adoption brief. The parent completes its own fresh read-only status report, then asks for confirmation of the named run boundary, sequential fresh subagents, automatic model/effort selection under the existing lookup, and necessary messages. No pre-confirmation worker or run-record write. Ordinary manual model/chat control remains unchanged outside this exception.
 2. **Model/effort adherence.** The confirmed mode and applicable auto-build skill explicitly instruct both overrides for progression workers. Resolve GPT-6.1 Sol to `gpt-6.1-sol`, GPT-6 Astra to `gpt-6-astra`, Medium to `medium`, Extra High to `xhigh`, Max to `max`; verify against current tool support before launch. Do not upgrade versions or choose Ultra. Preserve the lookup's ranking and Max's separately approved bounded-diagnosis gate. A model override alone is insufficient: always pass the effort too.
@@ -25,7 +25,7 @@ The owner approved the concrete proposal on 3 December 2026 with “Approve”. 
 11. **Preserved progress controls.** Keep skill loading, existing approval gates, cumulative debugging limits, M1 checkpoint, bounded task sizing, step 3B safe decomposition and the single planning-only handoff allowance. Planning returns before fresh implementation begins. Keep the parent-open reminder for Auto Build and ordinary new-chat guidance outside it. Run/launch records stay in existing STATE/HANDOVER; preserve previous sidebar IDs as historical identifiers, never reinterpret them as subagent IDs.
 12. **Safe transition and archived chats.** This amendment does not resurrect, archive, delete or retune existing sidebar chats. Archived unfinished work requires explicit owner direction to reopen/transfer it, plus execution reconciliation. For MealMind, finish/reconcile the active sidebar activity and its parent at the recorded stop boundary before replacing their executable rules. A future subagent run starts from fresh activation and reconciled current records. If an old task is unfinished, resolve its control and recovery state before any replacement worker; no parallel replay. Installation must not release the owner's stop after T4c1a.
 
-## Implementation scope after approval
+## Implementation scope
 
 | Area | Required treatment |
 |---|---|
@@ -57,7 +57,7 @@ Before writing: inventory every current consumer, inspect complete affected sect
 | Archived old sidebar activity or active MealMind work | Preserve history and stop boundary; no automatic reopen, hot migration or duplicate execution |
 | Oversized task | Existing bounded replanning and fresh subsequent activity, not another human gate solely for size |
 
-Verify by focused diff review, local link/reference checks, cross-copy semantic parity and independent non-author scenario review. After approval, implementation review may use an authorised review delegate with inherited settings. A live progression smoke test is a separate explicitly invoked and confirmed run with harmless scope; this proposal starts none. Report requested/acknowledged settings separately from independently observable effective settings, and do not invent hidden model telemetry. No new settings database is proposed.
+Verify by focused diff review, local link/reference checks, cross-copy semantic parity and independent non-author scenario review. Implementation review may use an authorised review delegate with inherited settings. A live progression smoke test is a separate explicitly invoked and confirmed run with harmless scope; this amendment starts none. Report requested/acknowledged settings separately from independently observable effective settings, and do not invent hidden model telemetry. No new settings database is proposed.
 
 ## Recovery and limits
 

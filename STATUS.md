@@ -14,7 +14,7 @@
 - **Blockers / owner attention:** Public backup blocked by a retained personal machine path in earlier history; see amendment STATE. Local checks passed.
 - **Pending decision:** None; [DB-036](docs/decisions/DB-036-subagent-auto-build.md) approved. [Amendment evidence](modules/auto-build-subagents/STATE.md).
 - **Single next action:** Resolve the existing public-history privacy blocker before distribution backup. Auto Build1.15 is installed in both harnesses; live progression requires a separately invoked and confirmed run.
-- **Verification:** Permission amendment independently reviewed; current [permission amendment evidence](modules/auto-build-permission/STATE.md)
+- **Verification:** Auto Build1.15 independently reviewed and installed in both copies; [checks and recovery](modules/auto-build-subagents/STATE.md). Live progression not run.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
