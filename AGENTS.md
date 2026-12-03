@@ -51,6 +51,12 @@ At substantial milestone completion, each ledger session end and the end of ever
 
 ---
 
+Optional adopted Auto Build follows [its bolt-on](ORCHESTRATION_BOLT-ON.md). Only explicit
+run confirmation authorises successive fresh sidebar chats and necessary messages; activity titles
+omit the project name. Subagents remain permitted for independent reviews, not Auto Build progression.
+Model advice alone grants no override authority. Oversized tasks route to build-next planning step 3B;
+checked replanning finishes before a fresh implementation activity, preserving all gates and holds.
+
 ## 5. Project records and one home for each fact
 
 Keep facts once, elsewhere use links. STATUS owns the single next action; module STATE owns results/defects/attempts; the plan owns task cards; archived decisions own approvals; PROJECT_RULES owns limits; HANDOVER holds current resumption only. Read [record ownership and tier policy](harness/05-records.md) before creating/reorganising records or resolving ownership/tier questions. Never hide required evidence under Lite simplification. For conflicts, establish the newest approved authority against actual state; ask if permission remains unclear. Do not silently guess.

@@ -1,5 +1,13 @@
 # Harness revision history
 
+## 1.25 — Sidebar Auto Build and bounded replanning — 3 December 2026
+
+Auto Build 1.11 uses fresh sidebar activities with task/activity titles omitting project names;
+review subagents remain permitted. Explicit chat-workflow confirmation, owner-controlled settings,
+preserved audit history and honest stop controls. Oversized tasks route to checked planning with one
+bounded context-exhaustion handoff; no unchanged loops or weakened safeguards. DB-031. No activation
+or live-reliability claim. Existing project adaptations and historical evidence remain.
+
 ## 1.24 - Routine backup confirmations - 2 December 2026
 
 Fully covered routine backups use short platform confirmation and existing task evidence when

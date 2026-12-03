@@ -89,3 +89,9 @@ Changing model, effort or chat does not change spending/data permissions or rese
 ## Project-specific constraints
 
 [Anything the user has required that is not covered elsewhere.]
+
+## Installed optional orchestration template
+
+Auto Build 1.11 and harness 1.25 include sidebar activities and bounded replanning. This is reusable
+guidance, not adoption or run authority for a new project. Follow the bolt-on's adoption and explicit
+confirmation procedure; titles omit project names. No maintenance approval is inherited.

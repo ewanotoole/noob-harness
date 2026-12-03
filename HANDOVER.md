@@ -1,11 +1,13 @@
-# Handover — Routine backup confirmations
+# Handover — Sidebar Auto Build and replanning installed
 
-2 December 2026. DB-030 implemented in the bare harness and selectively in MealMind (local DB-093).
-STATE owns checks, independent review, limitations and recovery evidence; REPORT is the owner summary.
-SPEC owns approved wording and scenarios; IMPLEMENTATION_PLAN owns scope/return. Earlier handover
-is preserved in Git at 12225ab and .local/db030/bare/record-original.
-No application changes, reviewer settings, uploads or release. Local-only checkpoints; maintenance
-branch remains active and no cleanup/default-branch publication was performed. Actual platform
-prompt behaviour awaits a separately authorised backup. STATUS owns the next action.
-Product template remains uninitialised; no project permission is inherited. Existing Auto Build
-limitations remain in ORCHESTRATION_BOLT-ON.md. Returned to change-feature with report.
+3 December 2026. DB-031 installs harness1.25 / Auto Build1.11 in the bare maintenance checkout;
+MealMind received selective DB-095 changes, preserving its adaptations. Titles omit project names.
+STATE owns static scenarios, links, independent review and recovery limitations; REPORT gives owner
+checks. Prior handover is preserved in Git and the verified local closeout-original copy.
+
+No Auto Build activation, application change, model override, dependency, service, release, cleanup
+or public/default-branch publication. Template remains uninitialised and inherits no project adoption
+or historical permissions. Existing backup-confirmation evidence remains in its own module; actual
+platform behaviour still awaits a separately authorised backup. Live sidebar-chat execution and
+interruption remain untested. Current work stays on the maintenance branch with local checkpoints;
+off-machine recovery was not refreshed. STATUS owns the next action; no run starts automatically.

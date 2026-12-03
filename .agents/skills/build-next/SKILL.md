@@ -22,7 +22,8 @@ Load [entry and safety](references/entry.md) for every build session, then selec
 |---|---|---|
 | Work fits one session without compaction | **Single-session:** [planning step 3](references/planning.md#3-plan), [work steps 4–8](references/work.md), [completion steps 9–11](references/completion.md) | Module Report and next skill |
 | Larger work has no ledger | **Planning:** [step 3A](references/planning.md#3a-planning-session-work-that-needs-more-than-one-session), [prerequisites step 4](references/work.md#4-verify-prerequisites-and-contracts) | Outline, next action, reminder; no application code |
-| Ledger has an open task | **Task:** [entry step 2A](references/task.md#2a-task-session-start-baseline-and-entry-check), [work steps 4–8](references/work.md), [checkpoint 10A](references/task.md#10a-end-of-a-task-session) | Task summary, next action, reminder |
+| Existing task fails credible one-session sizing, or a recorded planning-only handoff is next | **Planning refinement:** [step 3B](references/planning.md#3b-refine-an-oversized-existing-task); finish before implementation | Checked breakdown or specific blocker, next action, reminder |
+| Ledger has an open task that passes sizing | **Task:** [entry step 2A](references/task.md#2a-task-session-start-baseline-and-entry-check), [work steps 4–8](references/work.md), [checkpoint 10A](references/task.md#10a-end-of-a-task-session) | Task summary, next action, reminder |
 | Every build task is Done | **Completion:** [checks step 6](references/work.md#6-test-continuously), [steps 9–11](references/completion.md) for the whole piece of work | Module Report, next skill, reminder |
 
 Read the selected complete sections, not all referenced files by default. Before changing session type

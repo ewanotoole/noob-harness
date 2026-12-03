@@ -30,6 +30,11 @@
 - Choose the source-code layout to suit the selected framework. Do not force application code into
   the `modules/` documentation folders.
 
+Oversized existing ledger tasks switch to build-next planning step 3B within approved boundaries;
+a sizing failure alone is not a human gate. Preserve completed tasks, coverage and safe intermediate
+states. Refinement is not permission to weaken safeguards, bypass the thin-slice assessment or reset
+debugging limits. Finish checked replanning before starting implementation in a fresh activity.
+
 ### Task identifiers
 
 For new task ledgers, use T1, T2, ... for tasks and **Completion review (TC)** for the final

@@ -71,11 +71,11 @@ manually starting each one. It still pauses for decisions, approvals and checks 
    approve adoption of this optional procedure through a Decision Brief; an existing adoption
    approval does not need repeating. Installing the harness alone does not enable it.
 2. Read the fresh status report produced in that chat.
-3. When asked **"Proceed with Auto Build?"**, explicitly confirm if you want progression to begin.
+3. When asked **"Proceed with Auto Build within the stated run boundary, creating and naming fresh sidebar chats for successive activities, monitoring their results, and sending necessary answers or steering to those chats?"**, explicitly confirm if you want progression to begin.
 
-Keep that main chat open. Auto Build starts each successive activity in a fresh subagent context
-with the recommended model and reasoning level, subject to client support. This is the optional
-exception to the manual session/model guidance below. Expect short completion summaries and
+Keep that main chat open. Auto Build starts each successive activity in a fresh sidebar chat
+using explicit owner model/effort instructions or configured defaults, subject to client support.
+Activity titles omit the project name. Subagents are reserved for independent reviews. Expect short completion summaries and
 questions when your input is needed. It grants no additional scope, spending or release permission.
 
 Say **"Pause Auto Build until I explicitly resume"** to hold progression, then **"Resume Auto Build"**
@@ -84,7 +84,7 @@ run; restarting requires a new invocation, fresh report and confirmation. An act
 not stop instantly. If continuity after an interruption is uncertain, the agent must restart that
 confirmation sequence before advancing.
 
-Live delegation, question delivery, model switching, interruption, recovery and quiet reporting
+Live sidebar-chat orchestration, question delivery, model switching, interruption, recovery and quiet reporting
 remain unverified. The agent must explain unsupported controls and pause where required; this is
 not a promise of reliable unattended operation. See the [Auto Build procedure](ORCHESTRATION_BOLT-ON.md)
 for its governing rules and [copyable prompts](PROMPTS.md#optional-auto-build) for starting and control.

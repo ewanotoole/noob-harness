@@ -58,6 +58,16 @@ below instead; delete this section.]
   criterion or says why it is enabling work. Result and date]
 - **Size check:** [Task count; the task that gives the first owner-checkable result; or the thinner slice proposed]
 
+## Refinement handoff (only when needed)
+
+[Use build-next planning step 3B for oversized existing tasks. Preserve stable IDs, completed work
+and historical evidence; map original criteria to the revised tasks and named checks. Record safe
+intermediate states, first-mutation safeguards and the first task's full-session size assessment.
+For an unfinished planning handoff: identify the blocker, evidence/approaches considered, remaining
+questions and next planning outcome; link STATE for allowance history. Auto Build allows one recorded
+planning-only handoff for the same unchanged blocker, consumed before dispatch in run metadata;
+chat/run/ID changes do not reset it. Omit this section when not applicable.]
+
 ## Identifier legend
 
 [Define the plan's task, completion and criterion identifiers under

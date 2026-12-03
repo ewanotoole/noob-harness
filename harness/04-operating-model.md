@@ -33,6 +33,12 @@ Work that needs more than one session keeps the same handoff in its plan across 
 happens when the final session completes. An internal handoff neither grants approval nor permits a
 deployment.
 
+Optional adopted Auto Build follows [its bolt-on](../ORCHESTRATION_BOLT-ON.md). Only explicit
+run confirmation authorises successive fresh sidebar chats and necessary messages; activity titles
+omit the project name. Subagents remain permitted for independent reviews, not Auto Build progression.
+Model advice alone grants no override authority. Oversized tasks route to build-next planning step 3B;
+checked replanning finishes before a fresh implementation activity, preserving all gates and holds.
+
 ### Model recommendations and fresh-chat advice
 
 The agent recommends tools for the task; **the user selects the model and reasoning level**.

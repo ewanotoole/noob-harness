@@ -71,7 +71,7 @@ approval is reused. Installation alone does not enable it.
 **Fallback when the skill is not discovered**
 > Read AGENTS.md in full, then .agents/skills/auto-build/SKILL.md and follow it.
 
-Read the fresh status report. When asked "Proceed with Auto Build?", you can reply:
+Read the fresh status report. When asked "Proceed with Auto Build within the stated run boundary, creating and naming fresh sidebar chats for successive activities, monitoring their results, and sending necessary answers or steering to those chats?", you can reply:
 > Yes, proceed with Auto Build.
 
 That confirmation enables progression from this chat's fresh report. It does not approve new
@@ -94,9 +94,9 @@ No further activities should start. A command already running may not stop insta
 must explain its state. To restart after stopping, use auto-build again, read the new status report
 and explicitly confirm. The same fresh start is required if continuity after interruption is uncertain.
 
-Keep the main chat open while Auto Build uses fresh subagent contexts for successive activities
-and applies their recommended model/effort where supported. Expect short completion summaries
-and required questions. Live delegation, question delivery, model switching, interruption,
+Keep the main chat open while Auto Build uses fresh sidebar chats for successive activities
+using explicit owner settings or configured defaults. Titles omit the project name. Expect short completion summaries
+and required questions. Live sidebar-chat orchestration, question delivery, model switching, interruption,
 recovery and quiet reporting remain unverified; unsupported controls require explanation and,
 where required, a pause. See [the governing procedure and limitations](ORCHESTRATION_BOLT-ON.md).
 

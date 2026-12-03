@@ -91,3 +91,9 @@ The change-request log (`AGENTS.md` section 7).
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
 | 2026-12-02 | “Okay please prepare the amendment” | Prepared and subsequently installed the approved narrow routine-backup platform-confirmation exception in both harness copies. | Material: operating rules | [DB-030](docs/decisions/DB-030-routine-backup-confirmations.md), approved and installed; [specification](modules/backup-confirmations/SPEC.md) |
+
+## Sidebar Auto Build and replanning amendment — 3 December 2026
+
+Approved request and exact owner wording: [DB-031](docs/decisions/DB-031-sidebar-auto-build-replanning.md). Material operating-rule amendment;
+criteria and verification: [modules/sidebar-auto-build/SPEC.md](modules/sidebar-auto-build/SPEC.md). No product milestone, approval,
+availability or owner hold changed. Titles omit the project name.
