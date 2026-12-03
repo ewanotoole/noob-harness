@@ -28,7 +28,8 @@ omit overrides and use configured defaults, without claiming parent inheritance.
 unavailable explicitly requested setting. Preserve the owner's model control for independent reviewers.
 
 Use the short launch template in [Auto Build activity entry](../../../ORCHESTRATION_BOLT-ON.md#auto-build-activity-entry).
-Pass the run ID, boundary and only necessary exceptional context; end with the underlying skill.
+Pass the run ID, boundary and only necessary exceptional context; end with the exact SKILL named in the valid prior routing card.
+Do not hard-code `build-next`; missing, ambiguous or self-routing cards pause dispatch.
 The activity-entry section owns shared worker setup, loading, role, reporting and completion rules;
 do not repeat them in every prompt. Internal phase/skill handoffs remain in the same invocation;
 the returned card goes to a new sidebar chat. Planning ends before fresh implementation begins.

@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.13 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.13.1 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -94,7 +94,7 @@ routing card always requires another fresh sidebar chat.
    activity title. Example: `T4b2 · Plan project creation and cleanup`. Do not invent task IDs.
    Do not create a worktree unless explicitly requested. Use the short template in
    [Auto Build activity entry](#auto-build-activity-entry), supplying the run ID, boundary and only
-   necessary exceptional context. End with the underlying skill invocation; do not repeat shared
+   necessary exceptional context. End with the skill named in the prior routing card; do not repeat shared
    worker policies in the launch prompt. The entry procedure loads them from this authoritative file.
 3. On acknowledgement record the chat ID and host if supplied, and verify uniqueness against every
    earlier activity in this run. Track pending creation IDs separately; never use them as ready chat
@@ -130,12 +130,15 @@ short launch template, replacing placeholders with the confirmed run's values:
 
 > You are an activity worker for confirmed Auto Build run <run ID>. Run boundary: <boundary>;
 > existing gates and holds remain binding. Follow ORCHESTRATION_BOLT-ON.md#auto-build-activity-entry.
-> Use <underlying skill>.
+> Use <skill named in the prior routing card>.
 
 Include a concise run-record pointer, launch ID or exceptional owner instruction only when needed
 to disambiguate the activity or preserve a current constraint. Do not repeat the policies below in
 each prompt. Never omit an applicable hold or explicit owner setting to keep the prompt short.
-The final instruction must invoke the underlying skill, never `auto-build`. ACTIVITY may supply a
+Read the SKILL field from the valid prior routing card that authorises this dispatch (the fresh
+initial report for the first activity, then the preceding activity's returned card). Invoke that
+exact skill; do not hard-code `build-next` or infer a different skill from ACTIVITY. A missing,
+ambiguous or self-routing `auto-build` card requires correction before dispatch. ACTIVITY may supply a
 title but must not become separate task instructions or a copied replacement plan.
 
 On entry, the worker:

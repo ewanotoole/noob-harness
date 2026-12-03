@@ -39,3 +39,18 @@ scoped local Git checkpoint records the installed amendment and this closeout. N
 claimed: active MealMind product changes are not included in this review/seal, and bare public-history
 privacy blocker remains unresolved. Do not upload unrelated work or rewrite history here.
 Returned to change-feature with REPORT; no further implementation for this amendment is pending.
+
+## Routing-card wording correction — 3 December 2026
+
+Owner response, verbatim: "Please correct this". Context: the prior routing card, not a fixed
+build-next invocation, must choose the next skill. This explicitly approves the reviewed wording
+correction within the activity-entry amendment (DB-098 in MealMind / DB-033 in the bare harness);
+no duplicate decision or broader permission is inferred. Original approval archives remain unchanged.
+Auto Build1.13.1 makes the source explicit in the template, launcher and skill: initial fresh report
+for the first activity, then the preceding completed activity's valid SKILL field. Missing, ambiguous
+or self-routing cards pause. No run, chat message, product change or backup operation is performed.
+Original bytes are preserved in MealMind's ignored .local/activity-entry/routing-correction/original.
+Verification: exact replacements, shared-rule parity and focused whitespace checks; independent
+review required before the scoped local checkpoint. Live routing execution not tested.
+
+Independent non-author review passed with no blockers before installation.

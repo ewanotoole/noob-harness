@@ -1,5 +1,12 @@
 # Harness revision history
 
+## Auto Build 1.13.1 — Explicit routing-card skill — 3 December 2026
+
+Clarify that the launch template invokes the exact SKILL from the valid prior routing card,
+including the initial fresh report for the first activity. Never hard-code build-next.
+Owner-requested correction to the activity-entry amendment; other controls unchanged.
+
+
 ## 1.27 — Short Auto Build activity entry — 3 December 2026
 
 Auto Build1.13 centralises worker setup in the activity-entry section. Launch prompts carry run
