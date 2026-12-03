@@ -12,8 +12,8 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** Public backup blocked by a retained personal machine path in earlier history; see amendment STATE. Local checks passed.
-- **Pending decision:** [Privacy cleanup DB-038](DECISION_BRIEF.md), awaiting approval. Prior DB-037 remains approved and installed.
-- **Single next action:** Review DB-038 for the bounded archived-path redaction and cleaned unpublished history on a new maintenance branch. No cleanup/upload yet. MealMind remains stopped; backup-consent B3 awaits a later confirmed run.
+- **Pending decision:** None; [Privacy cleanup DB-038](docs/decisions/DB-038-backup-privacy-cleanup.md) approved. Prior DB-037 remains approved and installed.
+- **Single next action:** Execute approved DB-038 in isolation, review the complete commit mapping, then adopt and verify the approved maintenance-branch backup. MealMind is outside this task; B3 remains separate.
 - **Verification:** Auto Build1.16 independently reviewed and byte-verified in both copies; [checks and limits](modules/backup-run-consent/STATE.md). Live B3 not run.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

@@ -1,7 +1,7 @@
 # Privacy repair handoff
 
 Origin: fix-bug, user request recorded in STATE. PC-01 Medium; attempts/limits in STATE.
-Scope and acceptance: [SPEC](SPEC.md). [DB-038](../../DECISION_BRIEF.md) is pending.
+Scope and acceptance: [SPEC](SPEC.md). [DB-038](../../docs/decisions/DB-038-backup-privacy-cleanup.md) is approved.
 Triggers: AGENTS10(5) history reconstruction,10(11) bounded exception to archive immutability;
 explicit new public maintenance ref must be covered. Existing DB-026 excluded history rewriting.
 No duplicate confirmation after approval of this exact outcome.

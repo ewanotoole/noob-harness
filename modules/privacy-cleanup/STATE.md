@@ -3,7 +3,7 @@
 ## Current obligations
 
 - PC-01, Medium: bare-harness backup is blocked by a personal machine path in archived approval DB-031 and its unpublished history.
-- [DB-038](../../DECISION_BRIEF.md) requests a bounded archive/history exception. No cleanup or upload applied yet.
+- [DB-038](../../docs/decisions/DB-038-backup-privacy-cleanup.md) approves the bounded archive/history exception; execution evidence follows.
 - MealMind remains stopped and backed up at c1bafa2 / 704 exact files. No MealMind mutation is proposed.
 - Backup-consent live criterion B3 remains untested; privacy cleanup cannot remove platform review.
 
@@ -63,3 +63,14 @@ CR-at-EOL-aware git diff --check passes. Structured self-review confirms no live
 policy, identity or branch change. Independent build review remains required after exact approval.
 Prior current summaries are recoverable at ee9e129; lasting amendment evidence remains in its module.
 The proposal itself remains local-only under the existing public-history blocker. No remote action.
+
+
+## Implementation entry
+
+Owner approved DB-038 in this chat on 3 December 2026; archive preserves the exact reply.
+Starting bare f9fa5f8 is clean. Remote readback confirms main80c3be0 and no approved target branch.
+No other bare-harness activity is running; another MealMind chat is active and is outside this task.
+No MealMind mutation or control message will occur. Historical stop statements above describe their
+observation time, not authority over that separate chat. Isolation: candidate Git repository under
+ignored .local/privacy-db038, original refs and verified local bundle before adoption.
+Implementation attempt1 is the approved exact tree reconstruction; prior unknown history is retained.

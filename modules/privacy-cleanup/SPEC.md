@@ -1,6 +1,6 @@
 # Backup privacy cleanup — proposed scope
 
-Pending [DB-038](../../DECISION_BRIEF.md); no authority to execute yet.
+Approved [DB-038](../../docs/decisions/DB-038-backup-privacy-cleanup.md); owner replied “Approve”.
 
 ## Bounded outcome
 
