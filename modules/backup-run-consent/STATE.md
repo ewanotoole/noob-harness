@@ -1,0 +1,96 @@
+# Auto Build backup consent — assessment evidence
+
+## Current obligations
+
+- BRC-01, repeated backup confirmations, remains open. Medium: material interruption with manual workaround.
+- [DB-037](../../DECISION_BRIEF.md) is proposed, not approved. No operating rule or platform setting changed.
+- MealMind's stop remains binding. Live validation needs a later separately invoked/confirmed run.
+- Bare public-history privacy blocker persists; this assessment is local-only, no upload attempted.
+- Latest MealMind reconciliation: clean b9a58f0, aligned with origin/main; current receipt verifies
+  699 exact files there. Original-history/ignored-evidence/runtime-data gaps remain separate.
+
+## Report and classification — 3 December 2026
+
+Owner report: “I'm finding that the backup approvals are hindering the flow of auto-build. We've
+spoken about these being very frequent already and we haven't seemed to reduce them enough. I don't
+really understand why they are being requested so much in the MealMind project - [redacted: local
+project path]”. Follow-up verbatim: “fix-bug”. The path is omitted from durable history to avoid
+repeating the existing privacy problem.
+
+Expected: covered recurring backups do not repeatedly interrupt Auto Build. Observed: platform
+denials request direct checkpoint/destination consent despite DB-087. Approved DB-030 / MealMind
+DB-093 explicitly reduces paperwork, not platform prompts. Assessment therefore routes to a material
+change-feature amendment; installed short questions are not shown to violate their approved criteria.
+
+## Reproduction and evidence
+
+MealMind sources read: PROJECT_RULES Backup, DB-087/088/089/092/093, shared-main BACKUP_VERIFICATION,
+backend-foundation STATE native-child entry/closeout, auto-build-permission STATE Platform backup
+confirmation, current receipt and Git. No private inputs, credentials or unrelated chat logs read.
+
+1. Existing shared-main authority covers reviewed recurring same-destination backups.
+2. Recorded 673-file rejection says approval was only available in tool output.
+3. Recorded child-task 684-file entry rejection says Auto Build consent did not cover the specific
+   payload/destination. Later 694-file implementation exceeded that earlier checkpoint consent.
+4. Explicit consent subsequently passed recovery. These are historical observations, not new trials.
+5. Current Auto Build 1.15 run question names delegation/settings/messages but omits backups.
+   Read-only PowerShell extraction returned Expected=true, Observed=false for 'Run confirmation
+   names recurring backups and destination'. Fails proposed B1; not a platform simulation or app test.
+6. Dispatch uses fork_turns=none. Direct parent conversation consent cannot be assumed present in a
+   fresh worker. Additional design hazard; not evidence of a live 1.15 denial.
+
+Official Auto-review documentation searched/opened 3 December confirms compact review context and
+binding denials, not that the remedy works. Narrow config inspection found no approval_policy,
+approvals_reviewer, sandbox_mode or custom auto_review policy declarations in inspected user/project
+config files. This session explicitly uses auto_review; effective settings of other chats are unknown.
+
+## History and limits
+
+Prior interventions: recurring-backup clarification/shared-main adoption (DB-087 and recovery policy),
+then short-confirmation amendment (DB-030 / MealMind DB-093). Neither proves prompt-free behaviour;
+retain their intended outcomes. Cumulative corrective count for a no-prompt objective is Unknown:
+no central historical defect ledger establishes it. No corrective implementation or live transfer
+attempt this session. This is an access/consent design assessment, not a new speculative retry budget.
+If the proposed controlled trial fails, retain history and prepare a Blocked assessment rather than
+repeat wording changes or relax security. No diagnostic escalation or allowance reset is inferred.
+
+## Preparation
+
+[SPEC](SPEC.md) contains exact additions and 12 scenarios. [Plan](IMPLEMENTATION_PLAN.md) is approval-gated.
+Structured self-review, not independent build review: checked consent boundaries, denial non-rerouting,
+frozen handoff, stale requests, stop handling, unchanged cadence, no inherited template permissions
+and separation of static checks from live effectiveness. No fixed-issue or platform-test claim.
+
+Bare entry: clean codex/backup-confirmation-amendment at 1f24811. Previous records are recoverable
+there; lasting subagent facts remain in their module/archive. Only bare proposal/current records
+change; MealMind is read-only. No runtime/data action; MealMind records identify synthetic preview.
+Initial apply_patch rejected a duplicate target before applying changes; the corrected patch uses
+one update per path. This is a preparation error, not a remedy implementation attempt.
+Record verification follows below.
+
+## Concurrent closeout reconciliation
+
+During assessment, another task completed subagent-amendment closeout: bare HEAD advanced from
+1f24811 to aba5a30, and MealMind from 3e9ac1b to b9a58f0. Its updated receipt verifies 699 exact
+files with strict integrity and matching local/remote IDs. This session performed no transfer.
+The successful ordinary backup is counter-evidence to any claim that every new checkpoint always
+requires fresh consent. Earlier records also contain prompt-free backups; the defect is intermittent.
+The consent/context explanation fits recorded rejection reasons but is not a complete deterministic
+model of the reviewer. Proposed B3 remains a necessary live test, not a promised outcome.
+
+A current-record patch correctly rejected stale expected STATUS wording before applying changes.
+Reloaded actual records and preserved the concurrent closeout, including the complete prior HANDOVER
+at aba5a30. The second targeted patch changes only proposal navigation, leaving installed-version
+verification and durable prior evidence intact. No operative or MealMind files changed here.
+
+## Preparation verification
+
+Local links in the brief, current summaries and three proposal records resolve. CR-at-EOL-aware
+git diff --check passes; the initial default check flagged CRLF line endings in the replacement
+brief, not trailing spaces. Existing Windows line endings were retained. Focused personal-path and
+credential-shaped pattern scan reports zero matches. Operative AGENTS/harness/skills/bolt-on/project
+rules have no diff. Reviewed removals are the resolved empty brief and superseded current summary;
+their lifecycle rules and lasting prior evidence remain in policies, archives and owning STATE.
+No application tests or live reviewer experiment were run. All B scenarios remain proposed acceptance
+checks, not implementation passes. Proposal stays local-only behind the existing public-history
+privacy blocker. No remote operation is attempted to bypass that blocker.
