@@ -81,7 +81,7 @@ and gaps there immediately during authorised work; do not imply that maintenance
 
 ## Project conventions
 
-The user selects AI models and reasoning levels. Advice is available on request, at substantial milestones and ledger-session ends, and at the end of every status report under AGENTS.md section 4; [selection guidance](harness/18-model-selection.md) governs the pinned session lookup, objective overrides and conditional availability. No new model-used, effort-used or account-option logging is required.
+Outside the confirmed Auto Build progression exception in the bolt-on, the user selects AI models and reasoning levels. Advice is available on request, at substantial milestones and ledger-session ends, and at the end of every status report under AGENTS.md section 4; [selection guidance](harness/18-model-selection.md) governs the pinned session lookup, objective overrides and conditional availability. No new model-used, effort-used or account-option logging is required.
 Changing model, effort or chat does not change spending/data permissions or reset debugging history.
 
 [Language and style conventions, naming, commit-message style, anything specific to this project.]
@@ -92,9 +92,10 @@ Changing model, effort or chat does not change spending/data permissions or rese
 
 ## Installed optional orchestration template
 
-Auto Build 1.12 / harness 1.26 provides sidebar activities and bounded replanning without a separate
-project-adoption brief. Every run still requires invocation, a fresh report and explicit confirmation.
-Titles omit project names. No product or maintenance approval is inherited from template history.
+Auto Build 1.15 / harness 1.30 provides sequential fresh subagents with routing-card model/effort
+selection and bounded replanning, without a separate adoption brief. Every run still requires
+invocation, a fresh report and explicit confirmation. No product or maintenance approval is
+inherited from template history. See the bolt-on for the narrow automatic-settings exception.
 
 ## Auto Build activity-entry amendment — 3 December 2026
 

@@ -37,11 +37,15 @@ Never recommend Ultra, Terra or Luna in a routine reminder; Max has only the bou
 
 ## Preserve control and evidence
 
-The owner selects settings and chats. Authorised delegates inherit settings; disclose unestablished inheritance. Preserve independent-review rules, permissions and cumulative debugging limits across model/chat/compaction changes. Add no logging of model/effort used or account options; existing “model/effort if observable” fields remain unchanged.
+Outside the confirmed Auto Build progression exception below, the owner selects settings and chats. Authorised review delegates inherit settings; disclose unestablished inheritance. Preserve independent-review rules, permissions and cumulative debugging limits across model/chat/compaction changes. Add no logging of model/effort used or account options; existing “model/effort if observable” fields remain unchanged.
 
 ### Auto Build launch settings
 
-During an explicitly confirmed Auto Build run, routing-card advice remains advisory.
-The bolt-on governs sidebar-chat launches: explicit owner model/effort instructions or configured
-defaults, never assumed inheritance or silent substitution. Independent-review settings remain under
-the existing owner-controlled inheritance rule. Installation does not activate this exception.
+After fresh-report run confirmation, the auto-build skill explicitly instructs the parent to spawn
+each progression subagent with the exact routing-card model AND reasoning level under this lookup.
+Verify current tool support; use the required fresh no-history context for overrides. Conditional
+picker advice does not prevent verified tool-supported dispatch. Correct a contradictory card before
+launch; do not infer consequence overrides solely from synthetic cleanup tests. Missing/unsupported
+pairs pause, never silently default or substitute. Max retains its separate diagnostic gate.
+The bolt-on owns activation, mapping, lifecycle and evidence. Parent settings and independent-review
+inheritance stay unchanged; this exception is not a general model-selection permission.

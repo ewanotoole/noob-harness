@@ -35,20 +35,21 @@ deployment.
 
 Auto Build is a standard capability, optional to use, with no separate adoption brief; follow
 [its bolt-on](../ORCHESTRATION_BOLT-ON.md). Only explicit
-run confirmation authorises successive fresh sidebar chats and necessary messages; activity titles
-omit the project name. Subagents remain permitted for independent reviews, not Auto Build progression.
-Model advice alone grants no override authority. Oversized tasks route to build-next planning step 3B;
-checked replanning finishes before a fresh implementation activity, preserving all gates and holds.
+run confirmation enables sequential fresh subagents, necessary messages and automatic application
+of the routing card's supported model and reasoning level through the auto-build skill's explicit
+override instruction. This is the narrow exception to manual settings/delegation rules; parent
+settings and reviewer inheritance remain unchanged. Missing/unsupported pairs pause; no defaults,
+substitution or sidebar fallback. Oversized tasks retain build-next step 3B and all gates/holds.
 
 During an explicitly invoked Auto Build setup or run, including activity routing cards, replace
 only the reminder sentence with **🔄 REMINDER: Keep the Auto Build parent chat open.**
-The parent handles fresh activity chats after run confirmation; the owner need not create them.
+The parent spawns fresh activity subagents after run confirmation; the owner need not create chats.
 Outside that context retain the ordinary new-chat advice. This reminder grants no run authority.
 
 ### Model recommendations and fresh-chat advice
 
 The agent recommends tools for the task; **the user selects the model and reasoning level**.
-Never switch or configure either on the user's behalf, including for a reviewer or other subagent.
+Outside the confirmed Auto Build progression exception above, never switch or configure either on the user's behalf, including for a reviewer or other subagent.
 Where delegation is otherwise authorised, inherit the user's selected settings without an override;
 if inheritance cannot be established, disclose that limitation rather than selecting another model.
 Do not create a new user chat without an explicit request. A recommendation is not permission to

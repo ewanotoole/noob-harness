@@ -71,7 +71,7 @@ progression: read the fresh report, then explicitly approve the run when asked.
 **Fallback when the skill is not discovered**
 > Read AGENTS.md in full, then .agents/skills/auto-build/SKILL.md and follow it.
 
-Read the fresh status report. When asked "Proceed with Auto Build within the stated run boundary, creating and naming fresh sidebar chats for successive activities, monitoring their results, and sending necessary answers or steering to those chats?", you can reply:
+Read the fresh status report. When asked "Proceed with Auto Build within the stated run boundary, launching fresh subagents for successive activities, automatically applying each routing card's model and reasoning level under the approved lookup, monitoring results, and sending necessary answers or steering?", you can reply:
 > Yes, proceed with Auto Build.
 
 That confirmation enables progression from this chat's fresh report. It does not approve new
@@ -94,11 +94,18 @@ No further activities should start. A command already running may not stop insta
 must explain its state. To restart after stopping, use auto-build again, read the new status report
 and explicitly confirm. The same fresh start is required if continuity after interruption is uncertain.
 
-Keep the main chat open while Auto Build uses fresh sidebar chats for successive activities
-using explicit owner settings or configured defaults. Titles omit the project name. Expect short completion summaries
-and required questions. Live sidebar-chat orchestration, question delivery, model switching, interruption,
+Keep the main chat open while Auto Build uses fresh subagents for successive activities,
+automatically applying each card's exact supported model and reasoning level. Missing/unsupported
+settings or fresh-worker capacity pause; no silent fallback. Expect one short completion summary
+and required questions. Live subagent orchestration, question delivery, model switching, interruption,
 recovery and quiet reporting remain unverified; unsupported controls require explanation and,
 where required, a pause. See [the governing procedure and limitations](ORCHESTRATION_BOLT-ON.md).
+
+Routine worker/reviewer progress messages and parent wait-by-wait narration are suppressed.
+Required questions, blockers, stop notices and completion reports remain prompt. Higher-priority
+host instructions may require brief interim updates; client activity labels cannot be hidden by
+the harness. Old sidebar histories remain; archived unfinished work needs your explicit direction
+before reopening or transfer, and must be reconciled before any replacement activity.
 
 ## Adding, changing and fixing
 

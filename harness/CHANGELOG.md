@@ -1,5 +1,14 @@
 # Harness revision history
 
+## 1.30 — Subagent Auto Build — 3 December 2026
+
+DB-036: Auto Build1.15 restores fresh subagents and explicit routing-card model AND reasoning arguments.
+No-history worker entry, exact supported pairs, quiet parent/worker reporting and safe legacy-sidebar
+transition are explicit. No-adoption activation, short entry, bounded replanning, human controls and
+project-specific rules remain. No run is activated; live enforcement/capacity are not established by
+static checks. Earlier version entries below are historical, not current execution instructions.
+
+
 ## 1.29 — Consistency amendment — 3 December 2026
 
 DB-035 aligns version/chat guidance, durable setup evidence and task dependencies. Historical approval links receive a navigation index without modifying archived decisions. MealMind retains its 1.19 baseline and selective amendments; Auto Build 1.14 and all project-specific rules remain. Static verification does not establish live reliability.

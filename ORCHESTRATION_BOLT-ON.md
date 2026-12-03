@@ -1,10 +1,10 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.14 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.15 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
-Live sidebar-chat creation, monitoring, question delivery, model selection, interruption,
+Live subagent creation, monitoring, question delivery, model selection, interruption,
 recovery and quiet-reporting enforcement remain unverified unless specific run evidence proves
 otherwise. Static checks do not establish unattended reliability. Higher-priority instructions
 and client events may limit controls. Use the explicit-loading fallback in SETUP_CHECK.md when
@@ -12,43 +12,64 @@ discovery is unverified. Do not promise unsupported stop or model controls.
 
 ## Authority and activation
 
-This addendum governs explicitly requested Auto Build runs. Auto Build is a standard harness
-capability, optional to use; no separate project-adoption Decision Brief is required. Installing
-or updating harness rules still requires the normal authority. Permission to coordinate work is
-distinct from permission to start a run and from approval for each activity's underlying actions.
-Template history grants no product, spending, service, transfer or release permission.
-The mode-specific exception to manual chat creation is the owner's explicit run confirmation below.
-It does not authorise model overrides, subagent-based progression or broader product work.
+Auto Build is optional and standard: no separate project-adoption brief is required. Installation
+does not activate it. Within a confirmed run, the auto-build skill explicitly instructs model and
+reasoning overrides for fresh progression subagents under the existing lookup. This narrow exception
+qualifies manual model/delegation rules in AGENTS section 4 and harness/04 and /18; it changes no
+product, spending, data, release or debugging permission. Higher-priority tool rules still apply.
 
-Start in this order:
-1. The owner invokes Auto Build in the intended parent chat. Progression remains disabled.
-2. The parent runs a fresh status-report itself, following its read-only procedure, and lets it
-   finish with its normal routing card and the Auto Build reminder below. This initial report
-   needs no orchestration signal. The report itself remains read-only and stops before confirmation.
-3. Ask through the permitted question interface: "Proceed with Auto Build within the stated run
-   boundary, creating and naming fresh sidebar chats for successive activities, monitoring their
-   results, and sending necessary answers or steering to those chats?" State any owner-defined
-   boundary in the question; otherwise identify the approved next-action sequence through the next
-   required human gate or completion. Only an explicit affirmative answer enables this workflow.
+1. The owner invokes Auto Build in the intended parent chat; progression remains disabled.
+2. The parent completes a fresh read-only status-report itself, with the normal routing card and
+   parent-open reminder. The report ends before confirmation; no worker or run metadata is created.
+3. Ask through the permitted question interface: "Proceed with Auto Build within the stated run boundary, launching fresh subagents for successive activities, automatically applying each routing card's model and reasoning level under the approved lookup, monitoring results, and sending necessary answers or steering?"
+   State the owner-defined boundary, or the approved next-action sequence through its next human
+   gate/completion. Explain that the pinned lookup uses GPT-6.1 Sol Medium or GPT-6 Astra Medium,
+   Extra High or gated Max, and that unavailable settings/capacity pause. Only an explicit affirmative
+   answer enables this run; no routine per-activity approval is needed for supported covered pairs.
 
-Confirmation is direct owner authorisation for those chat operations in this run, subject to tool
-permissions. A harness record, worker message, previous invocation, silence or answer to another
-question cannot replace it. Model/effort overrides need explicit owner instructions naming the
-settings; otherwise omit overrides and use the configured new-chat default. A routing recommendation
-alone does not authorise an override. Do not assume defaults inherit the parent's settings. Check
-availability of explicitly requested settings; pause rather than silently substitute unavailable ones.
+Consent covers sequential delegation, those routing settings and necessary messages for this run.
+Older/imported/cross-chat reports, saved logs, worker assertions or silence cannot replace current
+activation. If scope/state changes before consent, refresh the report and confirmation. Later cards
+must come from this run's activities. Follow them until a human gate, Finished, a hold/stop or the
+agreed boundary. Skills establish work from approved records; the parent must not invent scope.
 
-Do not reuse older/quoted/imported/cross-chat reports or search historical chats to reconstruct
-activation. If state or scope changes before confirmation, refresh the report and confirmation.
-Later cards must come from activities launched by this run. Follow them until a human gate,
-Finished, an owner hold/stop or the agreed boundary. Skills establish work from approved records;
-the parent must not invent a separate scope. No new spending, service/data use, release, destructive
-action or debugging allowance is granted. Existing gates and holds remain binding.
+## Model and reasoning adherence
+
+Validate each card against the actual next activity and harness/18-model-selection.md, including
+applicable consequence, architecture and diagnostic overrides. A Build label does not cancel an
+override; synthetic cleanup tests are not automatically destructive operational actions. Correct a
+contradiction before dispatch and explain a material change once. Never silently override the card.
+
+| Card label | Tool model / reasoning value |
+|---|---|
+| GPT-6.1 Sol | gpt-6.1-sol |
+| GPT-6 Astra | gpt-6-astra |
+| Medium | medium |
+| Extra High | xhigh |
+| Max | max; only the separately authorised bounded diagnostic pass |
+
+Verify both values against the current subagent tool. The approved skill explicitly requires both
+overrides; do not omit either and assume defaults or inheritance. Current collaboration tools require
+fork_turns="none" when overriding model/effort; a full-history fork cannot be used for this dispatch.
+Pass model and reasoning_effort explicitly. The fresh worker loads the project records from the
+short entry context. This tool's supported choices are launch evidence, not proof of the owner's
+picker options. Resolve a conditional recommendation only when the exact pair is supported.
+
+Missing, placeholder, contradictory or unavailable settings, unclear authority or a tool that no
+longer permits this route pause progression. Never silently substitute a model/effort, migrate pinned
+versions, use Ultra, inherit defaults or fall back to sidebar chats. An explicit owner alternative
+may amend the requested pair; disclose it and retain the instruction. It does not waive other gates.
+Keep the parent's settings unchanged. Independent review delegates inherit the activity settings
+under existing rules, without an override; disclose unestablished inheritance.
+
+Distinguish requested settings, acknowledged settings and effective settings if actually observable.
+Record only supported evidence in existing launch metadata; do not invent hidden model telemetry
+or create a settings database. Tool failure or uncertainty cannot be reported as verified adherence.
 
 ## Routing card example
 
 A routing card is the existing reminder block with MODEL, SKILL and ACTIVITY. During Auto Build
-setup and execution, including activity cards, keep the parent chat open; fresh activity chats are
+setup and execution, including activity cards, keep the parent chat open; fresh activity subagents are
 created by the parent only after explicit confirmation. SKILL names the underlying next work skill,
 never `auto-build`; do not recursively dispatch the launcher. If no next activity is defined, use
 the base no-next-task guidance. A malformed self-routing card pauses for correction, not dispatch.
@@ -62,7 +83,7 @@ For example only:
 **🔄 REMINDER: Keep the Auto Build parent chat open.**
 
 **🧠 MODEL: Conditional — [recommended model] · [reasoning level]**
-(recommendation only; launch settings follow explicit owner instructions or configured defaults).
+(the confirmed run applies this exact supported pair through explicit spawn arguments).
 
 🛠️ **SKILL:** `build-next`
 
@@ -78,107 +99,93 @@ After the initial report, place one signal after the opening rule and before the
 
 Use the emoji/form shown above. Continue requires a complete, current card; missing, contradictory
 or ambiguous signals pause progression. Holds override Continue. Waiting/Finished retain the base
-reminder fields with the Auto Build reminder above. Retain model advice but apply only authorised settings as specified above.
+reminder fields with the Auto Build reminder above. Apply the exact authorised model/effort pair under Model and reasoning adherence above.
 
 ## Launcher and relay
 
-Keep the parent chat open. One routing-card skill invocation per newly created sidebar chat in the
-same project. Auto Build activities must not run in subagents. Subagents remain permitted for
-independent reviews under the existing reviewer rules, not as nested implementation/planning workers.
-Required internal skill/phase transitions belong to the same invocation; executing its returned
-routing card always requires another fresh sidebar chat.
+One new subagent per routing-card invocation, including successive invocations of the same skill.
+Internal required skill/phase transitions belong to that invocation. Executing its returned card
+requires a new worker. Keep one progression activity running at a time in the shared workspace;
+independent reviews are allowed, not nested implementation/progression delegation.
 
-1. Verify the named skill, run authority, supported chat controls and any explicit settings.
-2. Record launch requested, then use the client's create-chat control for the existing project.
-   Name the chat `<task ID> · <activity>`; omit the project name. If no task ID exists, use a concise
-   activity title. Example: `T4b2 · Plan project creation and cleanup`. Do not invent task IDs.
-   Do not create a worktree unless explicitly requested. Use the short template in
-   [Auto Build activity entry](#auto-build-activity-entry), supplying the run ID, boundary and only
-   necessary exceptional context. End with the skill named in the prior routing card; do not repeat shared
-   worker policies in the launch prompt. The entry procedure loads them from this authoritative file.
-3. On acknowledgement record the chat ID and host if supplied, and verify uniqueness against every
-   earlier activity in this run. Track pending creation IDs separately; never use them as ready chat
-   IDs. A timeout or missing acknowledgement is not proof nothing started. On uncertain/reused
-   identity pause, request interruption through supported controls and reconcile possible execution;
-   do not claim it was prevented or replay the launch automatically.
-4. Monitor the active chat under [Parent monitoring and reporting](#parent-monitoring-and-reporting).
-   Use supported bounded waits/status controls, promptly handle questions/failures/stops and retrieve
-   the final result/card before progressing. A routine snapshot does not require commentary.
-5. Present one short outcome and available result/evidence links, derived only from that activity's
-   accessible result/context. Do not enrich the completion summary from unrelated parent knowledge
-   or separate project reads. If the result is incomplete/unavailable, report the gap and pause.
+1. Verify activation, boundary/holds, exact SKILL and model/effort, supported controls and capacity
+   for the activity plus required review. Do not announce routine launches.
+2. Record launch requested, then spawn a fresh subagent with the verified pair and no inherited
+   conversation. Use the short entry below, a distinct task name and no copied implementation plan.
+   If a display title is supported, use task ID and activity without the project name. No sidebar
+   chat creation or worktree creation is part of this route.
+3. Record the acknowledged worker ID and compare with every prior ID in the run. A timeout/missing
+   acknowledgement is not proof nothing started. Reused/uncertain identity requires supported
+   interruption and reconciliation; do not claim execution was prevented or automatically replay.
+4. Monitor via supported bounded subagent waits/inventory and incoming critical messages. Follow
+   Parent monitoring and reporting; handle required questions, failures and holds promptly.
+5. Retain the final report/card and provide one short outcome using only that activity's accessible
+   result and evidence. Insufficient result context requires an explained pause, not enrichment from
+   unrelated parent knowledge or separate project reads.
 
-Keep only one progression activity running at a time in the shared workspace. Do not launch the
-whole task breakdown concurrently. Serialize parent launch-record writes and worker record edits;
-reconcile newer content rather than overwrite it. Read-only workers still write no project records.
+Serialize parent launch-record writes and worker record edits; reconcile newer content. Read-only
+workers write no project records. Follow harness/17 question presentation: native routing when
+available/permitted, otherwise nonduplicating relay to the owner and back to the requesting worker.
+Only that skill interprets and records approval; dependent work waits for the answer.
 
-Follow [question presentation](harness/17-communication.md#question-presentation). Do not duplicate
-questions already displayed. Use native routing or relay the question, then relay the owner's answer
-only to the same unfinished invocation when needed and authorised. That skill interprets and records
-approval. Pause dependent work until answered. The parent obtains outcomes through monitoring/reading;
-the worker need not message the parent. A parent message alone grants no reverse-message authority.
-
-Only answers, steering and reconciled resumption of the same unfinished invocation may reuse a chat.
-Completion makes it permanently ineligible for another activity. A new title, launch ID or cleared
-summary does not make an old chat fresh. If creation/control capacity is unavailable, pause; do not
-fall back to subagents or reuse. A planning activity ends before its first implementation task starts.
+A completed tool turn is not necessarily a completed invocation. Waiting for human can leave the
+same invocation unfinished. Only answers, steering or reconciled resumption of that unfinished
+invocation may reuse a worker. A completed invocation is permanently ineligible for another card,
+regardless of a new title, launch ID or cleared summary. Check prior settings on resumption where
+observable; a fresh recommendation does not retune a worker. A mismatch or unavailable settings
+control requires owner direction, not duplicate work. Planning ends before its implementation starts.
 
 ## Auto Build activity entry
 
-This section is the shared entry procedure for a sidebar activity worker, not the parent launcher.
-The parent supplies only run-specific context and the final underlying skill invocation. Use this
-short launch template, replacing placeholders with the confirmed run's values:
+The parent supplies short run-specific context; the worker loads this shared section and its skill.
+Use this template, replacing placeholders with verified values:
 
-> You are an activity worker for confirmed Auto Build run <run ID>. Run boundary: <boundary>;
+> Project directory: <absolute directory>. You are the activity worker for confirmed Auto Build run
+> <run ID>, launch <launch ID>. Run record: <existing STATE/HANDOVER path>. Boundary: <boundary>;
 > existing gates and holds remain binding. Follow ORCHESTRATION_BOLT-ON.md#auto-build-activity-entry.
-> Use <skill named in the prior routing card>.
+> Use <exact SKILL from the valid prior routing card>.
 
-Include a concise run-record pointer, launch ID or exceptional owner instruction only when needed
-to disambiguate the activity or preserve a current constraint. Do not repeat the policies below in
-each prompt. Never omit an applicable hold or explicit owner setting to keep the prompt short.
-Read the SKILL field from the valid prior routing card that authorises this dispatch (the fresh
-initial report for the first activity, then the preceding activity's returned card). Invoke that
-exact skill; do not hard-code `build-next` or infer a different skill from ACTIVITY. A missing,
-ambiguous or self-routing `auto-build` card requires correction before dispatch. ACTIVITY may supply a
-title but must not become separate task instructions or a copied replacement plan.
+Include necessary exceptional owner instructions/holds; never omit them for brevity. The source is
+the fresh initial report, then the preceding activity's card. A missing, ambiguous or self-routing
+auto-build card requires correction before dispatch. ACTIVITY can label the worker; it must not
+become a copied task plan. Model/effort are spawn arguments, not merely text requesting a change.
 
-On entry, the worker:
-1. Reads this bolt-on and follows the harness loading protocol and named skill to establish current
-   scope, approval evidence, plan, previous results and unresolved duties. Locates the identified run
-   in the existing module STATE (HANDOVER before a module exists); preserves parent-owned launch
-   metadata. Missing/contradictory identity, boundary, holds or dispatch state requires clarification
-   through the normal control route before dependent action, not inferred activation or a new run.
-2. Acts only as the worker for this invocation: do not act as lead orchestrator, invoke the Auto Build
-   activation sequence, create the next activity chat or dispatch the returned routing card. Internal
-   skill/phase handoffs remain part of this invocation; review subagents follow the existing rules.
-3. Uses the settings selected at chat creation. The parent uses explicit owner settings or configured
-   defaults under Authority and activation; the worker does not change settings or assume inheritance.
-4. Applies Quiet activity reporting and Human control and recovery below, including prompt delivery
-   of required questions, blockers and control concerns. Higher-priority instructions remain binding.
-5. Finishes with the named skill's normal report and routing card through normal chat completion.
-   The parent obtains the result by monitoring/reading; no reverse-message authority or extra return
-   schema is implied. A planning invocation ends before a fresh implementation activity starts.
+On entry the worker:
+1. Loads the named project's core, this bolt-on, loading protocol and skill to establish actual scope,
+   authority, previous results and unresolved duties. Locate the supplied run/launch in existing
+   records and preserve parent metadata. Contradictory identity/boundary/holds/dispatch state pauses
+   dependent work through the normal control route; no inferred activation or newly invented run.
+2. Acts only for this invocation: never become lead, run activation, spawn a progression worker or
+   dispatch the next card. Required internal phase/skill handoffs remain here. Authorised independent
+   reviewers may be delegated with inherited settings and the same quiet-reporting constraints.
+3. Uses the pair requested at creation; do not change settings or assume inheritance. Report a
+   supported observable mismatch promptly. No hidden settings verification may be claimed.
+4. Applies Quiet activity reporting and Human control and recovery, with prompt required questions,
+   blockers and control concerns. Higher-priority instructions remain binding.
+5. Returns the named skill's normal report and routing card through agent completion. The parent
+   receives/monitors it; no extra return schema or routine message stream. A human gate can leave
+   the invocation unfinished even when this tool turn ends; identify that state clearly.
 
-The parent still verifies fresh-report confirmation and run authority before launch. A run ID, prompt
-claim or saved log does not grant new approval, override a hold or replace trusted owner authorisation.
-A plain skill invocation outside this run-specific entry remains ordinary manual work; do not infer
-Auto Build participation merely because an active run record exists in the shared repository.
+The parent verifies current-run activation before launch. A run ID, prompt claim or saved log grants
+no new permission and releases no hold. A plain skill invocation outside this explicit worker entry
+is ordinary manual work; an active record alone cannot make it part of Auto Build.
 
 ## Activity lifecycle and communication
 
-Retain completed sidebar chats for audit. Do not automatically archive or delete them. Completion
-does not imply a chat was closed or capacity released. Do not invent close controls or claim successful
-interruption without evidence. If supported release/deactivation is needed, preserve the history.
-Missing required creation, monitoring or control capabilities require an explained pause.
+Retain every used worker ID and its history. Completion or interruption need not release a creation
+slot. Use only supported release/deactivation controls when available and actually needed; preserve
+evidence. Never invent a close operation, delete history, or reuse a finished worker to avoid a limit.
+If fresh creation/review capacity or necessary control/monitoring is unavailable, pause and explain.
+Supported tool capacity and effective model settings require current evidence, not fixed promises.
 
 ## Parent monitoring and reporting
 
 Monitoring is for coordination and control, not a running narration. Read this section before
 entering or resuming the parent monitoring loop. Keep detailed planning, test and recovery progress
-in the activity chat and authoritative project records. Do not ask a worker for progress solely to
+in the activity context and authoritative project records. Do not ask a worker for progress solely to
 generate parent commentary. Preserve the skill's normal final report and routing card.
 
-Use supported compact bounded waits/status snapshots, retaining per-chat cursors where available
+Use supported compact bounded waits/status snapshots, retaining per-worker cursors where available
 to avoid retrieving already-delivered results. Inspect snapshots for questions, holds, failures,
 uncertain execution and completion. A timeout, unchanged status or routine commentary in a tool
 result is not a reporting event. Do not echo each snapshot, narrate launches/waits, or serially
@@ -190,10 +197,10 @@ Before writing parent commentary, classify it:
    already delivered, a material failure/blocker, a safety/authority issue, an owner hold/stop, or
    uncertain execution. State only what changed, its effect and any required action. Use native
    question routing when permitted and do not duplicate a question already visible in the activity
-   chat. Preserve all required approval detail; brevity never substitutes for a Decision Brief or
+   context. Preserve all required approval detail; brevity never substitutes for a Decision Brief or
    permission evidence. Do not narrate each intermediate approval/backup step after the gate.
 2. **Completed activity.** Give one short outcome grounded in that activity's completed result, with
-   relevant evidence/chat links and any unresolved issue. Retain the full returned routing card for
+   relevant evidence/result links and any unresolved issue. Retain the full returned routing card for
    dispatch; preserve any owner-facing report/card explicitly required by the invoked skill. Do not
    paste the whole worker transcript or duplicate the same completion on subsequent snapshots.
 3. **Host-required interim update.** If higher-priority host instructions require commentary during
@@ -208,11 +215,11 @@ Before writing parent commentary, classify it:
 Track last-reported events/cursor and any host-required cadence in the current session; do not add
 a transcript, reporting database or new project-record duty. Respect explicit owner requests for
 status or a different update frequency, subject to higher-priority rules. Do not delay an urgent
-question or stop notice to batch it with a later update or completion. An answer in the activity chat
+question or stop notice to batch it with a later update or completion. An answer in the activity context
 does not release an owner hold or establish permission outside that answer's actual scope.
 
 Host instructions override this quiet-reporting preference. Client-generated tool activity labels
-such as "Waited for chats" may remain visible; do not claim the harness can suppress them, disable
+such as "Waited for agents" may remain visible; do not claim the harness can suppress them, disable
 control checks or promise complete silence. Disclose a material limitation once when relevant rather
 than repeating it on every wait. Worker quiet-reporting rules below still apply independently.
 
@@ -229,7 +236,7 @@ required. Disclose material client limitations; client-generated events are not 
 
 ## Human control and recovery
 
-Honour owner stops/holds in the parent or an activity chat. Follow an explicit timing/boundary;
+Honour owner stops/holds in the parent or an activity context. Follow an explicit timing/boundary;
 otherwise stop advancing immediately, launch nothing further, and request interruption of active
 work/review delegates using supported controls. An active command may not stop instantly. If only
 messaging is supported, send an authorised stop message and report that interruption is unverified;
@@ -239,31 +246,43 @@ safety work may follow. Monitor activity questions/holds as well as the parent's
 A hold lasts until explicit owner resume. Silence, elapsed time, a new card, status requests or answers
 to earlier gates do not release it. Resume releases only the hold, not other gates. Stop/cancellation
 ends the run; restart requires a new invocation, fresh status-report and explicit confirmation.
-After compaction/interruption/handover reload this addendum, relevant records and supported live chat
+After compaction/interruption/handover reload this addendum, relevant records and supported live agent
 state. Establish activation provenance, latest hold/resume, pending questions, last card and whether
 an activity is active or completed. Records alone cannot prove current-chat activation or release a
 hold. If same-run continuity is uncertain, leave progression disabled and require the fresh activation
 sequence. Do not replay potentially active launches. The owner controls the parent's model; never
 switch it to match a card. Fresh contexts help but do not guarantee reliable recovery.
 
+## Existing sidebar activity transition
+
+This procedure creates no sidebar activities and does not reopen, archive or delete old chats.
+Retain old chat/run IDs as historical identifiers; never reinterpret a sidebar ID as a subagent ID.
+Archived unfinished work needs explicit owner direction to reopen/transfer plus execution-state
+reconciliation. Do not infer that archiving completed a task or released a hold.
+
+Before replacing rules used by an active older run, wait for its safe ended boundary or reconcile an
+explicitly owner-authorised transition. Preserve its stops, questions, actual edits and cumulative
+attempts. Never launch a replacement while old execution could still be active. A subsequent run
+uses fresh invocation/report/confirmation; installation and historical consent cannot activate it.
+
 ## Launch tracking and progress guard
 
 After confirmation the parent maintains execution metadata in the existing module STATE (or HANDOVER
 before a module exists), outside the invoked skill procedure. Retain it across worker updates. Record
-run/launch IDs, invocation/report/confirmation references, source card, chat ID/host/title, launch and
+run/launch IDs, invocation/report/confirmation references, source card, worker ID/name, requested model/effort, launch and
 return state, result/evidence links and outstanding holds/questions. Retain IDs of all completed,
-failed and interrupted activities. One chat ID belongs to only one dispatch; the same unfinished
+failed and interrupted activities. One worker ID belongs to only one dispatch; the same unfinished
 invocation keeps its launch ID. Missing identity history requires reconciliation, not assumed emptiness.
 These records grant no authority, replace no activation and add no worker return schema.
 
-Run IDs are parent-assigned audit identifiers, not platform chat IDs or permission tokens. A useful
+Run IDs are parent-assigned audit identifiers, not platform worker IDs or permission tokens. A useful
 convention is `AB-YYYYMMDD-<boundary label>-<sequence>`; retain existing IDs and ensure uniqueness
 against retained run records rather than assuming dates alone are unique. Launch IDs such as L01
-identify dispatches within a run; chat IDs identify the actual sidebar chats. Keep their mapping in
+identify dispatches within a run; worker IDs identify the actual subagents. Keep their mapping in
 the existing run entry. Do not introduce a second run log or infer consent from an ID.
 
 Before dispatch record requested; after acknowledgement record running; on return record the observed
-completed/waiting/failed/interrupted state. Reconcile uncertain state with supported chat inventory and
+completed/waiting/failed/interrupted state. Reconcile uncertain state with supported agent inventory and
 actual evidence before any recovery launch. Failed/interrupted work follows skill/debugging rules;
 there is no automatic retry or reset of cumulative attempts.
 
@@ -276,9 +295,9 @@ If that invocation lacks enough remaining context to finish planning safely, all
 planning-only handoff for the same unchanged sizing blocker, following
 [planning step 3B](.agents/skills/build-next/references/planning.md#3b-refine-an-oversized-existing-task).
 Record its use and evidence in the existing plan/STATE and run metadata before dispatch. This is a
-bounded exception, not a completed implementation step. The fresh chat must produce a checked,
+bounded exception, not a completed implementation step. The fresh worker must produce a checked,
 executable plan or explain the specific unresolved constraint and pause; no repeated planning handoff
-for that blocker. Preserve the allowance across chats/runs/compaction; new wording/IDs do not reset it.
+for that blocker. Preserve the allowance across workers/runs/compaction; new wording/IDs do not reset it.
 
 Otherwise, returning to unchanged unresolved work without a completed step, useful verification or
 resolved blocker requires a pause. Insufficient evidence is not progress. Owner holds, uncovered

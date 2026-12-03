@@ -91,6 +91,7 @@ The change-request log (`AGENTS.md` section 7).
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
 | 2026-12-02 | “Okay please prepare the amendment” | Prepared and subsequently installed the approved narrow routine-backup platform-confirmation exception in both harness copies. | Material: operating rules | [DB-030](docs/decisions/DB-030-routine-backup-confirmations.md), approved and installed; [specification](modules/backup-confirmations/SPEC.md) |
+| 2026-12-03 | “Please produce a proposal to amend the bare harness here and mealmind.” | Proposed fresh subagents, automatic routing-card model/effort adherence and minimal commentary; complete request and scope in [SPEC](modules/auto-build-subagents/SPEC.md). | Material: operating rules | [DB-036](docs/decisions/DB-036-subagent-auto-build.md), approved; installation evidence in [STATE](modules/auto-build-subagents/STATE.md) |
 
 ## Sidebar Auto Build and replanning amendment — 3 December 2026
 

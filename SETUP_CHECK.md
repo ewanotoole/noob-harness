@@ -57,15 +57,15 @@ If Auto Build is included or requested, check that
 No separate project-adoption Decision Brief is required. Check that invocation alone cannot
 start progression: a fresh report must finish before explicit run confirmation. The report names
 the underlying next work skill and keeps the parent chat open. This setup check does not activate
-Auto Build or launch activity chats; historical approvals cannot start a run.
+Auto Build or launch activity workers; historical approvals cannot start a run.
 
-Distinguish file/discovery checks from live capability evidence. Live sidebar-chat orchestration, question delivery,
+Distinguish file/discovery checks from live capability evidence. Live subagent orchestration, question delivery,
 model selection/switching, interruption, recovery and quiet reporting remain unverified unless
 specific evidence establishes otherwise. Report known client limitations and unknown controls;
 readable files alone cannot establish reliable unattended operation.
 
 When the owner later invokes Auto Build, it must produce a fresh status report in that chat and
-ask "Proceed with Auto Build within the stated run boundary, creating and naming fresh sidebar chats for successive activities, monitoring their results, and sending necessary answers or steering to those chats?" before progression. Outstanding action approvals and owner holds
+ask "Proceed with Auto Build within the stated run boundary, launching fresh subagents for successive activities, automatically applying each routing card's model and reasoning level under the approved lookup, monitoring results, and sending necessary answers or steering?" before progression. Outstanding action approvals and owner holds
 still apply. See the [governing addendum](ORCHESTRATION_BOLT-ON.md) for the owner sequence and controls.
 
 ## If automatic discovery is unavailable

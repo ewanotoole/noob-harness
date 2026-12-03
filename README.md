@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.29** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.30** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -70,11 +70,12 @@ manually starting each one. It still pauses for decisions, approvals and checks 
 1. In the project chat you want to keep using, say **"Use auto-build."** No separate adoption
    decision is needed. Installing or invoking it alone does not start progression.
 2. Read the fresh status report produced in that chat.
-3. When asked **"Proceed with Auto Build within the stated run boundary, creating and naming fresh sidebar chats for successive activities, monitoring their results, and sending necessary answers or steering to those chats?"**, explicitly confirm if you want progression to begin.
+3. When asked **"Proceed with Auto Build within the stated run boundary, launching fresh subagents for successive activities, automatically applying each routing card's model and reasoning level under the approved lookup, monitoring results, and sending necessary answers or steering?"**, explicitly confirm if you want progression to begin.
 
-Keep that main chat open. Auto Build starts each successive activity in a fresh sidebar chat
-using explicit owner model/effort instructions or configured defaults, subject to client support.
-Activity titles omit the project name. Subagents are reserved for independent reviews. Expect short completion summaries and
+Keep that main chat open. Auto Build starts each successive activity in a fresh subagent,
+automatically applying the routing card's exact supported model and reasoning level. Missing or
+unsupported settings/capacity pause; no silent default or reuse of completed workers. The parent
+model stays as you selected it. Expect one short completion summary and
 questions when your input is needed. It grants no additional scope, spending or release permission.
 
 Say **"Pause Auto Build until I explicitly resume"** to hold progression, then **"Resume Auto Build"**
@@ -83,10 +84,16 @@ run; restarting requires a new invocation, fresh report and confirmation. An act
 not stop instantly. If continuity after an interruption is uncertain, the agent must restart that
 confirmation sequence before advancing.
 
-Live sidebar-chat orchestration, question delivery, model switching, interruption, recovery and quiet reporting
+Live subagent orchestration, question delivery, model switching, interruption, recovery and quiet reporting
 remain unverified. The agent must explain unsupported controls and pause where required; this is
 not a promise of reliable unattended operation. See the [Auto Build procedure](ORCHESTRATION_BOLT-ON.md)
 for its governing rules and [copyable prompts](PROMPTS.md#optional-auto-build) for starting and control.
+
+Routine worker/reviewer progress messages and parent wait-by-wait narration are suppressed.
+Required questions, blockers, stop notices and completion reports remain prompt. Higher-priority
+host instructions may require brief interim updates; client activity labels cannot be hidden by
+the harness. Old sidebar histories remain; archived unfinished work needs your explicit direction
+before reopening or transfer, and must be reconciled before any replacement activity.
 
 ## What you should expect
 
@@ -124,7 +131,7 @@ message count, and longer conversations and supported context compaction do not 
 chat. A model change and a fresh chat are different choices. The agent prepares the records needed for
 resumption during authorised work; you should not have to carry a transcript across chats. A status-only report writes nothing, even
 if the handover needs improving. Outside an explicitly confirmed Auto Build run, the owner starts new chats. Within a confirmed
-run, the parent creates fresh activity chats under [the Auto Build procedure](ORCHESTRATION_BOLT-ON.md).
+run, the parent spawns fresh activity subagents under [the Auto Build procedure](ORCHESTRATION_BOLT-ON.md).
 
 If debugging fails twice using materially different approaches, the agent stops the modification
 loop and explains a recommended next step in a Blocked brief. It checks whether deeper reasoning

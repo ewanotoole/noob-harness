@@ -69,11 +69,11 @@ actual changes, failures and safe state first; do not mark incomplete work Done 
    not implementation completed, with one plain line per task and evidence links. End this invocation;
    do not implement the first new task in its remaining context. Under Auto Build, return Continue
    for the next ready task only when all applicable gates/holds permit it. The parent launches a fresh
-   sidebar chat; the repository plan remains authoritative, not the parent's copied breakdown.
+   subagent; the repository plan remains authoritative, not the parent's copied breakdown.
 5. If remaining context prevents safe completion of planning, preserve a concrete planning handoff:
    blocker identity, inspected evidence/estimates, approaches considered, constraints, remaining
    questions, exact next planning outcome and prior allowance use. Record the next phase as planning
-   in plan/STATE/STATUS. During Auto Build only, permit one fresh planning-only chat for this same
+   in plan/STATE/STATUS. During Auto Build only, permit one fresh planning-only subagent for this same
    unchanged blocker; record allowance consumption before dispatch in run metadata. It must produce
    an executable checked plan or report the specific constraint and pause. Do not repeatedly hand
    off unchanged planning or reset this allowance through a new chat/run/ID. This allowance never

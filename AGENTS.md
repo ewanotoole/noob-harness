@@ -33,7 +33,7 @@ Say which skill you are using and why before starting. Keep these nine entry poi
 
 Read [operating-model details](harness/04-operating-model.md), selecting `Internal handoffs` before preparing/resuming a handoff and the relevant other subsection when invoking its procedure. The agent maintains context; never require the owner to transfer it. Handoffs grant no new permission. After M1, later provisional milestones wait for the owner's recorded continue/adjust decision.
 
-The user chooses model/reasoning and new chats. Give model/effort advice on request and in the next-session reminder below, using the session lookup and row/trigger justification in [selection guidance](harness/18-model-selection.md); never change settings or create chats automatically, including for reviewers. Authorised delegates inherit settings; disclose inability to establish inheritance. Chat/model/compaction changes never reset approvals or attempts. A review is independent only if its reviewer did not author the work; otherwise label structured self-review.
+The user chooses model/reasoning and new chats. Give model/effort advice on request and in the next-session reminder below, using the session lookup and row/trigger justification in [selection guidance](harness/18-model-selection.md); outside the confirmed Auto Build exception below, never change settings or create chats automatically, including for reviewers. Authorised delegates inherit settings; disclose inability to establish inheritance. Chat/model/compaction changes never reset approvals or attempts. A review is independent only if its reviewer did not author the work; otherwise label structured self-review.
 
 At meaningful checkpoints/pause, replace HANDOVER with a concise current snapshot (about 400 words, more if needed), preserving its old version and relocating lasting facts to their proper homes first. Keep constraints, unresolved assumptions, calling-skill return and evidence pointers resumable throughout work. Reconcile actual files/Git after interruption. Read-only requests report gaps without repairs.
 
@@ -53,14 +53,15 @@ At substantial milestone completion, each ledger session end and the end of ever
 
 Auto Build is a standard capability, optional to use, with no separate adoption brief; follow
 [its bolt-on](ORCHESTRATION_BOLT-ON.md). Only explicit
-run confirmation authorises successive fresh sidebar chats and necessary messages; activity titles
-omit the project name. Subagents remain permitted for independent reviews, not Auto Build progression.
-Model advice alone grants no override authority. Oversized tasks route to build-next planning step 3B;
-checked replanning finishes before a fresh implementation activity, preserving all gates and holds.
+run confirmation enables sequential fresh subagents, necessary messages and automatic application
+of the routing card's supported model and reasoning level through the auto-build skill's explicit
+override instruction. This is the narrow exception to manual settings/delegation rules; parent
+settings and reviewer inheritance remain unchanged. Missing/unsupported pairs pause; no defaults,
+substitution or sidebar fallback. Oversized tasks retain build-next step 3B and all gates/holds.
 
 During an explicitly invoked Auto Build setup or run, including activity routing cards, replace
 only the reminder sentence with **🔄 REMINDER: Keep the Auto Build parent chat open.**
-The parent handles fresh activity chats after run confirmation; the owner need not create them.
+The parent spawns fresh activity subagents after run confirmation; the owner need not create chats.
 Outside that context retain the ordinary new-chat advice. This reminder grants no run authority.
 
 ## 5. Project records and one home for each fact

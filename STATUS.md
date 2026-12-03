@@ -6,14 +6,14 @@
 - **Project and purpose:** [Name and one plain-English sentence]
 - **Updated:** 2026-12-03
 - **Stage / overall status:** Initialisation; Not started
-- **Active milestone / task:** Auto Build permission amendment installed; product template remains uninitialised
+- **Active milestone / task:** Auto Build1.15 / harness1.30 subagent/model-adherence amendment installed; product template remains uninitialised
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
 - **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** Public backup blocked by a retained personal machine path in earlier history; see amendment STATE. Local checks passed.
-- **Pending decision:** None; DB-035 approved.
-- **Single next action:** Resolve the existing public-history privacy blocker before distribution backup. Consistency amendment verification is recorded in module STATE.
+- **Pending decision:** None; [DB-036](docs/decisions/DB-036-subagent-auto-build.md) approved. [Amendment evidence](modules/auto-build-subagents/STATE.md).
+- **Single next action:** Resolve the existing public-history privacy blocker before distribution backup. Auto Build1.15 is installed in both harnesses; live progression requires a separately invoked and confirmed run.
 - **Verification:** Permission amendment independently reviewed; current [permission amendment evidence](modules/auto-build-permission/STATE.md)
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

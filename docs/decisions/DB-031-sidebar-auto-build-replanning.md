@@ -52,3 +52,5 @@ harnesses with the title adjustment; does not activate Auto Build or release any
 Recorded directly from explicit approval of the reviewed proposal; no duplicate approval requested.
 
 **Superseded in part:** [DB-032](DB-032-auto-build-permission.md) removes only the separate Auto Build adoption requirement and updates routing/reminder wording. Historical approvals, run boundaries, holds and all other exclusions remain; this pointer does not restart any run.
+
+**Superseded in part:** [DB-036](DB-036-subagent-auto-build.md) replaces sidebar progression/default model settings with fresh subagents and routing-card model/effort. Bounded replanning, gates, historical approvals and other exclusions remain. No run is activated.

@@ -1,7 +1,9 @@
-# Handover — consistency amendment
+# Handover — approved subagent Auto Build amendment
 
-3 December 2026. DB-035 approves revision 1.29 in the template and selective installation in MealMind (DB-100), preserving Auto Build 1.14. Scope and verification: modules/harness-consistency/SPEC.md and STATE.md. Candidate originals are preserved in .local/consistency-db035; the prior handover is retained there and in Git.
+3 December2026. DB-036 is approved by “Approve”, covering both harnesses. Its archive and modules/auto-build-subagents/SPEC.md own the bounded scope; IMPLEMENTATION_PLAN/STATE own execution and evidence. The old proposal snapshot is preserved in .local/subagents-db036/bare/original and Git/preparation history. Prior consistency facts remain in their owning module and DB-035.
 
-No operational installation/data identified; no product or runtime change. MealMind concurrent ROADMAP/backend STATE edits remain outside this checkpoint. Parent-owned run metadata and product next action remain intact. Existing archive approvals and project-specific rules are protected.
+Candidates restore sequential fresh subagents with exact routing-card model/effort and fork_turns=none, retain minimal parent/worker commentary, short entry, no-adoption confirmation, safe replanning and all gates. Independent non-author review cleared rules and records;20 files per copy were installed after original-hash checks and byte-verified. Scoped diff/reference/preservation checks pass; REPORT.md states live limitations. No Auto Build activation or sidebar messages occurred.
 
-Prior amendment evidence remains in modules/auto-build-entry, modules/auto-build-permission, modules/sidebar-auto-build and modules/backup-confirmations. Live orchestration controls remain unverified. Public-history privacy blocker and excluded-evidence recovery gaps remain; no upload or default-branch publication is included. STATUS owns the next action. Installed verification and non-author review passed; scoped local checkpoint records the outcome. See module STATE/REPORT for counts and limitations.
+MealMind's parent and completed T4c1a worker were observed idle, its working tree clean at d0eefb9 and the task returned Finished; the owner's stop remains binding. Preserve product records and prior worker history. The reviewed originals matched at installation. No application runtime/data change.
+
+Bare public-history privacy and excluded-evidence recovery gaps remain. No new upload/publication permission. STATUS owns the next action; do not replay old planning or infer consent to a live smoke test.
