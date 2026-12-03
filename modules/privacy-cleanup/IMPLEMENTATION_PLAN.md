@@ -20,3 +20,10 @@ After approval use build-next single-session if verified scope still fits:
 
 Any broader sensitive finding, unexpected published history change, lost evidence or disagreement
 with the exact manifest stops the dependent mutation for assessment. No speculative force-push or deletion.
+
+
+## Execution progress
+
+Approval recorded; isolated history transformation and preservation checks pass. See STATE and
+COMMIT_MAP. Independent review and safe adoption precede the explicitly approved public-branch
+backup. No force push, old-branch publication, main update or MealMind operation is permitted.

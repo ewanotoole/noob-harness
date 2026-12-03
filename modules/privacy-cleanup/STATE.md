@@ -2,9 +2,9 @@
 
 ## Current obligations
 
-- PC-01, Medium: bare-harness backup is blocked by a personal machine path in archived approval DB-031 and its unpublished history.
+- PC-01, Medium: exact privacy repair passes isolated checks; adoption/public recovery pending below.
 - [DB-038](../../docs/decisions/DB-038-backup-privacy-cleanup.md) approves the bounded archive/history exception; execution evidence follows.
-- MealMind remains stopped and backed up at c1bafa2 / 704 exact files. No MealMind mutation is proposed.
+- MealMind is outside this task and is not mutated or controlled here. Earlier backup/stop observations remain historical.
 - Backup-consent live criterion B3 remains untested; privacy cleanup cannot remove platform review.
 
 ## Request and diagnosis — 3 December 2026
@@ -74,3 +74,43 @@ No MealMind mutation or control message will occur. Historical stop statements a
 observation time, not authority over that separate chat. Isolation: candidate Git repository under
 ignored .local/privacy-db038, original refs and verified local bundle before adoption.
 Implementation attempt1 is the approved exact tree reconstruction; prior unknown history is retained.
+
+
+## Isolated reconstruction and checks
+
+Reconstructed18 unpublished commits from public base80c3be0 through sourcebff1f38. Candidate
+reconstruction tip9da2b9d has three redacted archive blobs, affecting16 historical trees. For each
+checkpoint, all other tree entries/modes are identical; author/committer identities are neutral,
+while messages/timestamps/parent topology match. No original unpublished commit is reachable from
+the cleaned tip. All326 distinct reachable blobs pass the scoped personal-path/credential guard.
+[Complete commit map](COMMIT_MAP.md) resolves retained historical references without rewriting them.
+
+Original refs/config/tracked-file hashes are preserved in ignored .local/privacy-db038/original.json
+and original-config. original.bundle contains every original ref; bundle verify, local bare restoration
+and full strict Git integrity pass. The original source worktree remains clean and byte-identical.
+Original data is preserved locally, not erased or publicly backed up. No policy, source behaviour,
+model setting, global identity or MealMind change is part of this repair.
+
+Environment issue: local object fetch failed on Windows MSYS namespace access in the sandbox;
+the unchanged elevated operation succeeded. Candidate check then found its index was correct but
+working files had not been materialized. Correction1 required an otherwise empty candidate and
+only missing tracked-file statuses before restoring its verified tree. The unchanged cleanliness,
+tree, topology and privacy assertions then passed. This is one successful preparation correction,
+not a reset of earlier Unknown attempts. Raw private values were not recorded in this evidence.
+
+Application tests are Not applicable to this history/document-only repair. Independent review,
+adoption and remote recovery evidence follow before claiming PC-01 resolved.
+
+
+## Independent candidate review
+
+Independent reviewer review_privacy_cleanup inherited settings and passed all18 commit mappings,
+exact archive redaction scope, neutral metadata, topology/messages/timestamps, original-ref/file/config
+preservation, bundle recovery and326-blob privacy scan. Final six-record delta and18 map rows pass;
+17 local links resolve, prior STATE history retained, no operative changes or weakened safeguards.
+
+Original workspace inherits system core.autocrlf=true:34 files differ from committed blobs solely
+by existing checkout line endings. Adoption preserves unaffected working bytes and uses only a
+per-command core.autocrlf=false for changed files. No persistent EOL setting is changed. Remote
+recovery compares exact committed bytes; existing local checkout EOL differences are reported
+separately, never represented as byte-identical recovery of the working directory.

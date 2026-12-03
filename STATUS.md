@@ -6,12 +6,12 @@
 - **Project and purpose:** [Name and one plain-English sentence]
 - **Updated:** 2026-12-03
 - **Stage / overall status:** Initialisation; Not started
-- **Active milestone / task:** Backup privacy cleanup assessed; DB-038 proposed. Auto Build1.16 / harness1.31 remains installed; live effectiveness unverified.
+- **Active milestone / task:** Backup privacy cleanup approved; isolated reconstruction checks passed. Auto Build1.16 / harness1.31 remains installed; live effectiveness unverified.
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
 - **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
-- **Blockers / owner attention:** Public backup blocked by a retained personal machine path in earlier history; see amendment STATE. Local checks passed.
+- **Blockers / owner attention:** Privacy repair candidate passes; independent review, adoption and public recovery remain. Original private history stays local-only.
 - **Pending decision:** None; [Privacy cleanup DB-038](docs/decisions/DB-038-backup-privacy-cleanup.md) approved. Prior DB-037 remains approved and installed.
 - **Single next action:** Execute approved DB-038 in isolation, review the complete commit mapping, then adopt and verify the approved maintenance-branch backup. MealMind is outside this task; B3 remains separate.
 - **Verification:** Auto Build1.16 independently reviewed and byte-verified in both copies; [checks and limits](modules/backup-run-consent/STATE.md). Live B3 not run.
