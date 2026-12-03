@@ -11,7 +11,9 @@ No separate adoption brief is needed. Installation/invocation alone does not ena
 
 The parent completes a fresh read-only status-report itself, with the underlying next skill (never
 auto-build) and parent-open reminder. Then obtain the bolt-on's explicit run confirmation covering
-the boundary, fresh sequential subagents, routing-card settings and necessary messages. Older or
+the boundary, fresh sequential subagents, routing-card settings and necessary messages. Include
+covered recurring backups in that same question under Backup scope in the run confirmation;
+generic run consent alone is not backup consent. Older or
 imported reports/consent cannot substitute. Holds and underlying action approvals remain binding.
 
 ## Explicit progression-worker settings instruction
@@ -54,3 +56,12 @@ Preserve the progress guard, safe step3B replanning and single planning-only han
 Holds, uncovered gates, exhausted debugging and uncertain execution override Continue. Old sidebar
 work is reconciled under the transition rule; installation never reopens chats, releases holds or
 activates a run. Report unavailable controls and unverified interruption honestly.
+
+## Covered backup control handoff
+
+Follow the bolt-on's [Parent-owned routine backups](../../../ORCHESTRATION_BOLT-ON.md#parent-owned-routine-backups)
+when the run explicitly includes backup scope. Workers prepare/review and freeze checkpoints;
+the parent verifies and executes covered transfers and recovery in the consenting conversation.
+Required backup requests/results are control messages, exempt from quiet-progress suppression.
+No new activity or completion before mandatory recovery passes. Denials bind every agent;
+never relocate a denied transfer. Existing stops, manual-work rules and short-confirmation fallback remain.

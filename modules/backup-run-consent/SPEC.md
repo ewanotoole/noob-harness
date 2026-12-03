@@ -1,6 +1,6 @@
 # Auto Build backup consent — proposed remedy
 
-Proposal only, 3 December 2026. [DB-037](../../DECISION_BRIEF.md) is pending.
+Approved scope, 3 December 2026. [DB-037](../../docs/decisions/DB-037-auto-build-backup-consent.md) is approved.
 Origin: fix-bug assessment, reclassified to change-feature because the installed confirmation
 amendment explicitly retained platform prompts. This document grants no execution permission.
 
@@ -10,7 +10,7 @@ Make recurring backups explicit in the existing Auto Build run confirmation, and
 transfers in that parent conversation. Workers retain preparation, testing and review. This addresses
 missing direct consent and fresh-worker context; it is a hypothesis, not guaranteed reviewer acceptance.
 
-Apply generic rules to the bare harness and selectively to MealMind after approval. Retain MealMind's
+Apply generic rules to the bare harness and selectively to MealMind under the recorded approval. Retain MealMind's
 destination, main-only history, privacy exclusions, exact recovery and stop after native child task
 T4c1a. No application, security configuration, cadence, data, deployment or external-service change.
 
@@ -111,3 +111,9 @@ by managed settings; it is excluded. No Full Access, allow-rule or reviewer-poli
 [Official Auto-review documentation](https://learn.chatgpt.com/docs/sandboxing/auto-review), checked
 3 December 2026, describes compact action context, binding denials and managed-policy precedence.
 It does not guarantee acceptance of run-scoped consent. Live effectiveness remains unverified.
+
+
+## Installation status
+
+Approved wording installed as Auto Build1.16 / harness1.31 (selective in MealMind). Static review
+and preserved-byte checks passed; live B3 remains Not run. STATE owns evidence and limits.

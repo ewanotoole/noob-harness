@@ -1,5 +1,12 @@
 # Harness revision history
 
+## 1.31 — Auto Build backup consent — 3 December 2026
+
+DB-037: Auto Build1.16 combines explicit recurring-backup consent with run confirmation and
+assigns covered transfers/recovery to the parent while workers prepare and review. Existing
+privacy, cadence, platform denials, model routing and holds remain. Static installation checks
+cannot establish fewer prompts; live two-checkpoint validation is deferred to a separately confirmed run.
+
 ## 1.30 — Subagent Auto Build — 3 December 2026
 
 DB-036: Auto Build1.15 restores fresh subagents and explicit routing-card model AND reasoning arguments.

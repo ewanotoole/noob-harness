@@ -1,9 +1,14 @@
-# Handover — proposed Auto Build backup consent remedy
+# Handover — approved backup-consent amendment
 
-3 December 2026. The owner's fix-bug request led to a read-only MealMind investigation and proposed amendment DB-037. DECISION_BRIEF owns the current question; modules/backup-run-consent/SPEC owns exact additions and criteria, STATE owns historical denials/classification/attempt limits, and IMPLEMENTATION_PLAN owns the approval-gated build-next handoff. No rule, security setting, runtime or MealMind file changed in this assessment. No upload or live retry occurred here.
+DB-037 approved by “Approve” on 3 December 2026. SPEC and archived decision own scope;
+STATE owns attempts/evidence and IMPLEMENTATION_PLAN owns resumption. Candidate preparation
+is separate under ignored .local/db037 with exact originals and expected hashes.
 
-Proposal: explicit recurring-backup scope in the existing run confirmation, with transfer/recovery in the parent conversation; workers prepare/review and freeze checkpoints. Preserve platform review, binding denials, cadence, privacy, model routing and holds. Static checks cannot prove fewer prompts. Live criterion B3 needs two genuine changed checkpoints in a later separately invoked/confirmed run; no test upload or automatic resume is authorised. STATE preserves earlier interventions and Unknown cumulative no-prompt correction count; no new speculative retry budget.
+Parent-owned backups require explicit scope in the existing run confirmation. Preserve privacy,
+cadence, review, binding denials and holds. No Auto Build invocation or live B3 trial is authorised.
+Independent review and exact installation checks passed; results belong in STATE.
+Ordinary backup closeout is separate; live B3 is Not run and BRC-01 remains open.
 
-Prior subagent amendment remains installed under DB-036 / MealMind DB-101, Auto Build1.15 / harness1.30. Its checks, scope and limitations remain in modules/auto-build-subagents/STATE and REPORT. Concurrent closeout advanced bare HEAD to aba5a30; this handover's complete predecessor is preserved there. Prior originals/candidates remain in ignored .local/subagents-db036; no cleanup authority. Refresh actual activity/state before any installation. MealMind's stop after native child task T4c1a remains binding.
-
-Concurrent subagent closeout reports MealMind699-file private recovery; the current receipt and module STATE own exact coverage. This proposal is local-only. Bare public-history privacy and excluded-evidence/runtime-data gaps remain; no new upload permission or run activation. STATUS owns the next action.
+Previous complete handover is recoverable at0afce2e; lasting subagent facts remain in its STATE
+and DB-036. MealMind stays stopped after T4c1a, with baseline b9a58f0/699-file recovery. Bare
+public-history and original-history/ignored-evidence/runtime-data gaps remain. STATUS owns next action.

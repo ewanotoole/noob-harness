@@ -122,3 +122,8 @@ If permission is missing or scope falls outside approval, obtain the ordinary De
 
 If Git is unavailable, explain the limitation and use another recoverable approach where possible.
 Never imply a commit or a backup exists if it does not.
+
+For an explicitly backup-confirmed Auto Build run, use [Parent-owned routine backups](../ORCHESTRATION_BOLT-ON.md#parent-owned-routine-backups).
+This changes the executor only; existing authority, privacy, platform review and verification remain.
+A denial binds all agents and the short-confirmation fallback still applies; never reroute a denied transfer.
+No backup cadence, recovery coverage or project-specific check is reduced.

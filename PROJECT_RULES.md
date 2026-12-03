@@ -92,7 +92,7 @@ Changing model, effort or chat does not change spending/data permissions or rese
 
 ## Installed optional orchestration template
 
-Auto Build 1.15 / harness 1.30 provides sequential fresh subagents with routing-card model/effort
+Auto Build 1.16 / harness 1.31 provides sequential fresh subagents with routing-card model/effort
 selection and bounded replanning, without a separate adoption brief. Every run still requires
 invocation, a fresh report and explicit confirmation. No product or maintenance approval is
 inherited from template history. See the bolt-on for the narrow automatic-settings exception.
@@ -103,3 +103,11 @@ inherited from template history. See the bolt-on for the narrow automatic-settin
 load the shared activity-entry procedure. [Checks and limits](modules/auto-build-entry/STATE.md). Existing1.12
 permission rules, product next action, active-run metadata and backup obligations remain unchanged.
 This amendment does not activate, relaunch or steer an activity.
+
+
+## Auto Build backup-consent amendment — 3 December 2026
+
+[DB-037](docs/decisions/DB-037-auto-build-backup-consent.md) approves Auto Build1.16 / harness1.31.
+Explicit run backup scope and parent-owned transfer/recovery preserve all existing permissions,
+privacy exclusions, cadence and checks. Installation does not activate a run or release a hold.
+[Evidence and live limits](modules/backup-run-consent/STATE.md).

@@ -1,7 +1,7 @@
 # Routine backup confirmations — preparation evidence
 
 ## Current obligations
-- Follow-up on repeated platform prompts: [backup-consent assessment](../backup-run-consent/STATE.md). Installed paperwork rules remain unchanged; the new proposal is not approved.
+- Follow-up on repeated platform prompts: [backup-consent assessment](../backup-run-consent/STATE.md). Paperwork safeguards remain; the follow-up amendment is approved and installed, with live effectiveness unverified.
 - DB-030 approved and installed in both copies; final verification below.
 - Both projects retain their original permissions and unrelated work.
 - Reviewer configuration and actual no-prompt backup behaviour remain unverified.

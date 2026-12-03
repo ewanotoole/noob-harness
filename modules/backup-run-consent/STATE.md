@@ -3,7 +3,7 @@
 ## Current obligations
 
 - BRC-01, repeated backup confirmations, remains open. Medium: material interruption with manual workaround.
-- [DB-037](../../DECISION_BRIEF.md) is proposed, not approved. No operating rule or platform setting changed.
+- [DB-037](../../docs/decisions/DB-037-auto-build-backup-consent.md) is approved; implementation evidence below. No platform setting changes.
 - MealMind's stop remains binding. Live validation needs a later separately invoked/confirmed run.
 - Bare public-history privacy blocker persists; this assessment is local-only, no upload attempted.
 - Latest MealMind reconciliation: clean b9a58f0, aligned with origin/main; current receipt verifies
@@ -94,3 +94,37 @@ their lifecycle rules and lasting prior evidence remain in policies, archives an
 No application tests or live reviewer experiment were run. All B scenarios remain proposed acceptance
 checks, not implementation passes. Proposal stays local-only behind the existing public-history
 privacy blocker. No remote operation is attempted to bypass that blocker.
+
+
+## Approved implementation — 3 December 2026
+
+DB-037 records verbatim owner reply “Approve”; no redactions. Changed feature via build-next
+single-session, returning to change-feature. Both repositories were clean at entry (bare0afce2e,
+MealMindb9a58f0); app inventory showed prior parent/worker idle and the owner stop remains binding.
+No operational application/data changes. Candidates and exact originals are isolated in the bare
+harness ignored .local/db037, with expected hashes before installation. No dependencies or security
+configuration changes. Independent review and installation checks are pending at this entry.
+Earlier corrections remain; live B3 and defect BRC-01 remain open. No prompt-reduction claim.
+
+
+## Installation verification and return
+
+Independent non-author reviewer review_backup_consent inherited settings and passed B1/B2/B4-B12
+static scenario review. No safeguard weakening or blocking operating-rule finding. All31 candidate
+hashes and373 local-link resolutions passed; complete MealMind current-record prefixes preserved.
+Two minor references (starting revisions and previous decision lineage) were corrected before install.
+Parent checker passed32 new link targets, original bolt-on preservation and shared normalized-rule
+parity; byte-only cross-project parity initially rejected differing retained line endings, so the
+check was corrected to compare normalized text without changing candidates.
+
+Installation rechecked every tracked baseline hash (109 bare,699 MealMind), wrote31 reviewed files,
+verified exact candidate bytes and preserved all other tracked bytes. No AGENTS, model lookup,
+security settings, application source, runtime or archived prior decision changed. No dependencies.
+B3 live behaviour is Not run: installation is complete but BRC-01 remains open pending a later
+owner-invoked/confirmed run. Application tests are Not applicable to prose-only changes.
+Security/privacy/approval/recovery/cadence/stops remain; no live run or test upload authorised.
+
+Returned to change-feature with REPORT. Local checkpoint and ordinary maintenance backup closeout
+follow; existing receipt owns exact remote coverage, never infer it from this installed amendment.
+Bare public-history privacy blocker remains. This maintenance session does not exercise the newly
+installed Auto Build handler or count toward B3. Original staging remains local-only.

@@ -93,6 +93,11 @@ recovery and report the unprotected work. Do not infer upload success or attempt
 A repeated denial is not a reason to relax settings automatically. Any later configuration proposal
 requires its own assessment and applicable approval. Other external actions follow ordinary rules.
 
+
+For an explicitly backup-confirmed Auto Build run, use [Parent-owned routine backups](../ORCHESTRATION_BOLT-ON.md#parent-owned-routine-backups).
+This changes the executor only; existing authority, privacy, platform review and verification remain.
+A denial binds all agents and the short-confirmation fallback still applies; never reroute a denied transfer.
+
 ### What a brief contains
 
 1. Decision required.

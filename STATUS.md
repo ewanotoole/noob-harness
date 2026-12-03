@@ -6,15 +6,15 @@
 - **Project and purpose:** [Name and one plain-English sentence]
 - **Updated:** 2026-12-03
 - **Stage / overall status:** Initialisation; Not started
-- **Active milestone / task:** Auto Build backup-consent assessment; parent-owned transfers proposed. Auto Build1.15 / harness1.30 remains installed; product template remains uninitialised.
+- **Active milestone / task:** Auto Build1.16 / harness1.31 backup-consent amendment installed; live effectiveness unverified; product template remains uninitialised.
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
 - **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** Public backup blocked by a retained personal machine path in earlier history; see amendment STATE. Local checks passed.
-- **Pending decision:** [Backup-consent amendment DB-037](DECISION_BRIEF.md), awaiting approval. Prior DB-036 remains approved and installed.
-- **Single next action:** Review DB-037's explicit run backup consent and parent execution proposal. No rules installed by this assessment; MealMind remains stopped. Public-history privacy still needs resolution before distribution backup.
-- **Verification:** Auto Build1.15 independently reviewed and installed in both copies; [checks and recovery](modules/auto-build-subagents/STATE.md). Live progression not run.
+- **Pending decision:** None; [DB-037](docs/decisions/DB-037-auto-build-backup-consent.md) approved. Prior DB-036 remains approved and installed.
+- **Single next action:** Resolve the existing public-history privacy blocker before distribution backup. Backup-consent rules are installed; live B3 awaits a later owner-invoked/confirmed run. MealMind remains stopped.
+- **Verification:** Auto Build1.16 independently reviewed and byte-verified in both copies; [checks and limits](modules/backup-run-consent/STATE.md). Live B3 not run.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
