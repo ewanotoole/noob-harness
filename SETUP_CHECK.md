@@ -54,9 +54,10 @@ The status exercise itself writes nothing; later setup recording is a separate a
 If Auto Build is included or requested, check that
 [its skill](.agents/skills/auto-build/SKILL.md) and
 [the governing addendum](ORCHESTRATION_BOLT-ON.md) are readable and their instructions agree.
-Report whether this project has adopted the optional procedure through an approved Decision Brief;
-installation and historical template approvals do not establish adoption. Reuse existing approval
-when it covers the project. This setup check does not activate Auto Build or launch activity chats.
+No separate project-adoption Decision Brief is required. Check that invocation alone cannot
+start progression: a fresh report must finish before explicit run confirmation. The report names
+the underlying next work skill and keeps the parent chat open. This setup check does not activate
+Auto Build or launch activity chats; historical approvals cannot start a run.
 
 Distinguish file/discovery checks from live capability evidence. Live sidebar-chat orchestration, question delivery,
 model selection/switching, interruption, recovery and quiet reporting remain unverified unless
@@ -64,7 +65,7 @@ specific evidence establishes otherwise. Report known client limitations and unk
 readable files alone cannot establish reliable unattended operation.
 
 When the owner later invokes Auto Build, it must produce a fresh status report in that chat and
-ask "Proceed with Auto Build within the stated run boundary, creating and naming fresh sidebar chats for successive activities, monitoring their results, and sending necessary answers or steering to those chats?" before progression. Adoption, outstanding approvals and owner holds
+ask "Proceed with Auto Build within the stated run boundary, creating and naming fresh sidebar chats for successive activities, monitoring their results, and sending necessary answers or steering to those chats?" before progression. Outstanding action approvals and owner holds
 still apply. See the [governing addendum](ORCHESTRATION_BOLT-ON.md) for the owner sequence and controls.
 
 ## If automatic discovery is unavailable
@@ -80,7 +81,7 @@ For an explicitly requested Auto Build run, use:
 
 > Read AGENTS.md in full, then .agents/skills/auto-build/SKILL.md and follow it.
 
-This fallback still requires project adoption, a fresh report and explicit progression confirmation.
+This fallback still requires a fresh report and explicit progression confirmation.
 
 ## Loading verification
 

@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.11 — optional procedure. Installation does not activate or release it.
+Version 1.12 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -12,16 +12,19 @@ discovery is unverified. Do not promise unsupported stop or model controls.
 
 ## Authority and activation
 
-This addendum governs explicitly requested Auto Build runs. A new project must adopt this optional
-operating-rule amendment through a Decision Brief. Check complete existing adoption authority;
-do not request duplicate approval. A template's historical approvals grant no project permission.
+This addendum governs explicitly requested Auto Build runs. Auto Build is a standard harness
+capability, optional to use; no separate project-adoption Decision Brief is required. Installing
+or updating harness rules still requires the normal authority. Permission to coordinate work is
+distinct from permission to start a run and from approval for each activity's underlying actions.
+Template history grants no product, spending, service, transfer or release permission.
 The mode-specific exception to manual chat creation is the owner's explicit run confirmation below.
 It does not authorise model overrides, subagent-based progression or broader product work.
 
 Start in this order:
 1. The owner invokes Auto Build in the intended parent chat. Progression remains disabled.
 2. The parent runs a fresh status-report itself, following its read-only procedure, and lets it
-   finish with its normal routing card. This initial report needs no orchestration signal.
+   finish with its normal routing card and the Auto Build reminder below. This initial report
+   needs no orchestration signal. The report itself remains read-only and stops before confirmation.
 3. Ask through the permitted question interface: "Proceed with Auto Build within the stated run
    boundary, creating and naming fresh sidebar chats for successive activities, monitoring their
    results, and sending necessary answers or steering to those chats?" State any owner-defined
@@ -44,13 +47,19 @@ action or debugging allowance is granted. Existing gates and holds remain bindin
 
 ## Routing card example
 
-A routing card is the existing reminder block with MODEL, SKILL and ACTIVITY. For example only:
+A routing card is the existing reminder block with MODEL, SKILL and ACTIVITY. During Auto Build
+setup and execution, including activity cards, keep the parent chat open; fresh activity chats are
+created by the parent only after explicit confirmation. SKILL names the underlying next work skill,
+never `auto-build`; do not recursively dispatch the launcher. If no next activity is defined, use
+the base no-next-task guidance. A malformed self-routing card pauses for correction, not dispatch.
+This exception changes only the reminder sentence; manual work retains ordinary new-chat advice.
+For example only:
 
 ```text
 ---
 ⚙️ **ORCHESTRATION:** Continue
 
-**🔄 REMINDER: Start a new chat before continuing.**
+**🔄 REMINDER: Keep the Auto Build parent chat open.**
 
 **🧠 MODEL: Conditional — [recommended model] · [reasoning level]**
 (recommendation only; launch settings follow explicit owner instructions or configured defaults).
@@ -69,7 +78,7 @@ After the initial report, place one signal after the opening rule and before the
 
 Use the emoji/form shown above. Continue requires a complete, current card; missing, contradictory
 or ambiguous signals pause progression. Holds override Continue. Waiting/Finished retain the base
-reminder requirements. Retain model advice but apply only authorised settings as specified above.
+reminder fields with the Auto Build reminder above. Retain model advice but apply only authorised settings as specified above.
 
 ## Launcher and relay
 

@@ -50,3 +50,5 @@ Titles are `<task ID> · <activity>` or activity alone, never prefixed with the 
 Redactions: personal machine path only; approval wording and scope preserved. Interpretation: approves the preceding reviewed six-part amendment in both
 harnesses with the title adjustment; does not activate Auto Build or release any existing hold.
 Recorded directly from explicit approval of the reviewed proposal; no duplicate approval requested.
+
+**Superseded in part:** [DB-032](DB-032-auto-build-permission.md) removes only the separate Auto Build adoption requirement and updates routing/reminder wording. Historical approvals, run boundaries, holds and all other exclusions remain; this pointer does not restart any run.

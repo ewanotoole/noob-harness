@@ -97,3 +97,9 @@ The change-request log (`AGENTS.md` section 7).
 Approved request and exact owner wording: [DB-031](docs/decisions/DB-031-sidebar-auto-build-replanning.md). Material operating-rule amendment;
 criteria and verification: [modules/sidebar-auto-build/SPEC.md](modules/sidebar-auto-build/SPEC.md). No product milestone, approval,
 availability or owner hold changed. Titles omit the project name.
+
+## Auto Build permission amendment — 3 December 2026
+
+Material operating-rule request and exact owner wording: [DB-032](docs/decisions/DB-032-auto-build-permission.md).
+Criteria and checks: [SPEC](modules/auto-build-permission/SPEC.md), [STATE](modules/auto-build-permission/STATE.md).
+Remove separate adoption only; preserve fresh-report run confirmation and every product gate.

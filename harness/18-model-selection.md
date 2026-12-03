@@ -41,7 +41,7 @@ The owner selects settings and chats. Authorised delegates inherit settings; dis
 
 ### Auto Build launch settings
 
-During an adopted, explicitly confirmed Auto Build run, routing-card advice remains advisory.
+During an explicitly confirmed Auto Build run, routing-card advice remains advisory.
 The bolt-on governs sidebar-chat launches: explicit owner model/effort instructions or configured
 defaults, never assumed inheritance or silent substitution. Independent-review settings remain under
 the existing owner-controlled inheritance rule. Installation does not activate this exception.

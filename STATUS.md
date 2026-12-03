@@ -6,18 +6,24 @@
 - **Project and purpose:** [Name and one plain-English sentence]
 - **Updated:** 2026-12-03
 - **Stage / overall status:** Initialisation; Not started
-- **Active milestone / task:** Sidebar Auto Build and replanning amendment installed; product template remains uninitialised
+- **Active milestone / task:** Auto Build permission amendment installed; product template remains uninitialised
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
 - **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
-- **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None; DB-031 implemented
-- **Single next action:** Wait for a separately requested Auto Build run or other owner task; live chat controls remain unverified
-- **Verification:** Local amendment independently reviewed; [evidence and limitations](modules/sidebar-auto-build/STATE.md)
+- **Blockers / owner attention:** Public backup blocked by a retained personal machine path in earlier history; see amendment STATE. Local checks passed.
+- **Pending decision:** None; DB-032 approved
+- **Single next action:** Resolve prior public-history privacy blocker before the next distribution backup; no Auto Build run activated
+- **Verification:** Permission amendment independently reviewed; current [permission amendment evidence](modules/auto-build-permission/STATE.md)
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
 - **Maintenance:** [MAINTENANCE.md or Not applicable; a date is not a scheduled reminder]
 
 
+
+## Auto Build permission amendment — 3 December 2026
+
+[DB-032](docs/decisions/DB-032-auto-build-permission.md) removes separate adoption; explicit confirmation
+after a fresh report remains. [Current verification](modules/auto-build-permission/STATE.md).
+No Auto Build run activated; product next action and existing gates remain unchanged.

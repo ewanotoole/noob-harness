@@ -62,8 +62,8 @@ files or paste a context packet. For a read-only check of routing, say:
 
 Use this when you want successive project activities to run from the next-action reports.
 Auto Build wraps the nine existing skills and pauses for your decisions, approvals and checks.
-A new project must approve adoption through a Decision Brief before activation; existing adoption
-approval is reused. Installation alone does not enable it.
+No separate adoption decision is needed. Installation or invocation alone does not start
+progression: read the fresh report, then explicitly approve the run when asked.
 
 **Start in the project chat you intend to keep open**
 > Use auto-build.

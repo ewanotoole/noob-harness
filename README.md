@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.24** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.26** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -67,9 +67,8 @@ Auto Build follows the project's next-action reports and runs successive activit
 using the existing nine skills. Use it when you want work to continue between activities without
 manually starting each one. It still pauses for decisions, approvals and checks that need you.
 
-1. In the project chat you want to keep using, say **"Use auto-build."** A new project must first
-   approve adoption of this optional procedure through a Decision Brief; an existing adoption
-   approval does not need repeating. Installing the harness alone does not enable it.
+1. In the project chat you want to keep using, say **"Use auto-build."** No separate adoption
+   decision is needed. Installing or invoking it alone does not start progression.
 2. Read the fresh status report produced in that chat.
 3. When asked **"Proceed with Auto Build within the stated run boundary, creating and naming fresh sidebar chats for successive activities, monitoring their results, and sending necessary answers or steering to those chats?"**, explicitly confirm if you want progression to begin.
 
@@ -211,7 +210,7 @@ Pre-Git revision summaries are retained, but their detailed historical evidence 
 | `OWNER_GUIDE.md` | Created during setup from `templates/OWNER_GUIDE.md`. |
 | `MAINTENANCE.md` | Created at first release/local handover or earlier discovered operational use; working installation/data, history and care. |
 | `PROMPTS.md`, `SETUP_CHECK.md`, `LITE_TRIAL.md` | Everyday prompts, setup verification and optional observed owner trial. |
-| `ORCHESTRATION_BOLT-ON.md` | Optional Auto Build procedure, adoption requirements, controls and current limitations. |
+| `ORCHESTRATION_BOLT-ON.md` | Auto Build procedure, explicit run confirmation, controls and current limitations. |
 | `ROADMAP.md`, `TECH_STACK.md`, `TESTING_STRATEGY.md`, `HANDOVER.md` | Plan, technology, checking approach and the latest resumption snapshot. |
 | `.agents/skills/`, `templates/`, `docs/`, `modules/` | Agent procedures and engineering records. |
 | `src/`, `tests/` | Suggested locations; the actual layout follows the chosen framework. |

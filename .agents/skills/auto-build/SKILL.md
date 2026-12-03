@@ -6,10 +6,13 @@ description: On explicit request, run a fresh status-report, confirm sidebar-cha
 # Auto Build
 
 Use only when explicitly invoked. Read the [bolt-on](../../../ORCHESTRATION_BOLT-ON.md) in full;
-it owns activation, naming, settings, lifecycle, progress and control rules. Check project adoption;
-template history grants no permission. Installation and this skill invocation alone do not activate it.
+it owns activation, naming, settings, lifecycle, progress and control rules. No separate project
+adoption is required. Installation and this skill invocation alone do not activate progression;
+the fresh report and explicit run confirmation remain mandatory.
 
-Run a fresh status-report in the parent chat and let its read-only procedure finish. Then ask the
+Run a fresh status-report in the parent chat and let its read-only procedure finish. Its card names
+the underlying next skill, never `auto-build`, and says to keep the Auto Build parent chat open.
+Then ask the
 bolt-on's explicit confirmation for creating/naming sidebar chats, monitoring and necessary messages
 within the run boundary. No older/imported/cross-chat report or recorded confirmation substitutes for
 this sequence. Refresh it if scope/state changes. Holds and other gates remain binding.

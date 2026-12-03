@@ -1,5 +1,13 @@
 # Harness revision history
 
+## 1.26 — Auto Build permission and confirmation — 3 December 2026
+
+Auto Build 1.12 removes only the separate project-adoption gate. Explicit invocation, fresh
+read-only report and subsequent run confirmation remain mandatory. Underlying-skill routing and
+parent-chat reminders avoid recursive activation and conflicting chat advice. All action gates,
+holds, sidebar activity controls and bounded replanning remain. DB-032. No run activated;
+static verification is not live enforcement evidence.
+
 ## 1.25 — Sidebar Auto Build and bounded replanning — 3 December 2026
 
 Auto Build 1.11 uses fresh sidebar activities with task/activity titles omitting project names;

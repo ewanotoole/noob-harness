@@ -92,6 +92,6 @@ Changing model, effort or chat does not change spending/data permissions or rese
 
 ## Installed optional orchestration template
 
-Auto Build 1.11 and harness 1.25 include sidebar activities and bounded replanning. This is reusable
-guidance, not adoption or run authority for a new project. Follow the bolt-on's adoption and explicit
-confirmation procedure; titles omit project names. No maintenance approval is inherited.
+Auto Build 1.12 / harness 1.26 provides sidebar activities and bounded replanning without a separate
+project-adoption brief. Every run still requires invocation, a fresh report and explicit confirmation.
+Titles omit project names. No product or maintenance approval is inherited from template history.

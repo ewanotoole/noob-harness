@@ -51,11 +51,17 @@ At substantial milestone completion, each ledger session end and the end of ever
 
 ---
 
-Optional adopted Auto Build follows [its bolt-on](ORCHESTRATION_BOLT-ON.md). Only explicit
+Auto Build is a standard capability, optional to use, with no separate adoption brief; follow
+[its bolt-on](ORCHESTRATION_BOLT-ON.md). Only explicit
 run confirmation authorises successive fresh sidebar chats and necessary messages; activity titles
 omit the project name. Subagents remain permitted for independent reviews, not Auto Build progression.
 Model advice alone grants no override authority. Oversized tasks route to build-next planning step 3B;
 checked replanning finishes before a fresh implementation activity, preserving all gates and holds.
+
+During an explicitly invoked Auto Build setup or run, including activity routing cards, replace
+only the reminder sentence with **🔄 REMINDER: Keep the Auto Build parent chat open.**
+The parent handles fresh activity chats after run confirmation; the owner need not create them.
+Outside that context retain the ordinary new-chat advice. This reminder grants no run authority.
 
 ## 5. Project records and one home for each fact
 
