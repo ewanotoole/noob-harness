@@ -20,3 +20,17 @@ Actual use: active MealMind run records exist, but no worker is relaunched or me
 template uninitialised. Candidate documents staged separately; no application data/runtime touched.
 Recovery: Git plus ignored byte copies under MealMind .local/activity-entry. Existing backup privacy
 and shared-workspace limitations remain. No new failed product correction; prior attempt histories untouched.
+
+## Parent-reporting amendment
+
+Authority: [DB-034](../../docs/decisions/DB-034-auto-build-parent-reporting.md). Origin/return remains change-feature → build-next → change-feature.
+Adds only parent reporting rules/skill pointer and factual version/evidence; prior E1–E5 stay binding.
+P1: unchanged snapshots produce no commentary unless host cadence/owner request requires it.
+P2: host-required updates are brief, factual and not repeated at every wait; meaningful output counts.
+P3: required questions, approvals, material blockers, safety/holds and uncertain state remain prompt;
+native questions are not duplicated, and necessary approval detail is preserved.
+P4: exactly one short completion summary per activity, with required reports/cards retained.
+P5: compact monitoring/cursors still detect controls; no progress-only worker queries or new transcript.
+P6: no promise of silence/client-label suppression; current owner settings/routing/product work unchanged.
+Verify through diff, link/parity/whitespace checks, static scenario trace and independent review;
+live orchestration not requested. Stage guarded edits with byte copies and local scoped checkpoint.

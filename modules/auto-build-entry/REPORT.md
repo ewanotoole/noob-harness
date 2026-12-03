@@ -13,3 +13,11 @@ Ready to try locally — harness instructions only. Static checks passed; live s
 was not tested. No dependencies, services, spending, application code or approval gates changed.
 Scoped local checkpoint only; no refreshed remote backup. Existing product work and backup privacy
 obligations remain. Returned to change-feature; no additional implementation requested.
+
+## Parent-reporting amendment — 3 December 2026
+
+Auto Build1.14 adds [Parent monitoring and reporting](../../ORCHESTRATION_BOLT-ON.md#parent-monitoring-and-reporting).
+Owner check: read its four reporting cases. Routine snapshots are not narrated; necessary questions,
+control changes, completion summaries and host-required brief updates remain. Detailed activity evidence
+stays accessible. Client tool labels may still appear; no live enforcement test or silent-run promise.
+No dependencies, spending or product work changed; STATE owns actual checks and recovery limitations.

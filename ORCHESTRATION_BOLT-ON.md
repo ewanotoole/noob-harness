@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.13.1 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.14 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -101,8 +101,9 @@ routing card always requires another fresh sidebar chat.
    IDs. A timeout or missing acknowledgement is not proof nothing started. On uncertain/reused
    identity pause, request interruption through supported controls and reconcile possible execution;
    do not claim it was prevented or replay the launch automatically.
-4. Monitor the active chat using supported bounded waits/status controls. Attend to human questions,
-   failures and stops promptly. Retrieve its final result and routing card before progressing.
+4. Monitor the active chat under [Parent monitoring and reporting](#parent-monitoring-and-reporting).
+   Use supported bounded waits/status controls, promptly handle questions/failures/stops and retrieve
+   the final result/card before progressing. A routine snapshot does not require commentary.
 5. Present one short outcome and available result/evidence links, derived only from that activity's
    accessible result/context. Do not enrich the completion summary from unrelated parent knowledge
    or separate project reads. If the result is incomplete/unavailable, report the gap and pause.
@@ -169,6 +170,51 @@ Retain completed sidebar chats for audit. Do not automatically archive or delete
 does not imply a chat was closed or capacity released. Do not invent close controls or claim successful
 interruption without evidence. If supported release/deactivation is needed, preserve the history.
 Missing required creation, monitoring or control capabilities require an explained pause.
+
+## Parent monitoring and reporting
+
+Monitoring is for coordination and control, not a running narration. Read this section before
+entering or resuming the parent monitoring loop. Keep detailed planning, test and recovery progress
+in the activity chat and authoritative project records. Do not ask a worker for progress solely to
+generate parent commentary. Preserve the skill's normal final report and routing card.
+
+Use supported compact bounded waits/status snapshots, retaining per-chat cursors where available
+to avoid retrieving already-delivered results. Inspect snapshots for questions, holds, failures,
+uncertain execution and completion. A timeout, unchanged status or routine commentary in a tool
+result is not a reporting event. Do not echo each snapshot, narrate launches/waits, or serially
+report planning, tests, commit, push, clone and factual-closeout steps as separate milestones.
+Do not reduce necessary control monitoring merely to make the visible tool history quieter.
+
+Before writing parent commentary, classify it:
+1. **Required intervention or material control change.** Promptly surface an approval/question not
+   already delivered, a material failure/blocker, a safety/authority issue, an owner hold/stop, or
+   uncertain execution. State only what changed, its effect and any required action. Use native
+   question routing when permitted and do not duplicate a question already visible in the activity
+   chat. Preserve all required approval detail; brevity never substitutes for a Decision Brief or
+   permission evidence. Do not narrate each intermediate approval/backup step after the gate.
+2. **Completed activity.** Give one short outcome grounded in that activity's completed result, with
+   relevant evidence/chat links and any unresolved issue. Retain the full returned routing card for
+   dispatch; preserve any owner-facing report/card explicitly required by the invoked skill. Do not
+   paste the whole worker transcript or duplicate the same completion on subsequent snapshots.
+3. **Host-required interim update.** If higher-priority host instructions require commentary during
+   ongoing work, comply at the least frequent cadence those instructions permit, using the shortest
+   useful factual update (normally one sentence). Use the latest verified state; do not invent a new
+   development or imply a fresh check. If unchanged, say so briefly only when that update is required.
+   A required question, meaningful update or completion can satisfy that cadence; do not add an extra
+   keep-alive alongside it unless the host requires one. Do not hard-code a universal timer here.
+4. **Everything else.** Continue monitoring without commentary. Repeated "still running", "no card
+   yet", "checking recovery" and routine child-progress summaries are omitted unless item3 applies.
+
+Track last-reported events/cursor and any host-required cadence in the current session; do not add
+a transcript, reporting database or new project-record duty. Respect explicit owner requests for
+status or a different update frequency, subject to higher-priority rules. Do not delay an urgent
+question or stop notice to batch it with a later update or completion. An answer in the activity chat
+does not release an owner hold or establish permission outside that answer's actual scope.
+
+Host instructions override this quiet-reporting preference. Client-generated tool activity labels
+such as "Waited for chats" may remain visible; do not claim the harness can suppress them, disable
+control checks or promise complete silence. Disclose a material limitation once when relevant rather
+than repeating it on every wait. Worker quiet-reporting rules below still apply independently.
 
 ## Quiet activity reporting
 

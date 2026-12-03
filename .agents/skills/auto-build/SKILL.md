@@ -34,7 +34,13 @@ The activity-entry section owns shared worker setup, loading, role, reporting an
 do not repeat them in every prompt. Internal phase/skill handoffs remain in the same invocation;
 the returned card goes to a new sidebar chat. Planning ends before fresh implementation begins.
 
-Monitor through supported bounded waits/reads. Derive the one-line outcome only from the completed
+Follow [Parent monitoring and reporting](../../../ORCHESTRATION_BOLT-ON.md#parent-monitoring-and-reporting)
+before entering/resuming the monitoring loop. Use compact bounded waits/reads and cursors when available;
+inspect for control events without narrating each snapshot or routine worker step. Report required
+interventions promptly and each completed activity once. Between these events, give only the shortest
+factual updates at the minimum cadence required by higher-priority host instructions; otherwise remain
+quiet. Do not suppress approvals, owner-requested status, required final reports/cards or necessary
+monitoring. Client tool labels may remain visible. Derive the one-line outcome only from the completed
 activity's accessible result/context and its evidence links; do not fill gaps from parent knowledge or
 other records. Relay questions/answers without duplication under the confirmation and tool permissions;
 only the requesting skill interprets approval. A worker need not message the parent to report completion.

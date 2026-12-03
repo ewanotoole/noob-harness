@@ -54,3 +54,44 @@ Verification: exact replacements, shared-rule parity and focused whitespace chec
 review required before the scoped local checkpoint. Live routing execution not tested.
 
 Independent non-author review passed with no blockers before installation.
+
+## Parent-reporting amendment
+
+3 December2026. [DB-034](../../docs/decisions/DB-034-auto-build-parent-reporting.md) approves minimum host-required parent updates while preserving
+interventions and completion output. Candidate prepared separately; original bytes preserved in ignored
+MealMind .local/parent-reporting/original. Prior archives and all active-run metadata remain unchanged.
+Current MealMind backend-foundation STATE has concurrent edits; excluded from this work. Bare prior
+public-history privacy blocker remains. No operational runtime/data, product change, active-chat message
+or run activation. P1–P6 static checks and independent review passed; installation verified.
+
+
+### Parent-reporting verification and closeout
+
+All22 original/candidate hashes checked before guarded installation and every installed path
+byte-verified. Both shared procedure files match across roots;26 introduced local links/anchors pass.
+Independent non-author review by review_sidebar_amendment (inherited settings, no override) found
+no blockers and checked287 overlay local links/anchors. No active chat was contacted or controlled.
+
+Static scenario trace (instruction verification, not live behavioural testing):
+- Repeated timeout/unchanged worker commentary: inspect controls, no automatic narration.
+- Routine planning/test/commit/push/clone/closeout steps: do not relay each as a milestone.
+- Host requires an update with no new event: shortest factual sentence at required cadence;
+  no invented progress; another meaningful report can satisfy that cadence.
+- New approval/question or material blocker/safety/hold: prompt necessary detail, native routing
+  where permitted, no duplicate if already presented; no delay to await completion.
+- Activity completion: one short sourced summary and required report/card retained; later repeated
+  snapshots do not repeat completion. Missing result remains a gap, not inferred success.
+- Owner requests status/frequency: respond under host precedence; no silent ignoring of the request.
+- Client tool labels remain visible: honest limitation, no claim of UI suppression or disabled checks.
+- Monitoring state/cursors: retain in-session context without adding a transcript/database; keep
+  necessary control monitoring and all earlier routing/authority/progress safeguards.
+
+Focused whitespace checks and scoped local Git checkpoint follow this record; Git owns the exact
+commit. No application tests required or run for this instruction-only change. Application runtime,
+data, active run metadata and concurrent backend STATE edits are untouched. Ready to try locally as
+harness instructions; actual parent-loop compliance remains untested. Returned to change-feature.
+
+Original byte copies remain in ignored MealMind .local/parent-reporting/original. No refreshed remote
+backup is claimed: MealMind's concurrent unreviewed run metadata is outside this seal; bare public
+history retains its recorded privacy blocker. No upload, archive/history rewrite, chat operation,
+new dependency, cost or product release was performed. No further reporting-rule edits pending.

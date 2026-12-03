@@ -110,3 +110,10 @@ Remove separate adoption only; preserve fresh-report run confirmation and every 
 load the shared activity-entry procedure. [Checks and limits](modules/auto-build-entry/STATE.md). Existing1.12
 permission rules, product next action, active-run metadata and backup obligations remain unchanged.
 This amendment does not activate, relaunch or steer an activity.
+
+## Auto Build parent-reporting amendment — 3 December 2026
+
+[DB-034](docs/decisions/DB-034-auto-build-parent-reporting.md) installs Auto Build1.14 / harness1.28 parent reporting rules.
+[Evidence](modules/auto-build-entry/STATE.md#parent-reporting-amendment) owns checks and limits.
+Product next action, current run control and backup/privacy obligations remain unchanged; no activity
+was messaged or relaunched by this maintenance task. Host-required commentary still takes precedence.

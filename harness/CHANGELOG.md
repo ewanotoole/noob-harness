@@ -1,5 +1,12 @@
 # Harness revision history
 
+## 1.28 — Minimal parent monitoring reports — 3 December 2026
+
+Auto Build1.14 avoids narration of routine wait snapshots and worker steps. Prompt interventions,
+one completed-activity summary and required reports/cards remain; interim commentary follows only
+the minimum higher-priority host requirement or owner request. Compact monitoring/cursors preserve
+control without a new log. No promise to suppress client tool labels or live enforcement. DB-034.
+
 ## Auto Build 1.13.1 — Explicit routing-card skill — 3 December 2026
 
 Clarify that the launch template invokes the exact SKILL from the valid prior routing card,
