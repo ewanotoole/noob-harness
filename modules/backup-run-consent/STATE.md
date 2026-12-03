@@ -128,3 +128,23 @@ Returned to change-feature with REPORT. Local checkpoint and ordinary maintenanc
 follow; existing receipt owns exact remote coverage, never infer it from this installed amendment.
 Bare public-history privacy blocker remains. This maintenance session does not exercise the newly
 installed Auto Build handler or count toward B3. Original staging remains local-only.
+
+
+## Final review and verified recovery
+
+Final independent review PASS: all21 non-finalized candidate files, including every operative rule
+and new approval archive, match exactly. Protected baseline bytes unchanged:94 bare and687 MealMind
+files. Final record additions preserve candidate prefixes; original MealMind handover remains intact.
+Reviewer confirms no security/privacy/approval/cadence/recovery/stop weakening. Local checkpoints:
+bare e9b117f; MealMind e642bdc. New rule workflow is installed, not exercised.
+
+Ordinary DB-087 maintenance backup passed without an extra owner confirmation: private owner-only
+main-only fast-forward and fresh recovery at e642bdc verify704 exact files, clean clone and strict
+Git integrity. Original refs/exclusions retained. The reviewed helper differs only in task scope,
+baseline, count and receipt location. Final factual closeout records follow the same existing procedure;
+the ignored current receipt owns final exact HEAD coverage. This is not an Auto Build run and does
+not pass B3. BRC-01 stays open pending two changed checkpoints in a later explicitly confirmed run.
+
+Bare checkpoint remains local-only because its existing public-history privacy blocker is unresolved.
+No bare upload, run activation, operational release or security-setting change occurred. Original
+history, ignored originals/evidence, application data and replacement-machine recovery remain separate.
