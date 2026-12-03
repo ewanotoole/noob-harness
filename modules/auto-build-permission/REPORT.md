@@ -1,6 +1,6 @@
 # Auto Build permission amendment — report
 
-3 December 2026. Installed; independent review and document checks passed. Authority: DB-032.
+3 December 2026. Complete with limitations: installed and locally checkpointed; independent review and document checks passed. Authority: DB-032.
 Availability: Ready to try locally; no application release or Auto Build run.
 
 ## What changes
@@ -24,3 +24,5 @@ reconciled without rewriting earlier approvals. Local recovery and backup outcom
 ## Return
 Returns to change-feature with installation/verification complete. STATUS owns the next action; this
 maintenance request does not activate or resume Auto Build.
+
+Recovery: Local checkpoints verified. Public upload remains blocked by a personal machine path in earlier history; no upload attempted.

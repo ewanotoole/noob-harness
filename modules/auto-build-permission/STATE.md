@@ -1,7 +1,7 @@
 # Auto Build permission amendment — state
 
 ## Current obligations
-Installed and independently reviewed; local checkpoint/backup closeout follows below.
+Installed, independently reviewed and locally checkpointed. Recovery outcome is recorded below.
 Live orchestration remains unverified; no run or old hold is activated by this amendment.
 
 ## Entry — 3 December 2026
@@ -66,3 +66,5 @@ Build-next returns to change-feature complete with live-execution limitations; n
 Bare checkpoint remains local-only: retained prior DB-031 approval contains a personal machine path, outside the public-safe distribution scope. Do not upload or rewrite that archive/history here. Public-history privacy reconciliation is required before the next distribution backup. No default-branch publication or cleanup performed.
 
 Local implementation checkpoint:36379c4ce2a86ba7b5e6ae5dadc03672cf5497da. Git connectivity passed. Bare public backup remains blocked by the prior-history privacy issue described above; no upload attempted.
+
+Final installed-rule/stale-reference check passed; clean scoped checkpoint verified. Public backup privacy blocker remains; no current-tree cleanup can remove that earlier history exposure, so archived evidence and branch history remain untouched.
