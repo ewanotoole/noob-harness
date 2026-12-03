@@ -95,3 +95,10 @@ Changing model, effort or chat does not change spending/data permissions or rese
 Auto Build 1.12 / harness 1.26 provides sidebar activities and bounded replanning without a separate
 project-adoption brief. Every run still requires invocation, a fresh report and explicit confirmation.
 Titles omit project names. No product or maintenance approval is inherited from template history.
+
+## Auto Build activity-entry amendment — 3 December 2026
+
+[DB-033](docs/decisions/DB-033-auto-build-activity-entry.md) installs Auto Build1.13 / selective harness1.27: short run-specific launches
+load the shared activity-entry procedure. [Checks and limits](modules/auto-build-entry/STATE.md). Existing1.12
+permission rules, product next action, active-run metadata and backup obligations remain unchanged.
+This amendment does not activate, relaunch or steer an activity.

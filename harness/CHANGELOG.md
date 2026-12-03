@@ -1,5 +1,12 @@
 # Harness revision history
 
+## 1.27 — Short Auto Build activity entry — 3 December 2026
+
+Auto Build1.13 centralises worker setup in the activity-entry section. Launch prompts carry run
+identity/boundary, the entry pointer and underlying skill; exceptional constraints remain explicit.
+Run/launch IDs are audit metadata linked to sidebar chat IDs in existing STATE records, not authority.
+All1.12 permission, hold and worker safeguards remain. DB-033; no run started or relaunched.
+
 ## 1.26 — Auto Build permission and confirmation — 3 December 2026
 
 Auto Build 1.12 removes only the separate project-adoption gate. Explicit invocation, fresh

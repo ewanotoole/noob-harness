@@ -1,0 +1,41 @@
+# Auto Build activity entry — evidence
+
+## Current obligations
+Installed; static verification and independent review passed. No further rule edits pending. No active
+Auto Build activity is controlled by this maintenance task. Live short-prompt behaviour is untested.
+Existing bare public-history privacy blocker and MealMind concurrent-work backup constraints remain.
+
+## Entry — 3 December 2026
+Current1.12 rules inspected; no separate adoption gate restored. Exact original bytes preserved
+under ignored MealMind .local/activity-entry/original; candidate replacements retain unchanged line
+endings. MealMind had concurrent TESTING_STRATEGY, backend contract, plan and STATE edits; leave
+them untouched. The current run entry lives near the top of backend-foundation STATE and records
+AB-20261203-M0-01/L01 plus sidebar chat identity. It is inspected read-only and not copied here as
+authority. Bare maintenance is clean at entry; public backup remains blocked by prior private path
+history under its existing records. No historical decision or product evidence is rewritten.
+
+## Verification and closeout — 3 December 2026
+All22 candidate paths passed original-hash guards and byte-verified installation. Both shared rule
+files agree across roots;26 introduced local links/anchors pass. Independent non-author review by
+review_sidebar_amendment (inherited settings, no override) passed with no blockers and checked307
+overlay local links/anchors. No application tests required or run for this prose-only amendment.
+The first checker invocation stopped on Windows default text decoding during the parity check;
+explicit UTF-8 fixed that checker and the rerun passed before installation. No source-rule correction.
+
+Static E1–E5 scenarios passed: short template resolves the entry section; worker loads policy rather
+than invoking parent activation; run/launch identity is not authority; manual skill invocation does
+not infer participation from a shared log; missing/contradictory context pauses dependent work; holds,
+settings, quiet reporting, normal completion and no-next-launch remain. The1.12 no-adoption and
+keep-parent-open changes are retained. Existing1.11 replanning and safety duties are unchanged.
+
+Concurrent MealMind activity updated product STATUS/HANDOVER/ROADMAP while candidates were reviewed.
+The additive amendment notes were rebased onto those latest records and all guards rerun before
+installation. Product next action, backend files and run metadata are excluded from this checkpoint;
+only amendment additions to shared summaries are staged. No chat message, relaunch or activation.
+Live short-prompt execution remains Not run. Current run's long launch is not retroactively changed.
+
+Recovery: byte-preserved originals and candidate manifests in ignored MealMind .local/activity-entry;
+scoped local Git checkpoint records the installed amendment and this closeout. No remote backup is
+claimed: active MealMind product changes are not included in this review/seal, and bare public-history
+privacy blocker remains unresolved. Do not upload unrelated work or rewrite history here.
+Returned to change-feature with REPORT; no further implementation for this amendment is pending.

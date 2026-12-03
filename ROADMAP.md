@@ -103,3 +103,10 @@ availability or owner hold changed. Titles omit the project name.
 Material operating-rule request and exact owner wording: [DB-032](docs/decisions/DB-032-auto-build-permission.md).
 Criteria and checks: [SPEC](modules/auto-build-permission/SPEC.md), [STATE](modules/auto-build-permission/STATE.md).
 Remove separate adoption only; preserve fresh-report run confirmation and every product gate.
+
+## Auto Build activity-entry amendment — 3 December 2026
+
+[DB-033](docs/decisions/DB-033-auto-build-activity-entry.md) installs Auto Build1.13 / selective harness1.27: short run-specific launches
+load the shared activity-entry procedure. [Checks and limits](modules/auto-build-entry/STATE.md). Existing1.12
+permission rules, product next action, active-run metadata and backup obligations remain unchanged.
+This amendment does not activate, relaunch or steer an activity.

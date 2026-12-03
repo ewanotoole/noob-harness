@@ -27,11 +27,11 @@ Model advice is not authority to override settings. Use explicit owner settings 
 omit overrides and use configured defaults, without claiming parent inheritance. Do not substitute an
 unavailable explicitly requested setting. Preserve the owner's model control for independent reviewers.
 
-Supply run setup before the final named skill invocation. Explicitly tell the worker not to act as
-the lead orchestrator or launch the next routing activity. The worker uses progressive harness loading;
-do not pass ACTIVITY or a copied breakdown as separate task instructions. Internal phase/skill handoffs
-remain within that invocation; its returned card always goes to a new sidebar chat. Planning may finish
-the current invocation without application changes, then return Continue for a ready implementation task.
+Use the short launch template in [Auto Build activity entry](../../../ORCHESTRATION_BOLT-ON.md#auto-build-activity-entry).
+Pass the run ID, boundary and only necessary exceptional context; end with the underlying skill.
+The activity-entry section owns shared worker setup, loading, role, reporting and completion rules;
+do not repeat them in every prompt. Internal phase/skill handoffs remain in the same invocation;
+the returned card goes to a new sidebar chat. Planning ends before fresh implementation begins.
 
 Monitor through supported bounded waits/reads. Derive the one-line outcome only from the completed
 activity's accessible result/context and its evidence links; do not fill gaps from parent knowledge or

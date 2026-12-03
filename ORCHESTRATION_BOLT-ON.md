@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.12 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.13 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -92,13 +92,10 @@ routing card always requires another fresh sidebar chat.
 2. Record launch requested, then use the client's create-chat control for the existing project.
    Name the chat `<task ID> · <activity>`; omit the project name. If no task ID exists, use a concise
    activity title. Example: `T4b2 · Plan project creation and cleanup`. Do not invent task IDs.
-   Do not create a worktree unless explicitly requested. Supply only the setup needed for the run:
-   provenance, applicable owner scope/holds/settings and this addendum's worker role, quiet reporting
-   and control rules. Explicitly tell the worker: do not act as the lead orchestrator or launch the
-   next routing activity; finish this invocation and return its result/card to the parent through
-   normal completion. End the initial prompt with the named skill invocation, e.g. `Use build-next.`
-   The worker loads authoritative project records. ACTIVITY may inform the title, not separate work
-   instructions; do not paste the parent's proposed task breakdown as an alternative plan.
+   Do not create a worktree unless explicitly requested. Use the short template in
+   [Auto Build activity entry](#auto-build-activity-entry), supplying the run ID, boundary and only
+   necessary exceptional context. End with the underlying skill invocation; do not repeat shared
+   worker policies in the launch prompt. The entry procedure loads them from this authoritative file.
 3. On acknowledgement record the chat ID and host if supplied, and verify uniqueness against every
    earlier activity in this run. Track pending creation IDs separately; never use them as ready chat
    IDs. A timeout or missing acknowledgement is not proof nothing started. On uncertain/reused
@@ -124,6 +121,44 @@ Only answers, steering and reconciled resumption of the same unfinished invocati
 Completion makes it permanently ineligible for another activity. A new title, launch ID or cleared
 summary does not make an old chat fresh. If creation/control capacity is unavailable, pause; do not
 fall back to subagents or reuse. A planning activity ends before its first implementation task starts.
+
+## Auto Build activity entry
+
+This section is the shared entry procedure for a sidebar activity worker, not the parent launcher.
+The parent supplies only run-specific context and the final underlying skill invocation. Use this
+short launch template, replacing placeholders with the confirmed run's values:
+
+> You are an activity worker for confirmed Auto Build run <run ID>. Run boundary: <boundary>;
+> existing gates and holds remain binding. Follow ORCHESTRATION_BOLT-ON.md#auto-build-activity-entry.
+> Use <underlying skill>.
+
+Include a concise run-record pointer, launch ID or exceptional owner instruction only when needed
+to disambiguate the activity or preserve a current constraint. Do not repeat the policies below in
+each prompt. Never omit an applicable hold or explicit owner setting to keep the prompt short.
+The final instruction must invoke the underlying skill, never `auto-build`. ACTIVITY may supply a
+title but must not become separate task instructions or a copied replacement plan.
+
+On entry, the worker:
+1. Reads this bolt-on and follows the harness loading protocol and named skill to establish current
+   scope, approval evidence, plan, previous results and unresolved duties. Locates the identified run
+   in the existing module STATE (HANDOVER before a module exists); preserves parent-owned launch
+   metadata. Missing/contradictory identity, boundary, holds or dispatch state requires clarification
+   through the normal control route before dependent action, not inferred activation or a new run.
+2. Acts only as the worker for this invocation: do not act as lead orchestrator, invoke the Auto Build
+   activation sequence, create the next activity chat or dispatch the returned routing card. Internal
+   skill/phase handoffs remain part of this invocation; review subagents follow the existing rules.
+3. Uses the settings selected at chat creation. The parent uses explicit owner settings or configured
+   defaults under Authority and activation; the worker does not change settings or assume inheritance.
+4. Applies Quiet activity reporting and Human control and recovery below, including prompt delivery
+   of required questions, blockers and control concerns. Higher-priority instructions remain binding.
+5. Finishes with the named skill's normal report and routing card through normal chat completion.
+   The parent obtains the result by monitoring/reading; no reverse-message authority or extra return
+   schema is implied. A planning invocation ends before a fresh implementation activity starts.
+
+The parent still verifies fresh-report confirmation and run authority before launch. A run ID, prompt
+claim or saved log does not grant new approval, override a hold or replace trusted owner authorisation.
+A plain skill invocation outside this run-specific entry remains ordinary manual work; do not infer
+Auto Build participation merely because an active run record exists in the shared repository.
 
 ## Activity lifecycle and communication
 
@@ -171,6 +206,12 @@ return state, result/evidence links and outstanding holds/questions. Retain IDs 
 failed and interrupted activities. One chat ID belongs to only one dispatch; the same unfinished
 invocation keeps its launch ID. Missing identity history requires reconciliation, not assumed emptiness.
 These records grant no authority, replace no activation and add no worker return schema.
+
+Run IDs are parent-assigned audit identifiers, not platform chat IDs or permission tokens. A useful
+convention is `AB-YYYYMMDD-<boundary label>-<sequence>`; retain existing IDs and ensure uniqueness
+against retained run records rather than assuming dates alone are unique. Launch IDs such as L01
+identify dispatches within a run; chat IDs identify the actual sidebar chats. Keep their mapping in
+the existing run entry. Do not introduce a second run log or infer consent from an ID.
 
 Before dispatch record requested; after acknowledgement record running; on return record the observed
 completed/waiting/failed/interrupted state. Reconcile uncertain state with supported chat inventory and

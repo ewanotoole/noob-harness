@@ -11,3 +11,10 @@ history rewrite, cleanup or default-branch publication. Maintenance branch remai
 sidebar live controls and backup platform behaviour remain unverified; their durable evidence lives
 in modules/sidebar-auto-build and modules/backup-confirmations. No historical project permission is
 inherited. Current recovery/backup result is in the amendment STATE; STATUS owns the next action.
+
+## Auto Build activity-entry amendment — 3 December 2026
+
+[DB-033](docs/decisions/DB-033-auto-build-activity-entry.md) installs Auto Build1.13 / selective harness1.27: short run-specific launches
+load the shared activity-entry procedure. [Checks and limits](modules/auto-build-entry/STATE.md). Existing1.12
+permission rules, product next action, active-run metadata and backup obligations remain unchanged.
+This amendment does not activate, relaunch or steer an activity.
