@@ -13,9 +13,11 @@ Reduce duplicate briefs, not platform enforcement. No promise of zero prompts.
 
 ### AGENTS.md section 3 — append to the first paragraph
 
+```markdown
 > A platform-only confirmation for an already-approved routine backup uses the narrow procedure in
 > [Platform confirmation and existing authority](harness/03-approvals.md#platform-confirmation-and-existing-authority)
 > without a new Decision Brief. This does not establish missing project permission or waive any other checkpoint.
+```
 
 ### AGENTS.md section 10 item 12 — append to the existing item
 
@@ -68,6 +70,7 @@ Reduce duplicate briefs, not platform enforcement. No promise of zero prompts.
 
 ### harness/12-recovery.md — replace the recurring-backup paragraph
 
+```markdown
 > When an existing approval covers recurring backups, check the current snapshot against the approved
 > destination, refs, data/history scope, privacy exclusions and conditions. If it fits, submit the upload
 > under that approval and follow the project's recovery-verification procedure. Changed files or a new
@@ -76,6 +79,7 @@ Reduce duplicate briefs, not platform enforcement. No promise of zero prompts.
 > If the platform requires confirmation for this covered backup, use the narrow short-confirmation and
 > evidence procedure in [section 3](03-approvals.md#platform-confirmation-and-existing-authority).
 > If permission is missing or scope falls outside approval, obtain the ordinary Decision Brief first.
+```
 
 ### templates/DECISION_BRIEF.md — add after brief necessity guidance
 
@@ -124,3 +128,5 @@ may inspect relevant settings and rejection evidence without reading credentials
 No permission-profile, network-rule, command-rule or reviewer-policy edits are bundled here.
 Official documentation checked 2 December 2026: https://learn.chatgpt.com/docs/sandboxing/auto-review
 It describes compact reviewer context and binding denials; this proposal changes harness paperwork only.
+
+Current navigation: [platform confirmation policy](../../harness/03-approvals.md#platform-confirmation-and-existing-authority). The literal examples above retain their destination-relative paths.

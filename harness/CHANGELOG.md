@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.29 — Consistency amendment — 3 December 2026
+
+DB-035 aligns version/chat guidance, durable setup evidence and task dependencies. Historical approval links receive a navigation index without modifying archived decisions. MealMind retains its 1.19 baseline and selective amendments; Auto Build 1.14 and all project-specific rules remain. Static verification does not establish live reliability.
+
 ## 1.28 — Minimal parent monitoring reports — 3 December 2026
 
 Auto Build1.14 avoids narration of routine wait snapshots and worker steps. Prompt interventions,

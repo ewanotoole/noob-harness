@@ -117,3 +117,8 @@ This amendment does not activate, relaunch or steer an activity.
 [Evidence](modules/auto-build-entry/STATE.md#parent-reporting-amendment) owns checks and limits.
 Product next action, current run control and backup/privacy obligations remain unchanged; no activity
 was messaged or relaunched by this maintenance task. Host-required commentary still takes precedence.
+
+## Proposed consistency amendment — 3 December 2026
+
+Owner request: “Please prepare the consistency amendment for both harnesses, covering the issues you found while preserving MealMind’s project-specific rules and archived approvals.”
+Material operating-rule change, section 10(11). [DB-035](docs/decisions/DB-035-harness-consistency.md) approved; installation evidence is in module STATE; [scope and checks](modules/harness-consistency/SPEC.md). Existing backup obligations remain.

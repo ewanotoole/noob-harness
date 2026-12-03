@@ -12,8 +12,8 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** Public backup blocked by a retained personal machine path in earlier history; see amendment STATE. Local checks passed.
-- **Pending decision:** None; DB-032 approved
-- **Single next action:** Resolve prior public-history privacy blocker before the next distribution backup; no Auto Build run activated
+- **Pending decision:** None; DB-035 approved.
+- **Single next action:** Resolve the existing public-history privacy blocker before distribution backup. Consistency amendment verification is recorded in module STATE.
 - **Verification:** Permission amendment independently reviewed; current [permission amendment evidence](modules/auto-build-permission/STATE.md)
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
@@ -41,3 +41,7 @@ This amendment does not activate, relaunch or steer an activity.
 [Evidence](modules/auto-build-entry/STATE.md#parent-reporting-amendment) owns checks and limits.
 Product next action, current run control and backup/privacy obligations remain unchanged; no activity
 was messaged or relaunched by this maintenance task. Host-required commentary still takes precedence.
+
+## Consistency amendment — 3 December 2026
+
+[DB-035](docs/decisions/DB-035-harness-consistency.md) installs revision 1.29 (selective in MealMind), retaining Auto Build 1.14 and project-specific rules. [Evidence](modules/harness-consistency/STATE.md). Existing product/run and backup gates remain.

@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.26** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.29** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -123,8 +123,8 @@ may help at a new work boundary, for an independent review or after repeated con
 message count, and longer conversations and supported context compaction do not by themselves require a new
 chat. A model change and a fresh chat are different choices. The agent prepares the records needed for
 resumption during authorised work; you should not have to carry a transcript across chats. A status-only report writes nothing, even
-if the handover needs improving. Starting a chat requires your explicit request or your own action; the
-agent never opens one.
+if the handover needs improving. Outside an explicitly confirmed Auto Build run, the owner starts new chats. Within a confirmed
+run, the parent creates fresh activity chats under [the Auto Build procedure](ORCHESTRATION_BOLT-ON.md).
 
 If debugging fails twice using materially different approaches, the agent stops the modification
 loop and explains a recommended next step in a Blocked brief. It checks whether deeper reasoning
