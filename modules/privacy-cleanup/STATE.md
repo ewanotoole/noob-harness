@@ -176,3 +176,16 @@ the original117-file privacy-cleanup backup stays verified. No consent inferred 
 Retry only after explicit consent through the normal approval route; keep previous seals and
 receipts. Final candidate remains isolated, with source working edits preserved. This is not an
 Auto Build run and does not resolve or test B3. Final Module Report distinguishes these states.
+
+
+## Explicit final-backup continuation
+
+Owner response to the single118-file snapshot question, verbatim: "Approve final backup and recovery".
+Redactions: None. Understanding: approves reviewed c589907 including separately approved DB-040
+and necessary confirmation/factual closeout records, solely to the existing PUBLIC
+ewanotoole/noob-harness refs/heads/maintenance/privacy-cleanup-20261203, with fresh exact recovery.
+Original private history, ignored evidence, credentials, machine settings, working data and
+uncommitted DB-039 remain excluded; default main/other refs remain unchanged. This releases the
+recorded platform-confirmation gate only; no other task, upload destination or run is authorised.
+Previous denial/seals remain preserved. Retry follows the same platform approval route, not a bypass.
+Actual retry/recovery outcome will be recorded only after observation.
