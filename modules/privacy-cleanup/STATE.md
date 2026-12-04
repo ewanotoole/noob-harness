@@ -149,3 +149,30 @@ attribution/repository ownership and all safeguards remain; this is not an exhau
 MealMind was not mutated or controlled. Auto Build B3 remains a separate unperformed live test.
 Final factual records use the same approved branch/scope; their exact recovery is recorded in the
 receipt after observation. Concurrent work is not silently included in this task's backup claim.
+
+
+## Final maintenance backup: platform confirmation required
+
+The initial117-file cleaned snapshot a584376 is uploaded and independently verified against raw
+Git blobs; that privacy repair remains complete. The later118-file snapshot14430c5 adds the separately
+approved DB-040 amendment and factual closeout records. Automatic approval review rejected its
+public push before execution: the trusted transcript authorises the original DB-038 cleaned payload,
+but not the expanded118-file payload for this public destination. No new upload/recovery occurred.
+The current receipt still covers a584376 only. No workaround or indirect retry was attempted.
+
+Existing public maintenance scope (DB-026), approved new-ref scope (DB-038), and DB-040's project
+authority remain recorded; the platform demands direct consent for this concrete transfer. This is
+the section3 short-confirmation procedure, not a new project Decision Brief. Preserve concurrent
+DB-039 and its uncommitted files; they are excluded. No new privacy finding or correction attempt.
+
+Pending native question: approve the reviewed118-file final privacy-cleanup snapshot (based on
+14430c5 plus this rejected-attempt record), including necessary confirmation and factual closeout
+records, solely to existing public ewanotoole/noob-harness refs/heads/maintenance/privacy-cleanup-20261203,
+followed by fresh exact raw-blob recovery? Original private history/branches, ignored evidence,
+credentials, machine settings, working data and all uncommitted DB-039 work remain excluded.
+Default main/other refs stay unchanged. Declining leaves final closeout/DB-040 local-only;
+the original117-file privacy-cleanup backup stays verified. No consent inferred while waiting.
+
+Retry only after explicit consent through the normal approval route; keep previous seals and
+receipts. Final candidate remains isolated, with source working edits preserved. This is not an
+Auto Build run and does not resolve or test B3. Final Module Report distinguishes these states.
