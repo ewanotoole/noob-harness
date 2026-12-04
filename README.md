@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.34** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.35** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.

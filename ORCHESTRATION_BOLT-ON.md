@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.17 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.18 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -242,6 +242,30 @@ Supported tool capacity and effective model settings require current evidence, n
 
 ## Parent monitoring and reporting
 
+**Task completion summaries only.** While an activity is unfinished, do not report
+subagent progress to the owner. Omit launch announcements, running/waiting notices,
+"no blocker/no decision/no new result" messages, partial review or test findings,
+diagnostic updates, checkpoint preparation, and routine backup/recovery narration.
+A new worker message, elapsed time, a changed snapshot, a passed check or a completed
+internal phase does not by itself justify parent commentary. Continue coordination
+and required record keeping without relaying that stream into the parent chat.
+
+Send one short completion summary only after the activity's required work and
+closeout have finished. Retain required reports, evidence links and the routing card;
+do not announce the next launch or add progress commentary after the summary.
+
+Before completion, surface only a required owner question/approval, an actionable
+blocker preventing authorised continuation, a safety/authority concern, uncertain
+execution requiring intervention, or a necessary stop/hold acknowledgement. Routine
+diagnosis within the worker's existing authority is not automatically a parent
+reporting event. Report an intervention once; do not follow it with repeated status
+or boundary reminders. Respond when the owner explicitly requests status.
+
+Higher-priority host instructions still apply. If they require an interim update,
+use the shortest factual sentence at the least frequent permitted cadence, without
+a subagent progress recap. This exception is not permission for optional commentary.
+Client-generated tool labels may remain visible. Never promise absolute silence.
+
 Monitoring is for coordination and control, not a running narration. Read this section before
 entering or resuming the parent monitoring loop. Keep detailed planning, test and recovery progress
 in the activity context and authoritative project records. Do not ask a worker for progress solely to
@@ -256,18 +280,21 @@ Do not reduce necessary control monitoring merely to make the visible tool histo
 
 Before writing parent commentary, classify it:
 1. **Required intervention or material control change.** Promptly surface an approval/question not
-   already delivered, a material failure/blocker, a safety/authority issue, an owner hold/stop, or
-   uncertain execution. State only what changed, its effect and any required action. Use native
+   already delivered, an actionable blocker preventing authorised continuation, a safety/authority
+   issue, a necessary owner hold/stop acknowledgement, or uncertain execution requiring intervention.
+   Routine diagnosis within existing worker authority is not by itself a reporting event. State only what changed, its effect and any required action. Use native
    question routing when permitted and do not duplicate a question already visible in the activity
    context. Preserve all required approval detail; brevity never substitutes for a Decision Brief or
    permission evidence. Do not narrate each intermediate approval/backup step after the gate.
-2. **Completed activity.** Give one short outcome grounded in that activity's completed result, with
+2. **Completed activity.** Only after required work and closeout finish, give one short outcome
+   grounded in that activity's completed result, with
    relevant evidence/result links and any unresolved issue. Retain the full returned routing card for
    dispatch; preserve any owner-facing report/card explicitly required by the invoked skill. Do not
    paste the whole worker transcript or duplicate the same completion on subsequent snapshots.
 3. **Host-required interim update.** If higher-priority host instructions require commentary during
    ongoing work, comply at the least frequent cadence those instructions permit, using the shortest
-   useful factual update (normally one sentence). Use the latest verified state; do not invent a new
+   useful factual update (normally one sentence), without recapping subagent progress.
+   This exception permits no optional commentary. Use the latest verified state; do not invent a new
    development or imply a fresh check. If unchanged, say so briefly only when that update is required.
    A required question, meaningful update or completion can satisfy that cadence; do not add an extra
    keep-alive alongside it unless the host requires one. Do not hard-code a universal timer here.

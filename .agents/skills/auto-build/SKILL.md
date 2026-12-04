@@ -43,12 +43,13 @@ unfinished invocation can receive answers, steering or reconciled resumption. Ne
 invocation for another card. No assumed close operation/capacity release; pause if fresh creation or
 necessary review capacity is unavailable. Planning ends before a fresh implementation worker starts.
 
-Read Parent monitoring and reporting before monitoring. Use supported bounded subagent waits and
-inventory, retaining available cursors. No launch narration, routine progress requests or repeated
-worker/wait/test/backup updates. Surface necessary questions, safety/control changes and blockers
-promptly, then one short completion summary grounded only in the completed worker's accessible result.
-Preserve required skill reports/cards. Host-required interim updates use the minimum permitted cadence
-and brief verified facts; client tool labels may remain visible. No promise of total silence.
+Read and apply Parent monitoring and reporting before monitoring. Default to no
+owner-facing commentary while a subagent activity is unfinished: no progress relays,
+keep-alives, "no change" notices or routine diagnostic/test/backup updates. Monitor
+through supported bounded waits/inventory and available cursors. Surface only the
+section's required interventions, explicit owner status requests and higher-priority
+host-required updates. Give one short sourced summary after the activity completes
+its required closeout; retain required reports/cards. Do not announce the next launch.
 
 Workers and reviewers apply Quiet activity reporting: no routine parent message stream. Deliver
 critical interventions promptly and normal final reports/cards. Apply harness/17 question waiting and disappeared-question recovery; do not duplicate still-answerable native questions;

@@ -1,9 +1,13 @@
 # Auto Build activity entry — evidence
 
 ## Current obligations
-Installed; static verification and independent review passed. No further rule edits pending. No active
-Auto Build activity is controlled by this maintenance task. Live short-prompt behaviour is untested.
-Existing bare public-history privacy blocker and MealMind concurrent-work backup constraints remain.
+4 December 2026: DB-042 approves the [task-completion-only clarification](REPORTING_PROPOSAL.md).
+Auto Build 1.18 / harness 1.35 installed in the bare harness; independent review and
+focused checks are recorded below. Live parent compliance remains unverified. No active
+run or other project is controlled here. Question recovery DB-039 is separately installed.
+Privacy cleanup's current receipt owns existing backup coverage; this amendment has
+local-only recovery and no upload authority. Earlier privacy/run statements below are
+historical session evidence, not current blockers or instructions.
 
 ## Entry — 3 December 2026
 Current1.12 rules inspected; no separate adoption gate restored. Exact original bytes preserved
@@ -95,3 +99,75 @@ Original byte copies remain in ignored MealMind .local/parent-reporting/original
 backup is claimed: MealMind's concurrent unreviewed run metadata is outside this seal; bare public
 history retains its recorded privacy blocker. No upload, archive/history rewrite, chat operation,
 new dependency, cost or product release was performed. No further reporting-rule edits pending.
+
+## Task-completion-only clarification preparation — 4 December 2026
+
+Owner examples distinguish task completion from worker progress; one summary per task
+is retained. REPORTING_PROPOSAL owns the request, exact candidate wording and scenarios.
+Read DB-034/DB-036, current bolt-on reporting/dispatch rules and Auto Build skill; traced
+routine progress versus actionable intervention and higher-priority host update cases.
+Structured self-review only; no live behavioural test, installation, other-project edit,
+agent message, run control, upload or commit performed. Existing uncommitted question
+proposal records preserved. Proposal and preparation evidence have local-only coverage;
+review/checkpoint/recovery remain due if later installed. Historical privacy blocker
+statements above describe their original sessions; current privacy recovery is owned
+by modules/privacy-cleanup/STATE.md and its receipt.
+
+## Task-completion-only clarification installation — 4 December 2026
+
+Owner response, verbatim: "Proceed" (no redactions). Interpretation and scope: DB-042.
+Single-session change-feature → build-next; implementation plan owns files/checks/return.
+Read current status/handover, DB-034/DB-036, proposal, current bolt-on/skill and changed
+question recovery consumers. Repository at entry: 5a33812; pre-existing reporting edits
+preserved and untracked check-harness skill excluded. Original bytes (13 paths, including
+uncommitted STATE/proposal) preserved in ignored .local/reporting-042/original.
+
+Applied exact reviewed insertion and skill paragraph; reconciled the four reporting cases.
+Retained short run confirmation, question recovery, host precedence, compact monitoring,
+parent-owned backup controls, routing, holds and stop duties. No app/runtime/data change,
+other installation, active-run message or new dependency/cost. First ordinary skill-file
+write was denied by protected .agents permissions after the bolt-on write succeeded;
+scoped elevated write of only the approved skill paragraph then succeeded. This was an
+access restriction, not a failed behaviour correction; no rule bypass or payload expansion.
+
+Verification and independent-review results follow before checkpoint. No live run test
+or remote upload is performed or authorised by this amendment. Existing prior proposal
+preparation paragraphs are retained as historical evidence; DB-039 has since resolved.
+
+Concurrent maintenance advanced HEAD to ef923fc through check-harness commits. Its
+committed skill/records are retained; this task stages only its own inspected paths.
+Owner separately extended installation to MealMind (DB-105). Personal filesystem path
+in that approval is withheld from the stored quote; no secret value was read or recorded.
+
+## Reporting verification and recovery — DB-042
+
+Independent non-author review by review_reporting (inherited settings, no override)
+passed with no blocking reporting findings. Reviewed rule hashes: bolt-on
+D4C6E4C76AE4B2E490997F87FDA3C5E58BB37D26C5AF4A22AB2BDD5903C41632;
+skill 3A122693241F8AE26DB4862611F205A6FDEFC5EF05B058AB2AD3E77454000901.
+Reviewer also approved the 13-path MealMind candidate before guarded installation;
+factual wording clarifies original text parity (byte line endings differ) and the
+later separately authorised target extension. No rule correction needed.
+
+Executed inline Python exact-text/protected-section/link/scenario checker: PASS for
+both targets' approved text, five protected control/backup sections, 18 new/changed
+local links/anchors, and owner-example scenarios. Trace: "bare: exact reviewed text
+and five protected control/backup sections PASS"; same for MealMind candidate;
+"New/changed local links and anchors PASS: 18". CRLF-aware
+`git -c core.whitespace=cr-at-eol diff --check` passed. Original authority/activation,
+activity-entry, worker quiet-reporting, human recovery and covered backup controls
+remain unchanged. Partial diagnosis stays internal; necessary intervention and one
+stop acknowledgement remain; internal phase completion is not task completion.
+
+MealMind guarded installation passed 13 scoped paths with original-hash guards and
+post-write byte comparison; product backend STATE excluded. Separate DB-105 owns
+that scope. Originals project-local there and ignored .local/reporting-042 here.
+Application tests: Not applicable (prose only). Live compliance/automatic active-chat
+adoption: Not run. Upload: Not performed; explicit task excludes transfers, so this
+checkpoint has local-only coverage. Existing public receipt and MealMind private
+receipt do not cover these new edits. Return to change-feature; observe compliance
+only in a future owner-authorised run. Existing separate recovery obligations remain.
+
+Closeout tooling note: an inline evidence-script generator failed Python parsing before
+any writes; a subsequent missing-script invocation also made no writes. The corrected
+standalone evidence script succeeded. No installed rule or product behaviour correction.

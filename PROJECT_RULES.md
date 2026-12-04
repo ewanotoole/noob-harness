@@ -118,3 +118,10 @@ privacy exclusions, cadence and checks. Installation does not activate a run or 
 No assumed answers or optional timeouts. Auto Build 1.17 short confirmation, existing run consent,
 product work and backup/privacy rules remain. [Verification and limits](modules/question-persistence/STATE.md).
 Local checkpoint only; this approval excludes uploads. Desktop effectiveness remains unverified.
+
+## Task completion reporting — 4 December 2026
+
+[DB-042](docs/decisions/DB-042-task-completion-reporting.md) installs Auto Build 1.18 /
+harness 1.35 in the bare harness only. No optional worker-progress narration; one task
+summary after required closeout. Required interventions and host precedence remain.
+[Evidence and limits](modules/auto-build-entry/STATE.md). No upload or run authority added.

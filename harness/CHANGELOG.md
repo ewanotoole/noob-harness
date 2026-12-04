@@ -1,5 +1,12 @@
 # Harness revision history
 
+## 1.35 — Task completion summaries only — 4 December 2026
+
+DB-042: Auto Build 1.18 explicitly excludes parent progress relays, no-change notices,
+partial diagnosis/test findings and routine checkpoint/backup narration. Keep one summary
+after task closeout, prompt necessary interventions and higher-priority host updates.
+Bare harness only; no run or other installation changed. Live compliance remains unverified.
+
 ## 1.34 — Read-only harness review skill — 4 December 2026
 
 DB-041 adds auxiliary check-harness for policy/link/workflow reviews and optional named-copy

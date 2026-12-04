@@ -6,15 +6,15 @@
 - **Project and purpose:** [Name and one plain-English sentence]
 - **Updated:** 2026-12-04
 - **Stage / overall status:** Initialisation; Not started
-- **Active milestone / task:** Question waiting/recovery DB-039 installed locally; verification evidence in modules/question-persistence/STATE.md. Privacy cleanup DB-038 remains complete.
+- **Active milestone / task:** Task completion reporting clarification DB-042 installed locally; [checks and limits](modules/auto-build-entry/STATE.md). Question recovery DB-039 and privacy cleanup DB-038 remain complete.
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
 - **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** Privacy blocker and final platform-confirmation gate resolved. Final118-file public recovery passed at6833563; [exact scope and evidence](modules/privacy-cleanup/STATE.md). Original private history and all concurrent uncommitted proposal work remain excluded.
-- **Pending decision:** None for question waiting/recovery; DB-039 approved and installed.
-- **Single next action:** Observe question waiting/recovery during the next genuine required question; no automatic test question, assumed answer or new run. Existing separate reporting proposal and MealMind product work are not advanced here.
-- **Verification:** Auto Build1.16 independently reviewed and byte-verified in both copies; [checks and limits](modules/backup-run-consent/STATE.md). Live B3 not run.
+- **Pending decision:** None for this reporting amendment; DB-042 approved by "Proceed".
+- **Single next action:** Observe task-completion-only reporting and question recovery during a future owner-authorised Auto Build run; no automatic run or test question. Other installations and product work remain separate.
+- **Verification:** Auto Build 1.18 reporting text and protected controls checked; independent review passed. [Evidence and limits](modules/auto-build-entry/STATE.md). Live reporting compliance and backup B3 not run.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
@@ -56,3 +56,10 @@ Local checkpoint only; this approval excludes uploads. Desktop effectiveness rem
 ## Harness review skill — 4 December 2026
 
 [DB-041](docs/decisions/DB-041-check-harness-skill.md) creates auxiliary check-harness locally; [verification](modules/harness-review-skill/STATE.md). Existing question-recovery observation, concurrent reporting proposal and backup gaps remain. No MealMind installation or upload.
+
+## Task completion reporting — 4 December 2026
+
+[DB-042](docs/decisions/DB-042-task-completion-reporting.md) applies Auto Build 1.18 /
+harness 1.35 in this bare harness only. [Evidence](modules/auto-build-entry/STATE.md)
+owns checks, review and local recovery. No remote upload or live run test performed;
+existing verified public recovery does not cover this amendment.

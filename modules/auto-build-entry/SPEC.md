@@ -34,3 +34,23 @@ P5: compact monitoring/cursors still detect controls; no progress-only worker qu
 P6: no promise of silence/client-label suppression; current owner settings/routing/product work unchanged.
 Verify through diff, link/parity/whitespace checks, static scenario trace and independent review;
 live orchestration not requested. Stage guarded edits with byte copies and local scoped checkpoint.
+
+## Task-completion-only clarification — DB-042
+
+Current reporting criteria supplement the historical parent-reporting amendment above.
+Authority and exact wording: [DB-042](../../docs/decisions/DB-042-task-completion-reporting.md)
+and [reviewed proposal](REPORTING_PROPOSAL.md). Bare harness only; change-feature return.
+Q1: no optional launch/running/no-change notices or worker progress recaps.
+Q2: no optional partial review/test/diagnosis/checkpoint/backup narration, even when a
+snapshot changes; internal phase completion does not mean the activity is finished.
+Q3: exactly one sourced completion summary after required task closeout; retain reports/card.
+Q4: prompt necessary questions, actionable blockers, safety/authority issues, uncertain
+execution requiring intervention and one stop acknowledgement; routine diagnosis alone
+is not a parent reporting event. Preserve disappeared-question recovery and holds.
+Q5: host-required interim updates are minimal, with no optional progress recap; explicit
+owner status requests answered. No absolute-silence/client-label promise.
+Q6: monitoring, routing, backup/consent/recovery and all earlier non-reporting duties unchanged.
+Verification: original/candidate semantic diff, exact wording extraction, scenario trace,
+links/anchors, focused whitespace check and independent non-author review. No application
+unit tests or live run are required for static instruction installation; live enforcement
+remains a separate observed check during a future authorised run.

@@ -1,19 +1,21 @@
-# Handover — question waiting and recovery installed
+# Handover — task completion reporting clarified
 
-4 December 2026. Owner replied `approve` to DB-039. The exact approved three-path rule amendment
-is installed in both harnesses; MealMind records the same approval as DB-104. SPEC owns wording,
-STATE owns checks/review/limits, REPORT owns owner verification steps. No optional timeout or
-assumed-answer continuation was added. Existing Auto Build 1.17 short confirmation is preserved.
+4 December 2026. Owner replied "Proceed" to the reviewed reporting proposal; decision
+DB-042 records approval. Bare-harness Auto Build 1.18 / harness 1.35 now explicitly
+excludes optional parent progress relays while tasks are unfinished, retaining one summary
+after closeout, necessary interventions and host precedence. SPEC/proposal own criteria
+and wording; STATE owns checks, review and local-recovery evidence; REPORT owns owner checks.
 
-Prior resumption snapshot is preserved in [PREINSTALL_HANDOVER](modules/question-persistence/PREINSTALL_HANDOVER.md).
-Privacy cleanup DB-038 remains complete with its existing118-file public recovery evidence;
-that backup excludes this new amendment. No upload was performed or authorised by DB-039.
-Original private-history exclusions and all separate recovery duties remain. Concurrent reporting
-proposal/STATE and MealMind backend-foundation work were preserved and not advanced here.
+Prior actual handover is preserved byte-for-byte in .local/reporting-042/original/HANDOVER.md.
+Its lasting question waiting/recovery facts remain in modules/question-persistence/STATE.md
+and approved DB-039; this amendment preserves those installed rules. Privacy cleanup DB-038
+and its 118-file public recovery remain separate; neither that receipt nor this local edit
+claims off-machine recovery of the reporting amendment or question-recovery work.
 
-Independent review and local checkpoint results are in STATE. No observed desktop persistence
-test or automatic adoption by existing active chats is claimed. STATUS owns the next action.
-
-## Auxiliary harness review skill — 4 December 2026
-
-DB-041 creates check-harness; scope/results in modules/harness-review-skill. Original snapshot is preserved in .local/check-harness-creation/original/HANDOVER.md. All prior question-persistence resumption and outstanding duties above remain current. No MealMind installation or remote backup for this skill.
+The owner subsequently extended the same reviewed change to MealMind; its separate
+DB-105 and project-local evidence own installation status. No active-run message,
+run activation, product change or upload.
+The check-harness skill was untracked at entry, then committed independently in
+6484c20/ef923fc during this work; those changes are retained and not re-authored here.
+Existing backup exclusions, original private history and separate recovery duties remain.
+No live parent-compliance or desktop persistence test is claimed. STATUS owns next action.

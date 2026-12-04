@@ -21,3 +21,25 @@ Owner check: read its four reporting cases. Routine snapshots are not narrated; 
 control changes, completion summaries and host-required brief updates remain. Detailed activity evidence
 stays accessible. Client tool labels may still appear; no live enforcement test or silent-run promise.
 No dependencies, spending or product work changed; STATE owns actual checks and recovery limitations.
+
+## Task completion summaries only — 4 December 2026
+
+Auto Build 1.18 / harness 1.35 applies the reviewed clarification to this bare harness.
+While a task is unfinished, optional parent progress recaps and no-change notices are
+explicitly excluded. One short summary follows required task closeout. Necessary questions,
+actionable blockers, safety/control notices, owner status requests and host instructions remain.
+
+How you can check this yourself: read the opening filter in Parent monitoring and reporting
+and the matching Auto Build skill paragraph. During a future explicitly authorised run,
+expect task summaries rather than running/test/diagnosis/backup commentary; a necessary
+question or stop acknowledgement should still appear promptly. Existing chats are not
+retrofitted by this file edit; no run was activated or messaged.
+
+Availability: Ready to try locally, as harness instructions only. Verification and independent
+review are in STATE. Live enforcement not run. No other installation, application release,
+dependency, spending or upload. Local recovery only. Returned to change-feature; STATUS owns
+next action. Restore preserved originals through an approved amendment if needed.
+
+The owner subsequently authorised the same selective amendment in MealMind; its DB-105
+and project-local STATE own that guarded installation and local-only checkpoint. No
+product run or active chat was controlled by this extension.

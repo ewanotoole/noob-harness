@@ -136,3 +136,11 @@ Both-target rules installed; checks and limits are in module STATE. No optional 
 ## Read-only harness review skill — 4 December 2026
 
 Owner request: “Can you please write a new harness skill to perform these checks?” Material harness-rule extension, directly authorised in [DB-041](docs/decisions/DB-041-check-harness-skill.md). Auxiliary check-harness retains nine lifecycle entry points; [scope](modules/harness-review-skill/SPEC.md). No MealMind installation or automatic review.
+
+## Task completion reporting clarification — 4 December 2026
+
+Request, exact wording and scenario criteria: [reviewed proposal](modules/auto-build-entry/REPORTING_PROPOSAL.md).
+Material operating-rule amendment, section 10(11), approved by "Proceed" in
+[DB-042](docs/decisions/DB-042-task-completion-reporting.md). Bare-harness installation only;
+[evidence](modules/auto-build-entry/STATE.md). No product milestone, active run, question
+recovery rule, other installation or backup permission changed.
