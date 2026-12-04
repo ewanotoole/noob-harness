@@ -125,3 +125,9 @@ Local checkpoint only; this approval excludes uploads. Desktop effectiveness rem
 harness 1.35 in the bare harness only. No optional worker-progress narration; one task
 summary after required closeout. Required interventions and host precedence remain.
 [Evidence and limits](modules/auto-build-entry/STATE.md). No upload or run authority added.
+
+## Verification and record-validation amendment — 4 December 2026
+
+[DB-043](docs/decisions/DB-043-verification-record-validation.md) authorises harness1.36 verification
+quality and read-only record checks. [Evidence](modules/record-validation/STATE.md) owns actual
+installation/testing and recovery. No change to approvals, spending, backup privacy or run authority.

@@ -1,5 +1,13 @@
 # Harness revision history
 
+## 1.36 — Verification quality and record validation — 4 December 2026
+
+DB-043: strengthen failure-sensitive checks and candidate-specific evidence; add a dependency-free
+read-only local checker with explicit coverage limits and semantic review. Preserve legacy records,
+approvals, release/backup gates and nine entry skills. MealMind receives a selective merge after
+a safe pause. No runtime/database replacement or automatic repair/resume.
+
+
 ## 1.35 — Task completion summaries only — 4 December 2026
 
 DB-042: Auto Build 1.18 explicitly excludes parent progress relays, no-change notices,

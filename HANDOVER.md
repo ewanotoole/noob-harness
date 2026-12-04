@@ -1,21 +1,19 @@
-# Handover — task completion reporting clarified
+# Handover - Verification quality and record validation
 
-4 December 2026. Owner replied "Proceed" to the reviewed reporting proposal; decision
-DB-042 records approval. Bare-harness Auto Build 1.18 / harness 1.35 now explicitly
-excludes optional parent progress relays while tasks are unfinished, retaining one summary
-after closeout, necessary interventions and host precedence. SPEC/proposal own criteria
-and wording; STATE owns checks, review and local-recovery evidence; REPORT owns owner checks.
+4 December2026. Owner explicitly approved the reviewed two-part amendment for bare noob-harness
+and MealMind, then authorised safe-pause coordination. DB-043 records the bare scope, MealMind
+DB-107 the selective installation. Harness1.36 adds failure-sensitive task checks, candidate-specific
+verification evidence and a read-only record checker plus semantic review. No new service,
+dependency, product/runtime change or automatic repair/resume.
 
-Prior actual handover is preserved byte-for-byte in .local/reporting-042/original/HANDOVER.md.
-Its lasting question waiting/recovery facts remain in modules/question-persistence/STATE.md
-and approved DB-039; this amendment preserves those installed rules. Privacy cleanup DB-038
-and its 118-file public recovery remain separate; neither that receipt nor this local edit
-claims off-machine recovery of the reporting amendment or question-recovery work.
+[STATE](modules/record-validation/STATE.md) owns tests, review, installation and recovery evidence;
+[SPEC](modules/record-validation/SPEC.md) owns criteria; [REPORT](modules/record-validation/REPORT.md)
+owns owner checks. Prior handover bytes are preserved in ignored local recovery and entry3ee6ddc.
+Its durable reporting/question-recovery/privacy duties remain in their original module STATEs and
+DB-039/042/038; no live compliance or desktop persistence test is claimed. Earlier public backup
+covers only its exact approved snapshot; recent amendments are not inferred uploaded.
 
-The owner subsequently extended the same reviewed change to MealMind; its separate
-DB-105 and project-local evidence own installation status. No active-run message,
-run activation, product change or upload.
-The check-harness skill was untracked at entry, then committed independently in
-6484c20/ef923fc during this work; those changes are retained and not re-authored here.
-Existing backup exclusions, original private history and separate recovery duties remain.
-No live parent-compliance or desktop persistence test is claimed. STATUS owns next action.
+MealMind parent confirmed safe pause before installation. Its existing product evidence, Medium
+parser finding, unfinished schema task, backup exclusions and owner hold remain intact. Explicit
+owner resume and reloading changed rules are required there; this installation grants no run authority.
+STATUS owns the bare next action. Final checkpoint/recovery evidence is recorded in STATE.

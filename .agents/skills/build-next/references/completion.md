@@ -67,3 +67,9 @@ must appear in chat, not only in the saved Module Report or project records.
 Keep project records ready for resumption at meaningful checkpoints and before a planned pause,
 following section 4. Do not wait for a handover request or require the owner to paste context into
 the next chat. Preserve approvals, debugging history and any calling skill's return destination.
+
+### Record validation before completion
+
+Use [record validation](../../../../harness/RECORD_VALIDATION.md) on affected current records:
+supported mechanical checks plus semantic criterion/task/evidence/summary review. Resolve material
+contradictions within permission and disclose legacy coverage; a clean checker is not completion.

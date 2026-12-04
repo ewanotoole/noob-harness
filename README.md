@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.35** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.36** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -242,3 +242,10 @@ Never put passwords, keys or private data in documentation or source control. Us
 secrets file or secret store the agent sets up, and a private approved repository for code backup.
 Code backup and application-data backup are separate. Tests and reviews reduce risk; they do not
 establish a security audit or prove the workflow has been tested with novice users.
+
+## Verification and record checks
+
+The agent now checks whether task tests can detect the promised failures and ties evidence to the
+version tested. A small optional read-only checker flags broken references and structured task/evidence
+gaps; semantic review handles prose, approval meaning and legacy formats. See
+[record validation](harness/RECORD_VALIDATION.md). No new owner approval step or automatic repair.

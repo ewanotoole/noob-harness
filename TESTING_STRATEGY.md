@@ -111,3 +111,10 @@ The optional independent whole-release review in `go-live` uses a fresh reviewer
 requirements and the exact candidate. Its choice/coverage/findings live in the lead module STATE.
 Distinguish inspected test results from tests actually rerun; record gaps and confirm coverage again
 if the candidate changes. It adds to, rather than replaces, required build review and release checks.
+
+## Verification quality and record-validation tool
+
+Follow [verification quality and record validation](harness/RECORD_VALIDATION.md).
+Tool regression: `python -B -m unittest discover -s harness/tests -p test_validate_records.py`.
+Check selected affected Markdown records with `python -B harness/validate_records.py --root . <paths>`.
+Results, tested candidate and semantic findings live in module STATE; no tool result alone proves completion.

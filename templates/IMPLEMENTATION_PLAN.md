@@ -82,10 +82,10 @@ Ordered. Later tasks stay outlines until the task before them ends. Status: Outl
 Reopened / Blocked. Done needs an evidence trace in the module `STATE.md` (verification log, by task ID). The last
 row is the completion session.
 
-| ID | Outcome (observable) | Criteria advanced | Depends on | Status |
-|---|---|---|---|---|
-| T1 | | | | Ready |
-| TC | Completion review: whole-piece criteria check, build review, Module Report, owner checkpoint | All | All tasks | Outline |
+| ID | Outcome (observable) | Criteria advanced | Depends on | Status | Evidence |
+|---|---|---|---|---|---|
+| T1 | | | None | Ready | [STATE result link when observed] |
+| TC | Completion review: whole-piece criteria check, build review, Module Report, owner checkpoint | All | All | Outline | [STATE result link when observed] |
 
 ## Task cards (more than one session only)
 
@@ -98,7 +98,7 @@ records and this card alone. Keep file lists and checks here rather than repeati
 
 - **Objective:** [One sentence]
 - **Criteria / requirement IDs:**
-- **Checks, named before any code:** [Command or method → expected result]
+- **Checks, named before any code:** [Criterion → verified command/method → expected result → failure it detects; follow harness/RECORD_VALIDATION.md]
 - **In scope (files, modules):**
 - **Out of scope / do not touch:**
 - **Open product details to settle with the owner first:** [Question and where it is recorded, or None]

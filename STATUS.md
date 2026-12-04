@@ -6,15 +6,15 @@
 - **Project and purpose:** [Name and one plain-English sentence]
 - **Updated:** 2026-12-04
 - **Stage / overall status:** Initialisation; Not started
-- **Active milestone / task:** Task completion reporting clarification DB-042 installed locally; [checks and limits](modules/auto-build-entry/STATE.md). Question recovery DB-039 and privacy cleanup DB-038 remain complete.
+- **Active milestone / task:** Verification quality and record validation DB-043; [checks, installation and recovery](modules/record-validation/STATE.md). Earlier reporting, question-recovery and privacy work remain preserved.
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
 - **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** Privacy blocker and final platform-confirmation gate resolved. Final118-file public recovery passed at6833563; [exact scope and evidence](modules/privacy-cleanup/STATE.md). Original private history and all concurrent uncommitted proposal work remain excluded.
-- **Pending decision:** None for this reporting amendment; DB-042 approved by "Proceed".
-- **Single next action:** Observe task-completion-only reporting and question recovery during a future owner-authorised Auto Build run; no automatic run or test question. Other installations and product work remain separate.
-- **Verification:** Auto Build 1.18 reporting text and protected controls checked; independent review passed. [Evidence and limits](modules/auto-build-entry/STATE.md). Live reporting compliance and backup B3 not run.
+- **Pending decision:** None for DB-043; explicit installation request approved the reviewed amendment. MealMind safe pause coordination separately authorised.
+- **Single next action:** Use the installed verification/record checks at the next owner-authorised task closeout; review findings semantically. Future live reporting/question-recovery observation remains outstanding; no automatic run or test question.
+- **Verification:** Harness1.36 checker:19 tests passed,1 Windows symlink fixture skipped; independent code and selective-installation reviews passed. [Evidence and limits](modules/record-validation/STATE.md). Live reporting/question recovery and backup B3 remain untested.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

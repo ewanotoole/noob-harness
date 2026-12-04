@@ -37,6 +37,11 @@ For approved bare-template maintenance cleanup, apply the narrow [Git maintenanc
 
 ### Reconcile current records with delivered work
 
+Apply [verification quality and record validation](RECORD_VALIDATION.md): checks state the failure
+they detect; evidence identifies the tested candidate and relevant environment. Assess changed
+inputs before reusing results and rerun affected checks where needed. Mechanical record checks
+support, but cannot replace, semantic review, actual behaviour checks or owner acceptance.
+
 Apply [record preservation](05-records.md#preserving-records-during-updates) before these updates.
 Completion requires accounting for removed/moved content and checking affected readers; a correct
 new summary does not compensate for erased instructions, historical evidence or unresolved duties.

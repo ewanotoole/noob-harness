@@ -39,3 +39,9 @@ all baseline and previous-task review duties below. Before changing implementati
 6. Tell the owner in plain sentences what now works, how to check it (or that there is nothing to try yet), anything
    needing their decision, and the next action naming the skill. This is not a Module Report. End with the
    fresh-chat reminder.
+
+### Record validation at task closeout
+
+Apply [record validation](../../../../harness/RECORD_VALIDATION.md) before marking Done and
+checkpointing. Link the observed STATE evidence, identify its candidate, review changed inputs
+and reconcile affected summaries without changing requirements, approvals or historical results.

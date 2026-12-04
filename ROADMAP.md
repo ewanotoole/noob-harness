@@ -90,7 +90,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
-| 2026-12-04 | “Just give me the completion summary after a task has finished, as I've already asked for” | Prepared explicit parent progress exclusions; retains task summaries, required interventions and host precedence. | Material: operating-rule clarification | [Prepared wording](modules/auto-build-entry/REPORTING_PROPOSAL.md), not installed; current question waiting/recovery brief remains pending |
+| 2026-12-04 | “Just give me the completion summary after a task has finished, as I've already asked for” | Prepared explicit parent progress exclusions; retains task summaries, required interventions and host precedence. | Material: operating-rule clarification | Historical proposal status; subsequently approved and installed under [DB-042](docs/decisions/DB-042-task-completion-reporting.md); question recovery resolved separately under DB-039 |
 | 2026-12-03 | “can we remove all private information from the files so backups can proceed unrestricted?” | Assessed current/outgoing privacy findings; proposed exact archived-path redaction, cleaned unpublished continuation and neutral metadata, retaining all backup/platform checks. | Material: bounded archive/history exception | [DB-038](docs/decisions/DB-038-backup-privacy-cleanup.md), approved; [evidence](modules/privacy-cleanup/STATE.md) |
 | 2026-12-03 | “fix-bug” following repeated backup-approval interruptions; redacted report in linked STATE | Assessed consent/context gap; proposed combined run backup consent and parent-owned transfers, retaining cadence and platform checks. | Material: operating rules | [DB-037](docs/decisions/DB-037-auto-build-backup-consent.md), approved; [assessment](modules/backup-run-consent/STATE.md) |
 | 2026-12-02 | “Okay please prepare the amendment” | Prepared and subsequently installed the approved narrow routine-backup platform-confirmation exception in both harness copies. | Material: operating rules | [DB-030](docs/decisions/DB-030-routine-backup-confirmations.md), approved and installed; [specification](modules/backup-confirmations/SPEC.md) |
@@ -144,3 +144,11 @@ Material operating-rule amendment, section 10(11), approved by "Proceed" in
 [DB-042](docs/decisions/DB-042-task-completion-reporting.md). Bare-harness installation only;
 [evidence](modules/auto-build-entry/STATE.md). No product milestone, active run, question
 recovery rule, other installation or backup permission changed.
+
+## Verification quality and record validation — 4 December 2026
+
+Approved harness maintenance [DB-043](docs/decisions/DB-043-verification-record-validation.md).
+Request (personal installation path redacted): “Lets build these recommendations into bare noob-harness
+and the MealMind installation - [local installation path redacted]”.
+Material section10(11) change; reviewed scope already approved. [SPEC](modules/record-validation/SPEC.md)
+and [evidence](modules/record-validation/STATE.md). Preserve all product/M0/M1/release gates.
