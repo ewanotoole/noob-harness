@@ -27,3 +27,11 @@ with the exact manifest stops the dependent mutation for assessment. No speculat
 Approval recorded; isolated history transformation and preservation checks pass. See STATE and
 COMMIT_MAP. Independent review and safe adoption precede the explicitly approved public-branch
 backup. No force push, old-branch publication, main update or MealMind operation is permitted.
+
+
+## Return to fix-bug
+
+Approved repair, independent review, adoption and pinned public recovery completed. PC-01 resolved;
+STATE/REPORT retain correction history and recovery limits. Final factual records remain within the
+approved new branch scope; exact current receipt owns verification. Do not alter concurrent DB-039
+records or infer any MealMind/run authority. No new privacy action is selected.

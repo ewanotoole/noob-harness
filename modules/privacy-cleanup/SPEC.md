@@ -1,4 +1,4 @@
-# Backup privacy cleanup — proposed scope
+# Backup privacy cleanup — approved scope
 
 Approved [DB-038](../../docs/decisions/DB-038-backup-privacy-cleanup.md); owner replied “Approve”.
 

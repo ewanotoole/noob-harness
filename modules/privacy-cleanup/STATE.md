@@ -2,7 +2,7 @@
 
 ## Current obligations
 
-- PC-01, Medium: exact privacy repair passes isolated checks; adoption/public recovery pending below.
+- PC-01 resolved: approved archive/history repair adopted and public maintenance-branch recovery verified. Exact final coverage is in the ignored current receipt.
 - [DB-038](../../docs/decisions/DB-038-backup-privacy-cleanup.md) approves the bounded archive/history exception; execution evidence follows.
 - MealMind is outside this task and is not mutated or controlled here. Earlier backup/stop observations remain historical.
 - Backup-consent live criterion B3 remains untested; privacy cleanup cannot remove platform review.
@@ -109,8 +109,43 @@ exact archive redaction scope, neutral metadata, topology/messages/timestamps, o
 preservation, bundle recovery and326-blob privacy scan. Final six-record delta and18 map rows pass;
 17 local links resolve, prior STATE history retained, no operative changes or weakened safeguards.
 
-Original workspace inherits system core.autocrlf=true:34 files differ from committed blobs solely
-by existing checkout line endings. Adoption preserves unaffected working bytes and uses only a
+Initial archive-export comparison reported34 checkout differences. Recovery correction below
+supersedes that export-based count; raw Git blobs are the authoritative byte reference. Adoption preserves unaffected working bytes and uses only a
 per-command core.autocrlf=false for changed files. No persistent EOL setting is changed. Remote
 recovery compares exact committed bytes; existing local checkout EOL differences are reported
 separately, never represented as byte-identical recovery of the working directory.
+
+
+## Adoption, recovery correction and outcome
+
+Adoption passed at a584376: all7 original refs preserved,110 unaffected working-file hashes unchanged,
+and7 approved changed paths equal the candidate. Only approved local identity/routing keys changed;
+global configuration and published main remained unchanged. Independent post-adoption/helper review
+passed. Upload of the approved new maintenance branch succeeded without another owner question.
+
+The first recovery verifier failed: inherited line-ending conversion made git archive output differ
+from raw committed blobs in90 files. The fresh clone itself was clean at the correct commit.
+Read-only diagnosis proved all117 downloaded files match raw Git object IDs; strict integrity passed.
+Recovery-helper correction1 uses ls-tree/cat-file raw blob bytes, preserving exact comparisons,
+ref/privacy/ancestry checks and prior failed helper/seal/clone. Independent reviewer confirmed the
+correction and acknowledged its earlier export-based review missed the conversion. Raw manifest
+records52 working-checkout EOL-only differences; earlier34/38 counts were export comparisons and
+must not be treated as raw committed-byte evidence. No source history or upload changed for this fix.
+
+Concurrent approved DB-040 committed its separately reviewed short-confirmation amendment after
+publication; it is preserved byte-for-byte, not part of the privacy reconstruction. Its approved
+public-safe maintenance content may accompany ordinary backup on the same approved branch.
+Concurrent question-persistence work modified shared current records after publication. Its files,
+pending decision and summaries were preserved. The whole-worktree backup guard was not relaxed.
+Instead, independently reviewed pinned-commit verification checked the existing fresh download,
+all117 raw blobs, Git object IDs, strict integrity and remote refs, explicitly excluding all later
+uncommitted/untracked work. This is verification of the already-approved upload, not a new route
+around a denial. No platform denial occurred. The timestamped ignored current-receipt.json owns
+the exact ref, commit, file hashes, checkout distinctions and recovery time.
+
+PC-01 is resolved for the approved outgoing continuation. Application tests: Not applicable.
+All original local private objects remain recoverable and excluded, not erased. Existing published
+attribution/repository ownership and all safeguards remain; this is not an exhaustive privacy audit.
+MealMind was not mutated or controlled. Auto Build B3 remains a separate unperformed live test.
+Final factual records use the same approved branch/scope; their exact recovery is recorded in the
+receipt after observation. Concurrent work is not silently included in this task's backup claim.
