@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.32** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.34** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -35,6 +35,12 @@ For established projects, use [upgrade compatibility](harness/01-authority.md#up
    The first session plans M1 as a short list of small tasks, each later session builds one, and a final
    session reviews and reports. Try it using the report's steps, then choose to continue, adjust the plan
    or stop. Later milestones remain provisional until then.
+
+## Check the harness
+
+Ask **“Use check-harness to review this harness for consistency, links and workflow logic.”**
+To compare an installed copy, add its folder path. The [check-harness skill](.agents/skills/check-harness/SKILL.md)
+is read-only: it reports findings and project-specific differences without repairs or application tests.
 
 ## Everyday use
 

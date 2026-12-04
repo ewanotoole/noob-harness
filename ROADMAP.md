@@ -132,3 +132,7 @@ Material operating-rule change, section 10(11). [DB-035](docs/decisions/DB-035-h
 Material operating-rule amendment, section 10(11). Preparation request and exact scope are retained
 in [SPEC](modules/question-persistence/SPEC.md); [DB-039](docs/decisions/DB-039-question-waiting-recovery.md) approved installation.
 Both-target rules installed; checks and limits are in module STATE. No optional timeout or assumed answer.
+
+## Read-only harness review skill — 4 December 2026
+
+Owner request: “Can you please write a new harness skill to perform these checks?” Material harness-rule extension, directly authorised in [DB-041](docs/decisions/DB-041-check-harness-skill.md). Auxiliary check-harness retains nine lifecycle entry points; [scope](modules/harness-review-skill/SPEC.md). No MealMind installation or automatic review.

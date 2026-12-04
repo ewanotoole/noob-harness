@@ -52,3 +52,7 @@ was messaged or relaunched by this maintenance task. Host-required commentary st
 No assumed answers or optional timeouts. Auto Build 1.17 short confirmation, existing run consent,
 product work and backup/privacy rules remain. [Verification and limits](modules/question-persistence/STATE.md).
 Local checkpoint only; this approval excludes uploads. Desktop effectiveness remains unverified.
+
+## Harness review skill — 4 December 2026
+
+[DB-041](docs/decisions/DB-041-check-harness-skill.md) creates auxiliary check-harness locally; [verification](modules/harness-review-skill/STATE.md). Existing question-recovery observation, concurrent reporting proposal and backup gaps remain. No MealMind installation or upload.

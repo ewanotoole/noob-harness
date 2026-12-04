@@ -1,5 +1,12 @@
 # Harness revision history
 
+## 1.34 — Read-only harness review skill — 4 December 2026
+
+DB-041 adds auxiliary check-harness for policy/link/workflow reviews and optional named-copy
+comparison. Classify project adaptations, archived navigation, concurrency and verification gaps;
+report without repairs or runtime actions. Nine lifecycle entry points remain. Setup inventory
+now includes thirteen distribution skills. No installation into another project or upload implied.
+
 ## 1.33 — Question waiting and recovery — 4 December 2026
 
 DB-039: keep required questions pending without voluntary finalisation; recover disappeared unanswered

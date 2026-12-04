@@ -13,3 +13,7 @@ proposal/STATE and MealMind backend-foundation work were preserved and not advan
 
 Independent review and local checkpoint results are in STATE. No observed desktop persistence
 test or automatic adoption by existing active chats is claimed. STATUS owns the next action.
+
+## Auxiliary harness review skill — 4 December 2026
+
+DB-041 creates check-harness; scope/results in modules/harness-review-skill. Original snapshot is preserved in .local/check-harness-creation/original/HANDOVER.md. All prior question-persistence resumption and outstanding duties above remain current. No MealMind installation or remote backup for this skill.

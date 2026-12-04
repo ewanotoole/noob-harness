@@ -129,6 +129,11 @@ For a released or operationally used application it identifies the separate rele
 
 ## Understanding and checking
 
+**Review harness consistency (read-only)**
+> Use check-harness. Review this harness for policy consistency, correct links, skill routes, workflow logic and fitness for purpose. Report findings without changing files.
+
+For comparison, add: “Also compare the installed harness at [project folder], preserving its approved adaptations in the assessment.”
+
 **Recommend a model for the next phase**
 > Use the pinned session lookup for my next task. For this requested comparison, check official guidance and explain relevant alternatives, speed/usage trade-offs, sources and the date checked. Use any available picker evidence without requiring an account inventory. If options are unknown or unavailable, say so and give explicit conditional advice. Do not switch settings or log which settings I used.
 
