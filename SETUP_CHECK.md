@@ -65,7 +65,7 @@ specific evidence establishes otherwise. Report known client limitations and unk
 readable files alone cannot establish reliable unattended operation.
 
 When the owner later invokes Auto Build, it must produce a fresh status report in that chat and
-ask "Proceed with Auto Build within the stated run boundary, launching fresh subagents for successive activities, automatically applying each routing card's model and reasoning level under the approved lookup, monitoring results, and sending necessary answers or steering?" before progression. Outstanding action approvals and owner holds
+ask "Do you approve starting this Auto Build session?" before progression. Outstanding action approvals and owner holds
 still apply. See the [governing addendum](ORCHESTRATION_BOLT-ON.md) for the owner sequence and controls.
 
 ## If automatic discovery is unavailable

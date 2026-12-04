@@ -1,5 +1,13 @@
 # Harness revision history
 
+## 1.32 — Short Auto Build confirmation — 3 December 2026
+
+DB-040: Auto Build1.17 asks only "Do you approve starting this Auto Build session?" Context stays in
+the preceding report/card; no repeated long question or waiting summary. Covered backup scope is
+briefly identified there; exact authority checks, parent-owned transfers/recovery and binding platform
+review remain. Existing run consent is unchanged. Live confirmation acceptance is not established.
+
+
 ## 1.31 — Auto Build backup consent — 3 December 2026
 
 DB-037: Auto Build1.16 combines explicit recurring-backup consent with run confirmation and

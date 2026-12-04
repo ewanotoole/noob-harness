@@ -148,3 +148,18 @@ not pass B3. BRC-01 stays open pending two changed checkpoints in a later explic
 Bare checkpoint remains local-only because its existing public-history privacy blocker is unresolved.
 No bare upload, run activation, operational release or security-setting change occurred. Original
 history, ignored originals/evidence, application data and replacement-machine recovery remain separate.
+
+## Short confirmation presentation — 3 December2026
+
+DB-040 records the owner's explicit instruction for one short question. change-feature → build-next
+single-session handoff: narrow presentation/scope-context correction; existing SPEC B1 updated,
+B2–B12/executor/denial/recovery obligations retained. Original long wording/decisions preserved.
+Candidate paths and byte originals are isolated under the bare harness's ignored
+.local/short-confirmation-db039/bare. Current product/other maintenance work is outside scope.
+
+Independent review cleared the candidate after correcting stale SPEC owner-check/version wording.
+Short-question, local-link and exact-control-preservation checks passed: the full parent-backup
+executor and all following bolt-on sections, and all skill settings/dispatch/control sections, remain
+byte-identical.12 files installed with original-hash guards and byte verification. No live run or
+application tests performed. The active MealMind planning checkpoint had completed backup/recovery
+before installation; this future-session presentation change does not alter its existing consent. No chat/control message, deployment or new transfer authority is introduced.

@@ -50,3 +50,5 @@ Owner response, verbatim, 3 December 2026: “Approve”. Redactions: None.
 Understanding: approves the bounded specification, independent review, selective installation and
 checks in both harnesses; no run activation, new transfer authority or security-setting change.
 Prior decision DB-036 remains archived.
+
+**Superseded in part:** [DB-040](DB-040-short-auto-build-confirmation.md) changes only confirmation presentation/context capture. Parent-owned backup execution, scope checks, recovery and binding platform review remain. Existing run consent is not reinterpreted.

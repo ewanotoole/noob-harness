@@ -71,7 +71,7 @@ progression: read the fresh report, then explicitly approve the run when asked.
 **Fallback when the skill is not discovered**
 > Read AGENTS.md in full, then .agents/skills/auto-build/SKILL.md and follow it.
 
-Read the fresh status report. When asked "Proceed with Auto Build within the stated run boundary, launching fresh subagents for successive activities, automatically applying each routing card's model and reasoning level under the approved lookup, monitoring results, and sending necessary answers or steering?", you can reply:
+Read the fresh status report. When asked "Do you approve starting this Auto Build session?", you can reply:
 > Yes, proceed with Auto Build.
 
 That confirmation enables progression from this chat's fresh report. It does not approve new

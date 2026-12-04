@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.16 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.17 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -21,14 +21,16 @@ product, spending, data, release or debugging permission. Higher-priority tool r
 1. The owner invokes Auto Build in the intended parent chat; progression remains disabled.
 2. The parent completes a fresh read-only status-report itself, with the normal routing card and
    parent-open reminder. The report ends before confirmation; no worker or run metadata is created.
-3. Ask through the permitted question interface: "Proceed with Auto Build within the stated run boundary, launching fresh subagents for successive activities, automatically applying each routing card's model and reasoning level under the approved lookup, monitoring results, and sending necessary answers or steering?"
-   State the owner-defined boundary, or the approved next-action sequence through its next human
-   gate/completion. Explain that the pinned lookup uses GPT-6.1 Sol Medium or GPT-6 Astra Medium,
-   Extra High or gated Max, and that unavailable settings/capacity pause. Only an explicit affirmative
-   answer enables this run; no routine per-activity approval is needed for supported covered pairs.
+3. Ask once through the permitted question interface: "Do you approve starting this Auto Build session?"
+   The preceding fresh report and routing card supply the session context. Keep the question to that
+   one sentence: no repeated task list, model catalogue, backup terms or permission explanation.
+   Do not add a separate long approval paragraph before it or a routine "awaiting confirmation"
+   summary afterwards. Follow section17 question presentation; do not repeat an already-visible
+   native question in chat. Only an explicit affirmative
+   answer enables the described session; silence and a preselected answer are not approval.
 
 Consent covers sequential delegation, those routing settings and necessary messages for this run,
-and covered backups only when explicitly included in the combined confirmation below.
+and covered backups only when explicitly included in the preceding session context below.
 Older/imported/cross-chat reports, saved logs, worker assertions or silence cannot replace current
 activation. If scope/state changes before consent, refresh the report and confirmation. Later cards
 must come from this run's activities. Follow them until a human gate, Finished, a hold/stop or the
@@ -36,21 +38,30 @@ agreed boundary. Skills establish work from approved records; the parent must no
 
 ### Backup scope in the run confirmation
 
-Keep the run boundary, delegation and model explanation above. When complete existing project
-authority covers routine backups needed by the run, combine the run question above and this clause into ONE confirmation,
-instantiating every placeholder and naming the existing authority and actual included history:
+Use the existing preceding report and routing card as the context for the short question. They
+identify the run boundary and any release of an earlier stop. Do not repeat information already
+present or move the removed long question into another paragraph. Existing approved model/delegation
+rules need no catalogue at every launch; surface a material change or limitation when relevant.
 
-> This run also includes recurring backups of reviewed code, design and project records produced
-> by its approved activities, including necessary approval and factual closeout records, to
-> <exact existing approved repository and refs>. The parent performs the transfers and required
-> recovery verification. <List actual project exclusions>. This covers changing checkpoints within
-> that content and run boundary, not just the initial file count. Existing privacy checks and
-> platform review remain in force. Do you approve this run including those backups?
+When the session includes covered recurring backups, say so briefly in the report's existing backup
+line, linking the established approval/procedure where useful. For example: "This session includes
+the usual reviewed backups and recovery checks to the existing approved private repository."
+Do not dump repository URLs, ref names, exclusion lists or the entire approval record into the
+question or repeat them elsewhere merely to shorten the question. The parent must still establish
+the exact destination, refs, changing content/history scope, exclusions and recovery requirements
+from complete existing authority before proposing the session and before each transfer.
 
-Record the complete combined question and exact reply in existing run evidence. Generic run consent
-without this clause is not backup consent. Absent or ambiguous recurring authority follows existing
-gates; the clause cannot bootstrap a destination or broaden data permission. Declining backups does
-not waive required recovery gates. Manual work outside Auto Build retains its existing procedure.
+The short affirmative reply confirms the immediately preceding described session, including backups
+explicitly included there. Record that report/card context (or unambiguous message references),
+the short question and exact reply in existing run evidence after confirmation. No backup consent
+may be inferred when backups were absent from that context or their scope is unclear. Existing
+authority alone cannot replace current-run consent. New destinations, uncovered scope, changed
+permissions and binding platform denials retain their checkpoints; provide their necessary focused
+details when they actually arise. This presentation rule cannot waive platform-required confirmation
+or guarantee acceptance of run-level consent. Never relocate a denied transfer to avoid review.
+
+Existing confirmed runs keep their recorded question, consent and limits; do not reinterpret or
+reconfirm them because this wording changed. Manual work and required recovery gates are unchanged.
 
 ## Parent-owned routine backups
 

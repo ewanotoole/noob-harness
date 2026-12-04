@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.31** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.32** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -70,7 +70,7 @@ manually starting each one. It still pauses for decisions, approvals and checks 
 1. In the project chat you want to keep using, say **"Use auto-build."** No separate adoption
    decision is needed. Installing or invoking it alone does not start progression.
 2. Read the fresh status report produced in that chat.
-3. When asked **"Proceed with Auto Build within the stated run boundary, launching fresh subagents for successive activities, automatically applying each routing card's model and reasoning level under the approved lookup, monitoring results, and sending necessary answers or steering?"**, explicitly confirm if you want progression to begin.
+3. When asked **"Do you approve starting this Auto Build session?"**, explicitly confirm if you want progression to begin.
 
 Keep that main chat open. Auto Build starts each successive activity in a fresh subagent,
 automatically applying the routing card's exact supported model and reasoning level. Missing or

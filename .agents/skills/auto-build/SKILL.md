@@ -10,11 +10,13 @@ it owns activation, settings, worker entry, lifecycle, quiet reporting, recovery
 No separate adoption brief is needed. Installation/invocation alone does not enable progression.
 
 The parent completes a fresh read-only status-report itself, with the underlying next skill (never
-auto-build) and parent-open reminder. Then obtain the bolt-on's explicit run confirmation covering
-the boundary, fresh sequential subagents, routing-card settings and necessary messages. Include
-covered recurring backups in that same question under Backup scope in the run confirmation;
-generic run consent alone is not backup consent. Older or
-imported reports/consent cannot substitute. Holds and underlying action approvals remain binding.
+auto-build) and parent-open reminder. Then ask only: "Do you approve starting this Auto Build session?"
+The preceding fresh report/card establishes the boundary and includes covered recurring backups
+briefly in its existing backup line when applicable. Follow the bolt-on's Backup scope in the run
+confirmation for complete authority checks and consent records. Do not repeat the context, append
+permission boilerplate, relocate the long question into a separate paragraph, or add a routine
+"awaiting confirmation" summary. Older/imported consent cannot substitute. Only an explicit reply
+starts this described session; holds, platform confirmations and action approvals remain binding.
 
 ## Explicit progression-worker settings instruction
 

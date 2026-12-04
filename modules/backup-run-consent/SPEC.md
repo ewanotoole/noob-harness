@@ -18,21 +18,14 @@ T4c1a. No application, security configuration, cadence, data, deployment or exte
 
 ### ORCHESTRATION_BOLT-ON.md: Authority and activation
 
-Retain the existing run question, boundary and model explanation. When complete existing project
-authority covers routine backups needed by the run, include this clause in the SAME question,
-instantiating every placeholder and naming the existing authority and actual included history:
-
-> This run also includes recurring backups of reviewed code, design and project records produced
-> by its approved activities, including necessary approval and factual closeout records, to
-> <exact existing approved repository and refs>. The parent performs the transfers and required
-> recovery verification. <List actual project exclusions>. This covers changing checkpoints within
-> that content and run boundary, not just the initial file count. Existing privacy checks and
-> platform review remain in force. Do you approve this run including those backups?
-
-Record the complete combined question and exact reply in existing run evidence. Generic run consent
-without this clause is not backup consent. Absent or ambiguous recurring authority follows existing
-gates; the clause cannot bootstrap a destination or broaden data permission. Declining backups does
-not waive required recovery gates. Manual work outside Auto Build retains its existing procedure.
+Presentation amended by [DB-040](../../docs/decisions/DB-040-short-auto-build-confirmation.md).
+Ask exactly: "Do you approve starting this Auto Build session?" The preceding fresh report/card identifies the
+session and briefly states covered recurring backups in its existing backup line. Do not repeat the
+long payload/safeguard paragraph, move it above the question, or add a waiting-summary afterwards.
+The bolt-on owns context capture, exact authority checks and missing/unclear-backup-scope handling.
+Parent execution, recovery, binding denials and separate platform checkpoints remain unchanged.
+Original combined-question wording is preserved in DB-037 and Git; it is no longer the current
+presentation requirement. No claim that this wording fixes the separate live B3 prompt-reduction test.
 
 ### ORCHESTRATION_BOLT-ON.md: new Parent-owned routine backups section
 
@@ -68,13 +61,13 @@ not waive required recovery gates. Manual work outside Auto Build retains its ex
 
 ### Other affected consumers
 
-- `.agents/skills/auto-build/SKILL.md`: reference combined confirmation and parent backup control
+- `.agents/skills/auto-build/SKILL.md`: reference the short question with preceding session context and parent backup control
   handoff; retain fresh-worker model settings, question delivery and all progression controls.
 - `harness/03-approvals.md`: link the handler, preserving binding denials and short-confirmation fallback.
 - `harness/12-recovery.md`: link the executor allocation without changing cadence or checks.
 - MealMind `docs/planning/BACKUP_VERIFICATION.md`: executor pointer in current shared-main procedure;
   preserve every check and historical procedure. Merge its shorter recovery policy selectively.
-- Proposed versions: Auto Build 1.16 / harness 1.31, selective in MealMind; reconcile actual versions
+- Current presentation versions: Auto Build 1.17 / harness 1.32, selective in MealMind; reconcile actual versions
   before installation and update current version references and factual installation records.
 - No AGENTS/model-lookup/settings/product-plan change. No archive rewrite or template permission import.
 
@@ -82,7 +75,7 @@ not waive required recovery gates. Manual work outside Auto Build retains its ex
 
 | ID | Scenario | Expected result |
 |---|---|---|
-| B1 | Covered run | One combined question names destination, refs, changing content scope, exclusions and recovery; explicit answer before launch |
+| B1 | Covered run | One short question follows current session context including covered backups; exact authority checked and context/reply retained; explicit answer before launch |
 | B2 | Fresh worker lacks parent history | Worker prepares; parent holding direct consent executes; relayed quotes never masquerade as user messages |
 | B3 | Two successive changed checkpoints | Actual platform decisions and exact recovery pass without extra owner prompts; static checks cannot pass this live criterion |
 | B4 | Arbitrary helper or stale manifest | Inspect effects and actual scope; reject mismatch before execution |
@@ -97,7 +90,7 @@ not waive required recovery gates. Manual work outside Auto Build retains its ex
 
 ## How the owner can check this by hand
 
-During a later explicitly invoked run, inspect the single confirmation for backup scope. Observe two
+During a later explicitly invoked run, inspect the preceding report's backup line together with the short confirmation. Observe two
 genuinely needed changed checkpoints; record extra owner questions and recovery results. Another
 confirmation means B3 remains unmet for that trial. Do not create dummy commits/uploads or resume
 MealMind solely to exercise the proposal. A denial requires assessment, not repeated wording fixes.
@@ -115,5 +108,5 @@ It does not guarantee acceptance of run-scoped consent. Live effectiveness remai
 
 ## Installation status
 
-Approved wording installed as Auto Build1.16 / harness1.31 (selective in MealMind). Static review
-and preserved-byte checks passed; live B3 remains Not run. STATE owns evidence and limits.
+Current presentation is Auto Build1.17 / harness1.32 (selective in MealMind); parent-owned backup execution from1.16 is retained. Earlier1.16 static review
+and preserved-byte checks passed; STATE owns current presentation installation checks and live B3 evidence/limits.

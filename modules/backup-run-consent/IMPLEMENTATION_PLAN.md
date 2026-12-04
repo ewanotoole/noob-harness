@@ -36,3 +36,13 @@ resolve BRC-01 or establish fewer prompts.
 
 Approved installation and focused review/checks completed; see STATE and REPORT. Live B3 remains
 Not run and BRC-01 open. Ordinary checkpoint/recovery closeout is separate; no Auto Build activation.
+
+## Short confirmation amendment — DB-040
+
+Direct owner instruction authorises the presentation correction following the reviewed explanation.
+change-feature → build-next single-session → change-feature: ask one short question using preceding
+report/card context; no repeated wall of text/waiting-summary. Preserve all parent-backup execution,
+denial/recovery and current-run consent rules. Stage both copies, independently review, check
+unchanged control sections and links, and install only after active checkpoint freezes allow it.
+Do not overwrite concurrent product/privacy-maintenance summaries or reinterpret live B3 results.
+Scoped originals and hashes remain in .local/short-confirmation-db039 in the bare harness.
