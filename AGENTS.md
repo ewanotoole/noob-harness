@@ -82,7 +82,7 @@ Before assessing a new/changed requirement, read [change procedure](harness/07-c
 
 ## 8. Modular development and contracts
 
-Before planning/refining tasks or changing interfaces, read [module policy](harness/08-modules.md). Define dependencies and interfaces before implementation; no undocumented breaking change. Deliver the thinnest working slice first. Each ledger task must leave a working, tested increment and fit a session without compaction. More than about eight tasks or a distant first owner-checkable result calls for a thinner slice under section 7. Inspect affected consumers; file boundaries do not prove isolation.
+Before planning/refining tasks or changing interfaces, read [module policy](harness/08-modules.md). Define dependencies and interfaces before implementation; no undocumented breaking change. Deliver the thinnest working slice first. Each ledger task must leave a working, tested increment and have a coherent outcome, bounded scope and meaningful verification. More than about eight tasks or a distant first owner-checkable result calls for a thinner slice under section 7. Inspect affected consumers; file boundaries do not prove isolation.
 
 ## 9. Definition of Done
 

@@ -1,3 +1,7 @@
+# Current result — selective harness 1.37
+
+Approved in [DB-045](../../docs/decisions/DB-045-focused-planning.md). Installed locally; independent reviewer /root/review cleared final rules and MealMind preservation/hold checks. FP1–FP9 static scenario review and FP10 selective installation passed; no live compliance test. Focused new approval/report links and both diff whitespace checks passed. Local checkpoint pending; no upload performed or authorised by this amendment. Historical preparation below is superseded only in approval/installation status.
+
 # Focused planning — preparation evidence
 
 ## Current obligations
@@ -77,3 +81,8 @@ independent implementation review or live scenario execution. Local checkpoint f
 no upload planned/performed. Prior public recovery does not cover this proposal. Off-machine
 protection requires later explicit outgoing-scope authority; existing excluded-evidence/runtime/data
 gaps are unchanged. No preparation error changed application source or cumulative defect attempts.
+
+
+## Approved installation — 4 December 2026
+
+Owner explicitly approved both targets. Seven rule files selectively amended; prior MealMind bytes preserved under ignored .local/focused-planning-before. No product/source/data edits. Usage hold remains; no agent messages or run activation. Independent reviewer found route overlap and residual session-size wording; corrected before installation. Local checks/review pending final closeout; no upload authority or live compliance claim.

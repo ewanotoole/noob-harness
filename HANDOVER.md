@@ -30,3 +30,8 @@ planning amendment. [Queued draft](modules/focused-planning/DRAFT_BRIEF.md) and
 context-based decomposition/routing, uses structural readiness and prevents unchanged planning loops.
 DB-044 remains the current decision; this draft is unnumbered, unapproved and does not replace it.
 No MealMind write, run message, rule installation or upload was authorised or performed.
+
+
+## Focused planning amendment — 4 December 2026
+
+Selective harness 1.37 approved in [DB-045](docs/decisions/DB-045-focused-planning.md). Structural readiness replaces context-based sizing; checked tasks proceed to build unless new evidence invalidates them. [Evidence](modules/focused-planning/STATE.md). Existing owner holds, pending decisions, product next action and recovery restrictions remain. No run resumes through installation.

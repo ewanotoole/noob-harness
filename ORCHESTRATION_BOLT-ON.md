@@ -380,13 +380,10 @@ the next task executable counts as planning progress under build-next's planning
 tasks, repeating estimates, changing timestamps or rerunning unchanged checks does not. An oversized
 task routes to planning within the same invocation; that is not by itself a human gate.
 
-If that invocation lacks enough remaining context to finish planning safely, allow one recorded
-planning-only handoff for the same unchanged sizing blocker, following
-[planning step 3B](.agents/skills/build-next/references/planning.md#3b-refine-an-oversized-existing-task).
-Record its use and evidence in the existing plan/STATE and run metadata before dispatch. This is a
-bounded exception, not a completed implementation step. The fresh worker must produce a checked,
-executable plan or explain the specific unresolved constraint and pause; no repeated planning handoff
-for that blocker. Preserve the allowance across workers/runs/compaction; new wording/IDs do not reset it.
+Context capacity never triggers planning, decomposition or extra planning dispatch. Apply
+build-next3B's structural readiness and same-blocker progress guard. A checked plan routes to
+build unless material new evidence invalidates it. Recover genuinely interrupted work only after
+execution-state reconciliation, preserving the same task/phase and all prior attempts.
 
 Otherwise, returning to unchanged unresolved work without a completed step, useful verification or
 resolved blocker requires a pause. Insufficient evidence is not progress. Owner holds, uncovered

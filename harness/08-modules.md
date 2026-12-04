@@ -10,12 +10,11 @@
   status, validation, error behaviour and compatibility expectations.
 - Modules must not make undocumented breaking changes to established contracts.
 - Prefer clear, small interfaces and avoid unnecessary abstraction.
-- **Build tasks.** Work that needs more than one session (a planned milestone, a larger feature or a
+- **Build tasks.** Work requiring multiple coherent increments (a planned milestone, a larger feature or a
   connection) is divided into ordered build tasks in a task ledger in its implementation plan;
   `build-next` holds the procedure. A task is a working, tested increment that advances named
   acceptance criteria and leaves the application working; it is not a horizontal layer built in
-  isolation. Start with the thinnest end-to-end path. A task must be buildable and checkable in one
-  session without compaction; split it if it is not. Detail tasks just in time: outline the whole
+  isolation. Start with the thinnest end-to-end path. Assess task structure using the readiness procedure below; context capacity never determines a split. Detail tasks just in time: outline the whole
   piece of work, detail the next task fully and refine later ones as evidence arrives.
 - If the outline is large (more than about eight tasks) or the first result the owner can check is
   far off, propose a thinner slice under section 7 rather than proceeding.
@@ -48,3 +47,26 @@ them in the ledger; do not create a universal replacement for existing criterion
 existing task IDs (including legacy prefixes) and explain them in the plan legend rather than
 renumbering history, archived decisions or evidence. Owner-facing references follow the
 [communication policy](17-communication.md#descriptive-names-and-identifiers-in-summaries).
+
+### Structural readiness and build progression
+
+Assess one coherent observable outcome; explicit included/excluded changes and affected consumers;
+ready dependencies and resolved gates; named failure-sensitive verification and regressions;
+specific bounded unknowns with an investigation method/stopping condition; and safe intermediate
+states with immediate protection/cleanup. Use actual source, contracts and criteria as evidence.
+Build when these establish an executable approach; certainty about every implementation detail is
+unnecessary. A gap calls for proportional investigation or correction, not automatic decomposition.
+
+Resolve ordinary mechanics, tests and bounded uncertainty inside the task. Reopen structural planning
+only when material new evidence invalidates outcome, boundaries, dependency order, verification or
+safe states, and explain why local correction is insufficient. Every split must resolve that failure
+and preserve full criterion/check coverage in working increments. Detail only the next increment.
+A checked task remains executable until such evidence invalidates it. More prose, another reviewer
+or a new chat does not justify another planning-only pass. Carry blocker identity and exit conditions
+across passes; no resolution and no new useful evidence means a specific blocker/pause, not nested
+planning dispatches. Existing debugging allowances and all approval/review/safety gates remain.
+
+Never use measured or inferred context fill, remaining capacity, window size or anticipated compaction
+for task routing or decomposition. File/line counts and test duration alone are also insufficient.
+Track long tests to completion. Preserve/reload evidence after interruption without changing task
+structure merely because interruption occurred. A larger window does not justify broader tasks.

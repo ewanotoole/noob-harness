@@ -131,3 +131,8 @@ summary after required closeout. Required interventions and host precedence rema
 [DB-043](docs/decisions/DB-043-verification-record-validation.md) authorises harness1.36 verification
 quality and read-only record checks. [Evidence](modules/record-validation/STATE.md) owns actual
 installation/testing and recovery. No change to approvals, spending, backup privacy or run authority.
+
+
+## Focused planning amendment — 4 December 2026
+
+Selective harness 1.37 approved in [DB-045](docs/decisions/DB-045-focused-planning.md). Structural readiness replaces context-based sizing; checked tasks proceed to build unless new evidence invalidates them. [Evidence](modules/focused-planning/STATE.md). Existing owner holds, pending decisions, product next action and recovery restrictions remain. No run resumes through installation.

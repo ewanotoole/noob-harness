@@ -1,3 +1,5 @@
+> Historical reviewed draft. Approved and installed under [DB-045](../../docs/decisions/DB-045-focused-planning.md); queued status below is historical.
+
 # Draft brief — Focused tasks without repeated planning loops
 
 **Change request · Permission request · 4 December 2026 · Prepared, queued, not approved**

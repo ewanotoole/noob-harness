@@ -154,3 +154,8 @@ Request (personal installation path redacted): “Lets build these recommendatio
 and the MealMind installation - [local installation path redacted]”.
 Material section10(11) change; reviewed scope already approved. [SPEC](modules/record-validation/SPEC.md)
 and [evidence](modules/record-validation/STATE.md). Preserve all product/M0/M1/release gates.
+
+
+## Focused planning amendment — 4 December 2026
+
+Selective harness 1.37 approved in [DB-045](docs/decisions/DB-045-focused-planning.md). Structural readiness replaces context-based sizing; checked tasks proceed to build unless new evidence invalidates them. [Evidence](modules/focused-planning/STATE.md). Existing owner holds, pending decisions, product next action and recovery restrictions remain. No run resumes through installation.

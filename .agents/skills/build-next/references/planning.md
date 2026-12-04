@@ -2,7 +2,7 @@
 
 ### 3. Plan
 
-Single-session work uses this step. Longer work uses 3A, and in a later task session the active card is the plan.
+Work without a ledger and with one coherent outcome uses this step. Multiple coherent increments use 3A, and in a later task session the active card is the plan.
 
 Create or update an implementation plan from `templates/IMPLEMENTATION_PLAN.md`. List intended files,
 changes, tests, risks, shared-file impacts and any routine dependencies to be added.
@@ -20,11 +20,12 @@ for an action already explicitly approved. Ask one focused question for material
 prepare a brief before any resulting gated action. For shared files or another module, follow
 "Scope changes" in section 10.
 
-### 3A. Planning session (work that needs more than one session)
+<a id="3a-planning-session-work-that-needs-more-than-one-session"></a>
+### 3A. Planning session (multiple coherent increments)
 
 Write no application code.
 
-1. **Divide.** In the plan's ledger, list ordered, small tasks that each fit one session and leave a working, tested
+1. **Divide.** In the plan's ledger, list ordered, small tasks that each deliver one coherent working, tested
    increment (`AGENTS.md` section 8; thinnest end-to-end path first), ending with the completion task. For each: an
    observable outcome, the criteria or requirement IDs it advances (use existing stable IDs; label unnumbered roadmap
    criteria in the ledger rather than editing the roadmap), checks named before any code, dependencies, and files in
@@ -45,40 +46,26 @@ Write no application code.
 
 ### 3B. Refine an oversized existing task
 
-A sizing failure within approved scope is an engineering planning issue, not by itself an owner
-decision. Load this phase and switch the current invocation to planning before returning a pause.
-Write no application code in this phase. If implementation already began, preserve/reconcile its
-actual changes, failures and safe state first; do not mark incomplete work Done or erase attempts.
+Apply structural readiness in harness/08-modules.md. Ordinary mechanics, bounded investigation
+and local card corrections remain in execution; they do not require a planning-only activity.
+Context capacity or anticipated compaction never selects planning or decomposition.
 
-1. Assess the complete session workload: required reading, implementation, checks, independent
-   review where applicable, regression and closeout. Distinguish an intrinsically oversized task
-   from a viable task that exceeds this chat's remaining context. Investigate a smaller implementation
-   approach or safe decomposition; line counts alone do not prove feasibility or impossibility.
-2. Refine the existing ledger within approved scope, criteria, contracts and limits. Preserve completed
-   tasks/evidence, stable IDs and historical cards; do not restart at T1 or renumber history. Give each
-   resulting task an observable working increment, dependencies, scope and named checks. Map every
-   original criterion to a resulting task/check. Cleanup and other first-mutation protections must
-   already exist for every effect introduced by each increment; do not defer safety to a later task.
-3. Fully detail the first executable task; outline later tasks. Check coverage, dependency order,
-   safe intermediate states and credible one-session size, including verification/review/closeout.
-   Reapply 3A's task-count/thin-slice assessment if the ledger grows; more tasks alone do not justify
-   bypassing it. Keep all caps, exclusions, unresolved gates and cumulative debugging history.
-   If a changed scope/contract or uncovered approval trigger is necessary, use the existing procedure.
-4. Record the checked breakdown in the existing plan, evidence in STATE, next action in STATUS and
-   preserved resumption snapshot in HANDOVER. Checkpoint under section 12. Report planning completed,
-   not implementation completed, with one plain line per task and evidence links. End this invocation;
-   do not implement the first new task in its remaining context. Under Auto Build, return Continue
-   for the next ready task only when all applicable gates/holds permit it. The parent launches a fresh
-   subagent; the repository plan remains authoritative, not the parent's copied breakdown.
-5. If remaining context prevents safe completion of planning, preserve a concrete planning handoff:
-   blocker identity, inspected evidence/estimates, approaches considered, constraints, remaining
-   questions, exact next planning outcome and prior allowance use. Record the next phase as planning
-   in plan/STATE/STATUS. During Auto Build only, permit one fresh planning-only subagent for this same
-   unchanged blocker; record allowance consumption before dispatch in run metadata. It must produce
-   an executable checked plan or report the specific constraint and pause. Do not repeatedly hand
-   off unchanged planning or reset this allowance through a new chat/run/ID. This allowance never
-   overrides a human hold, approval gate or exhausted debugging limit. Outside Auto Build, report
-   the planning handoff under normal owner-controlled fresh-chat guidance.
+1. Name material new evidence, the failed readiness condition, why local correction is insufficient
+   and the exact planning exit. Preserve actual work, safe state and cumulative attempts.
+2. Refine only affected structure within approved boundaries. Each split must resolve that failure,
+   deliver a working tested increment and include immediate protection/cleanup. Map every original
+   criterion/check; preserve stable IDs, completed evidence and historical cards.
+3. Detail the next increment and outline later work. Verify dependencies, coverage, safe states and
+   meaningful checks. Retain 3A's thin-slice assessment, all limits and approval/debugging gates.
+4. Record resolution in plan/STATE and reconcile STATUS/HANDOVER. Structural planning writes no
+   application code. Once checked, checkpoint and return to build; confirmed Auto Build launches
+   the next fresh implementation activity with required entry checks. Local implementation details
+   and card clarifications do not impose this phase or a new launch.
+5. Retain blocker identity, exit condition, evidence and prior passes across activities. More prose,
+   unchanged estimates or another reviewer/chat/ID are not progress. Without executable resolution
+   or new useful evidence, report a specific blocker and pause automatic progression; no further
+   unchanged planning descendant. Recover genuine interruption by reconciling execution state and
+   resuming the same unfinished phase, with no context-based extra planning allowance.
 
 Planning-only work does not rerun unchanged application baselines merely to create activity. Read
 relevant evidence and run planning/document checks; targeted safe investigation remains permitted.

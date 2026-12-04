@@ -3,11 +3,10 @@
 ### 2A. Task session start: baseline and entry check
 
 Read the ledger table, active card and previous task's card/commits. Before expensive baselines,
-assess credible complete-session size from the available evidence, including verification/review
-and closeout. A recorded planning-only handoff or size failure routes to
-[planning step 3B](planning.md#3b-refine-an-oversized-existing-task) before source work. Planning-only
-work does not rerun unchanged application checks for activity; an implementation task still follows
-all baseline and previous-task review duties below. Before changing implementation files:
+confirm structural readiness under harness/08-modules.md. A checked plan stays executable unless
+material new evidence invalidates it. Ordinary implementation details remain within the task;
+only demonstrated structural failure routes to planning3B. All baseline and review duties remain.
+Before changing implementation files:
 
 1. **Baseline.** Run the existing checks in `TESTING_STRATEGY.md` (none yet: record Not applicable). If they fail
    or cannot run, do not build on them: reopen the previous task (for the first task, treat it as a blocker) and
