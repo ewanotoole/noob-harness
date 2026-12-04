@@ -1,19 +1,25 @@
-# Handover - Verification quality and record validation
+# Handover — Bounded specialist delegation proposal
 
-4 December2026. Owner explicitly approved the reviewed two-part amendment for bare noob-harness
-and MealMind, then authorised safe-pause coordination. DB-043 records the bare scope, MealMind
-DB-107 the selective installation. Harness1.36 adds failure-sensitive task checks, candidate-specific
-verification evidence and a read-only record checker plus semantic review. No new service,
-dependency, product/runtime change or automatic repair/resume.
+4 December2026. Owner asked whether observed worker-to-reviewer delegation establishes feasibility,
+then requested a Decision Brief. [DB-044](DECISION_BRIEF.md) is prepared for review, not approved.
+It proposes two internal read-only roles, one accountable implementation worker, inherited settings,
+one specialist at a time, no specialist descendants and a finite synthetic trial before normal use.
+[Proposed specification](modules/specialist-delegation/SPEC.md) owns boundaries/checks;
+[STATE](modules/specialist-delegation/STATE.md) owns preparation evidence and recovery.
 
-[STATE](modules/record-validation/STATE.md) owns tests, review, installation and recovery evidence;
-[SPEC](modules/record-validation/SPEC.md) owns criteria; [REPORT](modules/record-validation/REPORT.md)
-owns owner checks. Prior handover bytes are preserved in ignored local recovery and entry3ee6ddc.
-Its durable reporting/question-recovery/privacy duties remain in their original module STATEs and
-DB-039/042/038; no live compliance or desktop persistence test is claimed. Earlier public backup
-covers only its exact approved snapshot; recent amendments are not inferred uploaded.
+No operating rules, model settings, version, application/runtime/data, MealMind records or active
+agents were changed. No trial, specialist spawn, independent implementation review or upload was
+performed. Proposal self-review and scoped reference checks are recorded in STATE. Prior four
+summary/brief records are byte-preserved under ignored .local/specialists-db044 and entryd386d09.
+The pre-existing untracked attachment folder remains untouched and excluded from the checkpoint.
 
-MealMind parent confirmed safe pause before installation. Its existing product evidence, Medium
-parser finding, unfinished schema task, backup exclusions and owner hold remain intact. Explicit
-owner resume and reloading changed rules are required there; this installation grants no run authority.
-STATUS owns the bare next action. Final checkpoint/recovery evidence is recorded in STATE.
+Installed harness1.36 remains in force; lasting verification/record-validation outcomes and recovery
+are in modules/record-validation/STATE.md and DB-043. Earlier reporting/question-recovery/privacy
+controls and live-test limits remain in their owning modules. Bare recent amendments and this
+proposal are local-only; no new public-backup permission inferred from prior exact-snapshot consent.
+
+MealMind has since resumed schema entry under a new owner-confirmed run; its read-only snapshot
+showed concurrent product-record edits. The old installation hold is no longer current. This proposal
+neither pauses nor resumes it. Any later selective installation requires fresh compatibility/source
+checks and a safe ended boundary or separately authorised transition. STATUS owns the next action:
+review the brief, not implementation or an automatic run.

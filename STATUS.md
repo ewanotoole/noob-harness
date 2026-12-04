@@ -6,16 +6,16 @@
 - **Project and purpose:** [Name and one plain-English sentence]
 - **Updated:** 2026-12-04
 - **Stage / overall status:** Initialisation; Not started
-- **Active milestone / task:** Verification quality and record validation DB-043; [checks, installation and recovery](modules/record-validation/STATE.md). Earlier reporting, question-recovery and privacy work remain preserved.
+- **Active milestone / task:** Specialist delegation proposal DB-044; [scope and preparation evidence](modules/specialist-delegation/STATE.md). Installed harness1.36 verification controls remain unchanged.
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
 - **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
-- **Blockers / owner attention:** Privacy blocker and final platform-confirmation gate resolved. Final118-file public recovery passed at6833563; [exact scope and evidence](modules/privacy-cleanup/STATE.md). Original private history and all concurrent uncommitted proposal work remain excluded.
-- **Pending decision:** None for DB-043; explicit installation request approved the reviewed amendment. MealMind safe pause coordination separately authorised.
-- **Single next action:** Use the installed verification/record checks at the next owner-authorised task closeout; review findings semantically. Future live reporting/question-recovery observation remains outstanding; no automatic run or test question.
+- **Blockers / owner attention:** Decision DB-044 awaits review. MealMind has resumed separate product work; future installation needs a fresh safe boundary. Existing recovery gaps remain in their owning records.
+- **Pending decision:** [DB-044 — Bounded specialist subagents](DECISION_BRIEF.md), awaiting review/approval; preparation is not implementation approval.
+- **Single next action:** Owner reviews DB-044: bounded Investigator/Verifier roles and synthetic trial, retain reviewer-only delegation, or request changes. No specialist trial or installation before approval.
 - **Verification:** Harness1.36 checker:19 tests passed,1 Windows symlink fixture skipped; independent code and selective-installation reviews passed. [Evidence and limits](modules/record-validation/STATE.md). Live reporting/question recovery and backup B3 remain untested.
-- **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
+- **Limits and backup:** Proposal and recent bare-harness amendments are local-only; prior public backup covers its exact earlier snapshot. [Preparation evidence](modules/specialist-delegation/STATE.md) and PROJECT_RULES retain recovery limits.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
 - **Maintenance:** [MAINTENANCE.md or Not applicable; a date is not a scheduled reminder]
