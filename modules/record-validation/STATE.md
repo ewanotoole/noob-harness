@@ -2,8 +2,8 @@
 
 ## Current obligations
 Implementation and independent review passed; MealMind selective installation is complete and
-its installed checks passed. Local checkpoints are complete; MealMind backup awaits the
-platform confirmation below. Owner Auto Build hold
+its installed checks passed. Local checkpoints and approved MealMind private recovery are
+complete; bare recovery remains local-only. Owner Auto Build hold
 persists; no automatic resume. Existing backup gaps remain separate.
 
 ## Entry â€” 4 December 2026
@@ -94,3 +94,15 @@ credentials, working data and machine settings remain excluded. The prior reject
 recorded; this explicit response releases only its transfer-confirmation gate. Retry uses the
 same platform route and reviewed helper, not a workaround. No bare public upload or Auto Build
 resume is authorised. Actual transfer/recovery result follows observation; no success inferred.
+
+## Backup gate resolved and final result
+
+The explicitly approved retry succeeded through the same platform approval route. MealMind
+checkpoint73a85c5600f4194ee09ab0ed6c5b63a4d795c56d was uploaded to existing private main;
+fresh single-branch/no-tags clone matched731 exact tracked source/committed/recovered files,
+with full strict Git integrity and unchanged protected product files/original refs. Private owner-only
+access, zero invitations and deploy keys were verified. Final factual closeout uses the same
+explicitly approved scope; the current ignored receipt owns final exact coverage.
+No backup question remains pending. Bare harness1.36 is locally committed only; no public upload
+was requested or inferred. Original-history, ignored/private-evidence and runtime/data recovery gaps
+remain separate. Installation and backup do not resume MealMind; explicit owner resume is required.
