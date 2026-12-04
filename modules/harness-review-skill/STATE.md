@@ -12,3 +12,7 @@ Independent non-author review by review_check_harness (inherited settings) passe
 
 ## Recovery and return
 Returned to change-feature with REPORT.md. Local checkpoint covers skill, integration guides and new dedicated records. Shared dirty summary/changelog/decision pointers retain other work and are not blindly committed as this task. Exact originals remain locally recoverable. Existing public recovery evidence does not cover this new skill; no upload performed or new destination inferred. No requirement, approval archive, product source or MealMind file changed.
+
+## Checkpoint and concurrent drift
+
+Local checkpoint 6484c20 includes all fourteen scoped paths; their pre-edit bytes matched then-current HEAD. Initial staging was sandbox-denied before index writes; elevated local staging/commit succeeded. The post-check confirmed commit path scope. A later blanket hash check stopped on ORCHESTRATION_BOLT-ON.md because another activity changed that out-of-scope file and introduced DB-042 reporting records during closeout. The earlier 119-file comparison remains dated evidence, not a final stable-tree claim. Those new changes were not overwritten or staged. Metadata validation still passes; no end-to-end invocation or upload claimed.
