@@ -81,3 +81,16 @@ main with fresh-clone recovery. Excludes original private history, ignored/priva
 credentials, working data and machine settings. Existing project authority is DB-087 and its backup
 procedure; this is the narrow platform-confirmation route, not a new Decision Brief or permission
 for broader transfers. Bare public backup remains outside current upload authority.
+
+## Explicit platform confirmation - 4 December 2026
+
+Owner response to the single pending backup question, verbatim:
+> Approve this backup and recovery
+
+Understanding: approves reviewed MealMind8a7d57d plus necessary approval/factual closeout records,
+731 tracked files/22 changed harness-evidence paths, only existing private owner-only
+ ewanotoole/MealMind main and fresh-clone recovery. Original private history, ignored evidence,
+credentials, working data and machine settings remain excluded. The prior rejection remains
+recorded; this explicit response releases only its transfer-confirmation gate. Retry uses the
+same platform route and reviewed helper, not a workaround. No bare public upload or Auto Build
+resume is authorised. Actual transfer/recovery result follows observation; no success inferred.
