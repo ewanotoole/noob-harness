@@ -2,7 +2,8 @@
 
 ## Current obligations
 Implementation and independent review passed; MealMind selective installation is complete and
-its installed checks passed. Local checkpoint/recovery closeout remains. Owner Auto Build hold
+its installed checks passed. Local checkpoints are complete; MealMind backup awaits the
+platform confirmation below. Owner Auto Build hold
 persists; no automatic resume. Existing backup gaps remain separate.
 
 ## Entry â€” 4 December 2026
@@ -64,3 +65,19 @@ remain untouched. Final bare originals/diff checks retain policy and record sema
 Bare recovery is local only: existing public-transfer approvals covered earlier exact snapshots and
 excluded later amendments; no new upload permission was inferred. MealMind uses its existing DB-087
 private backup procedure. Original-history/ignored-evidence/runtime-data gaps remain separate.
+
+## Local checkpoints and platform backup confirmation
+
+Bare checkpoint4b913f7 and MealMind checkpoint8a7d57d are clean, reviewed local commits.
+MealMind private-backup helper independent review passes; dry verification confirms731 exact
+source/committed files and preserved original refs/hold. The transfer was rejected before execution
+by automatic approval review: trusted chat must explicitly authorise the payload and destination;
+project approval records alone were not accepted as sufficient direct consent. Nothing uploaded.
+Do not bypass or retry until the owner answers the pending native question.
+
+Pending question covers reviewed8a7d57d,731 tracked files,22 changed harness/evidence paths plus
+necessary approval/factual closeout records, solely existing private owner-only ewanotoole/MealMind
+main with fresh-clone recovery. Excludes original private history, ignored/private evidence,
+credentials, working data and machine settings. Existing project authority is DB-087 and its backup
+procedure; this is the narrow platform-confirmation route, not a new Decision Brief or permission
+for broader transfers. Bare public backup remains outside current upload authority.
