@@ -13,6 +13,7 @@
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** Decision DB-044 awaits review. MealMind has resumed separate product work; future installation needs a fresh safe boundary. Existing recovery gaps remain in their owning records.
 - **Pending decision:** [DB-044 — Bounded specialist subagents](DECISION_BRIEF.md), awaiting review/approval; preparation is not implementation approval.
+- **Queued proposal:** [Focused planning without repeated loops](modules/focused-planning/DRAFT_BRIEF.md), prepared after read-only MealMind inspection; no decision ID, installation or approval. [Evidence](modules/focused-planning/STATE.md).
 - **Single next action:** Owner reviews DB-044: bounded Investigator/Verifier roles and synthetic trial, retain reviewer-only delegation, or request changes. No specialist trial or installation before approval.
 - **Verification:** Harness1.36 checker:19 tests passed,1 Windows symlink fixture skipped; independent code and selective-installation reviews passed. [Evidence and limits](modules/record-validation/STATE.md). Live reporting/question recovery and backup B3 remain untested.
 - **Limits and backup:** Proposal and recent bare-harness amendments are local-only; prior public backup covers its exact earlier snapshot. [Preparation evidence](modules/specialist-delegation/STATE.md) and PROJECT_RULES retain recovery limits.

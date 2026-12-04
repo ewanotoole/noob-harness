@@ -23,3 +23,10 @@ showed concurrent product-record edits. The old installation hold is no longer c
 neither pauses nor resumes it. Any later selective installation requires fresh compatibility/source
 checks and a safe ended boundary or separately authorised transition. STATUS owns the next action:
 review the brief, not implementation or an automatic run.
+
+Later in this chat the owner requested MealMind backend-history inspection and preparation of a
+planning amendment. [Queued draft](modules/focused-planning/DRAFT_BRIEF.md) and
+[scope/evidence](modules/focused-planning/STATE.md) preserve that separate request. It removes
+context-based decomposition/routing, uses structural readiness and prevents unchanged planning loops.
+DB-044 remains the current decision; this draft is unnumbered, unapproved and does not replace it.
+No MealMind write, run message, rule installation or upload was authorised or performed.
