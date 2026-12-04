@@ -51,7 +51,7 @@ Preserve required skill reports/cards. Host-required interim updates use the min
 and brief verified facts; client tool labels may remain visible. No promise of total silence.
 
 Workers and reviewers apply Quiet activity reporting: no routine parent message stream. Deliver
-critical interventions promptly and normal final reports/cards. Do not duplicate native questions;
+critical interventions promptly and normal final reports/cards. Apply harness/17 question waiting and disappeared-question recovery; do not duplicate still-answerable native questions;
 relay answers only to the requesting unfinished invocation, whose skill interprets approval.
 
 Preserve the progress guard, safe step3B replanning and single planning-only handoff allowance.

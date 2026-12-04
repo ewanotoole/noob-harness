@@ -90,6 +90,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-04 | “Just give me the completion summary after a task has finished, as I've already asked for” | Prepared explicit parent progress exclusions; retains task summaries, required interventions and host precedence. | Material: operating-rule clarification | [Prepared wording](modules/auto-build-entry/REPORTING_PROPOSAL.md), not installed; current question waiting/recovery brief remains pending |
 | 2026-12-03 | “can we remove all private information from the files so backups can proceed unrestricted?” | Assessed current/outgoing privacy findings; proposed exact archived-path redaction, cleaned unpublished continuation and neutral metadata, retaining all backup/platform checks. | Material: bounded archive/history exception | [DB-038](docs/decisions/DB-038-backup-privacy-cleanup.md), approved; [evidence](modules/privacy-cleanup/STATE.md) |
 | 2026-12-03 | “fix-bug” following repeated backup-approval interruptions; redacted report in linked STATE | Assessed consent/context gap; proposed combined run backup consent and parent-owned transfers, retaining cadence and platform checks. | Material: operating rules | [DB-037](docs/decisions/DB-037-auto-build-backup-consent.md), approved; [assessment](modules/backup-run-consent/STATE.md) |
 | 2026-12-02 | “Okay please prepare the amendment” | Prepared and subsequently installed the approved narrow routine-backup platform-confirmation exception in both harness copies. | Material: operating rules | [DB-030](docs/decisions/DB-030-routine-backup-confirmations.md), approved and installed; [specification](modules/backup-confirmations/SPEC.md) |
@@ -125,3 +126,9 @@ was messaged or relaunched by this maintenance task. Host-required commentary st
 
 Owner request: “Please prepare the consistency amendment for both harnesses, covering the issues you found while preserving MealMind’s project-specific rules and archived approvals.”
 Material operating-rule change, section 10(11). [DB-035](docs/decisions/DB-035-harness-consistency.md) approved; installation evidence is in module STATE; [scope and checks](modules/harness-consistency/SPEC.md). Existing backup obligations remain.
+
+## Question waiting and recovery proposal — 4 December 2026
+
+Material operating-rule amendment, section 10(11). Preparation request and exact scope are retained
+in [SPEC](modules/question-persistence/SPEC.md); [DB-039](docs/decisions/DB-039-question-waiting-recovery.md) approved installation.
+Both-target rules installed; checks and limits are in module STATE. No optional timeout or assumed answer.

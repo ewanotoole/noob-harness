@@ -111,3 +111,10 @@ This amendment does not activate, relaunch or steer an activity.
 Explicit run backup scope and parent-owned transfer/recovery preserve all existing permissions,
 privacy exclusions, cadence and checks. Installation does not activate a run or release a hold.
 [Evidence and live limits](modules/backup-run-consent/STATE.md).
+
+## Question waiting and recovery — 4 December 2026
+
+[DB-039](docs/decisions/DB-039-question-waiting-recovery.md) installs harness 1.33 question waiting and recovery.
+No assumed answers or optional timeouts. Auto Build 1.17 short confirmation, existing run consent,
+product work and backup/privacy rules remain. [Verification and limits](modules/question-persistence/STATE.md).
+Local checkpoint only; this approval excludes uploads. Desktop effectiveness remains unverified.

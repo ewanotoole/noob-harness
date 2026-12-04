@@ -1,16 +1,15 @@
-# Handover — approved privacy repair candidate
+# Handover — question waiting and recovery installed
 
-3 December 2026. DB-038 approves the exact archive-path redaction, neutral unpublished commit
-attribution, local preservation and new maintenance-branch backup. STATE owns checks/attempts;
-SPEC owns boundaries, COMMIT_MAP resolves original identifiers, and PLAN owns execution.
+4 December 2026. Owner replied `approve` to DB-039. The exact approved three-path rule amendment
+is installed in both harnesses; MealMind records the same approval as DB-104. SPEC owns wording,
+STATE owns checks/review/limits, REPORT owns owner verification steps. No optional timeout or
+assumed-answer continuation was added. Existing Auto Build 1.17 short confirmation is preserved.
 
-Isolated candidate reconstructed18 commits above unchanged public base80c3be0; three archive
-blob variants redacted, all other historical tree entries unchanged. Messages/timestamps/topology
-preserved and326 blobs pass scoped privacy checks. Original refs, exact source and verified local
-bundle remain under ignored .local/privacy-db038. Independent review/adoption/recovery remain.
+Prior resumption snapshot is preserved in [PREINSTALL_HANDOVER](modules/question-persistence/PREINSTALL_HANDOVER.md).
+Privacy cleanup DB-038 remains complete with its existing118-file public recovery evidence;
+that backup excludes this new amendment. No upload was performed or authorised by DB-039.
+Original private-history exclusions and all separate recovery duties remain. Concurrent reporting
+proposal/STATE and MealMind backend-foundation work were preserved and not advanced here.
 
-Only maintenance/privacy-cleanup-20261203 may be uploaded. No force, default-main update, old
-branch publication, deletion, global identity or MealMind change. A separate MealMind chat is active;
-this task does not control it. Auto Build1.16/harness1.31 and all gates remain. B3 remains separate.
-Previous handover is preserved in the mapped original history; no lasting evidence was removed.
-STATUS owns the next action. Do not claim public backup until the receipt proves final coverage.
+Independent review and local checkpoint results are in STATE. No observed desktop persistence
+test or automatic adoption by existing active chats is claimed. STATUS owns the next action.

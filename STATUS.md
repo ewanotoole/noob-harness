@@ -4,16 +4,16 @@
 > Owns the single next action and concise owner-facing position. Detailed evidence stays linked.
 
 - **Project and purpose:** [Name and one plain-English sentence]
-- **Updated:** 2026-12-03
+- **Updated:** 2026-12-04
 - **Stage / overall status:** Initialisation; Not started
-- **Active milestone / task:** Backup privacy cleanup approved; isolated reconstruction checks passed. Auto Build1.16 / harness1.31 remains installed; live effectiveness unverified.
+- **Active milestone / task:** Question waiting/recovery DB-039 installed locally; verification evidence in modules/question-persistence/STATE.md. Privacy cleanup DB-038 remains complete.
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
 - **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
-- **Blockers / owner attention:** Privacy repair candidate passes; independent review, adoption and public recovery remain. Original private history stays local-only.
-- **Pending decision:** None; [Privacy cleanup DB-038](docs/decisions/DB-038-backup-privacy-cleanup.md) approved. Prior DB-037 remains approved and installed.
-- **Single next action:** Execute approved DB-038 in isolation, review the complete commit mapping, then adopt and verify the approved maintenance-branch backup. MealMind is outside this task; B3 remains separate.
+- **Blockers / owner attention:** Privacy blocker and final platform-confirmation gate resolved. Final118-file public recovery passed at6833563; [exact scope and evidence](modules/privacy-cleanup/STATE.md). Original private history and all concurrent uncommitted proposal work remain excluded.
+- **Pending decision:** None for question waiting/recovery; DB-039 approved and installed.
+- **Single next action:** Observe question waiting/recovery during the next genuine required question; no automatic test question, assumed answer or new run. Existing separate reporting proposal and MealMind product work are not advanced here.
 - **Verification:** Auto Build1.16 independently reviewed and byte-verified in both copies; [checks and limits](modules/backup-run-consent/STATE.md). Live B3 not run.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
@@ -45,3 +45,10 @@ was messaged or relaunched by this maintenance task. Host-required commentary st
 ## Consistency amendment — 3 December 2026
 
 [DB-035](docs/decisions/DB-035-harness-consistency.md) installs revision 1.29 (selective in MealMind), retaining Auto Build 1.14 and project-specific rules. [Evidence](modules/harness-consistency/STATE.md). Existing product/run and backup gates remain.
+
+## Question waiting and recovery — 4 December 2026
+
+[DB-039](docs/decisions/DB-039-question-waiting-recovery.md) installs harness 1.33 question waiting and recovery.
+No assumed answers or optional timeouts. Auto Build 1.17 short confirmation, existing run consent,
+product work and backup/privacy rules remain. [Verification and limits](modules/question-persistence/STATE.md).
+Local checkpoint only; this approval excludes uploads. Desktop effectiveness remains unverified.

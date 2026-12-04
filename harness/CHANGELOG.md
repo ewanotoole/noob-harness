@@ -1,5 +1,12 @@
 # Harness revision history
 
+## 1.33 — Question waiting and recovery — 4 December 2026
+
+DB-039: keep required questions pending without voluntary finalisation; recover disappeared unanswered
+questions once in chat. No timed defaults or assumed answers, including optional preferences.
+Host constraints, explicit approvals and Auto Build 1.17 short confirmation remain. Static validation
+does not establish desktop-panel persistence or adoption by already-running chats.
+
 ## 1.32 — Short Auto Build confirmation — 3 December 2026
 
 DB-040: Auto Build1.17 asks only "Do you approve starting this Auto Build session?" Context stays in
