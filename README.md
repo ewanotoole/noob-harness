@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.38** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.39** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -257,3 +257,12 @@ Verifier for evidence/test/record review. One specialist at a time; the worker o
 records. Settings are inherited, required independent review stays independent, and stops/approvals
 still apply. You do not manage the agents or learn extra skills. Extra usage/time is possible; no
 speedup or token saving is promised. [Procedure](.agents/skills/build-next/references/specialists.md).
+
+## Current verification limits
+
+Backup-consent changes have passed static review; reduced platform interruptions remain
+unverified live. Desktop question persistence and recovery also remain unverified.
+The bounded specialist trial observed cooperative stopping, not hard cancellation;
+effective model telemetry, efficiency and token savings were not established.
+Record-validator regression previously skipped a real Windows symlink fixture.
+These are limitations of the reusable harness, not an instruction to run another project.

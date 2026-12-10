@@ -1,9 +1,0 @@
-# Harness review skill specification
-
-DB-041; direct owner request for a reusable read-only review. Entry: change-feature with skill-creator; build-next single-session implementation, return to change-feature. No operational app/data identified; template guidance only.
-
-Acceptance: (1) auxiliary check-harness covers policy/links/routes/workflow/evidence/version consistency and fit-for-purpose verdict; (2) default one-root scope and optional named-root comparison; (3) writes no reviewed files, invokes no app/runtime/repair/backup workflow; (4) distinguishes approved adaptations, immutable archives/correction indexes, examples, redactions and local-only artifacts; (5) reports coverage, unverified live behavior, severity/evidence, concurrency and inaccessible roots; (6) nine lifecycle entry points and existing work remain; (7) guides and setup inventory agree, skill metadata validates and non-author scenario review passes.
-
-Changes: new .agents/skills/check-harness/SKILL.md, SETUP_CHECK.md inventory, README/PROMPTS invocation guidance, changelog and scoped approval/evidence records. No helper script or package required; using available in-memory tooling avoids a fragile universal Markdown-parser claim. No new application tests for instruction prose. Read relevant policy sections during future reviews; do not recursively load every archived decision or private ignored file.
-
-Recovery: preserve actual originals and tracked hashes in ignored .local/check-harness-creation. Existing dirty question-persistence/reporting records remain untouched except additive factual pointers to this work. Review diff and protected hashes; local checkpoint includes only this task. No MealMind edits or remote upload. Model/effort for reviewers inherits owner settings. Attempts and historical evidence remain.
