@@ -5,6 +5,9 @@
 > In Lite, use concise applicable entries and omit empty optional sections. Never omit required
 > criteria/test/review evidence or erase existing defects, approval links or debugging history.
 
+Apply the [required document treatments](../harness/05-records.md#required-document-treatments);
+adjust this link for the saved module path. New run/session entries go below the obligations index.
+
 ## Current obligations index
 
 [Keep a short pointer-only index to still-applicable blockers, cumulative defect/recovery histories,

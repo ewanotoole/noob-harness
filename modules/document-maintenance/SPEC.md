@@ -1,0 +1,34 @@
+# Document maintenance — approved requirements
+
+## Subject navigation
+
+- **Outcome and scope:** [Design and scope](#design-and-scope)
+- **Criteria:** [Acceptance criteria](#acceptance-criteria)
+- **Design and contracts:** [Design and scope](#design-and-scope)
+- **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
+- **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
+- **Change history:** [Approved changes](#change-history)
+
+
+Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Acceptance criteria
+
+| Criterion | Required result | Verification |
+|---|---|---|
+| DM1 | Fixed required treatment for ROADMAP, implementation plans, STATE, requirements, SPEC, testing strategy, STATUS/HANDOVER and archived decisions | Policy/template/reader cross-check; short/long/legacy scenarios |
+| DM2 | Pointer-only navigation owns no copied status/criteria/permissions; explicit applicable/None fields; refresh on relevant changes and checkpoint | Advancement, stale-link, completed/paused, unknown-state scenarios |
+| DM3 | MealMind named records adopt treatment without losing product criteria, IDs, current gates, attempts or historical evidence | Exact original snapshots, removal/move accounting, anchors and semantic review |
+| DM4 | Application-project harness narratives have one concise installation/adaptation home; root summaries remain product-focused | Removal manifest; unique fact/link check; source-harness development exception |
+| DM5 | Archived approvals/sole evidence retained, original/ignored data untouched; active MealMind work preserved | Safe boundary, fresh hashes, independent preservation review |
+| DM6 | Both repositories checkpointed and standard approved backup/recovery verified or exact blocker reported | Outgoing scope/privacy review, explicit allowed refs, fresh retrieval/fsck/exact-byte comparison |
+
+## Design and scope
+Policy semantics live in harness/05-records.md. Existing loader/session/build readers reference the matrix. Update applicable templates/root starter records, never impose a size threshold or another task database. In MealMind adopt in ROADMAP, STATUS, HANDOVER, PROJECT_RULES, backend-foundation IMPLEMENTATION_PLAN/STATE/SPEC, requirements and TESTING_STRATEGY; maintain a concise docs/harness/INSTALLATION.md. Preserve archived decisions and dedicated evidence records. No broad document/database redesign. New projects start with blocks; existing records adopt during relevant authorised edits. All named MealMind records are expressly in this migration scope.
+
+## Owner check
+Open MealMind STATUS/HANDOVER for current product work, then follow roadmap/plan/STATE navigation to gates/evidence. The installation record describes current harness provenance and adaptations without a rollout diary. No historical imperative is current merely because it was retained.
+
+## Change history
+
+10 December 2026: approved scope and criteria recorded under [DB-049](../../docs/decisions/DB-049-document-maintenance.md).

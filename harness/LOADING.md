@@ -13,6 +13,10 @@ Use the [plan navigation](05-records.md#plan-navigation) pointers to locate thes
 them against the ledger, STATUS and current obligations. Missing/stale navigation expands reading
 under this protocol and does not replace complete authority, boundaries or evidence.
 
+For other record types, use the [required document treatments](05-records.md#required-document-treatments)
+to locate current material. An application harness installation record is read only when its version,
+adaptations or unresolved issues are relevant; completed update history is not routine entry context.
+
 ## 2. Establish a sufficient reading set
 
 Use the existing card's optional reading map. For each category below, establish its authoritative source or an evidenced Not applicable; never infer absence merely because it is not linked:

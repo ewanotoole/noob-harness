@@ -25,6 +25,7 @@ between records; copies drift apart.
 | Operational installation/data, handover and verified live version, including local use | `MAINTENANCE.md` (release history) |
 | Everyday opening, stopping, access and recovery instructions | `OWNER_GUIDE.md` |
 | The current approval request | `DECISION_BRIEF.md` |
+| Current application harness installation and adaptation pointers | `docs/harness/INSTALLATION.md` (settings/authority/evidence remain in their existing homes) |
 
 For example: record a test result once, in the module's `STATE.md`. `STATUS.md` and `HANDOVER.md`
 carry only the overall outcome and a pointer. Do not append earlier handovers or use the latest
@@ -149,6 +150,56 @@ valid without an index: derive the reading set conservatively and add/update nav
 relevant authorised edits, not a mandatory bulk conversion. Keep the ledger and cards in the module
 plan; file length, context usage or anticipated compaction alone do not justify splitting tasks or
 files, deleting history, imposing a size target or weakening required reading.
+
+### Required document treatments
+
+Apply this fixed matrix by document type; these are requirements, not optional examples. Put the
+specified navigation immediately after the title/introduction. Navigation contains descriptive
+links to authoritative sections/records, not copied statuses, criteria, commands or approvals.
+Use explicit None with a reason where a named category is inapplicable; Unknown remains unresolved.
+Keep existing identifiers/anchors and the preservation procedure above. No size threshold applies.
+
+| Document | Required treatment | Refresh/check trigger |
+|---|---|---|
+| ROADMAP | Top links to milestones, dependencies/sequencing, owner/release gates and scope-change history. Milestone status stays in its milestone; STATUS owns the next action. Separate current delivery direction from dated change history. | Milestone, dependency, gate or scope change; affected checkpoint |
+| IMPLEMENTATION_PLAN with a ledger | Use [Plan navigation](#plan-navigation); single-session plans keep their concise handoff without a forced ledger/navigation block. | Planning, refinement, task/continuation transition or pause/completion |
+| Module STATE | Current obligations index immediately after introduction, before run/session history. Link unresolved duties, relevant cumulative attempts, current evidence and required reviews; never prepend new run narratives ahead of it. | Result, defect, obligation or run change; every affected checkpoint |
+| REQUIREMENTS | Top subject links to current baseline/scope, functional and non-functional criteria, data/constraints, open questions and approved-change references. Distinguish proposed additions from approved requirements and superseded descriptions. | Requirement/approval/scope change; affected checkpoint |
+| Module SPEC | Top subject links to outcome/scope, criteria, design/contracts, verification/owner checks, risks/open questions and change history. Keep current design distinguishable from superseded design. | Design, interface, criterion or approval change; affected checkpoint |
+| TESTING_STRATEGY | Top links to current checks by component/scope, proposed/unverified checks, data/safety constraints and retained historical procedures. Label each procedure's applicability; historical commands do not become current merely by being retained. | Check, command, environment or scope change; affected checkpoint |
+| STATUS | Concise current position, availability, actual use, blockers/pending decision, single next action and evidence/recovery pointers. No appended session or completed-installation diary. | Material position change; meaningful checkpoint |
+| HANDOVER | Replace with a concise current resumption snapshot, preserving its predecessor and relocating any unique lasting fact first. Keep only constraints/context needed for resumption and links to durable evidence; no accumulating completed-update narratives. | Meaningful checkpoint, interruption reconciliation or pause |
+| Archived decisions | Preserve immutable approval units and existing exceptions. Navigate through a decision index where one exists; do not add navigation or rewrite approved text inside archives. | Update index references when archiving; no archive retrofit |
+
+New records/templates use this matrix. Existing records adopt it during relevant authorised edits;
+no automatic bulk migration or extra approval gate. Read-only reviews report deviations without
+repair. Missing/stale/ambiguous navigation expands reading before dependent action; absence never
+closes a duty. Verify actual destinations and applicability, not just file existence. Reconcile
+statements presented as current against approved authority and observed state; a historical label
+must not hide an unresolved requirement, permission condition, defect or recovery obligation.
+Other document types keep their established ownership; this matrix is not a universal index mandate.
+
+### Harness installation records in application projects
+
+In an application project receiving harness updates, maintain one concise current installation record
+at docs/harness/INSTALLATION.md: installed baseline/selective amendments, source provenance, applicable
+project adaptations (links to their authoritative settings/decisions), unresolved installation issues
+and recovery/evidence pointers. It is not a chronological rollout diary or a new authority source.
+PROJECT_RULES continues to own actual settings/limits; archived decisions own approval wording and
+existing maintenance STATE records own detailed results/attempts. Use the installation record as their
+navigation home, not duplicated evidence. Generic development history remains with the source harness.
+
+STATUS mentions a harness issue only while it affects current project work. HANDOVER includes only
+harness facts needed for resumption. ROADMAP retains product milestones/dependencies and relevant
+unresolved gates, not repeated completed harness-update narratives. PROJECT_RULES retains current
+settings and applicable authority/constraints rather than an installation diary. Once an update is
+complete, remove duplicate summaries under the preservation procedure: locate unique facts first,
+retain or relocate them to their proper home, preserve old snapshots and reconcile inbound links.
+Archived approvals, sole evidence, cumulative attempts and unresolved duties are not disposable.
+Do not copy generic source-development records into the application merely to prove installation;
+record the exact reviewed source revision and project-specific merge/verification result instead.
+A source harness being developed is itself the project: its own maintenance history remains valid
+project evidence. These rules do not authorise deleting history or exporting private evidence.
 
 ### Bare-template maintenance history
 

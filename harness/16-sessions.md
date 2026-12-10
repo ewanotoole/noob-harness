@@ -42,6 +42,11 @@ These updates apply to sessions that changed the project, not a read-only status
    requests only report; authorised factual corrections preserve scope, history and concurrent edits.
 6. Leave the repository in a clear, recoverable state. Apply [session-closeout backup verification](12-recovery.md#session-closeout-verification): verify a covered remote checkpoint or explicitly record local-only coverage and the next recovery action. Do not imply ignored evidence or working data is backed up by a code push.
 
+Check the [required document treatments](05-records.md#required-document-treatments) for affected
+records at closeout. Keep obligations before history, refresh links and current applicability, and
+apply [application harness record separation](05-records.md#harness-installation-records-in-application-projects)
+instead of appending completed-update narratives to product summaries.
+
 For approved bare-template maintenance cleanup, apply the narrow [Git maintenance-history exception](05-records.md#bare-template-maintenance-history) to record locations and retained history; all other duties remain.
 
 Do not load historical chat logs by default. If information is missing from project records, ask the

@@ -1,5 +1,14 @@
 # Harness revision history
 
+## 1.42 — Fixed document maintenance and installation history — 10 December 2026
+
+DB-049: required document-type navigation/current-history treatments and refresh triggers,
+concise STATUS/HANDOVER, and one current application harness-installation record. Remove
+duplicate completed-update narratives only after preserving unique constraints/evidence and
+references. Archived approvals/sole evidence remain; source-harness development history stays
+valid project evidence. Includes selective MealMind record migration and standard reviewed
+existing-destination backups, with active-activity timing/privacy limits unchanged. Auto Build1.20.
+
 ## 1.41 — Implementation-plan navigation — 10 December 2026
 
 DB-048: compact maintained links to current/previous cards, active ledger, shared limits and

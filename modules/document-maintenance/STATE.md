@@ -1,0 +1,31 @@
+# Document maintenance — evidence
+
+## Current obligations index
+- [Approval and boundaries](../../docs/decisions/DB-049-document-maintenance.md).
+- [Combined criteria](SPEC.md), [plan](IMPLEMENTATION_PLAN.md), [prior plan-navigation evidence](../plan-navigation/STATE.md).
+- [Installation timing and owner boundary](../../docs/decisions/DB-049-document-maintenance.md#10-owner-response-and-interpretation).
+- [Approved backup scope and exclusions](../../docs/decisions/DB-049-document-maintenance.md#8-approved-scope); [entry recovery procedures](#entry--10-december-2026).
+
+## Entry — 10 December 2026
+Owner explicitly approved all four recapped items and standard backups. Source5a992d4; MealMind parent01a26189-936e-7720-a739-88b62ce99b7e active. Current application source/records are uncommitted; no operational app data identified by current records, and no runtime/data action in scope. Read current preservation/approval/upgrade/record-validation rules and MealMind DB-087/DB-110 plus shared-main backup procedure. Source public destination authority DB-038 retained Git approval read in full; exact complete outgoing review remains pending. Broader rule implementation and removal have not started.
+
+## Assessment evidence
+Heading-based inventory (not deletion eligibility): STATUS17 harness-related sections8.6/12.2KiB; HANDOVER8 sections4.5/7.5KiB; ROADMAP19 sections9.0/87.0KiB; PROJECT_RULES10 sections5.2/24.8KiB.17 dedicated harness-maintenance STATE files total91.5KiB and remain retained. The context-stop narrative is duplicated exactly (927UTF-8 bytes) in STATUS/HANDOVER. Current obligations in backend STATE begin at line459 of3186; target-discovery plan and requirements/testing need navigation, not indiscriminate history deletion.
+
+## Specialist inventory
+Read-only Investigator /root/history_cleanup_inventory requested to inspect the four root records and necessary public evidence; inherited settings, no overrides, no edits/runtime/private data/network/descendants. It is an assessment helper, not independent review of changes shaped by its findings. Required implementation reviewer must be a different non-author. Results pending.
+
+## Candidate preparation and scope inventory
+Investigator /root/history_cleanup_inventory returned exact section candidates for STATUS/HANDOVER/ROADMAP/PROJECT_RULES. Keep actual backup authority (DB-084/087/106/110), editable75% setting, all product requirements/gates, and self-contained local evidence DB-082. No inbound tracked Markdown anchors were found for proposed narrative removals; recheck freshness at install. Existing source revision is selective, not a wholesale replacement. Dedicated evidence/archives remain. Exact removed text maps and actual originals are local-only under .local/document-maintenance; no MealMind product text is added to public source evidence.
+
+Preparation correction1: an exact-match assertion rejected the ROADMAP inventory's mistaken3December date for the routine-backup heading; inspection confirms2December. Corrected the staged builder before any MealMind write. Partial staged root candidates are not installed or certified. Source14-record validation passed before the additional ownership-table row; final checks/review remain. No runtime/behavioural corrections or changed attempt history.
+
+## Review correction1 — source document treatment
+Independent Verifier /root/review_document_maintenance found a copied uninitialised-status claim in TESTING_STRATEGY navigation. Removed the claim, leaving the link; underlying setup remains authoritative. Applied required subject navigation to the two affected maintenance SPECs, preserving criteria and approval references. No source/runtime change or failed behavioural correction. Broader final review remains active.
+
+Independent reviewer completed scoped source/root-cleanup review:58 staged removal sections and118 retained direct evidence references inspected, no critical/high finding or confirmed unique fact requiring a complete narrative to remain. Follow-up correction also changes STATE obligations to pointer-only links. Final MealMind reconciliation/installation and backup remain unverified.
+
+## Source review and backup access
+Independent non-author reviewer /root/review_document_maintenance confirmed both source findings resolved, including pointer-only testing/STATE navigation and subject-navigation adoption in affected SPECs. Staged installation record covers required baseline/selective distinction, project adaptations, DB-082 evidence and limitations. No remaining finding within the reviewed scope; final MealMind freshness/install/backup remain pending.
+
+Existing GitHub access verified through configured credential held only in memory: approved noob-harness destination is public and owned by the expected account; MealMind destination is private, owner-only, zero invitations and deploy keys. No credential value printed/stored and no file upload yet. Standard outgoing scope/content and ref checks remain before transfer.

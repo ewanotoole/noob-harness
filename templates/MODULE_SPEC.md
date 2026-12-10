@@ -3,6 +3,15 @@
 > In Lite this can be half a page of applicable headings and links. Omit unused sections; retain
 > scope, acceptance criteria, needed design/interfaces, tests, risks and owner-check instructions.
 
+## Subject navigation
+
+- **Outcome and scope:** [Purpose](#1-purpose-and-user-outcome), [Scope](#2-scope)
+- **Criteria:** [Requirements and acceptance](#3-requirements-and-acceptance-criteria)
+- **Design and contracts:** [Design](#9-engineering-design), [Interfaces](#7-interfaces-and-contracts)
+- **Verification and owner checks:** [Testing](#10-testing-plan), [Owner check](#5-how-the-owner-can-check-this-by-hand)
+- **Risks and open questions:** [Risks](#12-risks-assumptions-and-open-questions)
+- **Change history:** [Changes](#13-change-history)
+
 ## 1. Purpose and user outcome
 
 Explain what capability this module delivers and why it matters.

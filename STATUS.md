@@ -12,8 +12,8 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None; [plan navigation DB-048](docs/decisions/DB-048-plan-navigation.md) approved for both repositories.
-- **Single next action:** Implement and verify plan navigation, then install selectively into MealMind at a verified safe boundary. [Evidence](modules/plan-navigation/STATE.md). Product work is not authorised by this amendment; local-only recovery.
+- **Pending decision:** None; document maintenance/history separation approved in [DB-049](docs/decisions/DB-049-document-maintenance.md), extending plan-navigation DB-048.
+- **Single next action:** Complete the approved document-maintenance changes and standard backups; install into MealMind after its active activity finishes. [Combined evidence](modules/document-maintenance/STATE.md).
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

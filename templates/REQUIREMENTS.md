@@ -3,6 +3,14 @@
 > Copy to `docs/requirements/REQUIREMENTS.md`. In the Lite tier, keep it short: a few lines per section
 > is fine. Omit unused template sections while retaining required product facts and open questions.
 
+## Subject navigation
+
+- **Baseline and scope:** [Summary](#1-plain-english-product-summary), [Out of scope](#12-out-of-scope)
+- **Criteria:** [Functional](#4-functional-requirements), [Non-functional](#5-non-functional-requirements)
+- **Data and constraints:** [Data](#7-data), [Constraints](#11-constraints-and-assumptions)
+- **Open questions:** [Questions](#13-open-questions)
+- **Approved changes:** [Requirement change references](#4-functional-requirements)
+
 ## 1. Plain-English product summary
 
 [What problem does the application solve, for whom, and what outcome should it provide?]

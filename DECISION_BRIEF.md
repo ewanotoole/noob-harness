@@ -2,7 +2,7 @@
 
 **Status:** No decision pending.
 
-**Last decision recorded:** DB-048 — Plan navigation (approved for noob-harness and MealMind). Approved and rejected briefs are archived in `docs/decisions/`.
+**Last decision recorded:** DB-049 — Document maintenance and harness-history separation (approved). Approved and rejected briefs are archived in `docs/decisions/`.
 
 The agent replaces this file with a new brief (from `templates/DECISION_BRIEF.md`) when it needs
 your approval. Approved or rejected briefs are archived and this text is restored. A request for

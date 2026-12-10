@@ -4,6 +4,13 @@
 > required (`AGENTS.md` sections 7 and 10). Milestones after M1 are **provisional** until the user has
 > tried the thinnest working slice and confirmed direction.
 
+## Roadmap navigation
+
+- **Milestones:** [Delivery milestones](#milestones)
+- **Dependencies:** [Sequencing](#dependencies-and-sequencing)
+- **Owner and release gates:** [M1 checkpoint](#m1--thinnest-working-slice), [Release gates](#final-system-integration-and-release-verification)
+- **Scope-change history:** [Changes](#scope-changes)
+
 ## Status definitions
 
 Use the [roadmap status definitions](harness/05-records.md#roadmap-status-definitions).
@@ -94,3 +101,5 @@ The change-request log (`AGENTS.md` section 7).
 | 2026-12-10 | “I want the stopping threshold to be 75% of the current context window, rather than a hard-coded figure, but I want to have the 75% as an editable variable in a relevant file.” Also requested a routing-card-style stop explanation and fresh-chat restart instructions. | Parent-only percentage gate before Auto Build worker dispatch, editable configuration and termination card. Accepted subject to pre-implementation checks with a lower temporary threshold; no active rule yet. | Material: operating-rule change, section 10(11). | [DB-047 — conditional acceptance](docs/decisions/DB-047-auto-build-context-stop.md); [evidence](modules/auto-build-context-stop/STATE.md) |
 
 | 2026-12-10 | “Apply the changes to noob-harness and MealMind” | Approves navigation amendment and selective MealMind installation; preserve active work and existing project rules. | Material: section 10(11). | [DB-048](docs/decisions/DB-048-plan-navigation.md) |
+
+| 2026-12-10 | “Let proceed with approving all changes. Please implement when appropriate, perform a standard backups etc. as usual” | Fixed document treatments, MealMind harness-narrative cleanup and standard reviewed backup/recovery; retain activity timing and existing privacy boundaries. | Material: section10(11). | [DB-049](docs/decisions/DB-049-document-maintenance.md) |

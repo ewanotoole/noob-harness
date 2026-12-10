@@ -1,5 +1,13 @@
 # Testing Strategy
 
+## Testing navigation
+
+- **Current checks by scope:** [Harness checks](#harness-checks)
+- **Product check setup:** [Project-specific setup](#project-specific-test-setup)
+- **Proposed/unverified checks:** [Project setup](#project-specific-test-setup)
+- **Data and safety:** [Test data](#test-data)
+- **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
+
 ## Harness checks
 
 Context boundary gate: `python -B -m unittest discover -s harness/tests -p test_context_guard.py`.
