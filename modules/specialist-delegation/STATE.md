@@ -6,6 +6,13 @@ DB-044 Option A approved: candidate rules, one bounded synthetic trial, independ
 conditional installation. Trial consumed once and passed its bounded live checks; do not repeat. Normal adoption checks and independent installation review passed on10December; MealMind
 safe boundary and exact source/installed hashes were verified. No upload, product work or run resume. Prior recovery gaps remain.
 
+Changelog correction D-SD-CHANGELOG-01 passed checks/review under the owner request recorded in the
+implementation-plan handoff. Low severity: revision history omits approved1.37 and places1.38 at
+the bottom while README identifies1.38. Heading check found1.37 absent (exit1); full-file inspection found1.38 already
+appended at the bottom. Correction added1.37 and moved1.38 to the top, preserving its exact text.
+The initial report overstated missing entries; corrected before editing the changelog. First correction;
+no prior correction/diagnostic attempts for this defect were found in this module's history.
+
 ## Entry and assessment — 4 December 2026
 
 Bare entry d386d098be858cf8a31a37ef2f2830f8ca0b1d03, maintenance/privacy-cleanup-20261203,
@@ -151,3 +158,19 @@ The focused local Git checkpoint covers this amendment only. The ignored install
 contains `checkpoint-receipt.json` with final commit/path/hash evidence. It does not establish
 off-machine recovery. Bare attachments and MealMind's original uncommitted ROADMAP edit remain
 excluded and untouched; all existing backup/privacy restrictions and holds remain.
+
+## Changelog correction — 10 December 2026
+
+D-SD-CHANGELOG-01: add the approved DB-0451.37 summary and move the existing DB-0441.38
+summary to the top unchanged. No operating rule, version number, application or other installation
+is changed. First correction passed; zero unsuccessful corrections. Entry87f6825 preserves originals.
+Observed check: one entry for each revision, order1.38/1.37/1.36, exact original1.38 text and
+all older history preserved (line-ending-normalised comparison); result True, exit0.
+Focused record validator on changelog/plan/STATE:3 records,0 findings, exit0. No new application
+tests: this is a factual Markdown correction; the unchanged checker suite's prior result remains
+historical. Non-author review_changelog passed criterion/scope/preservation review; its initial
+minor introduction wording finding was corrected. Focused final check:6 records,0 findings;
+CR-at-EOL-aware diff check passed after removing an extra trailing blank line. Final six-file
+non-author review passed; pending-review wording is closed and no replay instruction remains.
+The scoped local Git checkpoint contains these six correction/closeout paths only; no upload is authorised;
+this correction and earlier unpushed amendments retain local-only recovery and existing coverage gaps.

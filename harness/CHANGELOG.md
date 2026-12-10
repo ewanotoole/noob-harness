@@ -1,5 +1,23 @@
 # Harness revision history
 
+## 1.38 — Bounded specialist support — 10 December 2026
+
+DB-044: Auto Build1.19 and two internal read-only roles. Single writer, bounded questions, inherited
+settings, independent review, stops and cumulative attempts retained. Bounded synthetic trial
+passed; no hard cancellation/efficiency guarantee. Preserve installed focused-planning1.37.
+No extra lifecycle skill, product change, upload or run activation.
+
+
+## 1.37 — Focused planning and structural readiness — 4 December 2026
+
+DB-045: selectively install structural readiness as the basis for task planning and decomposition.
+Context capacity and anticipated compaction no longer trigger planning or task splits. Build a
+checked executable task unless material new evidence invalidates its structure; investigate ordinary
+implementation questions within the task and stop unchanged planning loops. Preserve approval,
+verification, independent review, debugging, recovery and owner holds. No product work, upload,
+release or run activation; static checks do not establish live compliance or efficiency savings.
+
+
 ## 1.36 — Verification quality and record validation — 4 December 2026
 
 DB-043: strengthen failure-sensitive checks and candidate-specific evidence; add a dependency-free
@@ -204,11 +222,3 @@ verification are unchanged. No deleted validator is restored. Historical approva
 ## 1.13 - Skill discovery location - 30 November 2026
 
 Nine skills moved to .agents/skills; current paths and relative links updated. Historical decisions/evidence retain original paths.
-
-
-## 1.38 — Bounded specialist support — 10 December 2026
-
-DB-044: Auto Build1.19 and two internal read-only roles. Single writer, bounded questions, inherited
-settings, independent review, stops and cumulative attempts retained. Bounded synthetic trial
-passed; no hard cancellation/efficiency guarantee. Preserve installed focused-planning1.37.
-No extra lifecycle skill, product change, upload or run activation.

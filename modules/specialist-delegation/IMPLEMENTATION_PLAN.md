@@ -41,3 +41,22 @@ uncertain launch and owner hold; optional capacity fallback cannot waive require
 SD1-SD7 passed in the bounded trial/review/installation scope. Return to change-feature with
 [STATE](STATE.md) evidence and [REPORT](REPORT.md) owner checks. Ready to try locally; local-only
 recovery, no upload/run resume. Existing settings, product milestones and approval histories remain.
+
+## Changelog correction handoff — 10 December 2026
+
+Bug fix via fix-bug → build-next single-session → fix-bug report. Owner request:
+“Can you rectify the changelog discrepancy? it sounds like there's really nothing else significant to update in the harness”.
+Entry87f6825 on maintenance/privacy-cleanup-20261203; existing untracked harness-audit and
+attachments remain excluded. This is a factual correction to the reusable bare harness, with no
+application/runtime/data action or policy change; no new decision or release approval is needed.
+Add the missing 1.37 summary from approved DB-045 and move the existing DB-0441.38 entry from
+the bottom to the top of harness/CHANGELOG.md. Criteria: both headings agree with approved
+dates/scope, README remains at1.38, and all existing changelog content is preserved exactly.
+Verify with a before/after heading/order check, preserved-content comparison,
+focused record checker and non-author review. Update this module's evidence/report and current
+resumption pointers; checkpoint only these changes locally. Existing upload exclusions remain.
+Return to fix-bug for the owner report; no further harness-rule change is included.
+
+Return: factual correction and preservation checks passed; review_changelog non-author review
+passed with a minor record-wording correction. Focused record/diff checks passed. Local checkpoint
+only; no upload, application release or additional operating-rule amendment.

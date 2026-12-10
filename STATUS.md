@@ -16,6 +16,7 @@
 - **Completed amendment:** [Focused planning without repeated loops](modules/focused-planning/DRAFT_BRIEF.md), approved under DB-045 and selectively installed in both copies; historical draft retained. [Evidence](modules/focused-planning/STATE.md).
 - **Single next action:** Use specialist support only where useful in the next owner-authorised task; preserve required review and verify current host controls. No trial repeat or automatic run.
 - **Verification:** Bounded nested trial and non-author pre-install review passed; installation checks recorded in [STATE](modules/specialist-delegation/STATE.md). No universal reliability or efficiency claim.
+- **Revision-history follow-up:** Owner-requested factual correction adds missing1.37 and moves existing1.38 to the top, preserving earlier history; [checks and recovery](modules/specialist-delegation/STATE.md#changelog-correction--10-december-2026). No new version or rule change.
 - **Limits and backup:** Proposal and recent bare-harness amendments are local-only; prior public backup covers its exact earlier snapshot. [Preparation evidence](modules/specialist-delegation/STATE.md) and PROJECT_RULES retain recovery limits.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

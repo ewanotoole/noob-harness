@@ -23,3 +23,11 @@ Availability: Ready to try locally. No hard command-cancellation, universal host
 model telemetry, token savings or speedup is claimed. The trial was consumed once, not repeated.
 No new dependencies/cost commitment, application release, upload or Auto Build resume.
 Local Git recovery only for this amendment; existing off-machine coverage gaps remain.
+
+## Changelog correction — 10 December 2026
+
+The missing approved1.37 history is recorded and the existing1.38 entry is moved to the top
+without changing its text. Older history is preserved. To check: open harness/CHANGELOG.md;
+the first entries should be1.38,1.37,1.36, with1.38 matching README. No new harness version
+or operating-rule change. Focused checks pass; review/recovery evidence is in [STATE](STATE.md).
+Availability: Ready to try locally as documentation; no application release or upload.

@@ -21,3 +21,8 @@ its existing entry/recovery duties. The owner's Resume here applied to this harn
 No upload authorised/performed. Both amendment checkpoints are local-only; existing original-history,
 ignored-evidence and runtime/data recovery gaps remain. Bare attachments remain untouched.
 STATUS owns the next action; optional specialist unavailability never waives required review.
+
+10 December follow-up: owner requested the changelog correction only. Missing approved1.37
+is added and existing1.38 moved unchanged to the top; older entries preserved. Current evidence
+and local-only checkpoint coverage are in specialist-delegation STATE (Changelog correction).
+No further rule amendment, version bump, other installation, upload or run resume is included.
