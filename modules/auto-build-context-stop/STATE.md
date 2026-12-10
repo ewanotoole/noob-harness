@@ -4,7 +4,7 @@
 
 - Change request [DB-047](../../docs/decisions/DB-047-auto-build-context-stop.md) accepted with pre-implementation checks and a low temporary test threshold. No active rule, percentage setting or reader implementation is installed.
 - Snapshot freshness must be established before activation. Local log timestamp/order alone is insufficient; see investigation below. No live Auto Build trial or other-project installation is authorised.
-- Recovery: original edited records were tracked and clean before proposal edits; new proposal/evidence remains local and uncommitted. No backup has been performed or verified in this session.
+- Recovery: original edited records were tracked and clean before proposal edits; proposal/approval/evidence saved in local checkpoint b5c8e0a. No off-machine backup has been performed or verified in this session. Initial Git writes were sandbox-blocked; the authorised local checkpoint succeeded through normal platform escalation.
 - Existing unrelated untracked .agents/skills/harness-audit/ remains untouched.
 
 ## Verification log — 10 December 2026
