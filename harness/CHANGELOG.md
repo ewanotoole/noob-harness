@@ -1,5 +1,15 @@
 # Harness revision history
 
+## 1.40 — Auto Build context boundary stop — 10 December 2026
+
+DB-047: Auto Build 1.20 checks parent context before each progression-worker launch, with a
+single editable 75% PROJECT_RULES default. Read-only mark/check tooling correlates a fixed
+received boundary to reported usage; missing/unverified data blocks dispatch. Threshold stops
+preserve resumable work and show a distinct fresh-chat restart card. No watchdog, worker
+interruption, automatic new chat, other-project installation, transfer or live-trial authority.
+Synthetic evidence and desktop read-only checks do not prove unattended enforcement or guarantee
+avoiding compaction during an activity. Preserve earlier selective amendments and their limits.
+
 ## 1.38 — Bounded specialist support — 10 December 2026
 
 DB-044: Auto Build1.19 and two internal read-only roles. Single writer, bounded questions, inherited

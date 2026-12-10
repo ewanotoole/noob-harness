@@ -60,6 +60,14 @@ start progression: a fresh report must finish before explicit run confirmation. 
 the underlying next work skill and keeps the parent chat open. This setup check does not activate
 Auto Build or launch activity workers; historical approvals cannot start a run.
 
+Check that `harness/context_guard.py` is present, Python is available, and PROJECT_RULES.md has
+one valid AUTO_BUILD_PARENT_CONTEXT_STOP_PERCENT setting. The synthetic context-guard test
+command in TESTING_STRATEGY.md is safe with isolated fixtures; do not change the real percentage
+or launch workers for setup. Live checks require an identified parent and separate mark/check
+round trips under the bolt-on. Unsupported local telemetry must block dispatch, not be treated
+as zero. A threshold-ended run directs restart in a fresh chat; ordinary active runs keep the
+parent open. Neither file checks nor synthetic results prove live enforcement.
+
 Distinguish file/discovery checks from live capability evidence. Live subagent orchestration, question delivery,
 model selection/switching, interruption, recovery and quiet reporting remain unverified unless
 specific evidence establishes otherwise. Report known client limitations and unknown controls;

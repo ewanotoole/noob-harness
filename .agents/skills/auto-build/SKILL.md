@@ -39,6 +39,13 @@ nested progression. Independent reviews and bounded read-only specialists remain
 [the specialist procedure](../build-next/references/specialists.md), with inherited settings. Verify identity
 against every earlier worker; reconcile uncertain launches rather than replay them.
 
+Before every progression-worker launch, including the first after confirmation, apply the bolt-on's
+[parent context boundary gate](../../../ORCHESTRATION_BOLT-ON.md#parent-context-boundary-gate).
+Use separate mark/check tool round trips and the editable PROJECT_RULES percentage. Only a valid
+ALLOW plus all ordinary gates permits dispatch; STOP ends the run with the distinct context
+termination card and fresh-chat restart instructions. BLOCK prohibits dispatch with its actual
+cause. Never silently bypass unavailable telemetry or treat the stopped card as another activity.
+
 A finished tool turn can still be an unfinished invocation waiting for a human. Only that same
 unfinished invocation can receive answers, steering or reconciled resumption. Never reuse a completed
 invocation for another card. No assumed close operation/capacity release; pause if fresh creation or

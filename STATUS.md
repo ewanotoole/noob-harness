@@ -12,8 +12,8 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None; context boundary stop accepted conditionally in [DB-047](docs/decisions/DB-047-auto-build-context-stop.md).
-- **Single next action:** Establish post-report telemetry freshness with bounded read-only checks, then implement and validate the context-stop candidate before activating rules; [evidence](modules/auto-build-context-stop/STATE.md). Product discovery remains unstarted.
+- **Pending decision:** None; DB-047 pre-implementation conditions met for this harness's context-stop candidate.
+- **Single next action:** Optional live Auto Build trial in a disposable synthetic project, after normal invocation, fresh report and explicit run confirmation; this repository's implementation is Ready to try locally. [Report](modules/auto-build-context-stop/REPORT.md). No MealMind installation or live run change is authorised; product discovery remains unstarted.
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

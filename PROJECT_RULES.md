@@ -90,9 +90,22 @@ Changing model, effort or chat does not change spending/data permissions or rese
 
 [Anything the user has required that is not covered elsewhere.]
 
+### Auto Build parent context limit
+
+```text
+AUTO_BUILD_PARENT_CONTEXT_STOP_PERCENT = 75
+```
+
+Editable integer percentage, 1–99, of the parent's latest reported context window. The
+[context boundary gate](ORCHESTRATION_BOLT-ON.md#parent-context-boundary-gate) checks before
+every progression-worker launch; equality stops. Missing/invalid configuration or unverified
+telemetry blocks dispatch. Keep this setting in one place; synthetic low-threshold tests do not
+change it. Adopted for this harness under DB-047; new projects inherit the procedure/default,
+not that decision's project permissions.
+
 ## Installed optional orchestration template
 
-Auto Build 1.19 / harness 1.39 provides sequential fresh subagents with routing-card model/effort
+Auto Build 1.20 / harness 1.40 provides sequential fresh subagents with routing-card model/effort
 selection and bounded replanning, without a separate adoption brief. Every run still requires
 invocation, a fresh report and explicit confirmation. No product or maintenance approval is
 inherited from template history. See the bolt-on for the narrow automatic-settings exception.

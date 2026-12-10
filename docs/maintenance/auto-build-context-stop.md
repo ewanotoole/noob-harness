@@ -1,6 +1,6 @@
-# Auto Build context boundary stop — proposed design
+# Auto Build context boundary stop — design
 
-Authority: [conditionally accepted change request DB-047](../decisions/DB-047-auto-build-context-stop.md). This design is not an active operating rule. See [pre-implementation evidence](../../modules/auto-build-context-stop/STATE.md).
+Authority: [conditionally accepted change request DB-047](../decisions/DB-047-auto-build-context-stop.md). Pre-implementation feasibility passed before installing the candidate in this harness. See [evidence](../../modules/auto-build-context-stop/STATE.md), [criteria](../../modules/auto-build-context-stop/SPEC.md) and the authoritative [dispatch procedure/card](../../ORCHESTRATION_BOLT-ON.md#parent-context-boundary-gate). No other project's installed rules or live run is changed.
 
 ## Configuration and comparison
 
@@ -18,7 +18,7 @@ Use the existing Python standard library without installing packages. Resolve th
 
 Read complete token_count events using info.last_token_usage.total_tokens and info.model_context_window. Require nonnegative integer usage and a positive integer window. Return only status, thread ID, timestamp, event position/request correlation where available, used tokens, window and percentage/threshold. Never print or copy transcript contents or secrets. Efficient reverse reading must still establish session identity and handle incomplete trailing writes.
 
-Establish event/request ordering or correlation showing that the snapshot covers processing of the latest routing report. A recent wall-clock timestamp alone is insufficient. If reliable correlation cannot be established, block dispatch and disclose the limitation rather than claim verified freshness. Do not start extra model requests solely to manufacture usage or repeatedly poll unchanged readings. The check's own result adds some context beyond the snapshot.
+Use two separate tool round trips: mark the latest received tool result or user-message boundary, then check that fixed digest. Match the latest token_count to a token_usage_record using exact per-response and cumulative values, identity and record ordering. The matched response must follow the boundary; permit at most one later unmeasured request with a consistent model. This directly addresses the observed one-request reporting lag. A recent wall-clock timestamp alone is insufficient. If correlation cannot be established, block dispatch and disclose the limitation. Do not repeatedly poll or add requests beyond this bounded mark/check protocol. The check's own request/result adds some context beyond the measured snapshot.
 
 ## Dispatch boundary
 
@@ -62,7 +62,7 @@ For telemetry/configuration failures, show a blocked-check explanation with the 
 
 Owner condition: perform pre-implementation feasibility checks and use a much lower temporary percentage to demonstrate stopping without filling the context. Use 1% for isolated trial inputs; keep the normal configuration at 75%. Verify the candidate with synthetic dispatch tests before activating operating rules. A live Auto Build trial still requires separate run invocation/confirmation.
 
-Observed timing requires explicit freshness correlation: a token_count line can follow a tool output while describing a request that preceded it. Event timestamp/line ordering alone does not establish that the model processed the report. Investigate correlation with response-scoped token_usage_record events; do not silently change the measurement source or claim freshness until the relation is verified. Session filenames can also be duplicated after rollover; resolve the indexed active path and verify session identity.
+Observed timing requires explicit freshness correlation: a token_count line can follow a tool output while describing a request that preceded it. Event timestamp/line ordering alone does not establish that the model processed the report. The read-only feasibility sample matched all 27 token events to response-scoped records; a second round trip covered a fixed boundary with one-request lag. Correlation verifies coverage of the boundary, not exact current occupancy. The measurement remains token_count.last_token_usage.total_tokens. Session filenames can also be duplicated after rollover; resolve the indexed active path and verify session identity.
 
 Use synthetic session logs outside operational session storage. Check below/equal/above threshold, alternate percentages, changed window, missing/zero window, invalid/duplicate settings, wrong parent/fork identity, incomplete tail, missing/misordered telemetry, ignored cumulative totals, preserved holds and unfinished work. Exercise first-launch and between-activity boundaries with a synthetic dispatcher, without spawning actual agents or touching live runs. Check stop-card consistency with activation rules and actual preservation evidence.
 

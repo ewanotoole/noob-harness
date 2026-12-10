@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.19 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.20 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -128,6 +128,84 @@ Distinguish requested settings, acknowledged settings and effective settings if 
 Record only supported evidence in existing launch metadata; do not invent hidden model telemetry
 or create a settings database. Tool failure or uncertainty cannot be reported as verified adherence.
 
+## Parent context boundary gate
+
+Before the first progression-worker launch after run confirmation, and after every activity's
+required closeout before the next launch, apply this gate. First establish ordinary run authority,
+holds, routing validity, completed delegates and required backup/recovery. Unfinished or uncertain
+execution requires reconciliation, never a claim of a safe finished boundary. This gate neither
+interrupts workers nor triggers task planning/decomposition. It checks the parent only.
+
+Read the single AUTO_BUILD_PARENT_CONTEXT_STOP_PERCENT setting in PROJECT_RULES.md (initially
+75; integer 1–99). Do not substitute a fixed window or cumulative/worker totals. Use the local
+read-only helper in two separate tool round trips, from the project root:
+
+1. After receiving the report/card or initial confirmation, run `python -B harness/context_guard.py mark`.
+   Retain its boundary digest. The helper marks the latest received tool result or user message;
+   ensure this is the actual report/confirmation boundary. A marker does not grant run authority.
+2. In the next tool call run `python -B harness/context_guard.py check --boundary <digest>`.
+   Use the digest returned in step 1, not the placeholder. Do not batch/parallelise the two commands
+   within one model/tool round trip. If CODEX_THREAD_ID is not available, supply the supported,
+   verified parent ID with --thread-id; never target a worker or guess the newest log.
+
+The helper resolves Codex's indexed active rollout and verifies session identity, then matches the
+latest token_count snapshot to its response-scoped usage record. The matched response must follow
+the fixed boundary. Timestamps alone cannot prove freshness: token_count can be written after a
+tool result while describing generation before it. At most one subsequent unmeasured model request
+is permitted, with a consistent reported model. This is a bounded delayed snapshot, not exact live
+occupancy or the effective compaction trigger. Reads are bounded; incompatible/older log formats,
+missing boundaries, incomplete tails, rollover, model changes and unavailable data fail closed.
+
+Interpret the JSON result and exit status, not a tool success label alone:
+
+- ALLOW / exit 0: below threshold; permits only the otherwise-authorised immediate next launch.
+- STOP / exit 10: used_tokens * 100 >= context_window * configured_percent. Launch nothing further;
+  preserve normal resumption/evidence records using existing authority, then end the run with the
+  termination card below. Use actual preservation/backup outcomes; do not claim unperformed work.
+- BLOCK / exit 20: launch nothing; explain the reported check failure and remedy. Do not claim the
+  percentage was reached or that a fresh chat fixes unreadable telemetry. No repeated polling or
+  unbounded marker/check loops; reassess only after a resolved cause or useful new evidence.
+
+A report, consent, model, session, hold or instruction change invalidates an unused ALLOW. Reconcile
+the changed state and check again at the actual next eligible dispatch boundary. Missing helper,
+Python or telemetry support blocks dispatch, not permission to silently disable the check. Keep
+results in existing run evidence, not a new token ledger or routine narration. No current-run
+authority is inherited from numeric readings. A single long activity or parent-side operation can
+still compact before the next boundary; do not promise compaction avoidance or host enforcement.
+
+### Context termination card
+
+This is a terminal explanation, not an executable routing card. Only after the threshold ends the
+run, replace keep-parent-open advice with the fresh-chat restart instruction below. Do not add a
+Continue card or dispatch it. Preserve STATUS's next action and existing gates/attempts. Restart
+requires a fresh chat in the same project, invocation, fresh report and explicit run confirmation;
+it does not release owner holds. Do not create the chat automatically.
+
+Illustrative values only; populate from the actual check and preservation evidence:
+
+---
+
+⚙️ **ORCHESTRATION: Finished — parent context threshold reached**
+
+**🛑 AUTO BUILD STOPPED**
+
+**Reason:** Latest reported parent usage reached the configured limit.
+
+**Context snapshot:** 621,300 / 828,400 tokens — 75% (reported snapshot).
+
+**Stopping threshold:** 75% — editable in PROJECT_RULES.md.
+
+**Work preserved:** [Completed activity, evidence and actual recovery coverage.]
+
+**Next action:** [Saved unfinished activity and first required gate, from STATUS.]
+
+**🔄 RESTART: Open a fresh chat in this project and invoke `$auto-build`.**
+
+The new run reads saved project state, reports the next activity and asks for run confirmation.
+Existing holds and approvals still apply.
+
+---
+
 ## Routing card example
 
 A routing card is the existing reminder block with MODEL, SKILL and ACTIVITY. During Auto Build
@@ -161,7 +239,8 @@ After the initial report, place one signal after the opening rule and before the
 
 Use the emoji/form shown above. Continue requires a complete, current card; missing, contradictory
 or ambiguous signals pause progression. Holds override Continue. Waiting/Finished retain the base
-reminder fields with the Auto Build reminder above. Apply the exact authorised model/effort pair under Model and reasoning adherence above.
+reminder fields with the Auto Build reminder above, except the distinct context termination card.
+Apply the exact authorised model/effort pair under Model and reasoning adherence above.
 
 ## Launcher and relay
 

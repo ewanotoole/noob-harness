@@ -2,6 +2,13 @@
 
 ## Harness checks
 
+Context boundary gate: `python -B -m unittest discover -s harness/tests -p test_context_guard.py`.
+Use only isolated synthetic session/index fixtures for threshold changes (including 1%). Keep the
+normal PROJECT_RULES percentage unchanged. Check fixed report-boundary correlation, one-request
+lag, config/window/identity failures, CLI exit codes and no synthetic launch on STOP/BLOCK.
+These tests do not spawn agents or prove live Auto Build compliance. Reader commands/card:
+[parent context boundary gate](ORCHESTRATION_BOLT-ON.md#parent-context-boundary-gate).
+
 Check affected local links/anchors, nine skill identities/routes and core/policy/template
 consistency using available tooling or manual inspection (see SETUP_CHECK.md and harness/16-sessions.md).
 Exercise interruption, stale-instruction, exhausted-allowance and outstanding-cleanup scenarios

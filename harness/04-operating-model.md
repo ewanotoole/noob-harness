@@ -45,6 +45,9 @@ During an explicitly invoked Auto Build setup or run, including activity routing
 only the reminder sentence with **🔄 REMINDER: Keep the Auto Build parent chat open.**
 The parent spawns fresh activity subagents after run confirmation; the owner need not create chats.
 Outside that context retain the ordinary new-chat advice. This reminder grants no run authority.
+The bolt-on's context threshold termination card is the ended-run exception: direct restart in
+a fresh chat rather than keeping the parent open. It is terminal, not a routing card, and creates
+no chat, run consent or hold release automatically.
 
 ### Model recommendations and fresh-chat advice
 
