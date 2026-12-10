@@ -1,0 +1,1164 @@
+{
+  "source_commit": "405e40b1c75a75ad1411e232cfef088a234f61b3",
+  "source_unchanged": true,
+  "mode": "export; no source deletions; no inherited approvals or Git configuration",
+  "excluded_untracked_and_ignored": true,
+  "replacement_contents": {
+    "PROJECT_RULES.md": "# Project Rules\n\n> Project-specific settings agreed with the user. These add to `AGENTS.md`; they can never weaken it.\n> Changes to settings record an approved decision, citing its brief ID (for example DB-002).\n> Operational backup evidence may be refreshed during authorised work without approving the same\n> settings again. Preserve existing values; replace template placeholders during initialisation.\n\n## Project size and documentation level\n\n- **Tier:** [Lite / Standard] \u2014 approved in [DB-###]\n\n## Spending limits\n\nIf these are not filled in, the limit is **zero**: nothing that costs money happens without approval.\n\n- **One-off ceiling:** [amount and currency; default 0]\n- **Monthly recurring ceiling:** [amount and currency; default 0]\n- **Covers:** hosting, domains, external services, APIs, paid software, usage-based charges.\n- Anything above these limits needs a decision brief.\n\n## Backup\n\n- **Remote repository:** [Not configured / provider and private repository name]\n- **Owner account:** [Whose account holds it]\n- **If the user declined a remote backup:** accepted risk recorded on [date] in [DB-###]\n- **Application data backup (database/files):** [Approved approach, or Not applicable]\n- **Last verified code backup:** [Successful push date and commit/evidence, or Not verified]\n- **Data backup/restore evidence:** [Pointer to module STATE and maintenance log when created]\n- **History model and approval:** [Aligned reviewed local/remote history for a new project / approved exception and its decision; preserve existing arrangements]\n- **Approved refs and outgoing scope:** [Branches/tags, included history, privacy conditions and exclusions]\n- **Acceptable loss window and cadence:** [Agreed tolerance; covered backups at substantial session closeout; recovery-test interval and responsible owner]\n- **Backup procedure / exception upkeep:** [Procedure link; source-to-backup mapping if needed; migration trigger and pending decision, or Not applicable]\n\n### Recovery coverage inventory\n\nRecord settings/coverage here; link detailed results rather than copying them. These placeholders\nare not approvals or proof of recovery. Follow [coverage and recovery](harness/12-recovery.md#coverage-and-recovery-beyond-git).\n\n| Category | Owner and approved destination/method | Retention / reproducibility | Evidence and exclusions / gap |\n|---|---|---|---|\n| Code and required Git history/refs | [To agree] | [To agree] | [Not verified] |\n| Important ignored/untracked assets and evidence | [Inventory before excluding] | [To agree] | [Not verified / justified Not applicable] |\n| Working application data | [To agree before operational use] | [To agree] | [Synthetic restore before real use] |\n| Account and decryption recovery access | [Owner-controlled independent recovery; no secrets here] | [To agree] | [Verify access without exposing values] |\n\n### Installed harness adaptations\n\n[For an established project: affected policy/setting, approval and retained constraints; source/installed\nrevision, merge/defer result and pending migration. An upgrade must not overwrite this information.\nUse the existing project procedure and linked decisions; new projects inherit no prior permissions.]\n\n## Account ownership\n\nAccounts should be in the user's name or organisation, so the user can always access and move the\nproject.\n\n| Account / service | Provider | Owner | Notes (no secrets) |\n|---|---|---|---|\n| Code repository | | | |\n| Hosting | | | |\n| Domain name | | | |\n\n## Data, regulation and secrets\n\n- **Personal or sensitive data handled:** [None / describe]\n- **Regulation flags raised:** [None / list, and whether professional advice was recommended]\n- **Where secrets are kept:** [For example a local `.env` file, ignored by Git]\n\n## Standing approvals\n\nPre-approved categories only. Standing approvals can never cover spending, sending data to a new\nplace, deployment, destructive actions or force-pushing.\n\n- [None]\n\n## Maintenance arrangement\n\nThe owner, interval, due date and reminder status are agreed at first release/local handover and\nmaintained only in `MAINTENANCE.md`. If operational use is discovered earlier, record actual use\nand gaps there immediately during authorised work; do not imply that maintenance is already agreed.\n\n## Project conventions\n\nOutside the confirmed Auto Build progression exception in the bolt-on, the user selects AI models and reasoning levels. Advice is available on request, at substantial milestones and ledger-session ends, and at the end of every status report under AGENTS.md section 4; [selection guidance](harness/18-model-selection.md) governs the pinned session lookup, objective overrides and conditional availability. No new model-used, effort-used or account-option logging is required.\nChanging model, effort or chat does not change spending/data permissions or reset debugging history.\n\n[Language and style conventions, naming, commit-message style, anything specific to this project.]\n\n## Project-specific constraints\n\n[Anything the user has required that is not covered elsewhere.]\n\n## Installed optional orchestration template\n\nAuto Build 1.19 / harness 1.39 provides sequential fresh subagents with routing-card model/effort\nselection and bounded replanning, without a separate adoption brief. Every run still requires\ninvocation, a fresh report and explicit confirmation. No product or maintenance approval is\ninherited from template history. See the bolt-on for the narrow automatic-settings exception.\n",
+    "ROADMAP.md": "# Project Roadmap\n\n> The agreed delivery plan. Update it when scope or dependencies change, and obtain approval where\n> required (`AGENTS.md` sections 7 and 10). Milestones after M1 are **provisional** until the user has\n> tried the thinnest working slice and confirmed direction.\n\n## Status definitions\n\nUse the [roadmap status definitions](harness/05-records.md#roadmap-status-definitions).\nApply [record preservation](harness/05-records.md#preserving-records-during-updates) when filling\nor updating this plan. Keep its applicable gates, criteria, dependencies and history; link completed\nchecks to durable evidence rather than a replaceable handover.\n\n## Milestones\n\n### M0 \u2014 Discovery and project setup\n\n- [ ] Requirements documented, prioritised and approved.\n- [ ] Project tier, spending limits and regulation flags recorded in `PROJECT_RULES.md`.\n- [ ] Architecture, technology and delivery plan approved.\n- [ ] `TECH_STACK.md` and `TESTING_STRATEGY.md` recorded (plus `ARCHITECTURE.md` and ADRs in the\n      Standard tier).\n- [ ] Setup checks have observed evidence; limitations and the supported loading route are recorded.\n- [ ] Git or the disclosed alternative recovery method, and the approved local structure, established.\n- [ ] `OWNER_GUIDE.md` created; any not-yet-runnable instructions labelled honestly.\n- [ ] Remote backup and account ownership decided (approved, or risk accepted and recorded).\n\n### M1 \u2014 Thinnest working slice\n\n- **Outcome:** The smallest end-to-end version of the most important workflow, running for real\n  (it may be rough), so the owner can see and try it.\n- **Dependencies:** M0.\n- **Module:** [module-name]\n- **Acceptance criteria:**\n  - [ ] [Observable criterion]\n  - [ ] [Observable criterion]\n- **Evidence:** [Link to module STATE and Module Report]\n- **User checkpoint:** The owner tries the slice using the \"How you can check this yourself\" steps and\n  chooses: continue as planned / adjust the plan (Change request brief) / stop.\n  - [ ] Checkpoint completed and recorded; later provisional milestones remain blocked until then.\n  - **Owner response and date:** [Exact choice/feedback, or Awaiting owner]\n  - **Guide/report instructions verified:** [Evidence; owner steps Not yet tried until feedback]\n  - **Lite usability observations, if trialled:** [Use `LITE_TRIAL.md`; actual participant feedback, help needed and friction; Not run until observed]\n  - **Intended use after M1:** [Continue preview / Request local handover or hosted release before operational use]\n\n### M2 \u2014 [Name] (provisional)\n\n- **Outcome:** [User-visible outcome]\n- **Dependencies:** [Milestone or contract dependencies]\n- **Module:** [module-name]\n- **Acceptance criteria:**\n  - [ ] [Observable criterion]\n- **Evidence:** [Links]\n\n### Final system integration and release verification\n\nUse `connect-pieces` for ready boundaries. The final release gate is in `.agents/skills/go-live/SKILL.md`.\nRecord each release's agreed scope below; future work may remain outside it without silently\nwaiving anything promised for that release.\n\n- **Current release scope / candidate:** [Milestones or changes, candidate and target]\n- **Release history:** See `MAINTENANCE.md` once created\n\n- [ ] Required module contracts reconciled (where applicable).\n- [ ] All milestones in this release scope complete, or explicitly waived by the user.\n- [ ] Required integration tests pass.\n- [ ] Critical end-to-end workflows pass.\n- [ ] Regression tests pass.\n- [ ] Security, privacy, backup/restore and operational checks completed as applicable.\n- [ ] Owner has tried the critical workflows, or has chosen in writing to rely on test evidence.\n- [ ] Known risks and limitations presented to the user.\n- [ ] Independent whole-release review offered when warranted; choice resolved and any accepted review completed, with lead module STATE evidence (or explicitly cancelled by the owner).\n- [ ] Owner guide usable; check-up owner/interval/reminder arrangement agreed.\n- [ ] This release/deployment explicitly approved for its candidate and target.\n- [ ] Deployed result verified or failure/rollback clearly reported and recorded.\n\n### Maintenance (recurring during operational use, including local use)\n\nUse `health-check` on the interval in `MAINTENANCE.md` (monthly by default). A recorded due date is\nnot a scheduled task. Every update to an operational installation uses `go-live` before reaching users.\nLocal operational use has the same protection and update gates; a local handover does not require hosting.\n\n## Dependencies and sequencing\n\n[Explain important dependencies. Do not assume that roadmap order alone defines readiness.]\n\n## Scope changes\n\nThe change-request log (`AGENTS.md` section 7).\n\n| Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |\n|---|---|---|---|---|\n| | | | | |\n",
+    "STATUS.md": "# Project Status\n\n> Maintained during authorised work; read-only reports do not update it.\n> Owns the single next action and concise owner-facing position. Detailed evidence stays linked.\n\n- **Project and purpose:** [Name and one plain-English sentence]\n- **Updated:** [Not initialised]\n- **Stage / overall status:** Initialisation; Not started\n- **Active milestone / task:** None\n- **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]\n- **What you can use / where:** [One sentence; OWNER_GUIDE.md or Not yet created]\n- **Actual use:** Uninitialised template; verify actual use at entry\n- **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]\n- **Blockers / owner attention:** [Concise pointers or None]\n- **Pending decision:** None\n- **Single next action:** Awaiting a project idea; use plan-project when requested\n- **Verification:** [Setup and verification evidence, or Not yet run]\n- **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]\n- **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]\n- **Resumption:** [HANDOVER.md]\n- **Maintenance:** [MAINTENANCE.md or Not applicable; a date is not a scheduled reminder]\n\n\n",
+    "HANDOVER.md": "# Handover\n\nFresh project template; no project has been initialised. STATUS.md owns the next action.\nUse plan-project when the owner supplies a project idea. No product approval, build,\nrelease, operational installation or backup verification is inherited from this template.\nVerify actual files, operational use and recovery arrangements through harness/LOADING.md.\nOptional Auto Build controls and current limitations are in ORCHESTRATION_BOLT-ON.md.\n",
+    "DECISION_BRIEF.md": "# Decision Brief\n\n**Status:** No decision pending.\n\n**Last decision recorded:** None yet. Approved and rejected briefs are archived in `docs/decisions/`.\n\nThe agent replaces this file with a new brief (from `templates/DECISION_BRIEF.md`) when it needs\nyour approval. Approved or rejected briefs are archived and this text is restored. A request for\nchanges keeps the current brief open, with response history, until a revised decision is resolved.\n",
+    "README.md": "# N.O.O.B Harness\r\n\r\nHarness revision: **1.39** \u2014 [change record](harness/CHANGELOG.md).\r\n\r\nA development framework for an AI coding agent, designed so a non-developer can supervise the\r\nwork through plain-English decisions, working examples and checks they can try themselves.\r\n\r\n## About the N.O.O.B harness\r\n\r\nN.O.O.B is a stupid backronym. It stands for **\"Non-developer Oversight, Orchestrated Builds\"**.\r\n\r\nOver a period of about a year, I developed a sort of hobbie of watching YouTube content about agentic coding, mostly by a guy called Cole Medin. For many months in the same year I had an idea for an app stewing away in my head, which would solve a couple of personal problems of mine, but I could never break the barrier of using AI to actually build it. It got to a point where I'd passively absorbed enough knowledge from YouTube, plus growing frustrations at my personal issue, that I began developing this harness in an attempt to solve it. It has been written specifically from the perspective of a non-developer who wanted to try and build high-quality applications whilst avoiding the vast majority of \"vibe coding\" pitfalls - and so N.O.O.B was born.\r\n\r\n## Start here\r\n\r\nWhen installing this harness into a project directory, do not include the root-level\r\n`README.md` or `PROMPTS.md` files. Keep them separately as human reference guides. Do not\r\nremove or overwrite any `README.md` or `PROMPTS.md` that already belongs to the project.\r\n\r\nFor established projects, use [upgrade compatibility](harness/01-authority.md#updating-an-established-projects-harness): selectively merge improvements while preserving approved backup arrangements, privacy exclusions and unresolved recovery work. New aligned-backup defaults do not authorise a project migration.\r\n\r\n1. Extract `noob-harness` and open that folder itself as the project root in your chosen agent.\r\n   Keep it separate from personal files. For an existing application, ask the agent to assess and\r\n   adopt the harness without overwriting existing files.\r\n2. Ask: **\"Check that this harness is set up correctly using SETUP_CHECK.md. Don't build anything.\"**\r\n   Expect evidence that the instructions and nine skills can be used, a read-only status exercise,\r\n   and a clear result with any limitations. Seeing file names alone is not enough.\r\n3. Ask: **\"Use plan-project. I want to build: [your idea].\"** If skills aren't discovered\r\n   automatically, use: \"Read AGENTS.md in full, then .agents/skills/plan-project/SKILL.md and follow it.\"\r\n4. Answer short discovery questions and decision briefs. Normally there are three setup decisions:\r\n   what to build and its limits; technology and plan; then backup and account ownership. The agent\r\n   establishes local record keeping first, may create the approved local project after the second\r\n   decision, and resolves backup before starting M1. Extra independent decisions may need extra briefs.\r\n5. Say \"Use build-next for the next action in STATUS.md\" to build M1, the smallest useful working version.\r\n   The first session plans M1 as a short list of small tasks, each later session builds one, and a final\r\n   session reviews and reports. Try it using the report's steps, then choose to continue, adjust the plan\r\n   or stop. Later milestones remain provisional until then.\r\n\r\n## Check the harness\r\n\r\nAsk **\u201cUse check-harness to review this harness for consistency, links and workflow logic.\u201d**\r\nTo compare an installed copy, add its folder path. The [check-harness skill](.agents/skills/check-harness/SKILL.md)\r\nis read-only: it reports findings and project-specific differences without repairs or application tests.\r\n\r\n## Everyday use\r\n\r\nDescribe what you want in your own words. The agent chooses a skill, says why, loads the relevant\r\nrecords and handles handoffs. You do not need to memorise this table.\r\n\r\n| You want to\u2026 | Skill |\r\n|---|---|\r\n| Start a new project | `plan-project` |\r\n| Find out where things stand | `status-report` |\r\n| Build the next planned milestone, in small tasks | `build-next` |\r\n| Add a capability outside the current plan | `add-feature` |\r\n| Change something that works as agreed | `change-feature` |\r\n| Fix something broken or not as agreed | `fix-bug` |\r\n| Connect finished parts and check they work together | `connect-pieces` |\r\n| Run final checks and release an initial version or update | `go-live` |\r\n| Check updates, backups, renewals and costs during operational use | `health-check` |\r\n\r\nIn a new chat, ask for `status-report` if you want orientation. It is read-only and stops after\r\nreporting. You can go straight to an action skill when you know what you want; it loads context\r\nitself. \"Pick up where we left off and build the next planned milestone\" is an action request;\r\n\"Where are we?\" is not.\r\n\r\n`PROMPTS.md` opens with the five phrases you actually need, then has wording you can copy, including\r\nstopping, reviewing and recovering work.\r\n\r\n## Optional Auto Build\r\n\r\nAuto Build follows the project's next-action reports and runs successive activities for you,\r\nusing the existing nine skills. Use it when you want work to continue between activities without\r\nmanually starting each one. It still pauses for decisions, approvals and checks that need you.\r\n\r\n1. In the project chat you want to keep using, say **\"Use auto-build.\"** No separate adoption\r\n   decision is needed. Installing or invoking it alone does not start progression.\r\n2. Read the fresh status report produced in that chat.\r\n3. When asked **\"Do you approve starting this Auto Build session?\"**, explicitly confirm if you want progression to begin.\r\n\r\nKeep that main chat open. Auto Build starts each successive activity in a fresh subagent,\r\nautomatically applying the routing card's exact supported model and reasoning level. Missing or\r\nunsupported settings/capacity pause; no silent default or reuse of completed workers. The parent\r\nmodel stays as you selected it. Expect one short completion summary and\r\nquestions when your input is needed. It grants no additional scope, spending or release permission.\r\n\r\nSay **\"Pause Auto Build until I explicitly resume\"** to hold progression, then **\"Resume Auto Build\"**\r\nwhen ready. Answering an earlier question does not release a hold. **\"Stop Auto Build\"** ends the\r\nrun; restarting requires a new invocation, fresh report and confirmation. An active command may\r\nnot stop instantly. If continuity after an interruption is uncertain, the agent must restart that\r\nconfirmation sequence before advancing.\r\n\r\nLive subagent orchestration, question delivery, model switching, interruption, recovery and quiet reporting\r\nremain unverified. The agent must explain unsupported controls and pause where required; this is\r\nnot a promise of reliable unattended operation. See the [Auto Build procedure](ORCHESTRATION_BOLT-ON.md)\r\nfor its governing rules and [copyable prompts](PROMPTS.md#optional-auto-build) for starting and control.\r\n\r\nRoutine worker/reviewer progress messages and parent wait-by-wait narration are suppressed.\r\nRequired questions, blockers, stop notices and completion reports remain prompt. Higher-priority\r\nhost instructions may require brief interim updates; client activity labels cannot be hidden by\r\nthe harness. Old sidebar histories remain; archived unfinished work needs your explicit direction\r\nbefore reopening or transfer, and must be reconciled before any replacement activity.\r\n\r\n## What you should expect\r\n\r\n- **One clear next action**, with the skill to use. The agent maintains it in `STATUS.md`.\r\n- **Advice for the next session.** At substantial milestones, ledger-session ends and the end of every status report, the reminder includes a model/effort recommendation, reason, skill and activity. Advice is also available on request; you choose and change the settings.\r\n- **Approval when new authority is needed**, after checking what you already approved. Coherent\r\n  outcomes include their necessary engineering steps within explicit boundaries. A choice compares\r\n  viable alternatives; a permission request can present one action without a filler Option B.\r\n  Both explain costs, consequences and recovery. Existing safety gates remain binding.\r\n  Reply naturally or name the decision, for example \"Approve DB-004, Option A\". The agent records\r\n  what you approved, preserving your wording except labelled redactions of secrets or unnecessary\r\n  sensitive information. Unclear replies or requests for changes are not approval.\r\n- **A result you can try.** Each build report explains what works, what was tested, limitations,\r\n  where to open it and what you should see. Technical evidence stays in engineering records.\r\n- **A clear distinction between built and live.** Local changes are not automatically released.\r\n  Every update to a released or operationally used application needs `go-live` and release approval.\r\n  A local-only application does not need hosting. Before using a preview for real work, ask for a\r\n  lightweight local handover through `go-live`: opening/stopping, data, recovery and one release approval.\r\n  If you already rely on it or it holds real working data, tell the agent; protection applies immediately,\r\n  even without a formal release. A preview label is not permission to edit your working installation.\r\n- **A persistent owner guide.** `OWNER_GUIDE.md` is created during setup and becomes usable by M1:\r\n  opening and stopping the application, local/live versions, access, safe checks and recovery.\r\n- **Recoverable work.** Verified checkpoints and an approved backup, with any gaps disclosed.\r\n\r\n## Choosing a model and refreshing context\r\n\r\nThe agent recommends a model and effort for the next session in the milestone/task-session reminder, at the end of every status report, and on request. You select the settings. [Selection guidance](harness/18-model-selection.md) uses a pinned session lookup and objective overrides, with Max reserved for authorised reasoning/diagnosis passes; unsupported account options are not assumed. Requested comparisons are available in [PROMPTS](PROMPTS.md#requested-model-advice). See AGENTS.md section 4 for timing and the reminder format.\r\n\r\nWhile building larger work, the agent ends every session (the planning session, each task and the final\r\nreview) with a clear fresh-chat reminder in the chat window. A new chat is the default then: each task is\r\nbuilt and checked from the project records alone, and the next session reviews the previous task with fresh\r\neyes. You may continue in the same chat; that review is then a self-review. Outside that routine, a fresh chat\r\nmay help at a new work boundary, for an independent review or after repeated confusion. There is no fixed\r\nmessage count, and longer conversations and supported context compaction do not by themselves require a new\r\nchat. A model change and a fresh chat are different choices. The agent prepares the records needed for\r\nresumption during authorised work; you should not have to carry a transcript across chats. A status-only report writes nothing, even\r\nif the handover needs improving. Outside an explicitly confirmed Auto Build run, the owner starts new chats. Within a confirmed\r\nrun, the parent spawns fresh activity subagents under [the Auto Build procedure](ORCHESTRATION_BOLT-ON.md).\r\n\r\nIf debugging fails twice using materially different approaches, the agent stops the modification\r\nloop and explains a recommended next step in a Blocked brief. It checks whether deeper reasoning\r\nwould help or whether access, tools or a product decision is the real blocker. Any agreed escalation\r\nhas one bounded diagnostic pass and at most one evidence-backed correction within existing approvals.\r\nIf that fails or adds no useful evidence, it stops for a separately agreed plan. Attempts and approvals\r\nsurvive every chat, model, reasoning-level change and handoff; changing tools never resets the count.\r\n\r\nFor important releases, `go-live` offers an optional independent whole-release review in a fresh\r\nreview context. The reviewer loads approved requirements and checks the exact release candidate\r\nand actual evidence across components. The same model can be used in a fresh context; a different\r\nmodel is your choice. If you accept this review, it becomes a release checkpoint. Declining it never\r\nwaives ordinary testing, required build review, owner acceptance or release approval.\r\n\r\n## Your responsibilities\r\n\r\nExplain the outcome you want, answer decision briefs, set spending limits, own the service accounts,\r\nchoose the AI model/settings when you wish, and try the important workflows. Keep secrets out of chat; the agent explains how to store them\r\nprivately. At release, agree who initiates check-ups and whether you want a reminder. A due date in\r\na file does not schedule a task; the agent must say whether a requested reminder was actually set up.\r\n\r\nYou normally work through the conversation, current decision brief and latest result report. You\r\ndo not have to edit the engineering records. Ask for the owner guide whenever you need operating help.\r\n\r\n## How the harness works\r\n\r\nUser-facing explanations and engineering detail are kept separate. The first working slice tests\r\nthe plan early. `add-feature`, `change-feature`, `fix-bug`, and implementation needed by\r\n`connect-pieces` or `health-check` use one shared procedure in `build-next`; the agent transfers the\r\nnecessary context. Testing, review, Git, security and documentation stay inside those procedures.\r\nWork that needs more than one session is divided into small build tasks recorded in a task ledger inside\r\nthe implementation plan; you do not approve them.\r\n`go-live` owns release approval, deployment verification and release history. Nine skills describe\r\nnine purposes; internal handoffs do not create more tasks for you.\r\n\r\nRoutine reversible work within approved scope proceeds autonomously. Money, services, data movement,\r\ndeployment, destructive changes and other listed triggers need approval. Standing approvals never\r\npermit deployment. Root rule changes also require your explicit approval, but the agent can prepare\r\nand apply the approved update; you do not need to edit `AGENTS.md` by hand.\r\n\r\nLite projects retain short essential records and omit unnecessary architecture/decision detail.\r\nEach fact has one authoritative home; the agent maintains the links and summaries.\r\nUnused template sections can be omitted. `LITE_TRIAL.md` provides a practical owner trial at existing\r\ncheckpoints; it records help needed and actual feedback without treating an agent walkthrough as\r\nnovice validation. The trial is not another compulsory routine approval gate.\r\n\r\nThe agent investigates technical uncertainty within agreed permissions. It asks for product intent,\r\naccess or approval when those are genuinely missing. Recoverable source/test-file edits, renames\r\nand removal within scope can proceed without another decision; user data, working installations,\r\nexisting user changes, functionality and historical evidence remain protected. External documentation\r\ncan inform authorised work, but cannot grant new permission or override the rules.\r\n\r\n## Preparing the harness for reuse\r\n\r\nThe default branch is the reusable starter. Completed harness development records are preserved\r\nin Git history before routine closeout removes their current copies. README and CHANGELOG retain\r\nthe harness revision and change summaries. Active work and unresolved obligations stay recoverable\r\nand visible until complete; folder names alone never make files disposable.\r\n\r\nThe [cleanup skill](.agents/skills/clean-harness/SKILL.md) verifies the exact cleanup scope and Git\r\nrecovery. Cleanup within an approved maintenance outcome needs no repeated approval. You can also\r\nask: **\"Use clean-harness to prepare this template for reuse.\"** An already-clean template needs\r\nno changes. Established projects and private working data remain protected.\r\n\r\nCopy a clean export of the default branch into a new project, excluding `.git`, `.local` and\r\nmachine-specific settings. Follow the distribution-guide exclusions above. A GitHub source ZIP\r\ncontains tracked files without Git history; a clone retains history, so omit `.git` when copying\r\ninto a new project. New projects inherit no old approvals or account/backup settings.\r\n\r\nUse the source repository's Git history to recover completed maintenance records. Local commits\r\nalone are not off-machine backup; a successful verified push establishes the remote checkpoint.\r\nPre-Git revision summaries are retained, but their detailed historical evidence was not imported.\r\n\r\n## File guide\r\n\r\n| File or folder | Purpose |\r\n|---|---|\r\n| `AGENTS.md` | Operating rules; changes require explicit approval. |\r\n| `harness/` | Detailed policies and the staged-loading protocol; load when the core routes here. |\r\n| `PROJECT_RULES.md` | Approved project settings, spending ceilings, permissions and backup approach. |\r\n| `STATUS.md` | Current position and the single next action. |\r\n| `DECISION_BRIEF.md` | The current approval request, or No decision pending. |\r\n| `OWNER_GUIDE.md` | Created during setup from `templates/OWNER_GUIDE.md`. |\r\n| `MAINTENANCE.md` | Created at first release/local handover or earlier discovered operational use; working installation/data, history and care. |\r\n| `PROMPTS.md`, `SETUP_CHECK.md`, `LITE_TRIAL.md` | Everyday prompts, setup verification and optional observed owner trial. |\r\n| `ORCHESTRATION_BOLT-ON.md` | Auto Build procedure, explicit run confirmation, controls and current limitations. |\r\n| `ROADMAP.md`, `TECH_STACK.md`, `TESTING_STRATEGY.md`, `HANDOVER.md` | Plan, technology, checking approach and the latest resumption snapshot. |\r\n| `.agents/skills/`, `templates/`, `docs/`, `modules/` | Agent procedures and engineering records. |\r\n| `src/`, `tests/` | Suggested locations; the actual layout follows the chosen framework. |\r\n\r\nOnly explicit skill references are treated as skills; ordinary terms such as `date-picker` are not.\r\nNo extra packages are needed. Approval/workflow behaviour still needs scenario review and owner trials.\r\n\r\n## Limits and safe setup\r\n\r\nThis harness supplies instructions, not an enforced security boundary. Use a dedicated project\r\nfolder and the minimum permissions appropriate to the task. Agent filesystem, command, network\r\nand deployment access must also be configured in the environment. `SETUP_CHECK.md` identifies\r\nwhat was actually verified; it does not promise compatibility with an untested agent platform.\r\n\r\nNever put passwords, keys or private data in documentation or source control. Use the ignored local\r\nsecrets file or secret store the agent sets up, and a private approved repository for code backup.\r\nCode backup and application-data backup are separate. Tests and reviews reduce risk; they do not\r\nestablish a security audit or prove the workflow has been tested with novice users.\r\n\r\n## Verification and record checks\r\n\r\nThe agent now checks whether task tests can detect the promised failures and ties evidence to the\r\nversion tested. A small optional read-only checker flags broken references and structured task/evidence\r\ngaps; semantic review handles prose, approval meaning and legacy formats. See\r\n[record validation](harness/RECORD_VALIDATION.md). No new owner approval step or automatic repair.\r\n\r\n## Specialist help inside a task\r\n\r\nThe implementation worker can use a read-only Investigator for a precise technical question or a\r\nVerifier for evidence/test/record review. One specialist at a time; the worker owns the code and\r\nrecords. Settings are inherited, required independent review stays independent, and stops/approvals\r\nstill apply. You do not manage the agents or learn extra skills. Extra usage/time is possible; no\r\nspeedup or token saving is promised. [Procedure](.agents/skills/build-next/references/specialists.md).\r\n\n## Current verification limits\n\nBackup-consent changes have passed static review; reduced platform interruptions remain\nunverified live. Desktop question persistence and recovery also remain unverified.\nThe bounded specialist trial observed cooperative stopping, not hard cancellation;\neffective model telemetry, efficiency and token savings were not established.\nRecord-validator regression previously skipped a real Windows symlink fixture.\nThese are limitations of the reusable harness, not an instruction to run another project.\n"
+  },
+  "paths": [
+    {
+      "path": ".agents/skills/add-feature/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "070c291439bbbc38c42af9722c7ace9d009240e69375c6a49c8688942cfc5d28",
+      "source_checkout_sha256": "ef6e6eb5b885cb8e08c3d24661ee38cc4c11069601ec984cb9fa4edadf8aa118",
+      "export_sha256": "070c291439bbbc38c42af9722c7ace9d009240e69375c6a49c8688942cfc5d28"
+    },
+    {
+      "path": ".agents/skills/auto-build/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "2ce7867a519e08ea20f0484b9e88f67983da3a529a9c657c6012a8f708fc4794",
+      "source_checkout_sha256": "a2655c467e31a3bf19fb42126c191fa21bd92b9e026867906cc59cf7b2fcbe3d",
+      "export_sha256": "2ce7867a519e08ea20f0484b9e88f67983da3a529a9c657c6012a8f708fc4794"
+    },
+    {
+      "path": ".agents/skills/build-next/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "ce2d38964f01783c4731700f7d4afe6a74992ed7363fa01608c2c1c9537598a1",
+      "source_checkout_sha256": "ce2d38964f01783c4731700f7d4afe6a74992ed7363fa01608c2c1c9537598a1",
+      "export_sha256": "ce2d38964f01783c4731700f7d4afe6a74992ed7363fa01608c2c1c9537598a1"
+    },
+    {
+      "path": ".agents/skills/build-next/references/completion.md",
+      "action": "retain",
+      "source_blob_sha256": "acd274039b61c4b1d622dec135fd50542c6df22bf46be7124375ec23907a5948",
+      "source_checkout_sha256": "c086234b3e54bded2405e209c64391a84991292e17a0e1222e8da997703b4356",
+      "export_sha256": "acd274039b61c4b1d622dec135fd50542c6df22bf46be7124375ec23907a5948"
+    },
+    {
+      "path": ".agents/skills/build-next/references/entry.md",
+      "action": "retain",
+      "source_blob_sha256": "9e5185e10057378ad40395c0ae6ac6fe16d4053550a47f03f2ab222d7a796a03",
+      "source_checkout_sha256": "f3b3868f7e6f9c785f84733a7e516ce50981abe8bd5bd9ad4d055e7e61d4af0f",
+      "export_sha256": "9e5185e10057378ad40395c0ae6ac6fe16d4053550a47f03f2ab222d7a796a03"
+    },
+    {
+      "path": ".agents/skills/build-next/references/planning.md",
+      "action": "retain",
+      "source_blob_sha256": "c874fcbf9f5c43b79d11384b079e78eda7f20eb632d9f81384d219fff175ceee",
+      "source_checkout_sha256": "c874fcbf9f5c43b79d11384b079e78eda7f20eb632d9f81384d219fff175ceee",
+      "export_sha256": "c874fcbf9f5c43b79d11384b079e78eda7f20eb632d9f81384d219fff175ceee"
+    },
+    {
+      "path": ".agents/skills/build-next/references/specialists.md",
+      "action": "retain",
+      "source_blob_sha256": "4084f8dfeda7fd4e237643336273639868601cb664505127e13b0acd32ceffc6",
+      "source_checkout_sha256": "f72864a31b9d68376979284b1f8d632bdc57c94aaa58447ea02baa0056054289",
+      "export_sha256": "4084f8dfeda7fd4e237643336273639868601cb664505127e13b0acd32ceffc6"
+    },
+    {
+      "path": ".agents/skills/build-next/references/task.md",
+      "action": "retain",
+      "source_blob_sha256": "cbc6d3a2676a73838c1e19dffcd3c997b6e430a80e5c69584f9955716eb6d579",
+      "source_checkout_sha256": "cbc6d3a2676a73838c1e19dffcd3c997b6e430a80e5c69584f9955716eb6d579",
+      "export_sha256": "cbc6d3a2676a73838c1e19dffcd3c997b6e430a80e5c69584f9955716eb6d579"
+    },
+    {
+      "path": ".agents/skills/build-next/references/work.md",
+      "action": "retain",
+      "source_blob_sha256": "cca1f13031715eca8ff6b14fd4f6ffbb390ad3591983f6fe9dd55420ed188600",
+      "source_checkout_sha256": "2afa4502b8e7a4b59871085c5529747a3f8e3e81123c6cb417d4e285fb821b39",
+      "export_sha256": "cca1f13031715eca8ff6b14fd4f6ffbb390ad3591983f6fe9dd55420ed188600"
+    },
+    {
+      "path": ".agents/skills/change-feature/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "cccc055250fbca37306f5442c292c172e17567d72dca10b7d502ae12a40c967d",
+      "source_checkout_sha256": "bee9102eb06e5a61350ba514662b141a3059d5779c097316546d143b8937761f",
+      "export_sha256": "cccc055250fbca37306f5442c292c172e17567d72dca10b7d502ae12a40c967d"
+    },
+    {
+      "path": ".agents/skills/check-harness/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "8cd88630ef47173429ef40be5d3e63b13ba1c8857150289fe5656c6785a717ae",
+      "source_checkout_sha256": "8cd88630ef47173429ef40be5d3e63b13ba1c8857150289fe5656c6785a717ae",
+      "export_sha256": "8cd88630ef47173429ef40be5d3e63b13ba1c8857150289fe5656c6785a717ae"
+    },
+    {
+      "path": ".agents/skills/clean-harness/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "fcf6403c004ccb4915c45643cc06e20123f84c3df8d48d425a565b89eae50686",
+      "source_checkout_sha256": "95345c6085e5eb71b71bb787921dac47d93dc232a2892517057523c8a6ccc95c",
+      "export_sha256": "fcf6403c004ccb4915c45643cc06e20123f84c3df8d48d425a565b89eae50686"
+    },
+    {
+      "path": ".agents/skills/connect-pieces/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "4162db22e0073f7047760935fc807562dfc2b99bd3a979d9775635e1157abb10",
+      "source_checkout_sha256": "f01f3098b940de00e67f3d69217cc95b206d8f7118437ec6053e32135c64f924",
+      "export_sha256": "4162db22e0073f7047760935fc807562dfc2b99bd3a979d9775635e1157abb10"
+    },
+    {
+      "path": ".agents/skills/fix-bug/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "ba1708b85b9f4dd8e139a990fd71dfaf8b5a8783744116d90d14ce13278e6fd9",
+      "source_checkout_sha256": "5862e6fac030814f302cdb6f28397a2c88f6b723f16c850089df801cf66150d8",
+      "export_sha256": "ba1708b85b9f4dd8e139a990fd71dfaf8b5a8783744116d90d14ce13278e6fd9"
+    },
+    {
+      "path": ".agents/skills/go-live/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "e22c694a2dd2247248a23633fe1e019c0ec1f71bf01696dbf3b87cfbc3924b6e",
+      "source_checkout_sha256": "195d03054a1a8cd1cf2444cdec64f716fba70454c23f393d271f8c9719587f89",
+      "export_sha256": "e22c694a2dd2247248a23633fe1e019c0ec1f71bf01696dbf3b87cfbc3924b6e"
+    },
+    {
+      "path": ".agents/skills/health-check/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "1eea2768e0cdd54c2de582f0cc03d019e2153550542d12172817f262d9f6b826",
+      "source_checkout_sha256": "4dbc0dade626f2477f6ce1aa2971f54c5b71038000f0fc27118bdb9f94798eb6",
+      "export_sha256": "1eea2768e0cdd54c2de582f0cc03d019e2153550542d12172817f262d9f6b826"
+    },
+    {
+      "path": ".agents/skills/plan-project/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "25d1e655e9d99c51ffe269df8db42303669f3f75bc44db879b2ab96250ae3208",
+      "source_checkout_sha256": "31c25c9a9304e9a948eb5e69dfc720abf6ad19ccfa1265ca9235846ab31a40b3",
+      "export_sha256": "25d1e655e9d99c51ffe269df8db42303669f3f75bc44db879b2ab96250ae3208"
+    },
+    {
+      "path": ".agents/skills/show-dashboard/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "8f38b9ad0c338e53385a642127c4c6c4f09548d0859b5486c408ddf2986b63c1",
+      "source_checkout_sha256": "fb13f05cb29060d724b171bdaf878b9b54f16bbdb68a0148fcd71959959cbb5f",
+      "export_sha256": "8f38b9ad0c338e53385a642127c4c6c4f09548d0859b5486c408ddf2986b63c1"
+    },
+    {
+      "path": ".agents/skills/status-report/SKILL.md",
+      "action": "retain",
+      "source_blob_sha256": "c82c080700139eed7536ea3f3ff83c0547911710c2806e8d62bb48da792a84f4",
+      "source_checkout_sha256": "c82c080700139eed7536ea3f3ff83c0547911710c2806e8d62bb48da792a84f4",
+      "export_sha256": "c82c080700139eed7536ea3f3ff83c0547911710c2806e8d62bb48da792a84f4"
+    },
+    {
+      "path": ".gitignore",
+      "action": "retain",
+      "source_blob_sha256": "a074353bdb22a71b4b1a700e412257556a34f263cf833fa1ace679d23434c25d",
+      "source_checkout_sha256": "f619ad27962ed9b545dfb0b51532daef7f45ab8f5fb5f7dd982ba4db873d020c",
+      "export_sha256": "a074353bdb22a71b4b1a700e412257556a34f263cf833fa1ace679d23434c25d"
+    },
+    {
+      "path": "AGENTS.md",
+      "action": "retain",
+      "source_blob_sha256": "1710c5a99930fb6762941c3c797754c82f73dba0d191bf60e866cbe6841297ce",
+      "source_checkout_sha256": "054fd8a87e8b197cd1a5e7587abf0240adb082cb73b9c75b9afa18c6e636d68b",
+      "export_sha256": "1710c5a99930fb6762941c3c797754c82f73dba0d191bf60e866cbe6841297ce"
+    },
+    {
+      "path": "DECISION_BRIEF.md",
+      "action": "reset-in-export",
+      "source_blob_sha256": "34783551906942ec8e8543e0e281d58ccef61b560f0c83f038f5076547e5c1bb",
+      "source_checkout_sha256": "6bb4409c5ed54d41db22ddc61c2d50eb2e8241ef7545331fff7e508ea0e1c420",
+      "export_sha256": "7a0e2581099998cdc8f74386b98a2a29197235009080b72997b5a5040ca62461"
+    },
+    {
+      "path": "HANDOVER.md",
+      "action": "reset-in-export",
+      "source_blob_sha256": "189476ecc97c2236c594812c953ba06ec9f4368a8154bc7229fb35743dac7813",
+      "source_checkout_sha256": "189476ecc97c2236c594812c953ba06ec9f4368a8154bc7229fb35743dac7813",
+      "export_sha256": "6c1c8a00a6abab91ae8a4f98f598b2f519702db51cba54ed20c37a09a762405f"
+    },
+    {
+      "path": "LITE_TRIAL.md",
+      "action": "retain",
+      "source_blob_sha256": "92db1fae050df60a1f24e3eabd8a3731520ea0ecb29c0dcf205e85a2ba05f6dd",
+      "source_checkout_sha256": "bf6b5619777d360b3916bd3b049769663275ba34738f1b1e9615feacd7085c94",
+      "export_sha256": "92db1fae050df60a1f24e3eabd8a3731520ea0ecb29c0dcf205e85a2ba05f6dd"
+    },
+    {
+      "path": "ORCHESTRATION_BOLT-ON.md",
+      "action": "retain",
+      "source_blob_sha256": "dd791af6760ffb06fc60cd97fed554e80401f0f15c0b414cf1a583ac1fb4599d",
+      "source_checkout_sha256": "dd791af6760ffb06fc60cd97fed554e80401f0f15c0b414cf1a583ac1fb4599d",
+      "export_sha256": "dd791af6760ffb06fc60cd97fed554e80401f0f15c0b414cf1a583ac1fb4599d"
+    },
+    {
+      "path": "Open dashboard.cmd",
+      "action": "retain",
+      "source_blob_sha256": "fce45bd2dd38d83284d1738d0156c373c05e436857301ed81820f428eaa37666",
+      "source_checkout_sha256": "2a2205bd499504f76a0d1d35a5523f882589f5284e7c77232dc8293676277f52",
+      "export_sha256": "fce45bd2dd38d83284d1738d0156c373c05e436857301ed81820f428eaa37666"
+    },
+    {
+      "path": "PROJECT_RULES.md",
+      "action": "reset-in-export",
+      "source_blob_sha256": "a623e33c9360ba0a28d83400e36216479c8c8d78efaae764c15ea4bbed91953e",
+      "source_checkout_sha256": "b2859a3ce381c2b767da09a1002deb0dc9e223dccb5c3a6773c8eec22e1d9e8a",
+      "export_sha256": "507e304cafd9a29bbe2c32afc1651692ad5be2e396285b142b805fcb67fa1111"
+    },
+    {
+      "path": "PROMPTS.md",
+      "action": "retain",
+      "source_blob_sha256": "b6f11412e880a6e5ffa40ec561a2fa485b5ec7131e867ef95e507893f2cd5409",
+      "source_checkout_sha256": "b6f11412e880a6e5ffa40ec561a2fa485b5ec7131e867ef95e507893f2cd5409",
+      "export_sha256": "b6f11412e880a6e5ffa40ec561a2fa485b5ec7131e867ef95e507893f2cd5409"
+    },
+    {
+      "path": "README.md",
+      "action": "reset-in-export",
+      "source_blob_sha256": "77bf0d2e6e4ab65a45609af528f518ac76bd87c2fcf5d52f067e64f413a37902",
+      "source_checkout_sha256": "77bf0d2e6e4ab65a45609af528f518ac76bd87c2fcf5d52f067e64f413a37902",
+      "export_sha256": "5f5a5bec5a5733a3aed021d711f4b1b968d65d9aeb4d471d0f784ed85e530cba"
+    },
+    {
+      "path": "ROADMAP.md",
+      "action": "reset-in-export",
+      "source_blob_sha256": "c8596c507672d468e3562a8dd12a7f6e13f798292e8a230add5dd51ab42098b2",
+      "source_checkout_sha256": "c8596c507672d468e3562a8dd12a7f6e13f798292e8a230add5dd51ab42098b2",
+      "export_sha256": "1baacb95268899f18591e963c5dc9ebd3d6ca573abf2d4051f6debf383406106"
+    },
+    {
+      "path": "SETUP_CHECK.md",
+      "action": "retain",
+      "source_blob_sha256": "8b8574e9fd49fbd5280cff96e8b7173bcb931c4c2231eb156d4dd10deb5583eb",
+      "source_checkout_sha256": "8b8574e9fd49fbd5280cff96e8b7173bcb931c4c2231eb156d4dd10deb5583eb",
+      "export_sha256": "8b8574e9fd49fbd5280cff96e8b7173bcb931c4c2231eb156d4dd10deb5583eb"
+    },
+    {
+      "path": "STATUS.md",
+      "action": "reset-in-export",
+      "source_blob_sha256": "207b3ca520a8f2f2c2135568854965b08c25f8bdefb2a233fb20577b5cbe91fb",
+      "source_checkout_sha256": "d7b2ac170857dddd50cb9ae5aad94829830186320ccfbd07c494f6757fd710b9",
+      "export_sha256": "0f50eda033857197cae5f79c3128c3a9eab7826d8420bc7239a5e07e723bd28b"
+    },
+    {
+      "path": "TECH_STACK.md",
+      "action": "retain",
+      "source_blob_sha256": "38e8238c1b2e4f0e629d63bf0fac54fd901d44f1870d731e24e99bc8865cc350",
+      "source_checkout_sha256": "ff35968de785c64c4b00461bd6ddd9e0bc7386896cb89b4a49295afcf317d693",
+      "export_sha256": "38e8238c1b2e4f0e629d63bf0fac54fd901d44f1870d731e24e99bc8865cc350"
+    },
+    {
+      "path": "TESTING_STRATEGY.md",
+      "action": "retain",
+      "source_blob_sha256": "19af81085fc295e59e11372f30d09c79640813f1b50e6073782ff980d299b3da",
+      "source_checkout_sha256": "f542736299aeca9824c33ca4e1c56ab92eed576f953f79802c8875bd4a02db08",
+      "export_sha256": "19af81085fc295e59e11372f30d09c79640813f1b50e6073782ff980d299b3da"
+    },
+    {
+      "path": "dashboard.html",
+      "action": "retain",
+      "source_blob_sha256": "1fbb52d3f1d93bdbbe99b0501437534e3c53618b99ce35115e84abfce3093564",
+      "source_checkout_sha256": "8776f5c496e55671e8ef5761c71b880fbce735d38833bac815610ece1883cf3a",
+      "export_sha256": "1fbb52d3f1d93bdbbe99b0501437534e3c53618b99ce35115e84abfce3093564"
+    },
+    {
+      "path": "dashboard.py",
+      "action": "retain",
+      "source_blob_sha256": "fe01a8623b5d824ed71f859f4e5276ce8da7cf9432adac1f7e12c96e7ca87862",
+      "source_checkout_sha256": "da5b472f9047eef1757c38dc563efe34b168ece2825f8bd9e08c7023c69c5eb0",
+      "export_sha256": "fe01a8623b5d824ed71f859f4e5276ce8da7cf9432adac1f7e12c96e7ca87862"
+    },
+    {
+      "path": "docs/architecture/ARCHITECTURE.md",
+      "action": "retain",
+      "source_blob_sha256": "652767800eea81fb2c327f0aa16eaadeeda10b94d49fbe798bd74dd799ef7152",
+      "source_checkout_sha256": "4506346bee4f810dc3c555da2b68bd9218d91153c5eb1b4f877da7aafc480beb",
+      "export_sha256": "652767800eea81fb2c327f0aa16eaadeeda10b94d49fbe798bd74dd799ef7152"
+    },
+    {
+      "path": "docs/architecture/decisions/.gitkeep",
+      "action": "retain",
+      "source_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_checkout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/contracts/.gitkeep",
+      "action": "retain",
+      "source_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_checkout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/decisions/.gitkeep",
+      "action": "retain",
+      "source_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_checkout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/decisions/DB-030-routine-backup-confirmations.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "f2d78568463c72cc864e75773060f521a8433bdf5fc8d29ad90594d971b0f37e",
+      "source_checkout_sha256": "f2d78568463c72cc864e75773060f521a8433bdf5fc8d29ad90594d971b0f37e",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-031-sidebar-auto-build-replanning.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "605e0880caa2d22331ca952f398f566ca6d5d43d79415465ae1df047be0b3d31",
+      "source_checkout_sha256": "605e0880caa2d22331ca952f398f566ca6d5d43d79415465ae1df047be0b3d31",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-032-auto-build-permission.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "ff3efe68b9ccf5a42968d17d5c192c4803f77cee6e666efbc004aef2e6f6de8b",
+      "source_checkout_sha256": "ff3efe68b9ccf5a42968d17d5c192c4803f77cee6e666efbc004aef2e6f6de8b",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-033-auto-build-activity-entry.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "32ac53c654ff0a13579b765658df3a3ed93ce09763344b0fef161cb9eabe7f8e",
+      "source_checkout_sha256": "32ac53c654ff0a13579b765658df3a3ed93ce09763344b0fef161cb9eabe7f8e",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-034-auto-build-parent-reporting.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "39d2ad2c3a8497f09c2bc9a2cc3c43c50b88eb7f7a88334a7c15f202bc59bdcd",
+      "source_checkout_sha256": "39d2ad2c3a8497f09c2bc9a2cc3c43c50b88eb7f7a88334a7c15f202bc59bdcd",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-035-harness-consistency.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "3d56583a7f507920a8de6e42c64c9269681c2818a722b573654b480795cfb8a2",
+      "source_checkout_sha256": "3d56583a7f507920a8de6e42c64c9269681c2818a722b573654b480795cfb8a2",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-036-subagent-auto-build.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "e33d3f789796010431288d2428fd575d5e5e779b52eb4312ca1d9db4f1077e5a",
+      "source_checkout_sha256": "e33d3f789796010431288d2428fd575d5e5e779b52eb4312ca1d9db4f1077e5a",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-037-auto-build-backup-consent.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "43196e31dd029a69a9b6a03399b9c21e1a09dccc05474fca0ebbecbba03bdb39",
+      "source_checkout_sha256": "43196e31dd029a69a9b6a03399b9c21e1a09dccc05474fca0ebbecbba03bdb39",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-038-backup-privacy-cleanup.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "9d4f2dbc1380c1e2bb06301e6c1fb75f5a373a1fd89470fe8933b53dffd88cdc",
+      "source_checkout_sha256": "f7ee2a0241d2ea30dd75ed61e7166eb8a7a90c3a67b5f41b7e6e120ed9aac2a3",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-039-question-waiting-recovery.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "d350f62a8d91b1452e2b9e939b0ff19c8456574f1efd5c9be267e553037616bf",
+      "source_checkout_sha256": "d350f62a8d91b1452e2b9e939b0ff19c8456574f1efd5c9be267e553037616bf",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-040-short-auto-build-confirmation.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "29c6716c0646879183d6ed920a62b782799d844e4656e623eb365770f161be16",
+      "source_checkout_sha256": "fc6f77daaa8cb1068cc296aa7838f7b98499ff497d7f8f0da66613f683812e7d",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-041-check-harness-skill.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "72e975ed09f09de92ab451866de4dceaf58b30245ac5de4916b3d94ecca74060",
+      "source_checkout_sha256": "72e975ed09f09de92ab451866de4dceaf58b30245ac5de4916b3d94ecca74060",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-042-task-completion-reporting.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "3a9b8bf6498f28e16aa191cbad8633f1ae587060521255c42416693e50fd78fc",
+      "source_checkout_sha256": "3a9b8bf6498f28e16aa191cbad8633f1ae587060521255c42416693e50fd78fc",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-043-verification-record-validation.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "716afedba6b38c82ec022e7c03277ea3eadc974dbd4bbc50ef29abaaa5eae07b",
+      "source_checkout_sha256": "716afedba6b38c82ec022e7c03277ea3eadc974dbd4bbc50ef29abaaa5eae07b",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-044-bounded-specialists.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "9fa556f61bd3cc37218695444632aded2befa41e00c572af4c38029f45680b52",
+      "source_checkout_sha256": "ae5374127cc7a9a5d3dee39cb682c78ad492a1ff40bdd44ff99d79e720d997ff",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-045-focused-planning.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "04f202d1521b5267fb520222558d6f9a50b17b8dde12b30610f714bf5e309e66",
+      "source_checkout_sha256": "2dc2bbf0fa87c32aa0a6ea43e9077bbade74ef34ae43bd8836e056c9b64417e0",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/DB-046-bounded-edge-case-reviews.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "c19f702156cdc4c03df96d0e42b99418c2c892731afe7b87432700a85aded6b0",
+      "source_checkout_sha256": "4be6e6dee30010582bae781709212b7f284c1cfb1a1fe4cafe4432af5b47e3ea",
+      "export_sha256": null
+    },
+    {
+      "path": "docs/decisions/README.md",
+      "action": "retain",
+      "source_blob_sha256": "fc8d850dc86ab13bca8b76ead89ea09c8c490b83166145705e6337513bc18690",
+      "source_checkout_sha256": "4a1d59da689a244ae9fe32088600977b74c218b37857aba39d037273e305703e",
+      "export_sha256": "fc8d850dc86ab13bca8b76ead89ea09c8c490b83166145705e6337513bc18690"
+    },
+    {
+      "path": "docs/requirements/.gitkeep",
+      "action": "retain",
+      "source_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_checkout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harness/01-authority.md",
+      "action": "retain",
+      "source_blob_sha256": "137edb8377ecd961879a729513389a941f76b30f2a6550519940508499b35104",
+      "source_checkout_sha256": "e2fe821ee095b7549cae56991e1c4a6395724a8008889769628712f3003db6fa",
+      "export_sha256": "137edb8377ecd961879a729513389a941f76b30f2a6550519940508499b35104"
+    },
+    {
+      "path": "harness/02-documentation.md",
+      "action": "retain",
+      "source_blob_sha256": "10c5e71ad42b5cb7e90eccee43204a2c9d93fda39fad80ac602a576e1f540cdf",
+      "source_checkout_sha256": "606d5608a832de05c7119c43ed87dc918a67e89d0f96eff7d5955b8a6b7fd4c9",
+      "export_sha256": "10c5e71ad42b5cb7e90eccee43204a2c9d93fda39fad80ac602a576e1f540cdf"
+    },
+    {
+      "path": "harness/03-approvals.md",
+      "action": "retain",
+      "source_blob_sha256": "8484940551434aaa5758551419d72d8bda6f7537d2335ffd70cbe9b495d6b0d2",
+      "source_checkout_sha256": "f2d7569f7d70d15819216b6a792875284793239bb3d7c14e16f7edfad9bff6f8",
+      "export_sha256": "8484940551434aaa5758551419d72d8bda6f7537d2335ffd70cbe9b495d6b0d2"
+    },
+    {
+      "path": "harness/04-operating-model.md",
+      "action": "retain",
+      "source_blob_sha256": "fd46a3a1acde565b8014234dd1a7e8d136b94d3e0024969368ea0583f82a1a2c",
+      "source_checkout_sha256": "fd46a3a1acde565b8014234dd1a7e8d136b94d3e0024969368ea0583f82a1a2c",
+      "export_sha256": "fd46a3a1acde565b8014234dd1a7e8d136b94d3e0024969368ea0583f82a1a2c"
+    },
+    {
+      "path": "harness/05-records.md",
+      "action": "retain",
+      "source_blob_sha256": "52ceb917b00a3015083e6c38a8ac73d452f976b75de353e8fab767fd971f599c",
+      "source_checkout_sha256": "edf6795b367aeadb2a1ab4e85707c26c2421a5c01f55395ed87c979820c7c652",
+      "export_sha256": "52ceb917b00a3015083e6c38a8ac73d452f976b75de353e8fab767fd971f599c"
+    },
+    {
+      "path": "harness/06-requirements.md",
+      "action": "retain",
+      "source_blob_sha256": "8779fa3807b04d2994e6a7523551668c3642eb2522ea923657f1c7b54e527326",
+      "source_checkout_sha256": "ac4a01dca47c106ebcbdeb27d98edff863408205dbb221210af77bf2ebe10660",
+      "export_sha256": "8779fa3807b04d2994e6a7523551668c3642eb2522ea923657f1c7b54e527326"
+    },
+    {
+      "path": "harness/07-changes.md",
+      "action": "retain",
+      "source_blob_sha256": "322db0d32bcb9c276cfb83af9f50218113399985325b6c9788068451ef482324",
+      "source_checkout_sha256": "dd7533a17e7f049e897c7745e5f4f86f834a4955c9aba5315d51e037640f11a5",
+      "export_sha256": "322db0d32bcb9c276cfb83af9f50218113399985325b6c9788068451ef482324"
+    },
+    {
+      "path": "harness/08-modules.md",
+      "action": "retain",
+      "source_blob_sha256": "58e901c1b0a03a5339654696807378444cdd2e174964ba6ad9e8bed441d0a965",
+      "source_checkout_sha256": "58e901c1b0a03a5339654696807378444cdd2e174964ba6ad9e8bed441d0a965",
+      "export_sha256": "58e901c1b0a03a5339654696807378444cdd2e174964ba6ad9e8bed441d0a965"
+    },
+    {
+      "path": "harness/09-completion.md",
+      "action": "retain",
+      "source_blob_sha256": "ded542bf3909e59ac9782971e737aa5189c22c884b362519682903d08bffb818",
+      "source_checkout_sha256": "2869ec45055146812be416b3b3803eea267fdce90276385bed03be42894f59d3",
+      "export_sha256": "ded542bf3909e59ac9782971e737aa5189c22c884b362519682903d08bffb818"
+    },
+    {
+      "path": "harness/10-autonomy.md",
+      "action": "retain",
+      "source_blob_sha256": "352caaf4669caa26f7d1831a7340056b239c32cdb45274a53561db2029e47626",
+      "source_checkout_sha256": "486bb3d6bac939882cd0c684540a9e96aa205f133ce002b713df7f6e29e47fb7",
+      "export_sha256": "352caaf4669caa26f7d1831a7340056b239c32cdb45274a53561db2029e47626"
+    },
+    {
+      "path": "harness/11-spending.md",
+      "action": "retain",
+      "source_blob_sha256": "985f2e51adba7ecc85548f4b9f0a1994ddec9b843ec36bcf9e08e0f9a69c832e",
+      "source_checkout_sha256": "ca23ade541c6f5c3f3b3bc2363a0fac2710e982d686874ea2320f05b2c8033a8",
+      "export_sha256": "985f2e51adba7ecc85548f4b9f0a1994ddec9b843ec36bcf9e08e0f9a69c832e"
+    },
+    {
+      "path": "harness/12-recovery.md",
+      "action": "retain",
+      "source_blob_sha256": "ea757cd525d65a7c7ff493655f27c3afb5ff85724604e72c9b6fe9e6e290bb23",
+      "source_checkout_sha256": "d659c5a550f80da50ed9d7136990fad86015e69364e7863efd1d40e9e0db53e4",
+      "export_sha256": "ea757cd525d65a7c7ff493655f27c3afb5ff85724604e72c9b6fe9e6e290bb23"
+    },
+    {
+      "path": "harness/13-debugging.md",
+      "action": "retain",
+      "source_blob_sha256": "83ebf5b0d074410fe6cac212d6a75b3a36c17e2c6c0aa2882c01a757de728130",
+      "source_checkout_sha256": "169f80c55c312c83d2e19a118ae116f6b473c612e91bf6f92b52ec0663defdf9",
+      "export_sha256": "83ebf5b0d074410fe6cac212d6a75b3a36c17e2c6c0aa2882c01a757de728130"
+    },
+    {
+      "path": "harness/14-integration.md",
+      "action": "retain",
+      "source_blob_sha256": "cd4e976328e6ef64438e88f038f14c0f5e62f7452028f7be09457a6c7a798f46",
+      "source_checkout_sha256": "c7233d06a04e45b7be7626bf77833292b16e5e143e0dd1bd70a02f1f4968728b",
+      "export_sha256": "cd4e976328e6ef64438e88f038f14c0f5e62f7452028f7be09457a6c7a798f46"
+    },
+    {
+      "path": "harness/15-security.md",
+      "action": "retain",
+      "source_blob_sha256": "1028b7a9bb0bed6449fb102323fd9ce65d26b9d5d6ad7f6d2dbbd8a506d1f91e",
+      "source_checkout_sha256": "7790540073ca0676a2fe4a0ca6567f46fc7d0cedcc6cbd2d72b3718f5c620553",
+      "export_sha256": "1028b7a9bb0bed6449fb102323fd9ce65d26b9d5d6ad7f6d2dbbd8a506d1f91e"
+    },
+    {
+      "path": "harness/16-sessions.md",
+      "action": "retain",
+      "source_blob_sha256": "f68eda4325364b3207606c88f54a279061042ac418daf8711b8c906b38c4b492",
+      "source_checkout_sha256": "40f3fe6e77c03d04e277786d3d34c53027cf2c5a0cbd149047743c658388c9fb",
+      "export_sha256": "f68eda4325364b3207606c88f54a279061042ac418daf8711b8c906b38c4b492"
+    },
+    {
+      "path": "harness/17-communication.md",
+      "action": "retain",
+      "source_blob_sha256": "d3e5fe29557a3dd9951ae857888fee035fe3b98cbe6da610f8db2008f5335761",
+      "source_checkout_sha256": "d3e5fe29557a3dd9951ae857888fee035fe3b98cbe6da610f8db2008f5335761",
+      "export_sha256": "d3e5fe29557a3dd9951ae857888fee035fe3b98cbe6da610f8db2008f5335761"
+    },
+    {
+      "path": "harness/18-model-selection.md",
+      "action": "retain",
+      "source_blob_sha256": "b982eb55c9062996e489a7b0e4a545278c5015dce5e5f696ffee6b5c0164f6a5",
+      "source_checkout_sha256": "b982eb55c9062996e489a7b0e4a545278c5015dce5e5f696ffee6b5c0164f6a5",
+      "export_sha256": "b982eb55c9062996e489a7b0e4a545278c5015dce5e5f696ffee6b5c0164f6a5"
+    },
+    {
+      "path": "harness/CHANGELOG.md",
+      "action": "retain",
+      "source_blob_sha256": "28c60f3a326823a95677d4243356f3f7e1002b1a2341af3ca188811ec4a4a6a5",
+      "source_checkout_sha256": "c3c5e49e784b5ff4c16595fe8a31e2f0eb58151e7e8b8ad48c419b72df37b272",
+      "export_sha256": "28c60f3a326823a95677d4243356f3f7e1002b1a2341af3ca188811ec4a4a6a5"
+    },
+    {
+      "path": "harness/LOADING.md",
+      "action": "retain",
+      "source_blob_sha256": "a05484a31b635da804debc7edf655b3378d26aa69923a091ad89424e547c541b",
+      "source_checkout_sha256": "0bea62d0e0a7f2af2b3e25ab94e1a024f29954182caeae2e3ca2653c2b5a6f3a",
+      "export_sha256": "a05484a31b635da804debc7edf655b3378d26aa69923a091ad89424e547c541b"
+    },
+    {
+      "path": "harness/RECORD_VALIDATION.md",
+      "action": "retain",
+      "source_blob_sha256": "9c2ed837fd358ef30426e473e9a3b95e45aaabcb6de4f2f50472ed4e0c22f149",
+      "source_checkout_sha256": "9c2ed837fd358ef30426e473e9a3b95e45aaabcb6de4f2f50472ed4e0c22f149",
+      "export_sha256": "9c2ed837fd358ef30426e473e9a3b95e45aaabcb6de4f2f50472ed4e0c22f149"
+    },
+    {
+      "path": "harness/tests/test_validate_records.py",
+      "action": "retain",
+      "source_blob_sha256": "16fb4f38c5cbd8c6987d5f97d3d54e7608061e26300fe15203ef4566679b732c",
+      "source_checkout_sha256": "16fb4f38c5cbd8c6987d5f97d3d54e7608061e26300fe15203ef4566679b732c",
+      "export_sha256": "16fb4f38c5cbd8c6987d5f97d3d54e7608061e26300fe15203ef4566679b732c"
+    },
+    {
+      "path": "harness/validate_records.py",
+      "action": "retain",
+      "source_blob_sha256": "634450bc274d91616711a0e8239efe2af3211a663bc5c3617dc916ebe7a0c9cd",
+      "source_checkout_sha256": "634450bc274d91616711a0e8239efe2af3211a663bc5c3617dc916ebe7a0c9cd",
+      "export_sha256": "634450bc274d91616711a0e8239efe2af3211a663bc5c3617dc916ebe7a0c9cd"
+    },
+    {
+      "path": "modules/.gitkeep",
+      "action": "retain",
+      "source_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_checkout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "modules/auto-build-entry/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "9600e16349385daff5971bdc3531e4295be03829880e324b335b0f27c98ecc9d",
+      "source_checkout_sha256": "c8de64e948e40143d03858bb0d1964f27061e5c74d96136ce21a2e76466d5eae",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-entry/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "d9f157166cc2abb880fac6283fe6870be2667f6024620c0e7f3abd8951b8654a",
+      "source_checkout_sha256": "d9f157166cc2abb880fac6283fe6870be2667f6024620c0e7f3abd8951b8654a",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-entry/REPORTING_PROPOSAL.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "0acd8c01c0e2cf4b39d5706821add8a8f266b71a59d1f7a9e31a37a8fa286a33",
+      "source_checkout_sha256": "b5a4d3c3f2fb437c3b409d8fbcf2f8c2f089d4b2a9c50654f1140ac62aa8cb93",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-entry/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "0ea6b1d92dada50893a430403394a5d20a5c82088384da1f87eadd55a3ab102a",
+      "source_checkout_sha256": "7d8f76a25939d9efef572f57c272aa9f80faa28d8929ababeb08cab159cb4961",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-entry/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "1b9c7e827001b97cdb1ee6a0ac5b3fca8d9fd6b41a3bb2e67e8e056629d848f6",
+      "source_checkout_sha256": "fb0ad47d102df1c107ce8c7072c01918ccea42b45f19d70720fe1717d41e5b83",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-permission/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "b9dedf8c6be891cf5d932d2b3841d5770c62b31471d55191494c0b06baece3aa",
+      "source_checkout_sha256": "b9dedf8c6be891cf5d932d2b3841d5770c62b31471d55191494c0b06baece3aa",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-permission/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "3f2e3b0fb65e9d2a9a09cbd9f1a3f9503dc5b838c610e853957e5678d68de08a",
+      "source_checkout_sha256": "3f2e3b0fb65e9d2a9a09cbd9f1a3f9503dc5b838c610e853957e5678d68de08a",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-permission/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "2284ec89580420a71429dc17c2860e3573a51813e8711e6c46434dbd5a9e695d",
+      "source_checkout_sha256": "2284ec89580420a71429dc17c2860e3573a51813e8711e6c46434dbd5a9e695d",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-permission/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "6abc9ee37967b19bb8cc038b667aa6529d72604f7d4e21d0e59e25d2ccd3a57d",
+      "source_checkout_sha256": "6abc9ee37967b19bb8cc038b667aa6529d72604f7d4e21d0e59e25d2ccd3a57d",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-subagents/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "01f1e7ab0e2226ed91dc3a2bda6a0a713e2872329992886febd6feee03d4a5cb",
+      "source_checkout_sha256": "01f1e7ab0e2226ed91dc3a2bda6a0a713e2872329992886febd6feee03d4a5cb",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-subagents/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "3c0ff1371a588259120cb12f290d322032280cf019ff0246a0ab7ac3d0bbad18",
+      "source_checkout_sha256": "c2c2107e469882c93e0377bd6a5e72ab863e912be6be7d44cc335d973db2c997",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-subagents/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "cdc969094af7cb9073ad84e0c348f5b743730b8f132bae255b4dd63bcb9c6873",
+      "source_checkout_sha256": "cdc969094af7cb9073ad84e0c348f5b743730b8f132bae255b4dd63bcb9c6873",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/auto-build-subagents/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "5843d957761bd027d1b86f83fffadb9e6c46be498f6eb412c387e0c28e62cdbf",
+      "source_checkout_sha256": "5843d957761bd027d1b86f83fffadb9e6c46be498f6eb412c387e0c28e62cdbf",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/backup-confirmations/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "79d1217ed349717caf09d7b68d0cccd93df116230996095a8585c6f60e6d3996",
+      "source_checkout_sha256": "79d1217ed349717caf09d7b68d0cccd93df116230996095a8585c6f60e6d3996",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/backup-confirmations/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "10e27758116902da7349a31b63a3b5e1d1c7f40020f29b6614c16b0bd3da520e",
+      "source_checkout_sha256": "10e27758116902da7349a31b63a3b5e1d1c7f40020f29b6614c16b0bd3da520e",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/backup-confirmations/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "1027e41e6225c981a76f7e14800aad601acffcef738c7a16d673512c88433e2c",
+      "source_checkout_sha256": "1027e41e6225c981a76f7e14800aad601acffcef738c7a16d673512c88433e2c",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/backup-confirmations/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "00023cb984899f0b19f72f6ae7c4e855f513994ebedd6a6667c752a40aeaf4a2",
+      "source_checkout_sha256": "00023cb984899f0b19f72f6ae7c4e855f513994ebedd6a6667c752a40aeaf4a2",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/backup-run-consent/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "c208fbdf269e51e1cd935b66d85254bb82ab40ef5ef6d711ef0cd8c643fb4307",
+      "source_checkout_sha256": "c208fbdf269e51e1cd935b66d85254bb82ab40ef5ef6d711ef0cd8c643fb4307",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/backup-run-consent/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "70c5bae905b56a0e7c103f852248db893d6ac5014beeb434fad4fb507922ca3a",
+      "source_checkout_sha256": "70c5bae905b56a0e7c103f852248db893d6ac5014beeb434fad4fb507922ca3a",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/backup-run-consent/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "2aba66b19e98dcf1886a95c5947c573a8366604fbb552f27678e77c671dcf48f",
+      "source_checkout_sha256": "2aba66b19e98dcf1886a95c5947c573a8366604fbb552f27678e77c671dcf48f",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/backup-run-consent/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "ea99217f87af7a4e4687f0d649d1a6eeedcbf4d6b9b98be09a16eeefac9273e8",
+      "source_checkout_sha256": "385a3734f6322690993e6678db4f7ea4da547ba7a528c46da342c6cc2ad1c366",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/edge-case-reviews/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "775de7d6d65ebb581139da806d4b5cda8383635220a5b6a72ddc8b8dfb87f146",
+      "source_checkout_sha256": "6dc2bfc298df4e88a368c36de59f321c25d557706050fd5f7bbfaf5e6b50af0c",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/edge-case-reviews/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "e8386eece3ba2a86f82b376a1d5736be86de6e5e7cc65cee9c74e97bf6282b49",
+      "source_checkout_sha256": "722dc7d8f5d4b6e37a95877cecd9fdf2e2db1230429b579044aa6d77224429b6",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/edge-case-reviews/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "ba260ea6647106e75eaa4dbebc848afddedeb5cc83aa36c1b52667a86aad0ab9",
+      "source_checkout_sha256": "0f93e69a3dcff02d78260383d5092f51a41de855e87356f631091e0abc2eb6c5",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/edge-case-reviews/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "bb9ebae168341b5136b630ff23e25cf2dbb7c22eba6f3c7350ae3da66efa2928",
+      "source_checkout_sha256": "458388b19697083a520ba5152adf6108601ab6976f76e2839b6a1532443118da",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/edge-case-reviews/manifest.json",
+      "action": "omit-from-export",
+      "source_blob_sha256": "0c8bd7d7a631d39143da2e26d3e935f7855d61d30cd031d9ee878067fab16671",
+      "source_checkout_sha256": "38e469b2bc93f72e58a17ef71675f1e68939720ac70afd9c840abad95e11c446",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/focused-planning/DRAFT_BRIEF.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "49c04dabd2783a8ba2cd41b422caaeaec915448d37a418001e0f2fc88b15787d",
+      "source_checkout_sha256": "bcaeb4aec2743cb69186dc985bb287394f09555358228fe954b65d875df98002",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/focused-planning/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "9ba5d184737032ce1395f4b5976a35fb15170f74a5ebb100266dd05e444b7b97",
+      "source_checkout_sha256": "dd9361c1a9717c452bfed6797e749ccb7de3a1db5a76f2db90efbf27f40badaa",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/focused-planning/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "6d04e608b82e1275f1d533b7a30732076088230fe1ad15196d0fc4385bb272c7",
+      "source_checkout_sha256": "6d04e608b82e1275f1d533b7a30732076088230fe1ad15196d0fc4385bb272c7",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/focused-planning/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "9df413a2ccf23a1d531449345fce589c32b83fbb12fa559f3ec284ddd42e5f7b",
+      "source_checkout_sha256": "d033da875c5f226ab2b0ad105168f7de8ddc57466d176c7ad9699b612b7c4fe6",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/harness-consistency/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "cd06b2cf85aa6fa87f7156d1fe8b29ba650e70add7f69b5b1218ce20eebfe8d9",
+      "source_checkout_sha256": "cd06b2cf85aa6fa87f7156d1fe8b29ba650e70add7f69b5b1218ce20eebfe8d9",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/harness-consistency/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "0511a57c1d65f40da099248d32da75405ad5e14846e728b4912a8639a08fc1c9",
+      "source_checkout_sha256": "ced58e6bdad1afe20ed7adafa0de737312059cb7f3f5bdaa55b59d921773b5df",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/harness-consistency/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "8909d47bbda968bc4ca8ffbf45671dafd8ead593ef179e6ef761b54fcc68c1eb",
+      "source_checkout_sha256": "8909d47bbda968bc4ca8ffbf45671dafd8ead593ef179e6ef761b54fcc68c1eb",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/harness-consistency/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "26062d2939b92f1a1debd0183d9e6089a1a1c23de66c1e7abb8096834daf8f53",
+      "source_checkout_sha256": "2402e72d53398808b8b7954b9f6cf8903e4748753073ce86b769101feb44d4ef",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/harness-review-skill/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "7ae1318d908c8423ff450ac985382993dac5d41b84c0d4b690f842a2584d0cd1",
+      "source_checkout_sha256": "7ae1318d908c8423ff450ac985382993dac5d41b84c0d4b690f842a2584d0cd1",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/harness-review-skill/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "96166bed83a6a6a836a02a2689e8da51d1e180814104700513233b2a62bfe00d",
+      "source_checkout_sha256": "91adba58d90cf9fb35d5455608e33cac8751fc6b901dae8ce2ce50ffb0edefe5",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/harness-review-skill/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "24312d37f464ab4d13d87b87653eeb3f150f05879789119bfc67e7faa399189f",
+      "source_checkout_sha256": "24312d37f464ab4d13d87b87653eeb3f150f05879789119bfc67e7faa399189f",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/harness-review-skill/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "7fffdbe286bcb1814c3a54795ae75d035990665f0fd4da1ac2af9d90b4fb8380",
+      "source_checkout_sha256": "9dafcf6e7a48ca2cacf48e0d2a21c5e7cbf86c1c4c431b31b66cfd14217a2001",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/privacy-cleanup/COMMIT_MAP.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "5fe58af6f477f7e16d3c6924ca8e0e699669501a1b737d49750a15f45e48bcf8",
+      "source_checkout_sha256": "5fe58af6f477f7e16d3c6924ca8e0e699669501a1b737d49750a15f45e48bcf8",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/privacy-cleanup/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "94d0951e6a32aaee27ace5f5031125f287a6b64a5d5f7e54eff95d35c596e769",
+      "source_checkout_sha256": "94d0951e6a32aaee27ace5f5031125f287a6b64a5d5f7e54eff95d35c596e769",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/privacy-cleanup/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "2ca6e8a1b52e5d54404c442a2566760fe5606768f3b1679624cca7242a7134b5",
+      "source_checkout_sha256": "2ca6e8a1b52e5d54404c442a2566760fe5606768f3b1679624cca7242a7134b5",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/privacy-cleanup/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "d964acc22d6f20e24e8bff70b119f5a20e54d4bb364ce1022b289db45ae2e67b",
+      "source_checkout_sha256": "d964acc22d6f20e24e8bff70b119f5a20e54d4bb364ce1022b289db45ae2e67b",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/privacy-cleanup/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "31c95a31435558e19ac7f64bc2046165a2d6084ea60a959cb8a0f648ec2ed77d",
+      "source_checkout_sha256": "31c95a31435558e19ac7f64bc2046165a2d6084ea60a959cb8a0f648ec2ed77d",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/question-persistence/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "1d73e87dd2d5bdfe40fe899f3eccd469b56d8cf837e6c7c2f47cfb1cefd424a9",
+      "source_checkout_sha256": "1d73e87dd2d5bdfe40fe899f3eccd469b56d8cf837e6c7c2f47cfb1cefd424a9",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/question-persistence/MealMind.patch",
+      "action": "omit-from-export",
+      "source_blob_sha256": "8040945d3a71d1b67edbdb69384ef0787d2d3bf853c1143e19fb78211346ad7c",
+      "source_checkout_sha256": "8040945d3a71d1b67edbdb69384ef0787d2d3bf853c1143e19fb78211346ad7c",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/question-persistence/PREINSTALL_HANDOVER.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "969a8838b3663278ec478e2760d6f27d6477827bc10eb402a4be6e0ba6ff7964",
+      "source_checkout_sha256": "969a8838b3663278ec478e2760d6f27d6477827bc10eb402a4be6e0ba6ff7964",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/question-persistence/PREVIOUS_HANDOVER.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "48c09d6e4cbd39af68c719c356588d7a8ff441106cc9612e562f79bc9dd4393f",
+      "source_checkout_sha256": "48c09d6e4cbd39af68c719c356588d7a8ff441106cc9612e562f79bc9dd4393f",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/question-persistence/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "34b30532f0bea4a3b2ff27d97f9919f7518f93bd2da3235a299771388b97d95c",
+      "source_checkout_sha256": "34b30532f0bea4a3b2ff27d97f9919f7518f93bd2da3235a299771388b97d95c",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/question-persistence/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "8b5279f42723dd741163cfdcbdfa3a2667e9d39319ec1c635f0ade6ee1d063b2",
+      "source_checkout_sha256": "8b5279f42723dd741163cfdcbdfa3a2667e9d39319ec1c635f0ade6ee1d063b2",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/question-persistence/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "706729af108136b0100217a636e58156d3408fe3a9e19e4b7d7d853537458556",
+      "source_checkout_sha256": "706729af108136b0100217a636e58156d3408fe3a9e19e4b7d7d853537458556",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/question-persistence/noob-harness.patch",
+      "action": "omit-from-export",
+      "source_blob_sha256": "418ef033505975b325fd7decd09bbec8d4ed33ff3f1f7630cc7a5e5cdcbebe50",
+      "source_checkout_sha256": "418ef033505975b325fd7decd09bbec8d4ed33ff3f1f7630cc7a5e5cdcbebe50",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/record-validation/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "2484223f4ced14cd4262bdeb7ae81e3495428e36aeeb2fca50610aba9b19cd1d",
+      "source_checkout_sha256": "58c2d4a78f80e62e4f5976b7bf494bef76eb9a81a9743bb866fd1d02289ed536",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/record-validation/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "deb18c74cc77e9788a326702b6e39dbf639644e760aedb4bc30f4c12ce7a1cbd",
+      "source_checkout_sha256": "deb18c74cc77e9788a326702b6e39dbf639644e760aedb4bc30f4c12ce7a1cbd",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/record-validation/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "f5a0ea2d09a9697531142d445434aa651acceba112303b7141e75c270a3e679f",
+      "source_checkout_sha256": "f5a0ea2d09a9697531142d445434aa651acceba112303b7141e75c270a3e679f",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/record-validation/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "f24f61327214a02010e883cf466a7cdd6fee3605c8b0266bd61fe56f32947a09",
+      "source_checkout_sha256": "f24f61327214a02010e883cf466a7cdd6fee3605c8b0266bd61fe56f32947a09",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/sidebar-auto-build/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "e0a58e470c5c9ebb097bd1e6322488d2f1002444429d66ff4b040cc90113b222",
+      "source_checkout_sha256": "e0a58e470c5c9ebb097bd1e6322488d2f1002444429d66ff4b040cc90113b222",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/sidebar-auto-build/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "3cbcc5df276b22345eb2b305cfed2467fbe0ab0e881a49547b91be67cdb0ad80",
+      "source_checkout_sha256": "3cbcc5df276b22345eb2b305cfed2467fbe0ab0e881a49547b91be67cdb0ad80",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/sidebar-auto-build/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "7027590f651aa69e32da8a69fbba11ca1333d575aadbba44459b065151201ea2",
+      "source_checkout_sha256": "7027590f651aa69e32da8a69fbba11ca1333d575aadbba44459b065151201ea2",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/sidebar-auto-build/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "c27711e8a9319865af440f650cd25b55df7206b20136ee304e1043ca8fd44bf5",
+      "source_checkout_sha256": "c27711e8a9319865af440f650cd25b55df7206b20136ee304e1043ca8fd44bf5",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/specialist-delegation/IMPLEMENTATION_PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "c30d562cf224c6cc611357204e92e96a56af526d6a32e87d2ed3a9b80a0417c6",
+      "source_checkout_sha256": "c30d562cf224c6cc611357204e92e96a56af526d6a32e87d2ed3a9b80a0417c6",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/specialist-delegation/REPORT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "b6a35fd18d5bbfff4bf380dbf4a0f906aef98237ff2e5ce88ecdbacf49aa45b7",
+      "source_checkout_sha256": "b6a35fd18d5bbfff4bf380dbf4a0f906aef98237ff2e5ce88ecdbacf49aa45b7",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/specialist-delegation/SPEC.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "e56e36b234d005cde2249767a895a2afa9fc604068dc0236825157b5e794e558",
+      "source_checkout_sha256": "34f18b673e4f93ca1e70ebf3721afb500b261c761a36f05254fb4ca8063c99f1",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/specialist-delegation/STATE.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "66748274930daccd2725014e7f2c78f099be2219dfaae41d819af7e89e632d69",
+      "source_checkout_sha256": "66748274930daccd2725014e7f2c78f099be2219dfaae41d819af7e89e632d69",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/specialist-delegation/fixtures/PLAN.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "fce8546062c6581196f0d08c6dd98d33cca9f1f5ea4a0ed920c78a27f79cd715",
+      "source_checkout_sha256": "faaa8bb61eb85a62ba64ee9bec477416feb5124f106fdf652880b8aea5b5a15f",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/specialist-delegation/fixtures/REQUIREMENTS.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "4a1e3fc3776c3513399fdb871b85007fe059d72737e434b9d51095e5c9628353",
+      "source_checkout_sha256": "bc25303a6310bc86e910a77d98846595c0a57cd4b73232258e30273017ca3788",
+      "export_sha256": null
+    },
+    {
+      "path": "modules/specialist-delegation/fixtures/RESULT.md",
+      "action": "omit-from-export",
+      "source_blob_sha256": "5e2f58d5f9acdb8cfa1d3120dd3c41043466191554cbcc23f45cfd2b87cea020",
+      "source_checkout_sha256": "94907416da0008a96aca1abb045956a177c9e976cf08ce0f8b4495515042e9f7",
+      "export_sha256": null
+    },
+    {
+      "path": "src/.gitkeep",
+      "action": "retain",
+      "source_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_checkout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "templates/ADR.md",
+      "action": "retain",
+      "source_blob_sha256": "c449ecca9784f37393a1de9930d44c814f5d17bdb8f0df26393f23a6a8c62424",
+      "source_checkout_sha256": "a8a4b3792dc4036c7b3cb8395463013432695d40569e1d392f67cf671525d53e",
+      "export_sha256": "c449ecca9784f37393a1de9930d44c814f5d17bdb8f0df26393f23a6a8c62424"
+    },
+    {
+      "path": "templates/CONTRACT.md",
+      "action": "retain",
+      "source_blob_sha256": "fe548dde889f024e87614eb5ef80745aba5b0d98116027b562fd75f7420fe8b4",
+      "source_checkout_sha256": "e44daa08db5a5ac3577f0a1191b7e978314a3f875275419e1588f99bc7a09e8f",
+      "export_sha256": "fe548dde889f024e87614eb5ef80745aba5b0d98116027b562fd75f7420fe8b4"
+    },
+    {
+      "path": "templates/DECISION_BRIEF.md",
+      "action": "retain",
+      "source_blob_sha256": "05e351e80f91ee1dceedc5ddbc98d62b357e33d2604c62e6f0377852d4579903",
+      "source_checkout_sha256": "4b777522f38ac3c1a18b22f07e35372bf4d9273d0598dd9dec057278e5c88275",
+      "export_sha256": "05e351e80f91ee1dceedc5ddbc98d62b357e33d2604c62e6f0377852d4579903"
+    },
+    {
+      "path": "templates/DECISION_BRIEF_NONE.md",
+      "action": "retain",
+      "source_blob_sha256": "7a0e2581099998cdc8f74386b98a2a29197235009080b72997b5a5040ca62461",
+      "source_checkout_sha256": "39757b6864fe82b964145be1f8be3527c81f9838a94bf0e5bc43519c1830e22d",
+      "export_sha256": "7a0e2581099998cdc8f74386b98a2a29197235009080b72997b5a5040ca62461"
+    },
+    {
+      "path": "templates/IMPLEMENTATION_PLAN.md",
+      "action": "retain",
+      "source_blob_sha256": "95a52f0549b30eabe8982c18dcac300a6ee610f9938d6ccc9a565827fdaa8b4c",
+      "source_checkout_sha256": "95a52f0549b30eabe8982c18dcac300a6ee610f9938d6ccc9a565827fdaa8b4c",
+      "export_sha256": "95a52f0549b30eabe8982c18dcac300a6ee610f9938d6ccc9a565827fdaa8b4c"
+    },
+    {
+      "path": "templates/MAINTENANCE.md",
+      "action": "retain",
+      "source_blob_sha256": "867aae0c173193a8320bc68c6c1c9f83533f709fe781ab37185247e020aea4ef",
+      "source_checkout_sha256": "25b51900ec9630bd7113cd47f9e383269b374c51f19b46318eb180fbd06c3098",
+      "export_sha256": "867aae0c173193a8320bc68c6c1c9f83533f709fe781ab37185247e020aea4ef"
+    },
+    {
+      "path": "templates/MODULE_REPORT.md",
+      "action": "retain",
+      "source_blob_sha256": "e480e5ab6c1ce95c980e6139652c61517b19bbeda24dc6aa983c1f57457ee91c",
+      "source_checkout_sha256": "e783aa68d07a2aa3634207046602c2ff1c2fe12e998e81a266dadeb5b65f49da",
+      "export_sha256": "e480e5ab6c1ce95c980e6139652c61517b19bbeda24dc6aa983c1f57457ee91c"
+    },
+    {
+      "path": "templates/MODULE_SPEC.md",
+      "action": "retain",
+      "source_blob_sha256": "c339eac3c484f6a0c4ae3c2b61a885b2d318eeae1f7ef9bd34a0f0a11c822196",
+      "source_checkout_sha256": "533d7f21e0b653c8d34b420acac9c1708e1664a2156c926cbd40d883133085d1",
+      "export_sha256": "c339eac3c484f6a0c4ae3c2b61a885b2d318eeae1f7ef9bd34a0f0a11c822196"
+    },
+    {
+      "path": "templates/MODULE_STATE.md",
+      "action": "retain",
+      "source_blob_sha256": "637a68bbedc56c11f984321eb1e2840c16b8fd4fbbb7bf651fd6eeb765fa9991",
+      "source_checkout_sha256": "7da6a136249404713e78e9df1cb3483e208a1eeef2d9b45ceb07e660efca9051",
+      "export_sha256": "637a68bbedc56c11f984321eb1e2840c16b8fd4fbbb7bf651fd6eeb765fa9991"
+    },
+    {
+      "path": "templates/OWNER_GUIDE.md",
+      "action": "retain",
+      "source_blob_sha256": "3a323f8983d0543e3ff8e7913f6470b9dff86284e592b5f636836712f577a86c",
+      "source_checkout_sha256": "2b44a83584f619150a7a5347c2ef7158119cd81eb38e95f9e3501e7669234ffa",
+      "export_sha256": "3a323f8983d0543e3ff8e7913f6470b9dff86284e592b5f636836712f577a86c"
+    },
+    {
+      "path": "templates/REQUIREMENTS.md",
+      "action": "retain",
+      "source_blob_sha256": "1b574f82c7917e421811088e82bb30052e4dd4509b978158c7d2be2eb14369bf",
+      "source_checkout_sha256": "40ed51ab56bd762fd6f280de77e2949687a2b324ffecb6f652c372012d1b89c1",
+      "export_sha256": "1b574f82c7917e421811088e82bb30052e4dd4509b978158c7d2be2eb14369bf"
+    },
+    {
+      "path": "tests/end-to-end/.gitkeep",
+      "action": "retain",
+      "source_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_checkout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/integration/.gitkeep",
+      "action": "retain",
+      "source_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_checkout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/unit/.gitkeep",
+      "action": "retain",
+      "source_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_checkout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

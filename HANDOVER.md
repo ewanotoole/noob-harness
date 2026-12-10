@@ -1,32 +1,24 @@
-# Handover — Bounded specialist support installed
+# Handover — clean noob-harness starter export
 
-10 December2026. Resumed owner-approved DB-044 Option A. Harness1.38 / Auto Build1.19 adds
-Investigator/Verifier internal roles with one accountable implementation worker. The approved
-three-agent synthetic trial was completed once on4December; no repeat after resumption. Both
-specialists independently found evidence gaps; cooperative STOP and unchanged fixtures observed.
-Effective telemetry/token usage and hard cancellation remain unverified. Non-author candidate
-review passed after one staging-builder correction; focused-planning DB-045 is preserved.
+10 December 2026. Owner requested clean-harness for noob-harness only. Prepared a separate
+81-file starter at `.local/clean-starter-1.39/noob-harness`, using the skill's export allowance.
+Development workspace, all active/archived maintenance records and Git history are retained;
+this was not an in-place reset or default-branch publication. No other project accessed.
 
-[STATE](modules/specialist-delegation/STATE.md) owns trial/review/installation and recovery;
-[REPORT](modules/specialist-delegation/REPORT.md) owns owner checks. DB-044 is archived approved;
-no decision pending for this amendment. Prior handover bytes preserved in local installation
-recovery and entry78cb3e9. Prior verification/reporting/question/privacy duties remain with their
-owning modules; focused-planning historical draft remains historical, approved DB-045 is current.
+[STATE](modules/clean-starter-export/STATE.md) owns exact scope, attempts, checks and recovery;
+[manifest](modules/clean-starter-export/manifest.json) owns replacement contents and hashes;
+[REPORT](modules/clean-starter-export/REPORT.md) owns owner checks. Independent review passed.
+19 validator tests passed,1 Windows symlink fixture skipped; no broken export links. One
+unchanged example-task mapping finding remains documented. No live/owner workflow trial.
 
-MealMind's parent is idle at its documented usage hold; partial baseline/product history and
-unrelated ROADMAP edit remain protected. Selective installation adds no run resume, product work
-or backup authority. On any later explicit product resume, reload changed rules and reconcile
-its existing entry/recovery duties. The owner's Resume here applied to this harness amendment.
+Original164 tracked files, including83 records omitted only from export, are recoverable at405e40b.
+The six export resets inherit no approvals/accounts/backup settings. Export README says1.39;
+source historical metadata is otherwise retained. Untracked audit skill, edge-case scripts,
+candidates/recovery and all ignored recovery stores are preserved and excluded from export.
+Prior summaries are retained at405e40b, not lost. Backup-run-consent's open defect/live check,
+question-persistence's unverified desktop behaviour and prior recovery gaps remain in source
+records. Consumed specialist trials and cumulative attempts never reset.
 
-No upload authorised/performed. Both amendment checkpoints are local-only; existing original-history,
-ignored-evidence and runtime/data recovery gaps remain. Bare attachments remain untouched.
-STATUS owns the next action; optional specialist unavailability never waives required review.
-
-10 December follow-up: owner requested the changelog correction only. Missing approved1.37
-is added and existing1.38 moved unchanged to the top; older entries preserved. Current evidence
-and local-only checkpoint coverage are in specialist-delegation STATE (Changelog correction).
-No further rule amendment, version bump, other installation, upload or run resume is included.
-
-## Bounded edge-case review amendment — 10 December 2026
-
-Selective1.39 installed and independently reviewed; modules/edge-case-reviews/STATE.md owns checks and recovery. Existing product stop and next action remain. Local-only coverage; no run resume.
+Local Git checkpoint records public-safe export preparation/evidence; no upload or remote
+verification is included. Generator requires source snapshot405e40b; use the documented isolated
+reproduction route after these summaries change. STATUS owns the sole next action: await request.
