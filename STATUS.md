@@ -13,7 +13,7 @@
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None; DB-047 pre-implementation conditions met for this harness's context-stop candidate.
-- **Single next action:** Optional live Auto Build trial in a disposable synthetic project, after normal invocation, fresh report and explicit run confirmation; this repository's implementation is Ready to try locally. [Report](modules/auto-build-context-stop/REPORT.md). No MealMind installation or live run change is authorised; product discovery remains unstarted.
+- **Single next action:** Installation into MealMind is complete; await owner direction. MealMind remains paused and needs explicit owner resume before product work. [Installation evidence](modules/mealmind-context-installation/STATE.md). Source implementation remains Ready to try locally; product discovery here remains unstarted.
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
