@@ -4,7 +4,7 @@
 > Owns the single next action and concise owner-facing position. Detailed evidence stays linked.
 
 - **Project and purpose:** [Name and one plain-English sentence]
-- **Updated:** 2026-12-02
+- **Updated:** [Not initialised]
 - **Stage / overall status:** Initialisation; Not started
 - **Active milestone / task:** None
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
@@ -19,5 +19,3 @@
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
 - **Maintenance:** [MAINTENANCE.md or Not applicable; a date is not a scheduled reminder]
-
-

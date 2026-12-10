@@ -62,8 +62,8 @@ files or paste a context packet. For a read-only check of routing, say:
 
 Use this when you want successive project activities to run from the next-action reports.
 Auto Build wraps the nine existing skills and pauses for your decisions, approvals and checks.
-A new project must approve adoption through a Decision Brief before activation; existing adoption
-approval is reused. Installation alone does not enable it.
+No separate adoption decision is needed. Installation or invocation alone does not start
+progression: read the fresh report, then explicitly approve the run when asked.
 
 **Start in the project chat you intend to keep open**
 > Use auto-build.
@@ -71,7 +71,7 @@ approval is reused. Installation alone does not enable it.
 **Fallback when the skill is not discovered**
 > Read AGENTS.md in full, then .agents/skills/auto-build/SKILL.md and follow it.
 
-Read the fresh status report. When asked "Proceed with Auto Build?", you can reply:
+Read the fresh status report. When asked "Do you approve starting this Auto Build session?", you can reply:
 > Yes, proceed with Auto Build.
 
 That confirmation enables progression from this chat's fresh report. It does not approve new
@@ -94,11 +94,18 @@ No further activities should start. A command already running may not stop insta
 must explain its state. To restart after stopping, use auto-build again, read the new status report
 and explicitly confirm. The same fresh start is required if continuity after interruption is uncertain.
 
-Keep the main chat open while Auto Build uses fresh subagent contexts for successive activities
-and applies their recommended model/effort where supported. Expect short completion summaries
-and required questions. Live delegation, question delivery, model switching, interruption,
+Keep the main chat open while Auto Build uses fresh subagents for successive activities,
+automatically applying each card's exact supported model and reasoning level. Missing/unsupported
+settings or fresh-worker capacity pause; no silent fallback. Expect one short completion summary
+and required questions. Live subagent orchestration, question delivery, model switching, interruption,
 recovery and quiet reporting remain unverified; unsupported controls require explanation and,
 where required, a pause. See [the governing procedure and limitations](ORCHESTRATION_BOLT-ON.md).
+
+Routine worker/reviewer progress messages and parent wait-by-wait narration are suppressed.
+Required questions, blockers, stop notices and completion reports remain prompt. Higher-priority
+host instructions may require brief interim updates; client activity labels cannot be hidden by
+the harness. Old sidebar histories remain; archived unfinished work needs your explicit direction
+before reopening or transfer, and must be reconciled before any replacement activity.
 
 ## Adding, changing and fixing
 
@@ -121,6 +128,11 @@ For a released or operationally used application it identifies the separate rele
 > Help me run the optional LITE_TRIAL.md procedure alongside the existing checkpoints, using safe example data. Record actual feedback and help needed; do not claim a trial passed before the owner tries it.
 
 ## Understanding and checking
+
+**Review harness consistency (read-only)**
+> Use check-harness. Review this harness for policy consistency, correct links, skill routes, workflow logic and fitness for purpose. Report findings without changing files.
+
+For comparison, add: “Also compare the installed harness at [project folder], preserving its approved adaptations in the assessment.”
 
 **Recommend a model for the next phase**
 > Use the pinned session lookup for my next task. For this requested comparison, check official guidance and explain relevant alternatives, speed/usage trade-offs, sources and the date checked. Use any available picker evidence without requiring an account inventory. If options are unknown or unavailable, say so and give explicit conditional advice. Do not switch settings or log which settings I used.

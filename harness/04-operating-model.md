@@ -33,10 +33,23 @@ Work that needs more than one session keeps the same handoff in its plan across 
 happens when the final session completes. An internal handoff neither grants approval nor permits a
 deployment.
 
+Auto Build is a standard capability, optional to use, with no separate adoption brief; follow
+[its bolt-on](../ORCHESTRATION_BOLT-ON.md). Only explicit
+run confirmation enables sequential fresh subagents, necessary messages and automatic application
+of the routing card's supported model and reasoning level through the auto-build skill's explicit
+override instruction. This is the narrow exception to manual settings/delegation rules; parent
+settings and reviewer inheritance remain unchanged. Missing/unsupported pairs pause; no defaults,
+substitution or sidebar fallback. Oversized tasks retain build-next step 3B and all gates/holds.
+
+During an explicitly invoked Auto Build setup or run, including activity routing cards, replace
+only the reminder sentence with **🔄 REMINDER: Keep the Auto Build parent chat open.**
+The parent spawns fresh activity subagents after run confirmation; the owner need not create chats.
+Outside that context retain the ordinary new-chat advice. This reminder grants no run authority.
+
 ### Model recommendations and fresh-chat advice
 
 The agent recommends tools for the task; **the user selects the model and reasoning level**.
-Never switch or configure either on the user's behalf, including for a reviewer or other subagent.
+Outside the confirmed Auto Build progression exception above, never switch or configure either on the user's behalf, including for a reviewer or other subagent.
 Where delegation is otherwise authorised, inherit the user's selected settings without an override;
 if inheritance cannot be established, disclose that limitation rather than selecting another model.
 Do not create a new user chat without an explicit request. A recommendation is not permission to
@@ -125,3 +138,11 @@ Debugging, Git, security checks, change control, documentation and testing are m
 procedures within these skills. They are not separate skills the user needs to operate. The skills
 add procedure; the rules in this file apply to all of them. Where a skill refers to a section of this
 file, that section governs.
+
+### Bounded specialist support
+
+A worker may delegate a precise read-only investigation or verification question under the
+[internal specialist procedure](../.agents/skills/build-next/references/specialists.md). These are
+internal roles, not new lifecycle entry skills. The worker retains implementation/record ownership;
+Auto Build retains one progression worker. Inherit settings, reserve required review capacity and
+preserve independence, holds, attempts and structural readiness. No context-based task routing.

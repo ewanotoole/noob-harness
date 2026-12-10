@@ -43,3 +43,9 @@ Apply fresh-chat guidance under `AGENTS.md` section 4. The owner chooses whether
   before edits, installs or write-capable tests. A branch alone is insufficient. Record how the
   candidate is separated from working use/data; apply data protection to previews with real owner data.
   If use is unknown, establish it safely before affecting actions. Stop for a plan if isolation is unavailable.
+
+### Optional specialist support
+
+Once scope/readiness is established, the worker may delegate a precise read-only question using
+[Investigator or Verifier](specialists.md). Check supported inheritance/control/capacity first.
+The worker remains accountable; no new approval gate or extra planning pass is created.

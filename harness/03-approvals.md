@@ -6,6 +6,9 @@ presentation only; the brief, explicit consent and recording requirements below 
 
 For every approval checkpoint, create or update DECISION_BRIEF.md at the repository root using templates/DECISION_BRIEF.md. An approval checkpoint is an action on the "Approval always required" list in section 10, or an action or decision for which another harness section, skill, or approved project plan explicitly requires a Decision Brief.
 
+The narrowly defined platform-only confirmation for a covered routine backup below is not a new
+project approval checkpoint and does not create or archive a Decision Brief.
+
 If the owner's desired outcome is unclear, ask a focused clarification question first. Missing product intent alone does not require a brief; if the clarified action is approval-gated, obtain a brief before acting.
 
 Investigate technical uncertainty within existing scope and permissions; do not ask the owner to solve engineering questions. Section 13's bounded debugging limits still apply.
@@ -56,9 +59,44 @@ criteria or a reset of debugging attempts. Existing narrow approvals stay narrow
 
 Before an approved external action, present the concrete payload, destination, exclusions and existing
 authority clearly to the tool's approval mechanism. A platform rejection is an access/approval blocker,
-not a new product choice. Record the rejection and explain any required confirmation; use the existing
-brief types and permission-request mode if a brief is required. Do not promise that harness rules can
-remove platform confirmations, bypass a rejection, or retry through another route to avoid it.
+not a new product choice. Do not promise that harness rules can remove platform confirmations,
+bypass a rejection, or retry through another route to avoid it.
+
+For a routine backup only, use a short platform confirmation without a new Decision Brief when all
+of the following hold:
+
+1. Complete current approval evidence explicitly covers recurring backups to this destination,
+   the intended refs and outgoing data/history, with every limit, exclusion and condition satisfied.
+2. The proposed backup introduces no new destination, audience, data category, purpose, cost,
+   history disclosure, destructive operation, deployment or other uncovered approval trigger.
+3. No separate project checkpoint remains unmet. If permission is ambiguous or incomplete,
+   use the ordinary brief procedure; an agent's assertion of coverage is not additional authority.
+4. The platform requires confirmation for this concrete action. Do not proactively ask solely
+   because a prior upload was rejected, the chat changed or the covered files changed.
+
+Explain the platform's stated reason and ask one concise question through the permitted native
+question interface. Name the reviewed checkpoint/content, exact destination and refs, exclusions,
+existing approval and the consequence of declining. Obtain explicit consent before any dependent retry;
+silence, a preselected option or earlier acceptance of other uploads is not consent. Follow the
+platform's required approval route; an ordinary chat reply is not a guarantee of platform acceptance.
+
+Record the date, blocked action and rationale, existing authority, exact owner response with section 15
+redactions, bounded interpretation, and actual retry/recovery result in the existing task STATE
+(or existing maintenance evidence where applicable). Do not create a decision number, confirmation
+archive or separate recurring log, and do not replace an unrelated pending DECISION_BRIEF.
+This is an exception to brief recording/archiving for this confirmation only, not to explicit consent
+or evidence preservation. Keep confirmation scope tied to the reviewed payload; approval/archive
+and factual closeout additions must be covered explicitly, never silently added after confirmation.
+
+If the owner declines, the platform still denies, or required consent is unavailable, preserve local
+recovery and report the unprotected work. Do not infer upload success or attempt an indirect retry.
+A repeated denial is not a reason to relax settings automatically. Any later configuration proposal
+requires its own assessment and applicable approval. Other external actions follow ordinary rules.
+
+
+For an explicitly backup-confirmed Auto Build run, use [Parent-owned routine backups](../ORCHESTRATION_BOLT-ON.md#parent-owned-routine-backups).
+This changes the executor only; existing authority, privacy, platform review and verification remain.
+A denial binds all agents and the short-confirmation fallback still applies; never reroute a denied transfer.
 
 ### What a brief contains
 

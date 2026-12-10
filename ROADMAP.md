@@ -90,3 +90,4 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| | | | | |

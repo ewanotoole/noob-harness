@@ -20,9 +20,10 @@ Load [entry and safety](references/entry.md) for every build session, then selec
 
 | Situation | Session and required procedure | Finish |
 |---|---|---|
-| Work fits one session without compaction | **Single-session:** [planning step 3](references/planning.md#3-plan), [work steps 4–8](references/work.md), [completion steps 9–11](references/completion.md) | Module Report and next skill |
-| Larger work has no ledger | **Planning:** [step 3A](references/planning.md#3a-planning-session-work-that-needs-more-than-one-session), [prerequisites step 4](references/work.md#4-verify-prerequisites-and-contracts) | Outline, next action, reminder; no application code |
-| Ledger has an open task | **Task:** [entry step 2A](references/task.md#2a-task-session-start-baseline-and-entry-check), [work steps 4–8](references/work.md), [checkpoint 10A](references/task.md#10a-end-of-a-task-session) | Task summary, next action, reminder |
+| No ledger exists and work has one coherent executable outcome | **Single-session:** [planning step 3](references/planning.md#3-plan), [work steps 4–8](references/work.md), [completion steps 9–11](references/completion.md) | Module Report and next skill |
+| Multiple coherent increments are needed and no ledger exists | **Planning:** [step 3A](references/planning.md#3a-planning-session-work-that-needs-more-than-one-session), [prerequisites step 4](references/work.md#4-verify-prerequisites-and-contracts) | Outline, next action, reminder; no application code |
+| Material new evidence invalidates structural readiness, or unfinished structural planning is next | **Planning refinement:** [step 3B](references/planning.md#3b-refine-an-oversized-existing-task); finish before implementation | Checked breakdown or specific blocker, next action, reminder |
+| Ledger has an executable open task | **Task:** [entry step 2A](references/task.md#2a-task-session-start-baseline-and-entry-check), [work steps 4–8](references/work.md), [checkpoint 10A](references/task.md#10a-end-of-a-task-session) | Task summary, next action, reminder |
 | Every build task is Done | **Completion:** [checks step 6](references/work.md#6-test-continuously), [steps 9–11](references/completion.md) for the whole piece of work | Module Report, next skill, reminder |
 
 Read the selected complete sections, not all referenced files by default. Before changing session type
@@ -32,7 +33,7 @@ broadens review to the whole piece of work; a task-sized reading set cannot cert
 The ledger and cards remain in `modules/<module>/IMPLEMENTATION_PLAN.md`; evidence remains in the module
 `STATE.md`. Add no parallel task database or task files, extra skills or task approval steps. Tasks may be
 refined within approved criteria, contracts and boundaries. Each is a working, checked increment small
-enough for one session without compaction, starting with the thinnest useful end-to-end path.
+in scope with a credible verification approach, starting with the thinnest useful end-to-end path.
 
 Use the [task naming policy](../../../harness/08-modules.md#task-identifiers) for ledgers and the
 [descriptive identifier guidance](../../../harness/17-communication.md#descriptive-names-and-identifiers-in-summaries)

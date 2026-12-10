@@ -199,3 +199,10 @@ If records conflict, do not silently guess. Identify the conflict, establish whi
 recently approved, and ask for clarification if authority is unclear. Approved decisions and the
 actual repository state take precedence over stale summaries. Keep records concise and current.
 Do not create documentation for its own sake.
+
+### Record validation
+
+Apply [record validation](RECORD_VALIDATION.md) during authorised planning/closeout and requested
+reviews: scoped mechanical checks plus semantic reconciliation of criteria, tasks, evidence and
+summaries. Report unsupported/legacy coverage honestly. Findings guide investigation; they never
+change authority or repair files automatically. Preserve historical evidence and one home per fact.

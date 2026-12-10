@@ -49,6 +49,10 @@ whether they are "significant".
     updates under approved rules are not changes to the rules themselves.
 12. **Unresolved permission for a gated action.** If safe investigation cannot establish the owner's permission for a proposed approval-gated action, ask a focused question and obtain a brief before acting. Clarify missing product intent through an ordinary question; clarification by itself is not an approval checkpoint. Apply the approval rules to the action identified by the answer. Ordinary technical uncertainty is investigated autonomously within scope, subject to section 13.
 
+Where complete project permission is established and only platform confirmation of a covered routine
+backup remains, use section 3's platform-confirmation procedure instead of creating a duplicate brief.
+Uncertain project permission, changed scope and any other unmet approval checkpoint still require a brief.
+
 ### Routine and non-routine dependencies
 
 A **routine dependency** is a well-established open-source library that: comes from the approved

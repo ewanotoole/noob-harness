@@ -6,7 +6,7 @@
 > module and link affected modules. Preserve relevant previous evidence in their `STATE.md` files.
 > Lite plans may be a short applicable list with links; keep scope, approval evidence, tests,
 > recovery and operational-use/isolation checks. Omit unused template sections.
-> Work that needs more than one session also carries a task ledger and task cards (below); `build-next`
+> Work requiring multiple coherent increments also carries a task ledger and task cards (below); `build-next`
 > says when. Single-session work omits them.
 
 - **Date:**
@@ -46,17 +46,27 @@ non-trial work. Never raise limits or weaken checks to make the allocation fit.]
 
 ## Steps
 
-[Single-session work: a short numbered list. Work that needs more than one session uses the task ledger
+[Single-session work: a short numbered list. Work requiring multiple coherent increments uses the task ledger
 below instead; delete this section.]
 
 1.
 
-## Work shape (more than one session only)
+## Work shape (multiple coherent increments)
 
-- **Sessions:** [Ledger of N tasks, and why one session is not enough]
+- **Increments:** [Ledger of N tasks, and why separate working increments are needed]
 - **Coverage check:** [Every criterion in scope is advanced by a task with a named check; every task traces to a
   criterion or says why it is enabling work. Result and date]
 - **Size check:** [Task count; the task that gives the first owner-checkable result; or the thinner slice proposed]
+
+## Refinement handoff (only when needed)
+
+[Use build-next planning step 3B for oversized existing tasks. Preserve stable IDs, completed work
+and historical evidence; map original criteria to the revised tasks and named checks. Record safe
+intermediate states, first-mutation safeguards and the first task's structural readiness assessment.
+Name the new evidence, failed readiness condition, why local correction is insufficient and
+exact exit. Preserve blocker identity/prior passes in STATE. Checked resolution returns to build;
+unchanged unresolved planning pauses. Interruption resumes the same phase after reconciliation,
+without a context-based decomposition allowance. Omit when not applicable.]
 
 ## Identifier legend
 
@@ -66,18 +76,18 @@ TC = Completion review; criterion IDs = acceptance checks, using the existing re
 For existing plans, explain their actual IDs without renumbering. Qualify the plan/module when needed.
 Adjust this template link for the saved plan's location.]
 
-## Task ledger (more than one session only)
+## Task ledger (multiple coherent increments)
 
 Ordered. Later tasks stay outlines until the task before them ends. Status: Outline / Ready / In progress / Done /
 Reopened / Blocked. Done needs an evidence trace in the module `STATE.md` (verification log, by task ID). The last
 row is the completion session.
 
-| ID | Outcome (observable) | Criteria advanced | Depends on | Status |
-|---|---|---|---|---|
-| T1 | | | | Ready |
-| TC | Completion review: whole-piece criteria check, build review, Module Report, owner checkpoint | All | All tasks | Outline |
+| ID | Outcome (observable) | Criteria advanced | Depends on | Status | Evidence |
+|---|---|---|---|---|---|
+| T1 | | | None | Ready | [STATE result link when observed] |
+| TC | Completion review: whole-piece criteria check, build review, Module Report, owner checkpoint | All | All | Outline | [STATE result link when observed] |
 
-## Task cards (more than one session only)
+## Task cards (multiple coherent increments)
 
 One current executable card per task, written in full when the task is next. On amendment,
 reconcile it; retain superseded directions in a clearly labelled historical section with a
@@ -88,7 +98,7 @@ records and this card alone. Keep file lists and checks here rather than repeati
 
 - **Objective:** [One sentence]
 - **Criteria / requirement IDs:**
-- **Checks, named before any code:** [Command or method → expected result]
+- **Checks, named before any code:** [Criterion → verified command/method → expected result → failure it detects; follow harness/RECORD_VALIDATION.md]
 - **In scope (files, modules):**
 - **Out of scope / do not touch:**
 - **Open product details to settle with the owner first:** [Question and where it is recorded, or None]

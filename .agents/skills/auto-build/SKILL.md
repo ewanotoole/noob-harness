@@ -1,26 +1,78 @@
 ---
 name: auto-build
-description: On explicit request, run a fresh status-report, ask for confirmation, then follow its routing card using fresh delegated activities. Honour human gates and holds.
+description: On explicit request, run a fresh status-report, confirm sequential fresh subagents with routing-card model and reasoning selection, then follow cards. Honour human gates and holds.
 ---
 
 # Auto Build
 
-Use only when the owner explicitly invokes Auto Build. Read the [bolt-on](<../../../ORCHESTRATION_BOLT-ON.md>) in full.
+Use only when explicitly invoked. Read the [bolt-on](../../../ORCHESTRATION_BOLT-ON.md) in full;
+it owns activation, settings, worker entry, lifecycle, quiet reporting, recovery and progress rules.
+No separate adoption brief is needed. Installation/invocation alone does not enable progression.
 
-Check project adoption authority as required by the bolt-on before activation; the template carries no historical adoption permission.
+The parent completes a fresh read-only status-report itself, with the underlying next skill (never
+auto-build) and parent-open reminder. Then ask only: "Do you approve starting this Auto Build session?"
+The preceding fresh report/card establishes the boundary and includes covered recurring backups
+briefly in its existing backup line when applicable. Follow the bolt-on's Backup scope in the run
+confirmation for complete authority checks and consent records. Do not repeat the context, append
+permission boilerplate, relocate the long question into a separate paragraph, or add a routine
+"awaiting confirmation" summary. Older/imported consent cannot substitute. Only an explicit reply
+starts this described session; holds, platform confirmations and action approvals remain binding.
 
-Run a fresh status-report in the invoking chat through the normal skill procedure. Let it finish, then ask whether the owner wants to proceed with Auto Build. Do not enable progression before explicit confirmation. Older, quoted, imported or cross-chat cards cannot substitute for this report. Do not search other chats for activation evidence.
+## Explicit progression-worker settings instruction
 
-The confirmation enables routing only; outstanding gates and holds remain binding. If project state changes before confirmation, refresh the report and confirmation. Later cards must come from activities launched by this run.
+For each permitted routing card in this confirmed run, this skill explicitly instructs the parent to
+set BOTH the subagent model and reasoning_effort to the card's exact pair under harness/18.
+Current mappings: GPT-6.1 Sol -> gpt-6.1-sol; GPT-6 Astra -> gpt-6-astra; Medium -> medium;
+Extra High -> xhigh; Max -> max only for its separately approved bounded diagnostic pass.
+Verify current tool support and card consistency first. Use fork_turns="none" with these overrides;
+full-history forks inherit settings and cannot implement this model-selection route. Missing,
+contradictory or unavailable pairs or changed tool restrictions pause; never silently use defaults,
+substitute versions/effort, select Ultra or fall back to sidebar chats. Parent settings and review
+delegate inheritance remain unchanged. Do not add routine per-activity approvals for covered pairs.
 
-Act as launcher and relay. Invoke the named skill as the worker's final launch instruction; the worker determines its work through progressive harness loading. Do not pass ACTIVITY as instructions or request an additional completion field. Derive the one-line outcome only from the completed subagent's accessible context. Do not use parent/main-chat project context or separately read project reports or records to compose or enrich it. Reuse evidence links only if present in that subagent context. If the context is unavailable or insufficient, report that limitation without filling gaps from another source.
+## Dispatch and control
 
-One dispatched routing-card skill invocation per subagent. Spawn a new subagent for every next routing activity, including successive invocations of the same skill. Never send the next skill invocation to an existing worker via follow-up, resume or message controls. Verify new-worker creation before dispatch and check its acknowledged ID against every earlier worker ID in this run, following the bolt-on's separate/combined-dispatch safeguards. Reused or uncertain identity requires a pause and reconciliation.
+Spawn one new worker for each next routing-card invocation, with the short project/run/launch/record
+entry from the bolt-on; end with Use <exact SKILL from the valid prior card>. Never hard-code
+build-next, copy ACTIVITY as an implementation plan, create a sidebar chat/worktree or delegate
+nested progression. Independent reviews and bounded read-only specialists remain permitted under
+[the specialist procedure](../build-next/references/specialists.md), with inherited settings. Verify identity
+against every earlier worker; reconcile uncertain launches rather than replay them.
 
-Only answers, steering or reconciled resumption of the same unfinished invocation may use its existing worker. Required internal skill handoffs belong to that invocation; its returned routing card must go to a new worker. After completion the worker is permanently ineligible for another activity, even if it remains visible or idle and no close control exists. If fresh-worker capacity is unavailable, pause; never reuse a worker or claim interruption closed it or freed capacity.
+A finished tool turn can still be an unfinished invocation waiting for a human. Only that same
+unfinished invocation can receive answers, steering or reconciled resumption. Never reuse a completed
+invocation for another card. No assumed close operation/capacity release; pause if fresh creation or
+necessary review capacity is unavailable. Planning ends before a fresh implementation worker starts.
 
-Apply the bolt-on's **Quiet activity reporting** rule in worker setup before the final skill invocation, including delegated descendants. Workers send no routine interim commentary; pass only critical intervention/safety/control information promptly and the existing harness completion output. Do not solicit, retrieve for narration, or relay routine worker commentary or add routine launch/progress announcements. Preserve native questions, final reports/routing cards, necessary lifecycle monitoring, reconciliation and launch metadata. Respect higher-priority instructions and disclose material client limitations.
+Read and apply Parent monitoring and reporting before monitoring. Default to no
+owner-facing commentary while a subagent activity is unfinished: no progress relays,
+keep-alives, "no change" notices or routine diagnostic/test/backup updates. Monitor
+through supported bounded waits/inventory and available cursors. Surface only the
+section's required interventions, explicit owner status requests and higher-priority
+host-required updates. Give one short sourced summary after the activity completes
+its required closeout; retain required reports/cards. Do not announce the next launch.
 
-Follow the bolt-on's launch record, no-progress guard, native question routing with fallback, lifecycle and recovery rules. Pause whenever authority, provenance or dispatch state is uncertain.
+Workers and reviewers apply Quiet activity reporting: no routine parent message stream. Deliver
+critical interventions promptly and normal final reports/cards. Apply harness/17 question waiting and disappeared-question recovery; do not duplicate still-answerable native questions;
+relay answers only to the requesting unfinished invocation, whose skill interprets approval.
 
-Owner sequence: invoke Auto Build; read the fresh status report; explicitly confirm progression.
+Preserve the progress guard and build-next3B structural readiness/replanning rules; no context-based extra planning allowance.
+Holds, uncovered gates, exhausted debugging and uncertain execution override Continue. Old sidebar
+work is reconciled under the transition rule; installation never reopens chats, releases holds or
+activates a run. Report unavailable controls and unverified interruption honestly.
+
+## Covered backup control handoff
+
+Follow the bolt-on's [Parent-owned routine backups](../../../ORCHESTRATION_BOLT-ON.md#parent-owned-routine-backups)
+when the run explicitly includes backup scope. Workers prepare/review and freeze checkpoints;
+the parent verifies and executes covered transfers and recovery in the consenting conversation.
+Required backup requests/results are control messages, exempt from quiet-progress suppression.
+No new activity or completion before mandatory recovery passes. Denials bind every agent;
+never relocate a denied transfer. Existing stops, manual-work rules and short-confirmation fallback remain.
+
+## Optional activity specialists
+
+An activity worker may spawn one bounded Investigator or Verifier at a time under the linked
+procedure. Specialists may not spawn descendants. Keep one accountable implementation worker,
+required review capacity, independent-review criteria, existing holds/attempts and quiet reporting.
+This grants no progression, model-override, implementation, backup or run-activation authority.

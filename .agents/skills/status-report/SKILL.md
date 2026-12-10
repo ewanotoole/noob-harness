@@ -42,7 +42,10 @@ know what to do next. Other action skills load context themselves; this skill is
    activity identified in the report, with a concise reason. Keep ACTIVITY consistent with the body,
    including any evidenced correction to stale STATUS wording. Use the existing conditional,
    blocked-work and no-next-task handling. Cite relevant model evidence and uncertainty in the
-   response. The report remains read-only and ends after this advisory block.
+   response. During explicitly invoked Auto Build setup or an activity in its run, use section 4
+   of AGENTS.md's Auto Build reminder: keep the parent chat open. Recommend the underlying next
+   work skill, never `auto-build`; the launcher handles confirmation after this read-only report
+   finishes. Invocation is not confirmation. The report remains read-only and ends after this block.
    Report existing handover readiness or gaps; do not write or
    repair a handover. An opening prompt may point only to records that actually exist.
 6. **Stop.** Do not edit any file (including status or handover), install, build, commit, push, deploy,

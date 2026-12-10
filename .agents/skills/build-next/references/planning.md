@@ -2,7 +2,7 @@
 
 ### 3. Plan
 
-Single-session work uses this step. Longer work uses 3A, and in a later task session the active card is the plan.
+Work without a ledger and with one coherent outcome uses this step. Multiple coherent increments use 3A, and in a later task session the active card is the plan.
 
 Create or update an implementation plan from `templates/IMPLEMENTATION_PLAN.md`. List intended files,
 changes, tests, risks, shared-file impacts and any routine dependencies to be added.
@@ -20,11 +20,12 @@ for an action already explicitly approved. Ask one focused question for material
 prepare a brief before any resulting gated action. For shared files or another module, follow
 "Scope changes" in section 10.
 
-### 3A. Planning session (work that needs more than one session)
+<a id="3a-planning-session-work-that-needs-more-than-one-session"></a>
+### 3A. Planning session (multiple coherent increments)
 
 Write no application code.
 
-1. **Divide.** In the plan's ledger, list ordered, small tasks that each fit one session and leave a working, tested
+1. **Divide.** In the plan's ledger, list ordered, small tasks that each deliver one coherent working, tested
    increment (`AGENTS.md` section 8; thinnest end-to-end path first), ending with the completion task. For each: an
    observable outcome, the criteria or requirement IDs it advances (use existing stable IDs; label unnumbered roadmap
    criteria in the ledger rather than editing the roadmap), checks named before any code, dependencies, and files in
@@ -42,3 +43,31 @@ Write no application code.
    checkpoint under section 12. Show the owner one plain line per task on what
    they will be able to try afterwards (or that there is nothing yet). They do not approve tasks but may say if
    something sounds wrong; revise if so. End with the next action and the reminder.
+
+### 3B. Refine an oversized existing task
+
+Apply structural readiness in harness/08-modules.md. Ordinary mechanics, bounded investigation
+and local card corrections remain in execution; they do not require a planning-only activity.
+Context capacity or anticipated compaction never selects planning or decomposition.
+
+1. Name material new evidence, the failed readiness condition, why local correction is insufficient
+   and the exact planning exit. Preserve actual work, safe state and cumulative attempts.
+2. Refine only affected structure within approved boundaries. Each split must resolve that failure,
+   deliver a working tested increment and include immediate protection/cleanup. Map every original
+   criterion/check; preserve stable IDs, completed evidence and historical cards.
+3. Detail the next increment and outline later work. Verify dependencies, coverage, safe states and
+   meaningful checks. Retain 3A's thin-slice assessment, all limits and approval/debugging gates.
+4. Record resolution in plan/STATE and reconcile STATUS/HANDOVER. Structural planning writes no
+   application code. Once checked, checkpoint and return to build; confirmed Auto Build launches
+   the next fresh implementation activity with required entry checks. Local implementation details
+   and card clarifications do not impose this phase or a new launch.
+5. Retain blocker identity, exit condition, evidence and prior passes across activities. More prose,
+   unchanged estimates or another reviewer/chat/ID are not progress. Without executable resolution
+   or new useful evidence, report a specific blocker and pause automatic progression; no further
+   unchanged planning descendant. Recover genuine interruption by reconciling execution state and
+   resuming the same unfinished phase, with no context-based extra planning allowance.
+
+Planning-only work does not rerun unchanged application baselines merely to create activity. Read
+relevant evidence and run planning/document checks; targeted safe investigation remains permitted.
+Before implementation the new task session still performs its required baseline/previous-task entry
+review. Evidence invalidated by changes must be re-established; do not claim historical checks are fresh.

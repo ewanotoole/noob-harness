@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.23** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.39** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -36,6 +36,12 @@ For established projects, use [upgrade compatibility](harness/01-authority.md#up
    session reviews and reports. Try it using the report's steps, then choose to continue, adjust the plan
    or stop. Later milestones remain provisional until then.
 
+## Check the harness
+
+Ask **“Use check-harness to review this harness for consistency, links and workflow logic.”**
+To compare an installed copy, add its folder path. The [check-harness skill](.agents/skills/check-harness/SKILL.md)
+is read-only: it reports findings and project-specific differences without repairs or application tests.
+
 ## Everyday use
 
 Describe what you want in your own words. The agent chooses a skill, says why, loads the relevant
@@ -67,15 +73,15 @@ Auto Build follows the project's next-action reports and runs successive activit
 using the existing nine skills. Use it when you want work to continue between activities without
 manually starting each one. It still pauses for decisions, approvals and checks that need you.
 
-1. In the project chat you want to keep using, say **"Use auto-build."** A new project must first
-   approve adoption of this optional procedure through a Decision Brief; an existing adoption
-   approval does not need repeating. Installing the harness alone does not enable it.
+1. In the project chat you want to keep using, say **"Use auto-build."** No separate adoption
+   decision is needed. Installing or invoking it alone does not start progression.
 2. Read the fresh status report produced in that chat.
-3. When asked **"Proceed with Auto Build?"**, explicitly confirm if you want progression to begin.
+3. When asked **"Do you approve starting this Auto Build session?"**, explicitly confirm if you want progression to begin.
 
-Keep that main chat open. Auto Build starts each successive activity in a fresh subagent context
-with the recommended model and reasoning level, subject to client support. This is the optional
-exception to the manual session/model guidance below. Expect short completion summaries and
+Keep that main chat open. Auto Build starts each successive activity in a fresh subagent,
+automatically applying the routing card's exact supported model and reasoning level. Missing or
+unsupported settings/capacity pause; no silent default or reuse of completed workers. The parent
+model stays as you selected it. Expect one short completion summary and
 questions when your input is needed. It grants no additional scope, spending or release permission.
 
 Say **"Pause Auto Build until I explicitly resume"** to hold progression, then **"Resume Auto Build"**
@@ -84,10 +90,16 @@ run; restarting requires a new invocation, fresh report and confirmation. An act
 not stop instantly. If continuity after an interruption is uncertain, the agent must restart that
 confirmation sequence before advancing.
 
-Live delegation, question delivery, model switching, interruption, recovery and quiet reporting
+Live subagent orchestration, question delivery, model switching, interruption, recovery and quiet reporting
 remain unverified. The agent must explain unsupported controls and pause where required; this is
 not a promise of reliable unattended operation. See the [Auto Build procedure](ORCHESTRATION_BOLT-ON.md)
 for its governing rules and [copyable prompts](PROMPTS.md#optional-auto-build) for starting and control.
+
+Routine worker/reviewer progress messages and parent wait-by-wait narration are suppressed.
+Required questions, blockers, stop notices and completion reports remain prompt. Higher-priority
+host instructions may require brief interim updates; client activity labels cannot be hidden by
+the harness. Old sidebar histories remain; archived unfinished work needs your explicit direction
+before reopening or transfer, and must be reconciled before any replacement activity.
 
 ## What you should expect
 
@@ -124,8 +136,8 @@ may help at a new work boundary, for an independent review or after repeated con
 message count, and longer conversations and supported context compaction do not by themselves require a new
 chat. A model change and a fresh chat are different choices. The agent prepares the records needed for
 resumption during authorised work; you should not have to carry a transcript across chats. A status-only report writes nothing, even
-if the handover needs improving. Starting a chat requires your explicit request or your own action; the
-agent never opens one.
+if the handover needs improving. Outside an explicitly confirmed Auto Build run, the owner starts new chats. Within a confirmed
+run, the parent spawns fresh activity subagents under [the Auto Build procedure](ORCHESTRATION_BOLT-ON.md).
 
 If debugging fails twice using materially different approaches, the agent stops the modification
 loop and explains a recommended next step in a Blocked brief. It checks whether deeper reasoning
@@ -211,7 +223,7 @@ Pre-Git revision summaries are retained, but their detailed historical evidence 
 | `OWNER_GUIDE.md` | Created during setup from `templates/OWNER_GUIDE.md`. |
 | `MAINTENANCE.md` | Created at first release/local handover or earlier discovered operational use; working installation/data, history and care. |
 | `PROMPTS.md`, `SETUP_CHECK.md`, `LITE_TRIAL.md` | Everyday prompts, setup verification and optional observed owner trial. |
-| `ORCHESTRATION_BOLT-ON.md` | Optional Auto Build procedure, adoption requirements, controls and current limitations. |
+| `ORCHESTRATION_BOLT-ON.md` | Auto Build procedure, explicit run confirmation, controls and current limitations. |
 | `ROADMAP.md`, `TECH_STACK.md`, `TESTING_STRATEGY.md`, `HANDOVER.md` | Plan, technology, checking approach and the latest resumption snapshot. |
 | `.agents/skills/`, `templates/`, `docs/`, `modules/` | Agent procedures and engineering records. |
 | `src/`, `tests/` | Suggested locations; the actual layout follows the chosen framework. |
@@ -230,3 +242,27 @@ Never put passwords, keys or private data in documentation or source control. Us
 secrets file or secret store the agent sets up, and a private approved repository for code backup.
 Code backup and application-data backup are separate. Tests and reviews reduce risk; they do not
 establish a security audit or prove the workflow has been tested with novice users.
+
+## Verification and record checks
+
+The agent now checks whether task tests can detect the promised failures and ties evidence to the
+version tested. A small optional read-only checker flags broken references and structured task/evidence
+gaps; semantic review handles prose, approval meaning and legacy formats. See
+[record validation](harness/RECORD_VALIDATION.md). No new owner approval step or automatic repair.
+
+## Specialist help inside a task
+
+The implementation worker can use a read-only Investigator for a precise technical question or a
+Verifier for evidence/test/record review. One specialist at a time; the worker owns the code and
+records. Settings are inherited, required independent review stays independent, and stops/approvals
+still apply. You do not manage the agents or learn extra skills. Extra usage/time is possible; no
+speedup or token saving is promised. [Procedure](.agents/skills/build-next/references/specialists.md).
+
+## Current verification limits
+
+Backup-consent changes have passed static review; reduced platform interruptions remain
+unverified live. Desktop question persistence and recovery also remain unverified.
+The bounded specialist trial observed cooperative stopping, not hard cancellation;
+effective model telemetry, efficiency and token savings were not established.
+Record-validator regression previously skipped a real Windows symlink fixture.
+These are limitations of the reusable harness, not an instruction to run another project.

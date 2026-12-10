@@ -37,6 +37,11 @@ For approved bare-template maintenance cleanup, apply the narrow [Git maintenanc
 
 ### Reconcile current records with delivered work
 
+Apply [verification quality and record validation](RECORD_VALIDATION.md): checks state the failure
+they detect; evidence identifies the tested candidate and relevant environment. Assess changed
+inputs before reusing results and rerun affected checks where needed. Mechanical record checks
+support, but cannot replace, semantic review, actual behaviour checks or owner acceptance.
+
 Apply [record preservation](05-records.md#preserving-records-during-updates) before these updates.
 Completion requires accounting for removed/moved content and checking affected readers; a correct
 new summary does not compensate for erased instructions, historical evidence or unresolved duties.
@@ -93,3 +98,6 @@ installation only through `go-live`, regression checks and a new Release approva
 Never claim a test passed unless it was executed and its result observed. Distinguish clearly
 between **not run**, **passed**, **failed**, **blocked** and **not applicable**. Do not mark a module
 complete while critical acceptance criteria or critical/high-severity defects remain unresolved.
+
+
+Apply [bounded edge-case reviews](13-debugging.md#bounded-edge-case-reviews) to review scope, findings, deferral and stopping. Finishing a review does not itself satisfy the remaining Definition of Done or release gates.

@@ -21,6 +21,10 @@ Before a material proposal, read [documentation policy](harness/02-documentation
 
 Every section 10 trigger, or other explicitly required checkpoint, needs a Decision Brief. Check complete existing approval evidence first; no duplicate approval for unchanged covered scope. Silence or a request for changes is not approval. One current decision at a time; one-page recommendation with viable alternatives when applicable, costs, reversibility and observable success. Before creating a brief, identify the exact trigger and authority gap; use the approval procedure's choice or permission-request mode. Approve coherent bounded outcomes, not individual engineering steps; existing exclusions and safety gates remain binding. Clarify product intent normally; investigate technical uncertainty safely rather than asking the owner to solve it.
 
+A platform-only confirmation for an already-approved routine backup uses the narrow procedure in
+[Platform confirmation and existing authority](harness/03-approvals.md#platform-confirmation-and-existing-authority)
+without a new Decision Brief. This does not establish missing project permission or waive any other checkpoint.
+
 Before preparing, recording, superseding or archiving a decision, read the full [approval procedure](harness/03-approvals.md). Preserve replies verbatim except labelled sensitive/secret redactions, never a raw copy; ambiguous approval needs clarification. Never edit archived decisions except the permitted Superseded pointer. Standing approvals cover only named routine categories and never spending, a new data destination, deployment, destructive action or force-pushing.
 
 ## 4. Operating model
@@ -29,7 +33,8 @@ Say which skill you are using and why before starting. Keep these nine entry poi
 
 Read [operating-model details](harness/04-operating-model.md), selecting `Internal handoffs` before preparing/resuming a handoff and the relevant other subsection when invoking its procedure. The agent maintains context; never require the owner to transfer it. Handoffs grant no new permission. After M1, later provisional milestones wait for the owner's recorded continue/adjust decision.
 
-The user chooses model/reasoning and new chats. Give model/effort advice on request and in the next-session reminder below, using the session lookup and row/trigger justification in [selection guidance](harness/18-model-selection.md); never change settings or create chats automatically, including for reviewers. Authorised delegates inherit settings; disclose inability to establish inheritance. Chat/model/compaction changes never reset approvals or attempts. A review is independent only if its reviewer did not author the work; otherwise label structured self-review.
+The user chooses model/reasoning and new chats. Give model/effort advice on request and in the next-session reminder below, using the session lookup and row/trigger justification in [selection guidance](harness/18-model-selection.md); outside the confirmed Auto Build exception below, never change settings or create chats automatically, including for reviewers. Authorised delegates inherit settings; disclose inability to establish inheritance. Chat/model/compaction changes never reset approvals or attempts. A review is independent only if its reviewer did not author the work; otherwise label structured self-review.
+Optional Investigator/Verifier delegation follows [the internal specialist procedure](.agents/skills/build-next/references/specialists.md): one accountable worker, one active specialist, no specialist descendants or implementation delegation.
 
 At meaningful checkpoints/pause, replace HANDOVER with a concise current snapshot (about 400 words, more if needed), preserving its old version and relocating lasting facts to their proper homes first. Keep constraints, unresolved assumptions, calling-skill return and evidence pointers resumable throughout work. Reconcile actual files/Git after interruption. Read-only requests report gaps without repairs.
 
@@ -46,6 +51,19 @@ At substantial milestone completion, each ledger session end and the end of ever
 📋 **ACTIVITY:** [Next action in plain English; identify any task ID and the first required review or gate.]
 
 ---
+
+Auto Build is a standard capability, optional to use, with no separate adoption brief; follow
+[its bolt-on](ORCHESTRATION_BOLT-ON.md). Only explicit
+run confirmation enables sequential fresh subagents, necessary messages and automatic application
+of the routing card's supported model and reasoning level through the auto-build skill's explicit
+override instruction. This is the narrow exception to manual settings/delegation rules; parent
+settings and reviewer inheritance remain unchanged. Missing/unsupported pairs pause; no defaults,
+substitution or sidebar fallback. Oversized tasks retain build-next step 3B and all gates/holds.
+
+During an explicitly invoked Auto Build setup or run, including activity routing cards, replace
+only the reminder sentence with **🔄 REMINDER: Keep the Auto Build parent chat open.**
+The parent spawns fresh activity subagents after run confirmation; the owner need not create chats.
+Outside that context retain the ordinary new-chat advice. This reminder grants no run authority.
 
 ## 5. Project records and one home for each fact
 
@@ -65,7 +83,7 @@ Before assessing a new/changed requirement, read [change procedure](harness/07-c
 
 ## 8. Modular development and contracts
 
-Before planning/refining tasks or changing interfaces, read [module policy](harness/08-modules.md). Define dependencies and interfaces before implementation; no undocumented breaking change. Deliver the thinnest working slice first. Each ledger task must leave a working, tested increment and fit a session without compaction. More than about eight tasks or a distant first owner-checkable result calls for a thinner slice under section 7. Inspect affected consumers; file boundaries do not prove isolation.
+Before planning/refining tasks or changing interfaces, read [module policy](harness/08-modules.md). Define dependencies and interfaces before implementation; no undocumented breaking change. Deliver the thinnest working slice first. Each ledger task must leave a working, tested increment and have a coherent outcome, bounded scope and meaningful verification. More than about eight tasks or a distant first owner-checkable result calls for a thinner slice under section 7. Inspect affected consumers; file boundaries do not prove isolation.
 
 ## 9. Definition of Done
 
@@ -109,6 +127,10 @@ whether they are "significant".
     updates under approved rules are not changes to the rules themselves.
 12. **Unresolved permission for a gated action.** If safe investigation cannot establish the owner's permission for a proposed approval-gated action, ask a focused question and obtain a brief before acting. Clarify missing product intent through an ordinary question; clarification by itself is not an approval checkpoint. Apply the approval rules to the action identified by the answer. Ordinary technical uncertainty is investigated autonomously within scope, subject to section 13.
 
+Where complete project permission is established and only platform confirmation of a covered routine
+backup remains, use section 3's platform-confirmation procedure instead of creating a duplicate brief.
+Uncertain project permission, changed scope and any other unmet approval checkpoint still require a brief.
+
 The retained list's "defined below" and "Scope changes" references resolve to
 [dependency definitions](harness/10-autonomy.md#routine-and-non-routine-dependencies) and
 [scope changes](harness/10-autonomy.md#scope-changes) in the detailed policy.
@@ -147,6 +169,9 @@ Before a meaningful checkpoint/end read [session-end policy](harness/16-sessions
 
 ## 17. Communication standard
 
-Present questions requiring a user response through the desktop app's native question interface whenever an available tool permits that use. Otherwise ask in the normal response without explaining the interface limitation. Do not duplicate questions across surfaces. Follow [question presentation](harness/17-communication.md#question-presentation) for all skills, including approvals and delegated questions.
+Present questions requiring a user response through the desktop app's native question interface whenever an available tool permits that use. Otherwise ask in the normal response without explaining the interface limitation. Keep required questions pending without voluntarily finalising; never infer or carry forward an unanswered choice. Avoid duplicate questions except the disappeared-question recovery allowed by the question-presentation policy. Follow [question presentation](harness/17-communication.md#question-presentation) for all skills, including approvals and delegated questions.
 
 Be concise and clear; separate facts, assumptions, recommendations and decisions. Apply [descriptive identifier guidance](harness/17-communication.md#descriptive-names-and-identifiers-in-summaries) in every standalone owner-facing summary and [task naming](harness/08-modules.md#task-identifiers) in plans. Evidence supports every availability/completion claim. Read [communication details](harness/17-communication.md) before owner-guide or release-maintenance instructions. Never imply an owner trial occurred or that a written date is a configured reminder; schedule only on request.
+
+
+Apply [bounded edge-case reviews](harness/13-debugging.md#bounded-edge-case-reviews) when discovering, triaging or reviewing potential failures.

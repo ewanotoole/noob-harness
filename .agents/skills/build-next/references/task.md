@@ -2,7 +2,11 @@
 
 ### 2A. Task session start: baseline and entry check
 
-Read the ledger table, the active card, and the previous task's card and commits. Before changing any file:
+Read the ledger table, active card and previous task's card/commits. Before expensive baselines,
+confirm structural readiness under harness/08-modules.md. A checked plan stays executable unless
+material new evidence invalidates it. Ordinary implementation details remain within the task;
+only demonstrated structural failure routes to planning3B. All baseline and review duties remain.
+Before changing implementation files:
 
 1. **Baseline.** Run the existing checks in `TESTING_STRATEGY.md` (none yet: record Not applicable). If they fail
    or cannot run, do not build on them: reopen the previous task (for the first task, treat it as a blocker) and
@@ -34,3 +38,9 @@ Read the ledger table, the active card, and the previous task's card and commits
 6. Tell the owner in plain sentences what now works, how to check it (or that there is nothing to try yet), anything
    needing their decision, and the next action naming the skill. This is not a Module Report. End with the
    fresh-chat reminder.
+
+### Record validation at task closeout
+
+Apply [record validation](../../../../harness/RECORD_VALIDATION.md) before marking Done and
+checkpointing. Link the observed STATE evidence, identify its candidate, review changed inputs
+and reconcile affected summaries without changing requirements, approvals or historical results.
