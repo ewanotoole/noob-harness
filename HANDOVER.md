@@ -26,3 +26,7 @@ STATUS owns the next action; optional specialist unavailability never waives req
 is added and existing1.38 moved unchanged to the top; older entries preserved. Current evidence
 and local-only checkpoint coverage are in specialist-delegation STATE (Changelog correction).
 No further rule amendment, version bump, other installation, upload or run resume is included.
+
+## Bounded edge-case review amendment — 10 December 2026
+
+Selective1.39 installed and independently reviewed; modules/edge-case-reviews/STATE.md owns checks and recovery. Existing product stop and next action remain. Local-only coverage; no run resume.

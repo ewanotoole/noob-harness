@@ -144,3 +144,7 @@ Selective harness 1.37 approved in [DB-045](docs/decisions/DB-045-focused-planni
 read-only Investigator/Verifier roles, one accountable worker and existing control boundaries.
 [Evidence](modules/specialist-delegation/STATE.md) owns the bounded trial, checks and local recovery.
 No product change, model override, new run/resume, external upload or relaxation of backup scope.
+
+## Bounded edge-case reviews — 10 December 2026
+
+[DB-046](docs/decisions/DB-046-bounded-edge-case-reviews.md) installs selective harness1.39. [Evidence](modules/edge-case-reviews/STATE.md). Product next action, holds, checks and backup restrictions remain unchanged.

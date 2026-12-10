@@ -98,3 +98,6 @@ installation only through `go-live`, regression checks and a new Release approva
 Never claim a test passed unless it was executed and its result observed. Distinguish clearly
 between **not run**, **passed**, **failed**, **blocked** and **not applicable**. Do not mark a module
 complete while critical acceptance criteria or critical/high-severity defects remain unresolved.
+
+
+Apply [bounded edge-case reviews](13-debugging.md#bounded-edge-case-reviews) to review scope, findings, deferral and stopping. Finishing a review does not itself satisfy the remaining Definition of Done or release gates.

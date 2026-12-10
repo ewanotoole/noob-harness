@@ -64,3 +64,43 @@ history. If no useful new evidence emerges or that correction fails, stop and pr
 brief with specialist/environment/scope options, linking the earlier escalation approval and the same
 attempt history. Never reopen or rewrite an archived brief. Do not automatically start another escalation cycle.
 Further work requires a separately agreed plan, not a refreshed two-attempt allowance.
+
+
+### Bounded edge-case reviews
+
+Before a review, identify the candidate, approved criteria, supported conditions, relevant
+invariants (properties that must remain true), review boundaries and required checks. Discovery
+and triage precede remediation; a review finding grants no permission to change scope.
+
+For each material finding, give its source location, affected supported behaviour or invariant,
+reproduction/failing test or concrete diagnostic/static evidence, and credible consequence.
+Distinguish confirmed defects from hypotheses. A failure need not already have occurred in use:
+a demonstrable unsafe path or invariant violation is evidence. Unsupported possibilities are
+questions for bounded investigation, not automatic defects or reasons to add safeguards.
+
+Use the existing severity scale, recording likelihood/exposure, operational impact and uncertainty
+alongside severity. Do not invent numerical probabilities. Rare credible security, privacy or
+data-integrity failures must not be dismissed for rarity or lack of a production incident.
+Critical/high defects and unmet mandatory criteria/checks remain blocking. Record non-blocking
+findings during authorised write-capable work in the existing module STATE defects table with rationale, owner/next action and a
+revisit condition or planned task; no separate backlog system is required. Read-only reviews report findings and suggested disposition without editing records. Deferral cannot waive
+approved criteria, compatibility, security, privacy or data-integrity obligations. Fix authorised
+blocking defects within scope; other changes follow existing task/change authority.
+
+Stop the review when its defined coverage is complete, required checks pass and no blocking
+findings remain; zero findings is a valid outcome. If coverage/checks are unavailable, report an
+incomplete or blocked review with the gap, never a pass. Verify corrections and affected regressions
+without restarting an unrestricted audit. Reopen completed coverage only for a changed candidate,
+changed approved scope or material new evidence, stating what was invalidated. A new reviewer,
+chat or another imagined scenario alone is not grounds for another pass. There is no finding-count
+ceiling: report every material finding within scope, including a sixth serious defect. Unresolved
+work without new useful evidence stops at a specific blocker; existing correction/escalation
+allowances never reset. Required independent reviews and release/owner gates remain in force.
+
+Prefer established shared validation and failure/recovery mechanisms for families of failures
+where justified; avoid bespoke speculative handlers and unnecessary abstraction. Select tests
+proportionately: representative valid/invalid classes, boundary values and transitions, and
+regressions for confirmed defects. For stateful behaviour, describe relevant valid states,
+permitted transitions and invariants. State machines and property-based testing are optional
+techniques when their risk/complexity benefit justifies them, not mandatory infrastructure.
+Do not expand approved scope or add verification infrastructure without applicable authority.

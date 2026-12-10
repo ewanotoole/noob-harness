@@ -222,3 +222,8 @@ verification are unchanged. No deleted validator is restored. Historical approva
 ## 1.13 - Skill discovery location - 30 November 2026
 
 Nine skills moved to .agents/skills; current paths and relative links updated. Historical decisions/evidence retain original paths.
+
+
+## 1.39 — Bounded edge-case reviews — 10 December 2026
+
+DB-046: evidence-based findings, risk triage, explicit review stopping/reopening and existing-record deferral; proportionate shared handling/testing. Selective amendment; existing safeguards and project adaptations retained.

@@ -2,6 +2,6 @@
 
 **Status:** No decision pending.
 
-**Last decision recorded:** DB-044 (Option A approved). The later-numbered DB-045 remains approved.
+**Last decision recorded:** DB-046 (bounded edge-case reviews, approved).
 
 Approved and rejected briefs are archived in `docs/decisions/`.

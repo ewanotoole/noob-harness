@@ -118,3 +118,8 @@ Follow [verification quality and record validation](harness/RECORD_VALIDATION.md
 Tool regression: `python -B -m unittest discover -s harness/tests -p test_validate_records.py`.
 Check selected affected Markdown records with `python -B harness/validate_records.py --root . <paths>`.
 Results, tested candidate and semantic findings live in module STATE; no tool result alone proves completion.
+
+
+## Proportionate edge-case coverage
+
+Apply [bounded edge-case reviews](harness/13-debugging.md#bounded-edge-case-reviews). Existing named checks and approved acceptance criteria remain mandatory; this guidance does not waive project-specific test matrices.
