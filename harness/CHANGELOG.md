@@ -204,3 +204,11 @@ verification are unchanged. No deleted validator is restored. Historical approva
 ## 1.13 - Skill discovery location - 30 November 2026
 
 Nine skills moved to .agents/skills; current paths and relative links updated. Historical decisions/evidence retain original paths.
+
+
+## 1.38 — Bounded specialist support — 10 December 2026
+
+DB-044: Auto Build1.19 and two internal read-only roles. Single writer, bounded questions, inherited
+settings, independent review, stops and cumulative attempts retained. Bounded synthetic trial
+passed; no hard cancellation/efficiency guarantee. Preserve installed focused-planning1.37.
+No extra lifecycle skill, product change, upload or run activation.

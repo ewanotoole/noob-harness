@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.18 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.19 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -168,7 +168,9 @@ reminder fields with the Auto Build reminder above. Apply the exact authorised m
 One new subagent per routing-card invocation, including successive invocations of the same skill.
 Internal required skill/phase transitions belong to that invocation. Executing its returned card
 requires a new worker. Keep one progression activity running at a time in the shared workspace;
-independent reviews are allowed, not nested implementation/progression delegation.
+independent reviews and bounded read-only specialists are allowed under the
+[internal specialist procedure](.agents/skills/build-next/references/specialists.md). Nested
+implementation/progression remains prohibited; specialists cannot spawn descendants.
 
 1. Verify activation, boundary/holds, exact SKILL and model/effort, supported controls and capacity
    for the activity plus required review. Do not announce routine launches.
@@ -219,7 +221,9 @@ On entry the worker:
    dependent work through the normal control route; no inferred activation or newly invented run.
 2. Acts only for this invocation: never become lead, run activation, spawn a progression worker or
    dispatch the next card. Required internal phase/skill handoffs remain here. Authorised independent
-   reviewers may be delegated with inherited settings and the same quiet-reporting constraints.
+   reviewers and optional read-only Investigator/Verifier specialists may be delegated under the
+   internal specialist procedure, with inherited settings, capacity reservation and the same quiet
+   reporting constraints. The activity worker remains accountable; specialists cannot spawn agents.
 3. Uses the pair requested at creation; do not change settings or assume inheritance. Report a
    supported observable mismatch promptly. No hidden settings verification may be claimed.
 4. Applies Quiet activity reporting and Human control and recovery, with prompt required questions,
@@ -389,3 +393,14 @@ Otherwise, returning to unchanged unresolved work without a completed step, usef
 resolved blocker requires a pause. Insufficient evidence is not progress. Owner holds, uncovered
 approval triggers, exhausted debugging allowances, unsafe decomposition and uncertain execution state
 always take precedence. State the real blocker and permitted resolution, not an invented permission gap.
+
+## Specialist controls within an activity
+
+The worker explicitly owns its specialist identities, bounded questions, result integration and
+stop propagation under [the procedure](.agents/skills/build-next/references/specialists.md).
+At most one optional specialist active per worker; reserve required review capacity. Specialists
+never dispatch routing cards, override models, implement, write shared records or start backups.
+Completion accounts for all delegates and unresolved duties. Quiet reporting includes specialists;
+prompt required control messages remain. Host/control uncertainty is disclosed, not assumed safe.
+Installation does not activate a run or release a hold. Bounded synthetic evidence is not proof of
+unattended reliability, hard command cancellation or improved speed/token usage.

@@ -1,7 +1,8 @@
 # Bounded specialist delegation — proposed specification
 
-**Proposal only.** [Decision DB-044](../../DECISION_BRIEF.md) awaits review/approval.
-This document changes no existing rule, activation, product requirement or permission.
+**Approved Option A** under [DB-044](../../docs/decisions/DB-044-bounded-specialists.md).
+Candidate implementation/trial is authorised; normal adoption waits for the stated evidence/review.
+No product or run authority is added. The proposal headings below retain the reviewed contract.
 
 ## Request and existing authority
 

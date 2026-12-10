@@ -97,4 +97,10 @@ Missing or duplicate section targets require a broader read or a stop, never a g
 This check validates the installed files; it does not prove automatic loading or model compliance.
 Do not repeat the setup exercise or load every installed skill at every build session.
 
+## Optional specialist capability
 
+Read the [internal specialist procedure](.agents/skills/build-next/references/specialists.md) when
+assessing delegation. Distinguish observed worker-to-specialist creation, actual context/settings
+evidence, available review capacity and cooperative stop from unverified hard cancellation or
+general reliability. Do not launch a trial merely for setup discovery; use explicit bounded authority.
+Role-reference files are not additional lifecycle skills. No new service/model setting is implied.

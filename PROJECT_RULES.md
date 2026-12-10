@@ -136,3 +136,11 @@ installation/testing and recovery. No change to approvals, spending, backup priv
 ## Focused planning amendment — 4 December 2026
 
 Selective harness 1.37 approved in [DB-045](docs/decisions/DB-045-focused-planning.md). Structural readiness replaces context-based sizing; checked tasks proceed to build unless new evidence invalidates them. [Evidence](modules/focused-planning/STATE.md). Existing owner holds, pending decisions, product next action and recovery restrictions remain. No run resumes through installation.
+
+
+## Bounded specialist support — 10 December 2026
+
+[DB-044](docs/decisions/DB-044-bounded-specialists.md) authorises harness1.38 / Auto Build1.19:
+read-only Investigator/Verifier roles, one accountable worker and existing control boundaries.
+[Evidence](modules/specialist-delegation/STATE.md) owns the bounded trial, checks and local recovery.
+No product change, model override, new run/resume, external upload or relaxation of backup scope.

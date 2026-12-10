@@ -138,3 +138,11 @@ Debugging, Git, security checks, change control, documentation and testing are m
 procedures within these skills. They are not separate skills the user needs to operate. The skills
 add procedure; the rules in this file apply to all of them. Where a skill refers to a section of this
 file, that section governs.
+
+### Bounded specialist support
+
+A worker may delegate a precise read-only investigation or verification question under the
+[internal specialist procedure](../.agents/skills/build-next/references/specialists.md). These are
+internal roles, not new lifecycle entry skills. The worker retains implementation/record ownership;
+Auto Build retains one progression worker. Inherit settings, reserve required review capacity and
+preserve independence, holds, attempts and structural readiness. No context-based task routing.

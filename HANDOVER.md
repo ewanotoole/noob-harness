@@ -1,37 +1,23 @@
-# Handover — Bounded specialist delegation proposal
+# Handover — Bounded specialist support installed
 
-4 December2026. Owner asked whether observed worker-to-reviewer delegation establishes feasibility,
-then requested a Decision Brief. [DB-044](DECISION_BRIEF.md) is prepared for review, not approved.
-It proposes two internal read-only roles, one accountable implementation worker, inherited settings,
-one specialist at a time, no specialist descendants and a finite synthetic trial before normal use.
-[Proposed specification](modules/specialist-delegation/SPEC.md) owns boundaries/checks;
-[STATE](modules/specialist-delegation/STATE.md) owns preparation evidence and recovery.
+10 December2026. Resumed owner-approved DB-044 Option A. Harness1.38 / Auto Build1.19 adds
+Investigator/Verifier internal roles with one accountable implementation worker. The approved
+three-agent synthetic trial was completed once on4December; no repeat after resumption. Both
+specialists independently found evidence gaps; cooperative STOP and unchanged fixtures observed.
+Effective telemetry/token usage and hard cancellation remain unverified. Non-author candidate
+review passed after one staging-builder correction; focused-planning DB-045 is preserved.
 
-No operating rules, model settings, version, application/runtime/data, MealMind records or active
-agents were changed. No trial, specialist spawn, independent implementation review or upload was
-performed. Proposal self-review and scoped reference checks are recorded in STATE. Prior four
-summary/brief records are byte-preserved under ignored .local/specialists-db044 and entryd386d09.
-The pre-existing untracked attachment folder remains untouched and excluded from the checkpoint.
+[STATE](modules/specialist-delegation/STATE.md) owns trial/review/installation and recovery;
+[REPORT](modules/specialist-delegation/REPORT.md) owns owner checks. DB-044 is archived approved;
+no decision pending for this amendment. Prior handover bytes preserved in local installation
+recovery and entry78cb3e9. Prior verification/reporting/question/privacy duties remain with their
+owning modules; focused-planning historical draft remains historical, approved DB-045 is current.
 
-Installed harness1.36 remains in force; lasting verification/record-validation outcomes and recovery
-are in modules/record-validation/STATE.md and DB-043. Earlier reporting/question-recovery/privacy
-controls and live-test limits remain in their owning modules. Bare recent amendments and this
-proposal are local-only; no new public-backup permission inferred from prior exact-snapshot consent.
+MealMind's parent is idle at its documented usage hold; partial baseline/product history and
+unrelated ROADMAP edit remain protected. Selective installation adds no run resume, product work
+or backup authority. On any later explicit product resume, reload changed rules and reconcile
+its existing entry/recovery duties. The owner's Resume here applied to this harness amendment.
 
-MealMind has since resumed schema entry under a new owner-confirmed run; its read-only snapshot
-showed concurrent product-record edits. The old installation hold is no longer current. This proposal
-neither pauses nor resumes it. Any later selective installation requires fresh compatibility/source
-checks and a safe ended boundary or separately authorised transition. STATUS owns the next action:
-review the brief, not implementation or an automatic run.
-
-Later in this chat the owner requested MealMind backend-history inspection and preparation of a
-planning amendment. [Queued draft](modules/focused-planning/DRAFT_BRIEF.md) and
-[scope/evidence](modules/focused-planning/STATE.md) preserve that separate request. It removes
-context-based decomposition/routing, uses structural readiness and prevents unchanged planning loops.
-DB-044 remains the current decision; this draft is unnumbered, unapproved and does not replace it.
-No MealMind write, run message, rule installation or upload was authorised or performed.
-
-
-## Focused planning amendment — 4 December 2026
-
-Selective harness 1.37 approved in [DB-045](docs/decisions/DB-045-focused-planning.md). Structural readiness replaces context-based sizing; checked tasks proceed to build unless new evidence invalidates them. [Evidence](modules/focused-planning/STATE.md). Existing owner holds, pending decisions, product next action and recovery restrictions remain. No run resumes through installation.
+No upload authorised/performed. Both amendment checkpoints are local-only; existing original-history,
+ignored-evidence and runtime/data recovery gaps remain. Bare attachments remain untouched.
+STATUS owns the next action; optional specialist unavailability never waives required review.

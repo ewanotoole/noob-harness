@@ -91,7 +91,7 @@ The change-request log (`AGENTS.md` section 7).
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
 | 2026-12-04 | “Feel free to prepare a brief unless you think it needs refining following inspection of mealmind.” Full request with local-path redaction in linked SPEC. | Evidence-based task readiness and bounded replanning; read-only backend-history inspection, preparation only. | Material: operating rules, section10(11) | [Queued draft](modules/focused-planning/DRAFT_BRIEF.md), no decision ID or approval; DB-044 remains current. [Scope](modules/focused-planning/SPEC.md), [evidence](modules/focused-planning/STATE.md). |
-| 2026-12-04 | “I'm pretty sure I've seen a subagent spawn a subagent, e.g. for reviewing entry check, is that evidence enough that this would work? I like the idea though. Lets go ahead with a decision brief” | Proposed bounded Investigator/Verifier delegates, one accountable worker and finite synthetic trial; no rules changed. | Material: operating rules, section10(11) | [DB-044](DECISION_BRIEF.md), awaiting review/approval; [scope](modules/specialist-delegation/SPEC.md) |
+| 2026-12-04 | “I'm pretty sure I've seen a subagent spawn a subagent, e.g. for reviewing entry check, is that evidence enough that this would work? I like the idea though. Lets go ahead with a decision brief” | Proposed bounded Investigator/Verifier delegates, one accountable worker and finite synthetic trial; no rules changed. | Material: operating rules, section10(11) | [DB-044](docs/decisions/DB-044-bounded-specialists.md), Option A approved; [scope](modules/specialist-delegation/SPEC.md) |
 | 2026-12-04 | “Just give me the completion summary after a task has finished, as I've already asked for” | Prepared explicit parent progress exclusions; retains task summaries, required interventions and host precedence. | Material: operating-rule clarification | Historical proposal status; subsequently approved and installed under [DB-042](docs/decisions/DB-042-task-completion-reporting.md); question recovery resolved separately under DB-039 |
 | 2026-12-03 | “can we remove all private information from the files so backups can proceed unrestricted?” | Assessed current/outgoing privacy findings; proposed exact archived-path redaction, cleaned unpublished continuation and neutral metadata, retaining all backup/platform checks. | Material: bounded archive/history exception | [DB-038](docs/decisions/DB-038-backup-privacy-cleanup.md), approved; [evidence](modules/privacy-cleanup/STATE.md) |
 | 2026-12-03 | “fix-bug” following repeated backup-approval interruptions; redacted report in linked STATE | Assessed consent/context gap; proposed combined run backup consent and parent-owned transfers, retaining cadence and platform checks. | Material: operating rules | [DB-037](docs/decisions/DB-037-auto-build-backup-consent.md), approved; [assessment](modules/backup-run-consent/STATE.md) |
@@ -159,3 +159,11 @@ and [evidence](modules/record-validation/STATE.md). Preserve all product/M0/M1/r
 ## Focused planning amendment — 4 December 2026
 
 Selective harness 1.37 approved in [DB-045](docs/decisions/DB-045-focused-planning.md). Structural readiness replaces context-based sizing; checked tasks proceed to build unless new evidence invalidates them. [Evidence](modules/focused-planning/STATE.md). Existing owner holds, pending decisions, product next action and recovery restrictions remain. No run resumes through installation.
+
+
+## Bounded specialist support — 10 December 2026
+
+[DB-044](docs/decisions/DB-044-bounded-specialists.md) authorises harness1.38 / Auto Build1.19:
+read-only Investigator/Verifier roles, one accountable worker and existing control boundaries.
+[Evidence](modules/specialist-delegation/STATE.md) owns the bounded trial, checks and local recovery.
+No product change, model override, new run/resume, external upload or relaxation of backup scope.

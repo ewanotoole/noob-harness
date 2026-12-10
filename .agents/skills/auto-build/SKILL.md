@@ -35,7 +35,8 @@ delegate inheritance remain unchanged. Do not add routine per-activity approvals
 Spawn one new worker for each next routing-card invocation, with the short project/run/launch/record
 entry from the bolt-on; end with Use <exact SKILL from the valid prior card>. Never hard-code
 build-next, copy ACTIVITY as an implementation plan, create a sidebar chat/worktree or delegate
-nested progression. Independent reviews remain permitted, with inherited settings. Verify identity
+nested progression. Independent reviews and bounded read-only specialists remain permitted under
+[the specialist procedure](../build-next/references/specialists.md), with inherited settings. Verify identity
 against every earlier worker; reconcile uncertain launches rather than replay them.
 
 A finished tool turn can still be an unfinished invocation waiting for a human. Only that same
@@ -55,7 +56,7 @@ Workers and reviewers apply Quiet activity reporting: no routine parent message 
 critical interventions promptly and normal final reports/cards. Apply harness/17 question waiting and disappeared-question recovery; do not duplicate still-answerable native questions;
 relay answers only to the requesting unfinished invocation, whose skill interprets approval.
 
-Preserve the progress guard, safe step3B replanning and single planning-only handoff allowance.
+Preserve the progress guard and build-next3B structural readiness/replanning rules; no context-based extra planning allowance.
 Holds, uncovered gates, exhausted debugging and uncertain execution override Continue. Old sidebar
 work is reconciled under the transition rule; installation never reopens chats, releases holds or
 activates a run. Report unavailable controls and unverified interruption honestly.
@@ -68,3 +69,10 @@ the parent verifies and executes covered transfers and recovery in the consentin
 Required backup requests/results are control messages, exempt from quiet-progress suppression.
 No new activity or completion before mandatory recovery passes. Denials bind every agent;
 never relocate a denied transfer. Existing stops, manual-work rules and short-confirmation fallback remain.
+
+## Optional activity specialists
+
+An activity worker may spawn one bounded Investigator or Verifier at a time under the linked
+procedure. Specialists may not spawn descendants. Keep one accountable implementation worker,
+required review capacity, independent-review criteria, existing holds/attempts and quiet reporting.
+This grants no progression, model-override, implementation, backup or run-activation authority.

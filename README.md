@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.36** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.38** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -249,3 +249,11 @@ The agent now checks whether task tests can detect the promised failures and tie
 version tested. A small optional read-only checker flags broken references and structured task/evidence
 gaps; semantic review handles prose, approval meaning and legacy formats. See
 [record validation](harness/RECORD_VALIDATION.md). No new owner approval step or automatic repair.
+
+## Specialist help inside a task
+
+The implementation worker can use a read-only Investigator for a precise technical question or a
+Verifier for evidence/test/record review. One specialist at a time; the worker owns the code and
+records. Settings are inherited, required independent review stays independent, and stops/approvals
+still apply. You do not manage the agents or learn extra skills. Extra usage/time is possible; no
+speedup or token saving is promised. [Procedure](.agents/skills/build-next/references/specialists.md).

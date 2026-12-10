@@ -47,3 +47,10 @@ secrets, debug leftovers and unrelated edits. Do not claim a security audit unle
 Follow [verification quality](../../../../harness/RECORD_VALIDATION.md). Name the failure each
 material check detects and record the tested candidate/environment with observed results in STATE.
 Assess changed inputs before reusing evidence; preserve mandatory baselines and retry limits.
+
+### Bounded specialist questions
+
+Use [specialist support](specialists.md) only for a useful bounded investigation or verification
+question. The worker owns edits/tests/records, verifies findings against current sources and carries
+attempt histories and holds. No specialist implementation or further delegation; no context-driven
+decomposition. Optional unavailability falls back to authorised work; required reviews remain.

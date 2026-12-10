@@ -1,0 +1,25 @@
+# Bounded specialist support — installed
+
+Harness1.38 / Auto Build1.19 adds read-only Investigator and Verifier roles inside the existing
+build workflow. One worker owns implementation and records; one optional specialist at a time,
+no further specialist delegation, inherited settings and existing approval/hold/retry/review gates.
+Focused-planning structural readiness is retained. No new lifecycle skill or service is needed.
+
+## How you can check this yourself
+
+1. Ask for a normal approved build task. The worker may delegate a useful bounded question;
+   it should not ask you to manage agents or add routine approval questions.
+2. Ask which evidence supports a result: the worker should cite sources and distinguish inspected
+   evidence from tests actually run. A specialist verdict is not permission or proof by itself.
+3. A stop/hold must propagate; no new dispatch while held. Existing run consent still applies.
+
+The approved synthetic trial used one worker and two sequential specialists. Both independently
+identified missing verification and an unsupported completion claim. Cooperative STOP was observed
+at a known boundary and all three fixtures remained byte-identical. Independent non-author review
+passed after one candidate-staging correction. Baseline validator:19 passed,1 Windows symlink skip.
+[STATE](STATE.md) owns actual trial, installation, review and recovery evidence.
+
+Availability: Ready to try locally. No hard command-cancellation, universal host support, effective
+model telemetry, token savings or speedup is claimed. The trial was consumed once, not repeated.
+No new dependencies/cost commitment, application release, upload or Auto Build resume.
+Local Git recovery only for this amendment; existing off-machine coverage gaps remain.
