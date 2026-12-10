@@ -50,6 +50,10 @@ originating-skill constraints and cross-cutting duties such as backup recovery. 
 for complete approval units, current/cumulative history, legacy cards, stale/missing links and duplicate
 or truncated reads. Never narrow mandatory evidence or checks to meet a token target.
 
+Maintain and verify [plan navigation](../../../harness/05-records.md#plan-navigation) during
+planning and task/continuation transitions. It locates authoritative records without copying their
+status or narrowing the required reading set.
+
 ## Compatibility and completion
 
 Original step numbers remain in the linked references: 1–2 entry; 2A/10A task; 3/3A planning; 4–8 work;

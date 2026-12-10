@@ -68,6 +68,10 @@ Keep project records ready for resumption at meaningful checkpoints and before a
 following section 4. Do not wait for a handover request or require the owner to paste context into
 the next chat. Preserve approvals, debugging history and any calling skill's return destination.
 
+Reconcile [plan navigation](../../../../harness/05-records.md#plan-navigation) with the completed
+ledger, retained constraints and unresolved duties. Point to the completion result where no current
+card remains; do not erase history or imply that remaining release/recovery gates are closed.
+
 ### Record validation before completion
 
 Use [record validation](../../../../harness/RECORD_VALIDATION.md) on affected current records:

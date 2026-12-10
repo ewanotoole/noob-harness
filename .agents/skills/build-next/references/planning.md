@@ -7,6 +7,9 @@ Work without a ledger and with one coherent outcome uses this step. Multiple coh
 Create or update an implementation plan from `templates/IMPLEMENTATION_PLAN.md`. List intended files,
 changes, tests, risks, shared-file impacts and any routine dependencies to be added.
 
+For ledger plans, create or reconcile [plan navigation](../../../../harness/05-records.md#plan-navigation)
+when preparing/refining the ledger and current card; retain shared boundaries and historical anchors.
+
 For a bounded trial, complete the whole-trial allowance reconciliation in AGENTS section 8
 before seeking execution approval. Later refinements keep approved caps and cleanup headroom.
 

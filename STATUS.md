@@ -12,8 +12,8 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** [Plan navigation change request DB-048](DECISION_BRIEF.md), prepared for review; implementation unapproved.
-- **Single next action:** Owner review of the plan-navigation brief. MealMind installation is complete but product work remains paused pending explicit owner resume; [installation evidence](modules/mealmind-context-installation/STATE.md). Existing source implementation remains Ready to try locally; product discovery here remains unstarted. Proposal recovery is local-only; off-machine backup unverified.
+- **Pending decision:** None; [plan navigation DB-048](docs/decisions/DB-048-plan-navigation.md) approved for both repositories.
+- **Single next action:** Implement and verify plan navigation, then install selectively into MealMind at a verified safe boundary. [Evidence](modules/plan-navigation/STATE.md). Product work is not authorised by this amendment; local-only recovery.
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

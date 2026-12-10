@@ -9,6 +9,21 @@
 > Work requiring multiple coherent increments also carries a task ledger and task cards (below); `build-next`
 > says when. Single-session work omits them.
 
+## Plan navigation (plans with a task ledger)
+
+[Apply [plan navigation](../harness/05-records.md#plan-navigation); adjust this policy link for the
+saved module path. Keep pointers only, maintain them as work changes and omit this section for
+single-session work without a ledger. Missing legacy navigation does not block authorised work.]
+
+- **Active continuation / main scope:** [Link]
+- **Ledger:** [Link]
+- **Current card / completion or pause record:** [Link; None where no card exists]
+- **Previous relevant card and evidence:** [Links; None for the first task]
+- **Shared handoff and boundaries:** [Links, including applicable earlier shared limits]
+- **Current obligations:** [Module STATE index link]
+
+## Shared handoff and boundaries
+
 - **Date:**
 - **Request type:** Planned milestone work / New feature / Changed feature / Bug fix / Connection / Maintenance update
 - **Originating skill and user request:** [Skill; request reference or ROADMAP change entry]

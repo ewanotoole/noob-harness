@@ -9,6 +9,10 @@ Read this protocol at session entry. Reuse it without reprinting when its comple
 3. Select the entry skill, then the session phase. `build-next` distinguishes planning, task, single-session and completion. An existing complete handoff permits direct resumption but still requires the originating skill's applicable task-specific constraints. Do not rerun unrelated discovery/setup merely because it originated the work.
 4. Read the plan's shared handoff/boundaries, ledger, active card, and previous-task card/evidence/commits for entry review. Planning needs the whole proposed scope; completion needs the whole completed scope. A task file list does not establish independence: inspect contracts, callers, shared dependencies and regression boundaries as needed.
 
+Use the [plan navigation](05-records.md#plan-navigation) pointers to locate these records; verify
+them against the ledger, STATUS and current obligations. Missing/stale navigation expands reading
+under this protocol and does not replace complete authority, boundaries or evidence.
+
 ## 2. Establish a sufficient reading set
 
 Use the existing card's optional reading map. For each category below, establish its authoritative source or an evidenced Not applicable; never infer absence merely because it is not linked:

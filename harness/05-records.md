@@ -120,6 +120,36 @@ decision, single next action and concise evidence pointers. Detailed counters, t
 completed follow-up narratives stay in their authoritative records. HANDOVER is a resumption
 snapshot, not another current procedure or next-action list.
 
+### Plan navigation
+
+Plans with task ledgers keep a compact navigation section near the top. Link to the active
+continuation (or main scope), its ledger, current task card, previous relevant card and evidence,
+shared handoff/boundaries and the module STATE current obligations. Use stable headings/anchors;
+include applicable shared limits outside the active continuation through their authoritative links.
+The index contains pointers, not copied task status, criteria, approvals or a second next-action list.
+The ledger owns task status and STATUS owns the project's next action. Where no current or previous
+card exists, say None and link the authoritative completion/pause/entry record; a pause does not
+make a retained card runnable. If several continuations remain open, index their relevant duties
+without declaring a second project next action.
+
+Create/update navigation during planning and reconcile it when a task advances, a card is refined,
+a continuation changes or work pauses/completes. Check it against the actual ledger, cards, STATE
+obligations and STATUS before checkpointing. Keep later cards as outlines until they become next,
+under the existing module/planning rules; navigation adds no planning pass or approval gate.
+
+Distinguish completed work (whose criteria/constraints may still apply) from superseded directions
+(which must not be replayed). Label their scope clearly and point to current guidance without
+renumbering tasks or breaking existing anchors; retain compatibility anchors when renaming a
+heading. Preserve approvals, evidence, cumulative attempts and all still-applicable obligations.
+
+Navigation never replaces the loading protocol or makes its links an exhaustive reading list.
+Missing, stale or ambiguous pointers require broader reading and reconciliation against authoritative
+records before dependent action, not assumed permission or closed obligations. Legacy plans remain
+valid without an index: derive the reading set conservatively and add/update navigation during
+relevant authorised edits, not a mandatory bulk conversion. Keep the ledger and cards in the module
+plan; file length, context usage or anticipated compaction alone do not justify splitting tasks or
+files, deleting history, imposing a size target or weakening required reading.
+
 ### Bare-template maintenance history
 
 For a verified bare reusable harness, the [clean-harness skill](../.agents/skills/clean-harness/SKILL.md)

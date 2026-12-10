@@ -39,6 +39,10 @@ Before changing implementation files:
    needing their decision, and the next action naming the skill. This is not a Module Report. End with the
    fresh-chat reminder.
 
+At entry use and verify [plan navigation](../../../../harness/05-records.md#plan-navigation).
+At checkpoint refresh its pointers against the resulting ledger/card/obligations, including a pause
+or completion transition; navigation neither marks a task Done nor makes paused work runnable.
+
 ### Record validation at task closeout
 
 Apply [record validation](../../../../harness/RECORD_VALIDATION.md) before marking Done and

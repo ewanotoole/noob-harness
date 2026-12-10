@@ -1,8 +1,8 @@
 # Plan navigation — assessment evidence
 
 ## Current obligations
-- Implementation is unapproved; [change request DB-048](../../DECISION_BRIEF.md) defines the proposed boundary. STATUS owns the next action.
-- MealMind's owner-resume hold remains; no installation or product work is authorised.
+- Implementation and selective MealMind installation are approved in [DB-048](../../docs/decisions/DB-048-plan-navigation.md). STATUS owns the next action.
+- MealMind product/run authority remains unchanged. Active work observed at entry: stage separately and install only at a verified safe boundary.
 - Recovery is local-only; off-machine backup unverified. No upload authority requested.
 
 ## Assessment — 10 December 2026
@@ -27,3 +27,18 @@ No implementation tests or correction attempts occurred. Existing histories are 
 
 ## Preparation verification
 Focused record validator inspected DECISION_BRIEF, STATUS, ROADMAP, HANDOVER and this STATE: zero findings. git diff --check passed (line-ending notices only). Structured self-review checked the complete proposal and affected diff: prior resolved-decision pointer retained; earlier handover evidence retained; existing gates and MealMind hold preserved; no operating-rule edits. The initial patch was rejected before mutation because it targeted the brief twice; subsequent writes were verified. No behavioural testing or independent review claimed. Local checkpoint only; off-machine coverage remains unverified.
+
+## Implementation entry — 10 December 2026
+Owner approval extends the source-only proposal to MealMind. Current active Auto Build parent was observed using list_threads/read_thread; it is awaiting a worker report. Current MealMind records show resumed schema work and uncommitted candidate files, superseding the earlier source summary of a hold. No worker is messaged or interrupted. Candidate is staged in the ignored .local/plan-navigation folder, without runtime/private data. Source baseline bf36c79. Existing MealMind backup/cleanup adaptations differ from source; apply only targeted additions, not whole policy replacement. No product checks required for this documentation-only change.
+
+## Candidate review and verification
+Independent non-author reviewer /root/review_navigation (inherited settings, no override; no hidden effective-model telemetry claimed) reviewed all14 staged policy/template/reader files and PN1–PN4 scenarios. One medium template-boundary issue: omission guidance also encompassed handoff metadata. Correction1 adds an explicit Shared handoff and boundaries heading before Date in both candidates. Other six-file policy diffs had no finding; installed archive/guide-loading adaptations remain. No runtime/private input/descendant activity.
+
+First source mechanical check inspected14 records: one existing blank example T1 criterion in the template, classified template placeholder rather than product defect; no weakened check. Git whitespace check exposed CRLF conversion in generated candidates; normalised only explicit task-owned changed text to LF (formatting correction, no semantic change). Auto-review rejected a proposed repository-wide changed-file normalisation before execution; the replacement uses an explicit in-scope manifest. Candidate manifest records exact originals and final hashes. No unsuccessful behavioural correction.
+
+## Source verification checkpoint
+Thirteen non-template records validated with zero findings; git diff --check passed after explicit-path LF normalisation. Fourteen original-to-candidate line-preservation/hash checks passed, and all seven installed source rule/template/reader files match the final staged candidates byte-for-byte. Five actual MealMind long-plan destinations were located read-only, without editing or relying on them as current readiness. Final pointers await safe-boundary reconciliation. Independent static scenario review covers PN1–PN4; live agent efficacy is untested.
+
+Owner timing response, verbatim: “Wait for the activity to finish”. Installation is held until the active MealMind activity finishes; no pause/interruption message is authorised or sent. Request remains active and source work proceeds.
+
+Independent reviewer confirmed the template fix resolves the sole finding in both staged candidates; updated manifest hashes match and installed source template is identical. No remaining PN1–PN4 review finding. PN5 remains pending MealMind installation.

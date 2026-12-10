@@ -1,5 +1,14 @@
 # Harness revision history
 
+## 1.41 — Implementation-plan navigation — 10 December 2026
+
+DB-048: compact maintained links to current/previous cards, active ledger, shared limits and
+current obligations. Lifecycle readers refresh pointers; legacy plans adopt during relevant
+authorised edits. Completed work and superseded directions remain distinct, retaining IDs,
+anchors, evidence and cumulative attempts. One module plan, no size/context-driven split or
+new approval gate. Auto Build remains 1.20. Selective MealMind installation is separately
+recorded there; no product/run activation, upload or release authority.
+
 ## 1.40 — Auto Build context boundary stop — 10 December 2026
 
 DB-047: Auto Build 1.20 checks parent context before each progression-worker launch, with a
