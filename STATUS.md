@@ -12,8 +12,8 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None
-- **Single next action:** Awaiting a project idea; use plan-project when requested
+- **Pending decision:** None; context boundary stop accepted conditionally in [DB-047](docs/decisions/DB-047-auto-build-context-stop.md).
+- **Single next action:** Establish post-report telemetry freshness with bounded read-only checks, then implement and validate the context-stop candidate before activating rules; [evidence](modules/auto-build-context-stop/STATE.md). Product discovery remains unstarted.
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

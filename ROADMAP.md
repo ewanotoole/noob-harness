@@ -90,4 +90,4 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
-| | | | | |
+| 2026-12-10 | “I want the stopping threshold to be 75% of the current context window, rather than a hard-coded figure, but I want to have the 75% as an editable variable in a relevant file.” Also requested a routing-card-style stop explanation and fresh-chat restart instructions. | Parent-only percentage gate before Auto Build worker dispatch, editable configuration and termination card. Accepted subject to pre-implementation checks with a lower temporary threshold; no active rule yet. | Material: operating-rule change, section 10(11). | [DB-047 — conditional acceptance](docs/decisions/DB-047-auto-build-context-stop.md); [evidence](modules/auto-build-context-stop/STATE.md) |
