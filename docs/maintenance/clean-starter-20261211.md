@@ -27,3 +27,9 @@ Supplied audit SHA256 (original bytes):cf2008037c5d2b784349b6a814a2cc1c9d816f4a3
 Use `git log --all -- docs/maintenance/clean-starter-20261211.md` to locate this preservation record and its commit. Restore individual originals with `git show <preservation-commit>:<path>`; never overwrite newer changes blindly. The clean commit must have that verified preservation commit as parent. Live refs/fresh-clone results will be recorded in local receipts and the owner report; a configured remote alone is not backup evidence.
 
 No unsuccessful implementation corrections. Prior task/defect attempts remain in their original records; source packaging does not reset them. Git excludes ignored scratch, private evidence, unrelated refs, runtime data and account recovery material. Unreviewed ignored directories are left intact and are not claimed off-machine protected.
+
+## Publication preflight
+
+Preservation checkpoint b7b41f2 includes the supplied skill and all six packaging files. Outgoing maintenance review:3 commits,34 new UTF8 blobs,0 binary blobs or privacy-pattern findings. Other chat's two uncommitted maintenance records were deliberately left for its closeout.
+
+First sealing preflight stopped before any Git object/ref mutation: published main2cf7c12 is not an ancestor of maintenance; their merge base is80c3be0. This is a branch-topology finding, not a failed application correction. The reviewed clean tree retains the reusable main changes plus latest source changes. Construct a two-parent clean commit (preservation first, existing published main second), then require both branch tips to be ancestors. This preserves both histories and permits ordinary fast-forward publication without force or rewriting. Independent reviewer must confirm the topology and exact tree before push. Prior clean candidate/check evidence is unchanged.
