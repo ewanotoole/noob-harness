@@ -12,7 +12,7 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None; [source backup-history repair DB-050](docs/decisions/DB-050-source-backup-repair.md) approved. Document maintenance/MealMind activity timing remain governed by DB-049.
+- **Pending decision:** None; [harness-only logging exception DB-051](docs/decisions/DB-051-harness-only-records.md) explicitly approved. MealMind activity timing remains unchanged.
 - **Single next action:** Wait for MealMind activity completion, reconcile fresh files, then install/verify the approved document changes and perform its standard backup. Source implementation and public recovery through c8f0978 are verified; [combined evidence](modules/document-maintenance/STATE.md) owns exact coverage.
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]

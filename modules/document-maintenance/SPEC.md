@@ -22,6 +22,7 @@ Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10Decembe
 | DM4 | Application-project harness narratives have one concise installation/adaptation home; root summaries remain product-focused | Removal manifest; unique fact/link check; source-harness development exception |
 | DM5 | Archived approvals/sole evidence retained, original/ignored data untouched; active MealMind work preserved | Safe boundary, fresh hashes, independent preservation review |
 | DM6 | Both repositories checkpointed and standard approved backup/recovery verified or exact blocker reported | Outgoing scope/privacy review, explicit allowed refs, fresh retrieval/fsck/exact-byte comparison |
+| DM7 | Routine application harness-only updates use the current installation snapshot, not product history; real product changes/source-harness development retain ordinary logging and all approvals/checks | Change-policy/add-feature/change-feature route scenarios under DB-051 |
 
 ## Design and scope
 Policy semantics live in harness/05-records.md. Existing loader/session/build readers reference the matrix. Update applicable templates/root starter records, never impose a size threshold or another task database. In MealMind adopt in ROADMAP, STATUS, HANDOVER, PROJECT_RULES, backend-foundation IMPLEMENTATION_PLAN/STATE/SPEC, requirements and TESTING_STRATEGY; maintain a concise docs/harness/INSTALLATION.md. Preserve archived decisions and dedicated evidence records. No broad document/database redesign. New projects start with blocks; existing records adopt during relevant authorised edits. All named MealMind records are expressly in this migration scope.
@@ -32,3 +33,5 @@ Open MealMind STATUS/HANDOVER for current product work, then follow roadmap/plan
 ## Change history
 
 10 December 2026: approved scope and criteria recorded under [DB-049](../../docs/decisions/DB-049-document-maintenance.md).
+
+11 December2026: [DB-051](../../docs/decisions/DB-051-harness-only-records.md) explicitly approves the precise harness-only logging exception (DM7).

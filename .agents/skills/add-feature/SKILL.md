@@ -45,6 +45,12 @@ change the outcome. Write down what "done" looks like in the user's terms and wh
 **not** include. Log the request in the `ROADMAP.md` scope-change table, quoting the user's words
 with the redactions required by `AGENTS.md` section 3.
 
+For a routine harness-only application update, use the
+[installation-record exception](../../../harness/05-records.md#harness-installation-records-in-application-projects)
+for logging and affected-record updates: required approval/verification and the current installation
+snapshot replace a product ROADMAP history entry. Do not invent product requirements/modules for
+source-harness work. Actual product changes and source-harness development retain normal records.
+
 ### 3. Assess impact
 
 Follow `AGENTS.md` section 7. Identify: affected modules, data model, contracts, integrations,

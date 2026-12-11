@@ -103,3 +103,5 @@ The change-request log (`AGENTS.md` section 7).
 | 2026-12-10 | “Apply the changes to noob-harness and MealMind” | Approves navigation amendment and selective MealMind installation; preserve active work and existing project rules. | Material: section 10(11). | [DB-048](docs/decisions/DB-048-plan-navigation.md) |
 
 | 2026-12-10 | “Let proceed with approving all changes. Please implement when appropriate, perform a standard backups etc. as usual” | Fixed document treatments, MealMind harness-narrative cleanup and standard reviewed backup/recovery; retain activity timing and existing privacy boundaries. | Material: section10(11). | [DB-049](docs/decisions/DB-049-document-maintenance.md) |
+
+| 2026-12-11 | “Approve DB-051” | Explicit routine harness-only application logging exception, current installation snapshot and normal product/source-development safeguards. | Material: section10(11). | [DB-051](docs/decisions/DB-051-harness-only-records.md) |

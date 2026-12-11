@@ -13,3 +13,5 @@
 
 Refresh during an approved install/upgrade or when an installation issue changes. STATUS/HANDOVER
 mention it only where it affects current product work or resumption.
+
+Replace current values during updates; do not append a version-by-version installation diary. Required approval and verification evidence remain at their authoritative locations, linked here.

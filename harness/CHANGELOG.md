@@ -1,5 +1,13 @@
 # Harness revision history
 
+## 1.43 — Prevent application harness-update diaries — 11 December 2026
+
+DB-051 (following DB-049): explicit harness-only exception in change policy and add/change-feature
+routes prevents mandatory product ROADMAP logging from recreating installation history.
+Keep the current installation snapshot, applicable approvals/settings and project-specific
+verification/recovery. Actual product changes and source-harness development retain normal
+record duties. No archived-evidence deletion or approval/verification exemption. Auto Build1.20.
+
 ## 1.42 — Fixed document maintenance and installation history — 10 December 2026
 
 DB-049: required document-type navigation/current-history treatments and refresh triggers,

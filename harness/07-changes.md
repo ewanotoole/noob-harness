@@ -17,4 +17,10 @@ When the user asks for something new or different after the plan is approved (th
      brief and wait for approval.
 4. **Record before building**: update `REQUIREMENTS.md` (new or changed IDs), `ROADMAP.md`, the
    affected `SPEC.md` files and test plans. Then implement.
+For a routine harness-only update in an application project, apply the
+[installation-record exception](05-records.md#harness-installation-records-in-application-projects)
+to steps1 and4: record required approval/verification and update the current installation snapshot,
+without a product ROADMAP history entry or invented product requirement/module. Actual product
+changes and source-harness development keep the ordinary procedure above.
+
 5. Never implement first and document afterwards.

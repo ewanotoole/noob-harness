@@ -189,6 +189,16 @@ PROJECT_RULES continues to own actual settings/limits; archived decisions own ap
 existing maintenance STATE records own detailed results/attempts. Use the installation record as their
 navigation home, not duplicated evidence. Generic development history remains with the source harness.
 
+Routine harness-only updates must not add update-history entries to the application's ROADMAP,
+STATUS, HANDOVER or PROJECT_RULES. This is the explicit exception to ordinary product scope-change
+logging: preserve the request/approval in its required decision record and link it from the current
+installation snapshot. Update current settings only where actually changed; do not append a rollout
+story. Do not create application feature modules/tasks just to mirror generic source-harness work.
+Keep necessary project-specific merge/verification evidence and unresolved duties in their proper
+existing record; the installation snapshot points there. Actual product requirement/behaviour changes
+still use the ordinary product change records. The source-harness development repository follows its
+normal project-record duties. This exception changes record placement, never approval or verification.
+
 STATUS mentions a harness issue only while it affects current project work. HANDOVER includes only
 harness facts needed for resumption. ROADMAP retains product milestones/dependencies and relevant
 unresolved gates, not repeated completed harness-update narratives. PROJECT_RULES retains current
