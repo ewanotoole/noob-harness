@@ -13,6 +13,6 @@ This is reusable-harness maintenance, not product discovery/release. Earlier han
 ## Proportionate verification amendment — 11 December 2026
 
 The owner separately authorised source installation now under DB-052; application adoption still
-requires both T4c2a completion and current Auto Build run termination. See modules/proportionate-verification
-for candidate, checks and outcome. Earlier document-maintenance, cleanup and backup duties remain.
+requires both T4c2a completion and current Auto Build run termination. Source1.44 / Auto Build1.21 is installed and independently reviewed at local306e301;
+modules/proportionate-verification owns checks, limits and recovery. This amendment is local-only. Earlier document-maintenance, cleanup and backup duties remain.
 No current application worker is steered and no active application harness rule is changed here.
