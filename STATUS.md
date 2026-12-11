@@ -12,7 +12,7 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None; document maintenance/history separation approved in [DB-049](docs/decisions/DB-049-document-maintenance.md), extending plan-navigation DB-048.
+- **Pending decision:** None; [source backup-history repair DB-050](docs/decisions/DB-050-source-backup-repair.md) approved. Document maintenance/MealMind activity timing remain governed by DB-049.
 - **Single next action:** Complete the approved document-maintenance changes and standard backups; install into MealMind after its active activity finishes. [Combined evidence](modules/document-maintenance/STATE.md).
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
