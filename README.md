@@ -7,9 +7,13 @@ work through plain-English decisions, working examples and checks they can try t
 
 ## About the N.O.O.B harness
 
-N.O.O.B is a stupid backronym. It stands for **"Non-developer Oversight, Orchestrated Builds"**.
+N.O.O.B is a deliberately contrived backronym for "Non-developer Oversight, Orchestrated Builds".
 
-Over a period of about a year, I developed a sort of hobbie of watching YouTube content about agentic coding, mostly by a guy called Cole Medin. For many months in the same year I had an idea for an app stewing away in my head, which would solve a couple of personal problems of mine, but I could never break the barrier of using AI to actually build it. It got to a point where I'd passively absorbed enough knowledge from YouTube, plus growing frustrations at my personal issue, that I began developing this harness in an attempt to solve it. It has been written specifically from the perspective of a non-developer who wanted to try and build high-quality applications whilst avoiding the vast majority of "vibe coding" pitfalls - and so N.O.O.B was born.
+Over the course of about a year, I developed an interest in agentic coding through watching YouTube content. During that same period, I had been sitting on an idea for an app that would address a couple of personal frustrations, but had struggled to translate that idea into something tangible using AI.
+
+Eventually, the combination of accumulated knowledge and growing frustration with the problems I wanted to solve prompted me to start developing this harness.
+
+N.O.O.B has been designed explicitly from the perspective of a non-developer looking to build high-quality applications through AI-assisted development, whilst mitigating many of the pitfalls commonly associated with "vibe coding". It is an attempt to bring greater structure, discipline and oversight to a development process in which the person directing the work lacks a traditional software engineering background.
 
 ## Start here
 
@@ -41,6 +45,10 @@ For established projects, use [upgrade compatibility](harness/01-authority.md#up
 Ask **“Use check-harness to review this harness for consistency, links and workflow logic.”**
 To compare an installed copy, add its folder path. The [check-harness skill](.agents/skills/check-harness/SKILL.md)
 is read-only: it reports findings and project-specific differences without repairs or application tests.
+
+For model compatibility reviews, use the optional [harness-audit skill](.agents/skills/harness-audit/SKILL.md).
+Supply the target model's vendor documentation. It produces findings and proposed edits for review;
+applying changes follows the harness's approval rules.
 
 ## Everyday use
 

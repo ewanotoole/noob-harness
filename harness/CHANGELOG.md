@@ -13,7 +13,7 @@ DB-051 (following DB-049): explicit harness-only exception in change policy and 
 routes prevents mandatory product ROADMAP logging from recreating installation history.
 Keep the current installation snapshot, applicable approvals/settings and project-specific
 verification/recovery. Actual product changes and source-harness development retain normal
-record duties. No archived-evidence deletion or approval/verification exemption. Auto Build1.20.
+record duties. No archived-evidence deletion or approval/verification exemption. Auto Build 1.20.
 
 ## 1.42 — Fixed document maintenance and installation history — 10 December 2026
 
@@ -22,7 +22,7 @@ concise STATUS/HANDOVER, and one current application harness-installation record
 duplicate completed-update narratives only after preserving unique constraints/evidence and
 references. Archived approvals/sole evidence remain; source-harness development history stays
 valid project evidence. Includes selective MealMind record migration and standard reviewed
-existing-destination backups, with active-activity timing/privacy limits unchanged. Auto Build1.20.
+existing-destination backups, with active-activity timing/privacy limits unchanged. Auto Build 1.20.
 
 ## 1.41 — Implementation-plan navigation — 10 December 2026
 
@@ -43,6 +43,10 @@ interruption, automatic new chat, other-project installation, transfer or live-t
 Synthetic evidence and desktop read-only checks do not prove unattended enforcement or guarantee
 avoiding compaction during an activity. Preserve earlier selective amendments and their limits.
 
+## 1.39 — Bounded edge-case reviews — 10 December 2026
+
+DB-046: evidence-based findings, risk triage, explicit review stopping/reopening and existing-record deferral; proportionate shared handling/testing. Selective amendment; existing safeguards and project adaptations retained.
+
 ## 1.38 — Bounded specialist support — 10 December 2026
 
 DB-044: Auto Build1.19 and two internal read-only roles. Single writer, bounded questions, inherited
@@ -60,14 +64,12 @@ implementation questions within the task and stop unchanged planning loops. Pres
 verification, independent review, debugging, recovery and owner holds. No product work, upload,
 release or run activation; static checks do not establish live compliance or efficiency savings.
 
-
 ## 1.36 — Verification quality and record validation — 4 December 2026
 
 DB-043: strengthen failure-sensitive checks and candidate-specific evidence; add a dependency-free
 read-only local checker with explicit coverage limits and semantic review. Preserve legacy records,
 approvals, release/backup gates and nine entry skills. MealMind receives a selective merge after
 a safe pause. No runtime/database replacement or automatic repair/resume.
-
 
 ## 1.35 — Task completion summaries only — 4 December 2026
 
@@ -97,7 +99,6 @@ the preceding report/card; no repeated long question or waiting summary. Covered
 briefly identified there; exact authority checks, parent-owned transfers/recovery and binding platform
 review remain. Existing run consent is unchanged. Live confirmation acceptance is not established.
 
-
 ## 1.31 — Auto Build backup consent — 3 December 2026
 
 DB-037: Auto Build1.16 combines explicit recurring-backup consent with run confirmation and
@@ -112,7 +113,6 @@ No-history worker entry, exact supported pairs, quiet parent/worker reporting an
 transition are explicit. No-adoption activation, short entry, bounded replanning, human controls and
 project-specific rules remain. No run is activated; live enforcement/capacity are not established by
 static checks. Earlier version entries below are historical, not current execution instructions.
-
 
 ## 1.29 — Consistency amendment — 3 December 2026
 
@@ -130,7 +130,6 @@ control without a new log. No promise to suppress client tool labels or live enf
 Clarify that the launch template invokes the exact SKILL from the valid prior routing card,
 including the initial fresh report for the first activity. Never hard-code build-next.
 Owner-requested correction to the activity-entry amendment; other controls unchanged.
-
 
 ## 1.27 — Short Auto Build activity entry — 3 December 2026
 
@@ -215,12 +214,15 @@ Pinned session lookup: GPT-6.1 Sol / GPT-6 Astra, objective consequence override
 
 Explicit scoped semantic reconciliation at completion and meaningful checkpoints; preserve normative requirements, historical evidence and unresolved duties.
 
+## 1.13 - Skill discovery location - 30 November 2026
+
+Nine skills moved to .agents/skills; current paths and relative links updated. Historical decisions/evidence retain original paths.
+
 ## 1.12 - Status-report model guidance - 29 November 2026
 
 Every owner-facing status report ends with the existing reminder, model and effort, task-specific
 reason, next skill and activity. Evidence is cited in the read-only response. Ready, blocked,
 no-next-task and uncertain-model cases use the common policy.
-
 
 ## 1.11 - Recurring backup confirmation - 29 November 2026
 
@@ -233,7 +235,6 @@ Added evidence-based task-fit guidance, including High/Max/Ultra and conditional
 User control, nine entry points, review distinction, approvals and cumulative debugging limits remain.
 Approval: DB-009.
 
-
 ## 1.9 — Proportionate decision briefs — 28 November 2026
 
 General prospective guidance for all projects and entry skills: check exact triggers and existing
@@ -243,15 +244,12 @@ planning includes repeated checks and interruption contingency. No artificial de
 Historical approvals/exclusions, hard limits, debugging stops, M0/M1, release and platform gates
 remain binding; no standing permission is added. Approval: DB-008.
 
-
 ## 1.8 — Clear identifiers and consistent task names — 27 November 2026
 
 Owner-facing summaries lead with descriptive names and reference types. New ledgers use T1/T2...
 and Completion review (TC), with stable split-task suffixes, plan legends and criterion mappings.
 Legacy identifiers and archived evidence remain unchanged. No approval, runtime, isolation,
 trial-limit or release rule is relaxed. Local approval: master DB-007 / MealMind DB-039.
-
-
 
 ## 1.7 — Current guidance and bounded-trial planning — 27 November 2026
 
@@ -260,13 +258,3 @@ compact owner-facing STATUS; complete trial allowance planning; semantic closeou
 optional guide loading and retirement of obsolete validator references/tests.
 Approval boundaries, isolation, redaction, cumulative attempts, required reviews and recovery
 verification are unchanged. No deleted validator is restored. Historical approvals stay intact.
-
-
-## 1.13 - Skill discovery location - 30 November 2026
-
-Nine skills moved to .agents/skills; current paths and relative links updated. Historical decisions/evidence retain original paths.
-
-
-## 1.39 — Bounded edge-case reviews — 10 December 2026
-
-DB-046: evidence-based findings, risk triage, explicit review stopping/reopening and existing-record deferral; proportionate shared handling/testing. Selective amendment; existing safeguards and project adaptations retained.
