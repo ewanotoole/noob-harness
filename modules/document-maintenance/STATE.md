@@ -1,10 +1,10 @@
 # Document maintenance — evidence
 
 ## Current obligations index
-- [Approval and boundaries](../../docs/decisions/DB-049-document-maintenance.md).
-- [Combined criteria](SPEC.md), [plan](IMPLEMENTATION_PLAN.md), [prior plan-navigation evidence](../plan-navigation/STATE.md).
-- [Installation timing and owner boundary](../../docs/decisions/DB-049-document-maintenance.md#10-owner-response-and-interpretation).
-- [Approved backup scope and exclusions](../../docs/decisions/DB-049-document-maintenance.md#8-approved-scope); [entry recovery procedures](#entry--10-december-2026).
+- [Completed criteria and final recovery outcome](#final-combined-completion--11-december2026).
+- [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
+- [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
+- [Owner report](REPORT.md). No unfinished document-maintenance action; product work and live execution remain separate.
 
 ## Entry — 10 December 2026
 Owner explicitly approved all four recapped items and standard backups. Source5a992d4; MealMind parent01a26189-936e-7720-a739-88b62ce99b7e active. Current application source/records are uncommitted; no operational app data identified by current records, and no runtime/data action in scope. Read current preservation/approval/upgrade/record-validation rules and MealMind DB-087/DB-110 plus shared-main backup procedure. Source public destination authority DB-038 retained Git approval read in full; exact complete outgoing review remains pending. Broader rule implementation and removal have not started.
@@ -67,3 +67,12 @@ Asked whether to install at this paused boundary or keep waiting for task comple
 
 ## Immediate completion authorised — 11 December2026
 Owner instruction verbatim: “Finish the implementation now. The previous auto-build run was stopped and wont be restarting”. This explicitly releases this task's earlier completion timing hold. Preserve the stopped/incomplete product task; no test/run resume. Current MealMind already has selective1.44/Auto Build1.21 under DB-115/116; merge1.41–1.43 document additions into that current base, never install old whole-file candidates over1.44. Source also contains separately approved1.44 commits and unrelated README/changelog edits/harness-audit work; preserve them. Fresh inventory/hashes captured before staging; narrow process inventory found only this pwsh host, no Node/Windows PowerShell test process.
+
+## Final combined completion — 11 December2026
+The owner explicitly released this task's timing hold: “Finish the implementation now. The previous auto-build run was stopped and wont be restarting”. Selective document amendments1.41–1.43 were installed in MealMind alongside its separately installed1.44/Auto Build1.21. All30 candidate hashes were verified before/after installation;15 full policy/template line-preservation checks retained1.44,32 backend marker lines and all original plan headings remained, and402 existing runtime/experiment files were unchanged by maintenance.58 root narrative sections were removed with118 retained direct evidence references. Current obligations now precede history; one moved-link defect and coordinated pointer/status drift were corrected and independently rechecked.
+
+Owner authorised coordination with the product and source-publication chats. A pending decision ID collision was resolved by the owning product chat, preserving approved maintenance DB-117 and renumbering its proposal DB-118. The owner then separately approved DB-118; that chat checkpointed its independently reviewed local helper/preparation and held shared files for a coherent checkpoint. This task preserved its newer product scope, deferred automation, stopped run and exact live-execution gates. No product/provider execution was performed here.
+
+Final installed/shared validation inspected38 records with no new finding: seven pre-existing template/legacy parsing warnings remain explicitly recorded. Final non-author staged review passed33 selected paths and the working-only ROADMAP timing row; three trailing blank lines and one copied stop-status sentence were corrected before checkpoint. Git checkpoint5f1524e and factual9984ab5 complete the application maintenance. Private main backup/fresh clone verifies791 committed paths, exact selected bytes and full strict Git integrity. ROADMAP's old timing row, SETUP_CHECK working edit, untracked cost-benefit/edge-case recovery, ignored inputs/evidence and original/private refs remain excluded. The current application manifest/receipt owns exact final coverage. No hidden data-loss or product-completion claim follows.
+
+DM1–DM7 pass within those documented limits. Source rule/content review and41-test regression (40 pass,1 existing platform skip) remain valid; later source1.44 work and clean-main publication by the separate authorised chat were preserved. Source final factual closeout is checkpointed/backed up on the approved maintenance branch; published clean main is not changed by this task. Return to change-feature complete. Product next action belongs to MealMind STATUS, not this source maintenance task.

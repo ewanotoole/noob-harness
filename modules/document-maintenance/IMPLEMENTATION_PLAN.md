@@ -12,4 +12,4 @@ Single-session changed-feature maintenance from/returning to change-feature. Aut
 No runtime/source/dependency/product/task change, no private input, activation/interruption/release or history rewrite. Existing records show only synthetic previews and no operational application data; this work touches documentation only. Exact originals plus Git protect affected text. No new contract or service. Existing cumulative histories retained. Any access blocker is distinct from a behavioural correction attempt.
 
 ## Return result
-Pending. STATUS owns the combined next action; plan-navigation source portion already verified at5a992d4.
+Complete: DM1–DM7 verified with documented legacy limitations; both installations, non-author reviews, local checkpoints and fresh source backups completed. STATE/REPORT own outcomes; STATUS owns further owner direction. Historical source IDs resolve through DB-050 mapping.

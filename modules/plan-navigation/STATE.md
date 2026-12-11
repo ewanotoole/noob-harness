@@ -42,3 +42,6 @@ Thirteen non-template records validated with zero findings; git diff --check pas
 Owner timing response, verbatim: “Wait for the activity to finish”. Installation is held until the active MealMind activity finishes; no pause/interruption message is authorised or sent. Request remains active and source work proceeds.
 
 Independent reviewer confirmed the template fix resolves the sole finding in both staged candidates; updated manifest hashes match and installed source template is identical. No remaining PN1–PN4 review finding. PN5 remains pending MealMind installation.
+
+## Completion through combined document maintenance
+Source plan-navigation rules and selective MealMind adoption are complete. [Combined final evidence](../document-maintenance/STATE.md#final-combined-completion--11-december2026) owns installed compatibility, review, preservation and backups. Later owner timing release supersedes the earlier wait; product Auto Build remains stopped. No deferred product task is marked Done.

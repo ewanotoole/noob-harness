@@ -1,15 +1,8 @@
-# Plan navigation — progress report
+# Plan navigation — completed report
 
-10 December 2026. Build result: source complete, MealMind installation pending. Source availability: Ready to try locally, harness1.41 / Auto Build1.20. [Evidence](STATE.md).
-
-The source template now provides compact navigation within one module plan. Shared policy and lifecycle readers keep its links current while retaining historical authority, task IDs and evidence.
+Source and MealMind implementation are complete through the [combined document-maintenance report](../document-maintenance/REPORT.md). One module plan retains its ledger/cards, with current/previous scope, shared-boundary and obligation links. Later document-type treatments and the logging exception are included; MealMind's1.44 rules and current approved attended route remain intact.
 
 ## How you can check this yourself
-1. Open templates/IMPLEMENTATION_PLAN.md and locate Plan navigation near the top.
-2. Confirm required handoff fields have a separate heading and the section points to authoritative cards/ledger/obligations.
-3. Read harness/05-records.md, Plan navigation, for missing/stale-link and legacy-plan handling.
+Open the implementation-plan template or MealMind backend plan and follow its top navigation. Check the current position/holds in STATUS and evidence in STATE; historical cards retain their criteria and stable identifiers.
 
-## Verification and limits
-Thirteen source record checks have zero findings; template validation identifies only its intentional existing blank T1 criterion. Whitespace/preservation checks pass. Independent non-author review covered the seven files for each repository and representative transition/history/fallback scenarios; its template-boundary finding is fixed and verified. No live agent efficacy or user trial claimed. Product tests are not applicable to this text-only change; no dependency or cost added.
-
-MealMind is still active. Its install is staged and will wait for activity completion, as requested. Product/source changes, task splitting, run activation/interruption and uploads are excluded. Recovery is local-only, not verified off-machine backup. STATUS owns next action; change-feature remains the calling skill.
+Focused checks, non-author review and fresh backup/recovery passed within the combined report's stated limits. No file/task split, history loss, product execution or live-compliance claim. No dependency or spending added.

@@ -1,17 +1,15 @@
-# Document maintenance — progress report
+# Document maintenance — completed report
 
-10December2026. Source implementation/review complete, MealMind installation/private backup pending; source public backup and fresh recovery passed at c8f0978. Availability: Ready to try locally for source harness1.43 / Auto Build1.20. [Evidence](STATE.md).
+**Result:** Complete with documented legacy-validation limits. **Availability:** Ready to try locally; source document amendments1.41–1.43 and MealMind's existing1.44/Auto Build1.21 are preserved. No product release or Auto Build restart.
 
-## What changed
-Required treatments are defined by document type, with maintained pointer-only navigation, current obligations first, concise status/handover and immutable approvals. Application harness installations have one concise current record; duplicate rollout narratives no longer belong in product summaries.
+## What now works
+Implementation-plan navigation and fixed treatments for roadmap, STATE, requirements, specifications and testing strategy are installed. STATUS/HANDOVER are concise current snapshots.58 repeated harness-update sections were removed from MealMind root records while approvals, criteria, attempts and detailed evidence remain. One current installation record identifies provenance/adaptations. The approved harness-only logging exception prevents routine updates recreating product diaries.
 
 ## How you can check this yourself
-Open harness/05-records.md, Required document treatments, and the updated roadmap/requirements/specification/state/testing templates. Follow their links; statuses/permissions stay in authoritative records. MealMind's candidate is staged while its current activity finishes.
+Open MealMind STATUS/HANDOVER, then follow top navigation in ROADMAP and backend plan/STATE. Current attended preparation and deferred automation remain distinct. Open docs/harness/INSTALLATION.md for current rules/adaptations and links to retained evidence.
 
-## Verification and limitations
-Source focused record/link checks pass. Independent non-author review found two medium documentation inconsistencies; both corrected and rechecked. Candidate root cleanup has58 mapped sections and118 retained direct evidence references; no unique fact requiring full narrative retention was identified. Final MealMind freshness/preservation/navigation and private backup checks remain pending. Source41-test regression ran40 passed/1 existing skip;103 committed paths passed fresh public recovery after approved DB-050 historical path repair. No product/runtime tests or live-agent efficacy are claimed; no new dependency, service or cost.
+## Verification and limits
+Independent reviews passed after scoped corrections.134 navigation/relocation links and38 final records were checked with no new validator finding; seven existing template/legacy warnings remain.1.44 policy text, task headings and32 reviewed markers were preserved;402 existing runtime/experiment files were unchanged by this maintenance. Source regression ran40 passed/1 existing platform skip. No application suite or live agent-compliance trial is claimed. No new dependency, service or cost.
 
 ## Recovery and next action
-Actual originals are preserved locally; source/MealMind standard backups use existing approved destinations and exclusions after outgoing review. Current backup result and remaining scope live in STATE/STATUS. No archived evidence/private data deletion, run activation/interruption, product change or release. Return to change-feature after full verification.
-
-The explicitly approved DB-051 follow-up resolves the general change-logging conflict: routine harness-only installs update their current snapshot, without product update diaries. Real product changes retain normal records. Independent scope review and ten record checks passed.
+Both reviewed source and application checkpoints are backed up with fresh recovery verification; [STATE](STATE.md) owns exact evidence. MealMind recovery verifies791 committed paths. Existing working-only ROADMAP/SETUP_CHECK, untracked and ignored/private evidence remain excluded, and runtime/data recovery is separate. Other approved product work is owned by its chat and MealMind STATUS. This maintenance is complete; await owner direction for further harness work.
