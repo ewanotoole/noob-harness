@@ -2,7 +2,7 @@
 
 **Status:** No decision pending.
 
-**Last decision recorded:** DB-052 — Proportionate verification (approved; source now, application deferred). Approved and rejected briefs are archived in `docs/decisions/`.
+**Last decision recorded:** DB-053 — Clean starter and GitHub upload (approved; published). Approved and rejected briefs are archived in `docs/decisions/`.
 
 The agent replaces this file with a new brief (from `templates/DECISION_BRIEF.md`) when it needs
 your approval. Approved or rejected briefs are archived and this text is restored. A request for
