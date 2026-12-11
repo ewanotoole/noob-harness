@@ -13,7 +13,7 @@
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None; [source backup-history repair DB-050](docs/decisions/DB-050-source-backup-repair.md) approved. Document maintenance/MealMind activity timing remain governed by DB-049.
-- **Single next action:** Complete the approved document-maintenance changes and standard backups; install into MealMind after its active activity finishes. [Combined evidence](modules/document-maintenance/STATE.md).
+- **Single next action:** Wait for MealMind activity completion, reconcile fresh files, then install/verify the approved document changes and perform its standard backup. Source implementation and public recovery through c8f0978 are verified; [combined evidence](modules/document-maintenance/STATE.md) owns exact coverage.
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
