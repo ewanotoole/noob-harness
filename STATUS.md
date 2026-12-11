@@ -14,7 +14,7 @@
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None for document maintenance; approved navigation, document treatments and logging rules are installed in source and MealMind, retaining separately installed1.44/Auto Build1.21.
 - **Single next action:** Document maintenance and verified source backups are complete; await owner direction for further harness work. [Final evidence](modules/document-maintenance/STATE.md#final-combined-completion--11-december2026). MealMind product work remains governed by its own STATUS and separate approvals.
-- **Verification:** [Setup and verification evidence, or Not yet run]
+- **Verification:** Post-stop review and factual corrections verified; [current report and recovery](docs/maintenance/review-20261211.md). Harness regression40 passed/one platform skip; no live Auto Build claim.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
