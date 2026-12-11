@@ -17,13 +17,13 @@ This is a setup procedure, not a skill. Use `plan-project` to initialise a new p
    do not invent a discovery path. Configure a loader only within the user's authorised scope,
    preserve its existing content, and do not change harness rules just to make them discoverable.
 3. Enumerate `.agents/skills/`, open each `SKILL.md` and check its declared name against its folder.
-   The current distribution contains **13 skills: nine core lifecycle skills and four auxiliary skills**.
+   The current distribution contains **14 skills: nine core lifecycle skills and five auxiliary skills**.
    The nine core skills are:
    `plan-project`, `status-report`, `build-next`, `add-feature`, `change-feature`, `fix-bug`,
    `connect-pieces`, `go-live`, `health-check`.
    The auxiliary skills are `auto-build` (optional progression between activities), `clean-harness`
    (template maintenance), `show-dashboard` (open the local dashboard), and `check-harness`
-   (read-only policy, link and workflow review). Report missing, additional
+   (read-only policy, link and workflow review), plus `harness-audit` (model-compatibility review). Report missing, additional
    or mismatched entries rather than assuming this count proves completeness. Inspect auxiliary
    prerequisites without invoking those skills during the setup check.
    Identify whether automatic skill discovery is verified
@@ -95,7 +95,7 @@ This fallback still requires a fresh report and explicit progression confirmatio
 ## Loading verification
 
 During initial setup or an approved harness update, check affected local links/anchors, all installed
-skill identities and routes (currently 13), and consistency between core rules, policies and templates. Use
+skill identities and routes (currently 14), and consistency between core rules, policies and templates. Use
 available read-only tooling or equivalent manual inspection; record checks and limitations.
 No particular checker script or runtime installation is required.
 Follow `harness/LOADING.md` for the explicit-loading fallback too: root rules are read in full,
