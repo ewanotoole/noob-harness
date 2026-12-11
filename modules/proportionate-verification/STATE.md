@@ -4,6 +4,10 @@
 
 Inherited-prerequisite clarification DB-054 is implemented in source and MealMind. [Completion evidence](REPORT_DB054.md). No pending implementation obligation; earlier historical evidence below remains preserved.
 
+## Historical DB-052 installation context
+
+The following records the earlier installation state; its timing hold was subsequently resolved in MealMind under DB-116, as documented in docs/harness/PROPORTIONATE_VERIFICATION_INSTALLATION.md there. Current DB-054 installation is complete.
+
 Source harness1.44 / Auto Build1.21 installed under DB-052; independent review and focused verification complete. Initial local checkpoint306e301; final factual closeout is recorded in Git.
 Application installation is deferred until both T4c2a completion and current Auto Build run termination.
 Prior document-maintenance installation/backup obligations remain in their existing module.
@@ -61,3 +65,7 @@ Read harness/13-debugging.md, Verification proportionality, in either repository
 ## Recovery and limits
 
 Verified originals remain in each repository's .local/db054-originals; local Git checkpoints cover only this amendment. No upload or new off-machine backup performed. MealMind's unrelated product edits and prior recovery obligations remain with their owning activity. Returned to change-feature; no implementation work remains for this clarification.
+
+## DB-054 documentation reconciliation
+
+Completed the owner-requested factual corrections; [scope, checks and retained adaptation](REPORT_DB054.md#documentation-reconciliation). No operating-rule change or archived-decision edit. Original records remain recoverable in Git.

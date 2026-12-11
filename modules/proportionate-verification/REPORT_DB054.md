@@ -13,3 +13,9 @@ Read harness/13-debugging.md, Verification proportionality, in either repository
 ## Recovery and limits
 
 Verified originals remain in each repository's .local/db054-originals; local Git checkpoints cover only this amendment. No upload or new off-machine backup performed. MealMind's unrelated product edits and prior recovery obligations remain with their owning activity. Returned to change-feature; no implementation work remains for this clarification.
+
+## Documentation reconciliation
+
+Owner-requested closeout corrected current STATUS evidence, HANDOVER version/history labels, ROADMAP archive link, current specification scope and the old implementation-plan/current-obligations boundary. MealMind installation evidence now binds source commit 4d26e10 and installation commit 41e6426 and distinguishes the source approval namespace. Archived DB-054 remains unchanged: its final explicit approval extends the original proposal to MealMind. Historical proposal text is evidence, not current permission.
+
+Focused local link/anchor checks passed across ten affected/navigation records; all four affected policy/template sections match across roots. An initial whole-file equality check exposed MealMind's existing maintenance-archive adaptation in section 9; inspected and retained it, then verified the actual DB-054 section. Both scoped whitespace checks passed. Structured self-review confirmed current versus historical scope and preserved approval/recovery limits. No policy behaviour changed, so application tests and the previously passing validator suite were not rerun. These corrections are local-only; no publication or off-machine backup claim.

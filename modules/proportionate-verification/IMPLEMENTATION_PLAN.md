@@ -1,4 +1,6 @@
-# Proportionate verification — approved maintenance handoff
+# Proportionate verification — retained maintenance handoff
+
+This is the historical DB-052 handoff. The completed DB-054 continuation is specified in [Inherited prerequisites](INHERITED_PREREQUISITES.md) with [completion evidence](REPORT_DB054.md). Do not replay the older installation timing below.
 
 Origin change-feature; execution build-next single-session maintenance. Authority: source DB-052,
 recording the same owner approval as application DB-115. Outcome: reusable harness1.44/Auto Build1.21

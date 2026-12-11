@@ -14,7 +14,7 @@
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None for DB-054; source and selective MealMind clarification installed.
 - **Single next action:** Await owner direction; DB-054 implementation and focused review complete. [Report](modules/proportionate-verification/REPORT_DB054.md). Product work remains separately governed.
-- **Verification:** [Clarification preparation checks and local-only recovery](modules/proportionate-verification/STATE.md#clarification-preparation--11-december-2026); operating rules unchanged. Prior [post-stop report/recovery](docs/maintenance/review-20261211.md) retains its historical regression40 passed/one platform skip; no live Auto Build claim.
+- **Verification:** [DB-054 implementation checks and documentation reconciliation](modules/proportionate-verification/REPORT_DB054.md); source revision 1.45 and selective MealMind clarification installed. Checkpoints remain local-only. Prior [post-stop report/recovery](docs/maintenance/review-20261211.md) retains its historical regression40 passed/one platform skip; no live Auto Build claim.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

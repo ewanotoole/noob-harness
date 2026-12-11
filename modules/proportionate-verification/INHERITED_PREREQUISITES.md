@@ -1,16 +1,16 @@
-# Inherited prerequisites — proposed clarification
+# Inherited prerequisites — approved clarification
 
-Approved and implemented, 11 December 2026. Origin: change-feature. [Decision DB-054](../../docs/decisions/DB-054-inherited-prerequisites.md) records approval, explicitly extended to MealMind. The proposed text below is retained as the reviewed specification.
+Approved and implemented, 11 December 2026. Origin: change-feature. [Decision DB-054](../../docs/decisions/DB-054-inherited-prerequisites.md) records approval, explicitly extended to MealMind. The policy text below is the installed specification.
 
 ## Problem and scope
 
 Current verification proportionality evaluates exposure and evidence while preserving approved checks. Workflow simplification can consequently retain prerequisites from an earlier operating model without reassessing their present value. The MealMind attended route retained closed signup and reset-session policy while removing unused executor assurance. This is evidence of a planning weakness, not proof that all inherited controls are unnecessary.
 
-This amendment makes that assessment explicit within existing proportionality reviews. It does not require a retrospective audit of every approval on each task or reopen completed coverage merely because a chat/reviewer changes. Source-harness development only; adoption by an established application needs its own compatibility assessment and authority.
+This amendment makes that assessment explicit within existing proportionality reviews. It does not require a retrospective audit of every approval on each task or reopen completed coverage merely because a chat/reviewer changes. The initial proposal covered source development; the recorded approval explicitly extended installation to MealMind. Further application adoption requires its own compatibility assessment and authority.
 
-## Proposed policy wording
+## Installed policy wording
 
-Insert under harness/13-debugging.md, Verification proportionality, alongside the existing duty to preserve approved checks:
+Installed under harness/13-debugging.md, Verification proportionality, alongside the existing duty to preserve approved checks:
 
 > A proportionality review, including simplification or replacement of an execution route, must reassess material inherited prerequisites as well as test volume and tooling. Examine setup conditions, safeguards, acceptance gates and recovery requirements carried from the earlier approach. Identify each condition's authoritative source, the behaviour or invariant it protects, and whether its original assumptions and credible consequence of omission still apply to the actual candidate, data, exposure, attendance and recovery route. Approved status establishes authority, not continuing proportionality.
 >
@@ -22,7 +22,7 @@ Insert under harness/13-debugging.md, Verification proportionality, alongside th
 
 Canonical rule: harness/13-debugging.md. Add short pointers in harness/08-modules.md's effort checkpoint and harness/09-completion.md's assurance-before-broader-use where needed to expose this duty during reassessment. Inspect AGENTS.md's existing proportionality pointer, relevant build-next/change-feature procedures and the implementation-plan verification-contract template; change only consumers that need a pointer or compact inherited-condition prompt. Preserve one authoritative policy rather than duplicating wording. Update source version/changelog consistently after approval; no version change during preparation.
 
-No application code/data/contracts, dependency changes, new review infrastructure, old decision rewrites, new automatic delegation or publication. Existing source originals are recoverable in Git. Implementation must preserve concurrent edits and review actual affected files before mutation. Return to change-feature after the bounded source change; application installation remains separate.
+No application code/data/contracts, dependency changes, new review infrastructure, old decision rewrites, new automatic delegation or publication. Existing source originals are recoverable in Git. Implementation must preserve concurrent edits and review actual affected files before mutation. Return to change-feature after the bounded source change; MealMind installation is covered by the explicit approval extension; further installations remain separate.
 
 ## Observable acceptance and verification
 
