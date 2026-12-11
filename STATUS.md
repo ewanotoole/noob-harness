@@ -13,7 +13,7 @@
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None; [harness-only logging exception DB-051](docs/decisions/DB-051-harness-only-records.md) explicitly approved. MealMind activity timing remains unchanged.
-- **Single next action:** Wait for MealMind activity completion, reconcile fresh files, then install/verify the approved document changes and perform its standard backup. Source implementation and public recovery through c8f0978 are verified; [combined evidence](modules/document-maintenance/STATE.md) owns exact coverage.
+- **Single next action:** Wait for MealMind schema task T4c2a completion, as explicitly reaffirmed after its interruption; then reconcile/install/verify approved document changes and its standard backup. Source1.43 and public recovery at4c3da00 are verified; [combined evidence](modules/document-maintenance/STATE.md) owns exact coverage.
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

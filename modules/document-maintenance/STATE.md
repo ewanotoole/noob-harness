@@ -57,3 +57,10 @@ Owner answered “Approve DB-051” through the native interface. The exact exce
 
 ## DB-051 implementation and review
 Applied eight exact candidates only after explicit approval and baseline-content checks. Ten affected record/link checks and whitespace checks passed. Independent reviewer /root/review_document_maintenance verified DM7 routes: harness-only current snapshot, ordinary product/source-harness logging retained, all approvals/checks/recovery preserved, sufficient future-alignment provenance. The sole low attribution comment was already corrected to DB-051 (following DB-049) in the changelog and rechecked. No live-compliance claim; executable/test inputs are unchanged from the41-test regression. Staged MealMind links:132 checked against candidate/current targets with zero findings; final freshness/installation still pending.
+
+## Updated MealMind timing — 11 December2026
+Source revision1.43 checkpoint4c3da0019bf05b99ceb0012ca23fc261b4b443b5 was backed up to the approved public maintenance branch; fresh clone matched all104 committed paths and passed strict fsck.40 working files had only documented Git newline-representation differences. The ignored source-recovery-4c3da0019bf0.json receipt owns exact coverage; original/private refs and ignored material remain excluded.
+
+MealMind parent was observed notLoaded/interrupted (latest turn01a26328-3689-79e2-b3b3-700ea2474222, activityComplete=false); a narrow process inventory found no node or Windows powershell test process, only this check's pwsh host. Git still has unfinished uncommitted schema work and no task-completion closeout. This is not evidence of T4c2a completion.
+
+Asked whether to install at this paused boundary or keep waiting for task completion. Owner explicitly answered: “Keep waiting for task completion”. Therefore do not install even at the interrupted/no-process boundary; wait for completed first native schema capture/complete cleanup task T4c2a or a later explicit timing change. No MealMind target file has been written by this task. Staged candidates must be rebuilt/reconciled against fresh final records and hashes; no old snapshot may overwrite later work.
