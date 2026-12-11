@@ -1,6 +1,6 @@
 # Inherited prerequisites — proposed clarification
 
-Proposal only, 11 December 2026. Origin: change-feature. [Decision DB-054](../../DECISION_BRIEF.md) owns the current permission request; no implementation or application installation is authorised.
+Approved and implemented, 11 December 2026. Origin: change-feature. [Decision DB-054](../../docs/decisions/DB-054-inherited-prerequisites.md) records approval, explicitly extended to MealMind. The proposed text below is retained as the reviewed specification.
 
 ## Problem and scope
 

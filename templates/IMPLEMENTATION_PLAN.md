@@ -166,6 +166,8 @@ This handoff never authorises deployment. Later releases go through `go-live` an
 
 ## Verification contract (compact, before substantial verification)
 
+During proportionality review, identify material inherited prerequisites, their authority and present purpose, and recommend retention, equivalent evidence or an approved amendment under section 13.
+
 Apply [verification contract](../harness/13-debugging.md#verification-contract) and the
 [effort checkpoint](../harness/08-modules.md#verification-effort-checkpoint); adjust saved-plan links.
 Ledger work keeps the applicable fields in each current card; do not duplicate shared facts.

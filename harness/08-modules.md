@@ -73,6 +73,8 @@ structure merely because interruption occurred. A larger window does not justify
 
 ### Verification effort checkpoint
 
+Reassess material inherited prerequisites under [verification proportionality](13-debugging.md#verification-proportionality), including their continuing purpose and authority, before further work solely to satisfy them.
+
 Apply the [verification contract](13-debugging.md#verification-contract) before substantial testing.
 Functional scope can remain fixed while verification effort grows. Independently of structural
 decomposition, reassess proportionality when any of these default triggers occurs (explicit task

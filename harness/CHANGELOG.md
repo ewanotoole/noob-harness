@@ -1,5 +1,10 @@
 # Harness revision history
 
+## 1.45 — Reassess inherited prerequisites — 11 December 2026
+
+Proportionality reviews reassess inherited setup conditions, safeguards, acceptance gates and recovery requirements. Binding conditions remain until validly amended; no blanket historical audit or new approval gate. Auto Build remains 1.21.
+
+
 ## 1.44 — Proportionate verification and effort checkpoints — 11 December 2026
 
 Risk-based verification contracts, effort-growth reassessment, bounded local batch progress,

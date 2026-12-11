@@ -113,6 +113,12 @@ reversibility, repetition, attendance and a usable recovery route. Unknown facts
 until safely established. Prototype labels do not lower protection for real data. Free tier and
 absent payment details are context, not proof that charges are impossible.
 
+A proportionality review, including simplification or replacement of an execution route, must reassess material inherited prerequisites as well as test volume and tooling. Examine setup conditions, safeguards, acceptance gates and recovery requirements carried from the earlier approach. Identify each condition's authoritative source, the behaviour or invariant it protects, and whether its original assumptions and credible consequence of omission still apply to the actual candidate, data, exposure, attendance and recovery route. Approved status establishes authority, not continuing proportionality.
+
+Before investing further work solely to satisfy a questionable prerequisite, recommend retention, simpler equivalent evidence within existing authority, or an amendment/removal/deferral through the existing approval procedure. Explain the present consequence and any later-use trigger. Retain protections with credible consequences; rarity alone does not justify removal. Reassessment grants no waiver: binding criteria, explicit approval conditions and applicable security, privacy, data-integrity and release obligations remain in force until validly amended. Investigate technical uncertainty safely; do not ask the owner to solve it.
+
+Keep a concise rationale in the existing task/change assessment or STATE, proportionate to the material conditions affected. No new record type, routine historical audit, automatic approval checkpoint or repeated review of unaffected conditions is required. Use the existing approval procedure only when the proposed disposition changes binding scope, criteria or permissions or otherwise meets an approval trigger.
+
 Choose evidence for each affected behaviour; a project may contain several exposure levels:
 
 | Exposure | Default evidence approach |

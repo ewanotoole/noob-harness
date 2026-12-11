@@ -104,6 +104,8 @@ Apply [bounded edge-case reviews](13-debugging.md#bounded-edge-case-reviews) to 
 
 ### Assurance before broader use
 
+Reassess inherited prerequisites for the proposed use under [verification proportionality](13-debugging.md#verification-proportionality); recommend necessary amendments while preserving binding conditions until approved.
+
 Apply [verification proportionality](13-debugging.md#verification-proportionality). A preview with
 limited assurance states its intended use, observed checks and limitations. It cannot be complete
 against unmet mandatory criteria or presented as operationally ready. Record any authorised deferred
