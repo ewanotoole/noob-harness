@@ -1,4 +1,6 @@
-# Handover — document maintenance complete
+# Handover — inherited-prerequisite clarification pending
+
+11 December 2026. The owner requested preparation of a targeted proportionality clarification. [Decision DB-054](DECISION_BRIEF.md) awaits approval; [engineering proposal](modules/proportionate-verification/INHERITED_PREREQUISITES.md) contains the wording, source-only scope and focused scenarios. No rule implementation, MealMind installation or live action is authorised. STATUS owns the next action. The preceding handover is recoverable in the parent Git revision; its still-relevant completion/recovery context is retained below.
 
 11 December2026. Approved source/MealMind navigation, fixed document treatments, root history cleanup and harness-only logging exception are complete. [Final evidence](modules/document-maintenance/STATE.md#final-combined-completion--11-december2026), [report](modules/document-maintenance/REPORT.md) and approvals DB-048/049/051 own the scope/checks. The owner released the earlier timing hold and directed immediate completion after stopping Auto Build permanently; no product execution was resumed by this task.
 

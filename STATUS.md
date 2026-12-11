@@ -12,9 +12,9 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None for document maintenance; approved navigation, document treatments and logging rules are installed in source and MealMind, retaining separately installed1.44/Auto Build1.21.
-- **Single next action:** Document maintenance and verified source backups are complete; await owner direction for further harness work. [Final evidence](modules/document-maintenance/STATE.md#final-combined-completion--11-december2026). MealMind product work remains governed by its own STATUS and separate approvals.
-- **Verification:** Post-stop review and factual corrections verified; [current report and recovery](docs/maintenance/review-20261211.md). Harness regression40 passed/one platform skip; no live Auto Build claim.
+- **Pending decision:** [Inherited-prerequisite proportionality clarification (decision DB-054)](DECISION_BRIEF.md); preparation only. Existing document-maintenance completion remains evidenced separately.
+- **Single next action:** Owner review of decision DB-054 before any rule implementation. [Proposed wording and checks](modules/proportionate-verification/INHERITED_PREREQUISITES.md). MealMind product work remains governed by its own STATUS and separate approvals.
+- **Verification:** [Clarification preparation checks and local-only recovery](modules/proportionate-verification/STATE.md#clarification-preparation--11-december-2026); operating rules unchanged. Prior [post-stop report/recovery](docs/maintenance/review-20261211.md) retains its historical regression40 passed/one platform skip; no live Auto Build claim.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

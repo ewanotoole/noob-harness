@@ -2,6 +2,8 @@
 
 ## Current obligations
 
+Inherited-prerequisite clarification: [decision DB-054](../../DECISION_BRIEF.md) awaits approval; [proposed wording and bounded checks](INHERITED_PREREQUISITES.md). Preparation only; no operating rule or MealMind file changed by this work. Earlier installation evidence and obligations below remain preserved with their original scope/dates.
+
 Source harness1.44 / Auto Build1.21 installed under DB-052; independent review and focused verification complete. Initial local checkpoint306e301; final factual closeout is recorded in Git.
 Application installation is deferred until both T4c2a completion and current Auto Build run termination.
 Prior document-maintenance installation/backup obligations remain in their existing module.
@@ -10,6 +12,14 @@ Source risk: documentation-only operating rules; no application runtime/data aff
 uncommitted README/changelog changes are included as originals and preserved; harness-audit untouched.
 Manifest and verified preimages are retained in the installation recovery evidence. No remote transfer
 is authorised by this amendment, so new source work remains local until separately covered backup.
+
+## Clarification preparation — 11 December 2026
+
+Prepared decision DB-054 and a proposed policy annex under the owner's preparation-only request. Checked current/open decisions and all-ref decision-path history: highest prior source ID DB-053. Reviewed DB-052's existing authority, current proportionality/effort/approval rules and the preceding MealMind evidence. Scope is reusable source wording and necessary consumers; application installation/publication are excluded.
+
+Structured self-review checked the proposal against four scenarios: disposable attended capture, real-data exposure, an explicitly binding approval condition and routine unaffected work. The wording distinguishes recommending removal from permission to omit a condition and preserves mandatory protections. This is proposal review, not an independent implementation review or proof of live agent compliance. Four brief/annex local links resolve; owner-facing sections 1–8 total 411 words. Git diff --check passed. No application tests or provider actions were run; operating-rule files and versions remain unchanged.
+
+Record preservation: previous empty brief's last-decision reference remains linked; roadmap history and prior module evidence retained; STATUS updates only pending decision/next action, and HANDOVER retains its prior recovery context. Originals are recoverable at parent revision 4f1891020b238f36bc4dcc1d5b0db609fbe6f277. Preparation checkpoint is local-only; no new remote backup was performed or authorised by this request. Review approval before source implementation; arrange covered backup separately before claiming off-machine protection.
 
 ## Source installation evidence — 11 December 2026
 
