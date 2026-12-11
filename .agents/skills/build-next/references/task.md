@@ -8,11 +8,11 @@ material new evidence invalidates it. Ordinary implementation details remain wit
 only demonstrated structural failure routes to planning3B. All baseline and review duties remain.
 Before changing implementation files:
 
-1. **Baseline.** Run the existing checks in `TESTING_STRATEGY.md` (none yet: record Not applicable). If they fail
+1. **Baseline.** Establish current passing evidence for the applicable existing checks in `TESTING_STRATEGY.md` (none yet: record Not applicable). Run checks without valid reusable candidate/environment-bound evidence, and honour explicit fresh-execution requirements. If they fail
    or cannot run, do not build on them: reopen the previous task (for the first task, treat it as a blocker) and
    apply `AGENTS.md` section 13 with the cumulative history.
-2. **Entry check.** First task: re-run the coverage check in 3A and read the plan as a reviewer (oversized tasks,
-   horizontal layers, criteria without a check, unscheduled gates). Later task: re-run the previous task's named
+2. **Entry check.** Apply the evidence-reuse rule below; a new task alone does not invalidate existing results. First task: re-run the coverage check in 3A and read the plan as a reviewer (oversized tasks,
+   horizontal layers, criteria without a check, unscheduled gates). Later task: verify the previous task's named
    checks and compare its diff with its card, asking whether tests would still pass if the feature were broken,
    criteria lack tests, or changes exceed scope (step 9's review questions), plus stubs shown as working and
    traces that do not show what they claim. Record reviewer, findings and resolution in `STATE.md` (Task entry
@@ -48,3 +48,16 @@ or completion transition; navigation neither marks a task Done nor makes paused 
 Apply [record validation](../../../../harness/RECORD_VALIDATION.md) before marking Done and
 checkpointing. Link the observed STATE evidence, identify its candidate, review changed inputs
 and reconcile affected summaries without changing requirements, approvals or historical results.
+
+
+
+### Verification scope and effort
+
+Apply the [verification contract](../../../../harness/13-debugging.md#verification-contract) before
+substantial suite construction and the [effort checkpoint](../../../../harness/08-modules.md#verification-effort-checkpoint)
+before further expensive work when its triggers occur. Keep local progress and worker health evidence
+under [long batch monitoring](../../../../harness/13-debugging.md#long-batch-progress-and-execution-health).
+An effort checkpoint is distinct from structural planning3B and grants no scope or criterion waiver.
+At entry/checkpoint assess evidence freshness and [broader-use obligations](../../../../harness/09-completion.md#assurance-before-broader-use).
+Reuse unaffected bound results after impact assessment; re-establish invalidated results and honour
+explicit fresh-execution requirements. Never describe reuse as a newly run check.

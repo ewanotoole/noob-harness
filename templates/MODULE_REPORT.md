@@ -53,3 +53,12 @@ Next action: see `STATUS.md`.
 
 Apply fresh-chat guidance under `AGENTS.md` section 4.
 For release work, link the optional whole-release review choice/evidence in the lead module STATE.
+
+## Assurance and remaining verification
+
+- **Verified intended use and evidence limits:** [Actual exposure; no operational claim from a preview]
+- **Deferred checks and promotion conditions:** [STATE links with consequence, owner and required-use trigger]
+- **Material effort change:** [Estimated versus actual construction/execution, disposition or None]
+
+Apply [assurance before broader use](../harness/09-completion.md#assurance-before-broader-use);
+adjust links for the saved report. Mandatory criteria and release gates remain binding.

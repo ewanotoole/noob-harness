@@ -163,3 +163,18 @@ per-task checks live in the task cards; list here the regression and owner check
 - **Returned to:** [Caller and outstanding checks; next action is maintained in `STATUS.md`]
 
 This handoff never authorises deployment. Later releases go through `go-live` and a new Release brief.
+
+## Verification contract (compact, before substantial verification)
+
+Apply [verification contract](../harness/13-debugging.md#verification-contract) and the
+[effort checkpoint](../harness/08-modules.md#verification-effort-checkpoint); adjust saved-plan links.
+Ledger work keeps the applicable fields in each current card; do not duplicate shared facts.
+
+- **Actual exposure and recovery:** [Data/use, resource value, permissions, financial exposure, attendance, recovery]
+- **Coverage and method:** [Criterion/invariant, credible failure, why existing/simpler evidence is insufficient; classes/boundaries/interactions and evidence limits]
+- **Now versus later:** [Required current checks; any authorised deferral, consequence, owner, use trigger and gate]
+- **Bounded inventory:** [Groups/cases or formula, batches/upper bounds; source-dependent inventory checkpoint]
+- **Effort:** [Construction/review and execution estimated separately, uncertainty and justified trigger overrides]
+- **Progress and completion:** [Candidate/environment binding, local progress location, deadlines/health inspection, acceptance/stopping condition]
+
+Small routine tasks use applicable fields only. Record actual results and growth assessments in STATE.

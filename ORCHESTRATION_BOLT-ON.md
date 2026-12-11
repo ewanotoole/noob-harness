@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.20 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.21 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -483,3 +483,16 @@ Completion accounts for all delegates and unresolved duties. Quiet reporting inc
 prompt required control messages remain. Host/control uncertainty is disclosed, not assumed safe.
 Installation does not activate a run or release a hold. Bounded synthetic evidence is not proof of
 unattended reliability, hard command cancellation or improved speed/token usage.
+
+## Verification effort and execution-health monitoring
+
+Workers apply the [effort checkpoint](harness/08-modules.md#verification-effort-checkpoint) and
+[long batch progress](harness/13-debugging.md#long-batch-progress-and-execution-health) within the
+current authorised task. These do not create automatic planning activities or broaden run consent.
+The parent checks supported worker/command state alongside batch advancement; parent activity is
+not proof its worker is healthy. An interrupted worker, failed wrapper or unavailable host requires
+reconciliation, never an indefinite claim that the activity is running normally. Without supported
+telemetry, report execution health as unverified. Preserve existing interruption, no-replay and
+owner-control rules; no automatic restart or cancellation follows from an inspection trigger.
+Local progress is not routine owner-facing chatter. Quiet-reporting rules retain their exceptions
+for meaningful delivery growth, explicit status requests and required execution interventions.

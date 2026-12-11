@@ -178,3 +178,12 @@ Be concise and clear; separate facts, assumptions, recommendations and decisions
 
 
 Apply [bounded edge-case reviews](harness/13-debugging.md#bounded-edge-case-reviews) when discovering, triaging or reviewing potential failures.
+
+### Proportionate verification and effort growth
+
+For sections 8, 9 and 13, apply [verification proportionality and contracts](harness/13-debugging.md#verification-proportionality),
+the [effort checkpoint](harness/08-modules.md#verification-effort-checkpoint) and
+[assurance before broader use](harness/09-completion.md#assurance-before-broader-use).
+Assess actual consequences before large verification work; preserve mandatory checks and production
+gates. Long tests require bounded local progress and execution-health evidence. Effort growth can
+require reassessment without automatically requiring decomposition or another owner approval.

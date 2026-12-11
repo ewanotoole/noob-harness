@@ -70,3 +70,33 @@ Never use measured or inferred context fill, remaining capacity, window size or 
 for task routing or decomposition. File/line counts and test duration alone are also insufficient.
 Track long tests to completion. Preserve/reload evidence after interruption without changing task
 structure merely because interruption occurred. A larger window does not justify broader tasks.
+
+### Verification effort checkpoint
+
+Apply the [verification contract](13-debugging.md#verification-contract) before substantial testing.
+Functional scope can remain fixed while verification effort grows. Independently of structural
+decomposition, reassess proportionality when any of these default triggers occurs (explicit task
+contract adjustments must be justified before use):
+
+- Forecast construction/review effort or local execution exceeds twice its upper estimate.
+- Generated cases exceed the declared upper bound by 50 percent.
+- An unplanned verification framework, recovery protocol, native helper or durable journal is needed.
+- Without an initial estimate, a planned batch is forecast above 30 minutes, or verification
+  construction reaches 60 minutes of observed work without a bounded remaining inventory.
+
+These are engineering signals, not permission limits, token measurements or cancellation deadlines.
+Use available evidence; disclose uncertainty instead of inventing unavailable active-time data.
+Preserve in-flight work and let safe bounded commands reach a safe boundary. Before adding verification
+infrastructure or dispatching further expensive batches, record baseline versus actual/forecast,
+cause, additional value, alternative and disposition in existing STATE. Choose continued work with
+a finite revised bound, narrower equivalent evidence, attended recovery, deferral with a revisit
+condition, or structural replanning when readiness actually failed. Preserve all existing mandatory
+criteria/checks and security/data-integrity obligations until an applicable approved amendment.
+
+Within-authority engineering adjustments proceed autonomously. A brief is required only for an
+existing approval trigger or changed approved scope/criteria/permissions. Notify the owner once when
+growth materially affects delivery; unchanged growth needs no repeated alert. A further breach of
+the revised bound needs a new evidence-based assessment, never a reset of history or retry allowances.
+Test duration may trigger this checkpoint without forcing a split. Context capacity still cannot
+determine task structure. Repeated assessment without useful new evidence follows the existing
+progress/blocker rules; it does not authorise endless planning or expanded verification.

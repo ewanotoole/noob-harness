@@ -127,3 +127,9 @@ For local-only software, say "local operational installation"; Live and verified
 Include relevant fresh-chat advice under section 4. Prepare any agreed
 handover during this authorised work and preserve decisions, release evidence and debugging history.
 
+## Assurance promotion check
+
+Before release approval, apply [assurance before broader use](../../../harness/09-completion.md#assurance-before-broader-use)
+to the exact candidate, target and exposure. Reconcile due deferred verification and its criterion
+mapping. A budget overrun or prior preview pass cannot waive mandatory security/data-integrity checks,
+critical/high defects, required review, recovery, owner acceptance or release approval.

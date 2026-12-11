@@ -101,3 +101,23 @@ complete while critical acceptance criteria or critical/high-severity defects re
 
 
 Apply [bounded edge-case reviews](13-debugging.md#bounded-edge-case-reviews) to review scope, findings, deferral and stopping. Finishing a review does not itself satisfy the remaining Definition of Done or release gates.
+
+### Assurance before broader use
+
+Apply [verification proportionality](13-debugging.md#verification-proportionality). A preview with
+limited assurance states its intended use, observed checks and limitations. It cannot be complete
+against unmet mandatory criteria or presented as operationally ready. Record any authorised deferred
+verification in existing STATE with consequence, responsible owner/next action, required-use trigger
+and criterion mapping; link applicable obligations from readiness/release checks.
+
+Before operational, real-data, paid, repeated or unattended use, reassess the exact candidate,
+exposure and recovery route. Complete applicable mandatory acceptance/security/data-integrity checks
+and due deferred evidence, or obtain an approved scope change that actually removes the affected
+supported behaviour. Cost or effort overruns never waive security obligations. Preserve required
+independent review, real-provider evidence, owner acceptance, regression, backup/recovery and exact
+candidate/target release approval. Critical/high defects remain blocking.
+
+Reuse unaffected candidate/environment-bound evidence after documented impact assessment. A new chat,
+reviewer or task boundary alone does not require repeating a whole expensive suite. Re-establish
+changed or stale evidence and honour explicit fresh-execution requirements in approved criteria.
+Historical evidence is never relabelled as a fresh execution.

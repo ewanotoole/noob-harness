@@ -138,3 +138,14 @@ Results, tested candidate and semantic findings live in module STATE; no tool re
 ## Proportionate edge-case coverage
 
 Apply [bounded edge-case reviews](harness/13-debugging.md#bounded-edge-case-reviews). Existing named checks and approved acceptance criteria remain mandatory; this guidance does not waive project-specific test matrices.
+
+## Verification scope, effort and progress
+
+Apply [verification proportionality](harness/13-debugging.md#verification-proportionality) per affected
+behaviour. Put bounded inventories, separate construction/execution estimates and stopping conditions
+in the existing task card using the [verification contract](harness/13-debugging.md#verification-contract).
+Record growth assessments in STATE under the [effort checkpoint](harness/08-modules.md#verification-effort-checkpoint).
+Use [long batch progress and execution health](harness/13-debugging.md#long-batch-progress-and-execution-health)
+for expensive runs, and [assurance before broader use](harness/09-completion.md#assurance-before-broader-use)
+before promotion. Reuse unaffected bound evidence after impact assessment; preserve explicit fresh-check
+requirements. New projects inherit these methods, not any source-harness results or permissions.

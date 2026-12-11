@@ -1,5 +1,12 @@
 # Harness revision history
 
+## 1.44 — Proportionate verification and effort checkpoints — 11 December 2026
+
+Risk-based verification contracts, effort-growth reassessment, bounded local batch progress,
+worker-health reconciliation and assurance before broader use. Existing mandatory checks,
+security/data-integrity, independent-review and release gates remain. Auto Build 1.21.
+New projects inherit generic rules, not maintenance permissions or results.
+
 ## 1.43 — Prevent application harness-update diaries — 11 December 2026
 
 DB-051 (following DB-049): explicit harness-only exception in change policy and add/change-feature

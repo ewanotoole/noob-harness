@@ -83,3 +83,11 @@ An activity worker may spawn one bounded Investigator or Verifier at a time unde
 procedure. Specialists may not spawn descendants. Keep one accountable implementation worker,
 required review capacity, independent-review criteria, existing holds/attempts and quiet reporting.
 This grants no progression, model-override, implementation, backup or run-activation authority.
+
+## Verification growth and execution health
+
+Apply [verification effort and execution-health monitoring](../../../ORCHESTRATION_BOLT-ON.md#verification-effort-and-execution-health-monitoring).
+Do not treat a waiting parent as proof a worker is still active. Reconcile worker/command state and
+batch progress, preserve evidence and existing control/approval boundaries, and report unavailable
+health evidence honestly. Growth assessment within authority is not an automatic owner gate or
+another planning dispatch. Keep routine progress local under the quiet-reporting rules.

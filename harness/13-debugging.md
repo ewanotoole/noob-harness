@@ -104,3 +104,59 @@ regressions for confirmed defects. For stateful behaviour, describe relevant val
 permitted transitions and invariants. State machines and property-based testing are optional
 techniques when their risk/complexity benefit justifies them, not mandatory infrastructure.
 Do not expand approved scope or add verification infrastructure without applicable authority.
+
+### Verification proportionality
+
+Before substantial verification construction, establish actual operational use and data,
+resource value, credential permissions, possible financial exposure, account configuration,
+reversibility, repetition, attendance and a usable recovery route. Unknown facts remain unknown
+until safely established. Prototype labels do not lower protection for real data. Free tier and
+absent payment details are context, not proof that charges are impossible.
+
+Choose evidence for each affected behaviour; a project may contain several exposure levels:
+
+| Exposure | Default evidence approach |
+|---|---|
+| Isolated local synthetic work | Acceptance path, representative valid/invalid classes and boundaries, changed-behaviour regression and relevant security checks |
+| Attended disposable external trial | Above plus exact target/destination, credential containment, caps, observed effects, explicit stops and rehearsed attended cleanup |
+| Operational, real-data, paid, repeated or unattended use | Risk-derived integration, isolation, concurrency, recovery and failure paths for supported use; applicable release gates |
+
+High-consequence actions require appropriate evidence at every phase. Existing approved checks,
+permissions and limits remain mandatory until changed through existing authority. Test counts do
+not establish quality or permission. Manual recovery must be practical, attended and authorised;
+it does not establish automated recovery reliability.
+
+### Verification contract
+
+Before building a large suite, put a compact verification contract in the existing task card,
+using TESTING_STRATEGY for methods/commands and STATE for results. For each verification family,
+identify its criterion/invariant, credible failure consequence, why existing evidence or simpler
+representative checks are insufficient, minimum evidence needed now and before later use,
+valid/invalid classes, boundaries/transitions and justified interactions. State method and evidence
+limits, generated case count or bounded formula, batches/upper bounds, separate construction/review
+and local execution estimates with uncertainty, completion condition, revisit trigger and authority.
+Small routine work uses only applicable fields; do not create a second tracking system.
+
+Justify dimensions of large Cartesian fault matrices rather than multiplying every fault by every
+site by default. A meaningful already-authorised sample may establish runtime. Where exact counts
+depend on implementation, finish the inventory after the first working path and before constructing
+or running the full matrix; reassess expanded work under the effort checkpoint. File size is not a
+completion metric. See [verification effort checkpoint](08-modules.md#verification-effort-checkpoint).
+
+### Long batch progress and execution health
+
+Bind each long batch to candidate/environment, selected groups/cases, planned totals and start time.
+Emit bounded local progress every 25 completed cases or five minutes at the next safe case boundary,
+whichever occurs first: completed, passed, failed, unknown/remaining, current case and last advancement.
+For an indivisible case record its start/deadline and distinguish process activity from completed cases.
+Progress output stays outside injected application paths and contains no secrets, raw responses or
+full journals. It is not passing evidence. Use existing ignored batch artifacts and STATE pointers;
+no new dashboard, service, scheduler or substantial telemetry framework is required.
+
+No progress for twice the largest declared case deadline triggers bounded execution-health inspection;
+without trustworthy deadlines use ten minutes as the inspection trigger. It never automatically
+cancels a command. Track known healthy long cases without needless owner notices. Use supported
+worker/command status and process identity; unavailable tools mean unverified health, not success.
+An interrupted worker, failed wrapper or unavailable host requires execution-state reconciliation.
+Before restart reconcile actual processes, candidate hashes and completed evidence; never replay an
+uncertain mutation or relabel partial output as a complete pass.

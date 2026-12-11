@@ -9,3 +9,10 @@ Root cleanup has an exact58-section map;118 direct evidence references resolve t
 Standard backups are now requested under existing destination/refs/privacy rules. Access checks passed for the public source repository and private owner-only MealMind. Source outgoing review, approved DB-050 history repair and public push/fresh recovery passed at c8f0978 for103 committed files; latest receipt owns exact coverage. Subsequent factual records require the same final backup check. MealMind installation/private backup remain pending. No original/private-history or ignored-data upload occurred. Source maintenance branch only; MealMind main only, no original/private refs or ignored evidence. STATUS owns the single next action.
 
 This is reusable-harness maintenance, not product discovery/release. Earlier handover is recoverable at5a992d4; prior context-stop and installation evidence remain in their modules. Preserve unrelated untracked harness-audit skill and MealMind user changes.
+
+## Proportionate verification amendment — 11 December 2026
+
+The owner separately authorised source installation now under DB-052; application adoption still
+requires both T4c2a completion and current Auto Build run termination. See modules/proportionate-verification
+for candidate, checks and outcome. Earlier document-maintenance, cleanup and backup duties remain.
+No current application worker is steered and no active application harness rule is changed here.
