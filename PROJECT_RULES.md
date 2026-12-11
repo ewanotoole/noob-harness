@@ -100,8 +100,7 @@ Editable integer percentage, 1–99, of the parent's latest reported context win
 [context boundary gate](ORCHESTRATION_BOLT-ON.md#parent-context-boundary-gate) checks before
 every progression-worker launch; equality stops. Missing/invalid configuration or unverified
 telemetry blocks dispatch. Keep this setting in one place; synthetic low-threshold tests do not
-change it. Adopted for this harness under DB-047; new projects inherit the procedure/default,
-not that decision's project permissions.
+change it. New projects inherit this procedure/default, without source-project permissions.
 
 ## Installed optional orchestration template
 
