@@ -32,7 +32,11 @@
 
 ## 1. Decision required
 
-[State the choice or permission requested, and the exact approval trigger/checkpoint.]
+[State the choice or permission and exact trigger. What may happen now? How far will
+the choice carry, or is that undecided? Include this and each option’s practical effect
+and significant reversal costs in the question itself. Follow
+[decision consequences](../harness/17-communication.md#decision-consequences).
+Adjust the link for the saved location.]
 
 ## 2. Why this is needed now
 

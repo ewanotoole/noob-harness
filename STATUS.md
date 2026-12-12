@@ -12,8 +12,8 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** [Explain what a decision commits you to (decision DB-060)](DECISION_BRIEF.md). Proposal only, separate from the approved planning transitions.
-- **Single next action:** Await owner direction. [Auto Build progression report](modules/auto-build-progression/REPORT.md). Installation does not activate a run. Local-only checkpoints; no new off-machine backup verified.
+- **Pending decision:** None. [Decision consequences (decision DB-060)](docs/decisions/DB-060-decision-consequences.md) approved for both copies.
+- **Single next action:** Verify decision wording in both copies. Installation does not activate a run. Local-only checkpoints; no new off-machine backup verified.
 - **Verification:** Revision 1.50 planning transitions installed in both copies. [Checks and review](modules/auto-build-progression/STATE.md#planning-transitions). No live dispatch.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

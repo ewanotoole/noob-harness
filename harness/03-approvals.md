@@ -100,7 +100,9 @@ A denial binds all agents and the short-confirmation fallback still applies; nev
 
 ### What a brief contains
 
-1. Decision required.
+1. Decision required. Distinguish immediate permission from the intended duration and
+   practical consequences of the choice. Carry that distinction into the question itself
+   under [decision consequences](17-communication.md#decision-consequences).
 2. Why it is needed now.
 3. Recommended option and rationale.
 4. Viable alternatives and practical trade-offs for a choice; for a permission request, the consequence of declining and why no competing approach is proposed when relevant.

@@ -82,6 +82,32 @@ records approval. This rule adds no questions or confirmation panels to reports 
 reminders that need no reply. It cannot guarantee panel persistence across navigation, interruption,
 restart or platform-imposed turn completion.
 
+#### Decision consequences
+
+Make each decision question understandable on its own, including when another agent
+relays it in Auto Build. Use plain language, usually two or three short sentences plus
+the options. Check approved scope and any current brief first.
+
+- **What can happen now.** Say what the answer authorises and what still needs approval.
+- **What carries forward.** Say whether the choice ends with a test, lasts through a
+  milestone or sets the intended direction for the finished product. If its future use
+  is undecided, say so. “Planning only” leaves duration unclear.
+
+Describe the practical effect of each option, including any important loss or work
+involved in reversing it. For a single permission, explain what happens if declined.
+Keep this visible in the question and its choices even when a longer brief is linked.
+Use the same approach for a product choice that grants no permission to act.
+
+For example, “This sets the intended design for the finished product. Today you’re
+approving the plan only. When a recipe is deleted, what should remain in past meals?”
+
+- **Meal facts only.** You can see what you ate, but history cannot restore the instructions.
+- **Full recipe.** You can recover the instructions from an old meal after deletion.
+
+Skip this explanation for routine factual checks. Keep the fixed Auto Build start
+question and the existing platform-only backup confirmation procedure unchanged.
+This adds no checkpoint and does not expand permission.
+
 ### Descriptive names and identifiers in summaries
 
 In each standalone owner-facing summary, lead with a short descriptive name and identify an

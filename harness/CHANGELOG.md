@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.51 — Decision consequences — 12 December 2026
+
+Decision questions explain immediate permission, intended duration and practical consequences, including significant reversal costs. Ordinary work and Auto Build retain their existing approval gates. Source decision DB-060.
+
 ## 1.50 — Planning transitions — 12 December 2026
 
 Ordinary planning and Auto Build 1.24 explain each change of planning objective before work or questions begin. Existing gates remain. Source decision DB-059.
