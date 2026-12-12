@@ -1,11 +1,16 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Decision wording proposal](#decision-wording-proposal) awaits owner review.
 - [Astra replacement outcome and local recovery](#astra-pin-replacement--12-december-2026); [owner report](MODEL_PIN_REPORT.md).
 - [Completed criteria and final recovery outcome](#final-combined-completion--11-december2026).
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
-- [Owner report](REPORT.md). No unfinished document-maintenance action; product work and live execution remain separate.
+- [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Decision wording proposal
+
+12 December 2026. [Decision DB-060](../../DECISION_BRIEF.md) prepared against source 6179518. Reviewed the meal-history example against approval policy, question presentation and planning transitions. The new proposal distinguishes lasting impact from permission now. No change to product, data, contracts, gates or installed rules. The prior empty brief and planning decision remain in Git. Record validator on the brief, roadmap, status and this record found no issues. No runtime test applies. Local recovery only pending outgoing history and scope review before any backup.
 
 ## Entry — 10 December 2026
 Owner explicitly approved all four recapped items and standard backups. Source5a992d4; MealMind parent01a26189-936e-7720-a739-88b62ce99b7e active. Current application source/records are uncommitted; no operational app data identified by current records, and no runtime/data action in scope. Read current preservation/approval/upgrade/record-validation rules and MealMind DB-087/DB-110 plus shared-main backup procedure. Source public destination authority DB-038 retained Git approval read in full; exact complete outgoing review remains pending. Broader rule implementation and removal have not started.

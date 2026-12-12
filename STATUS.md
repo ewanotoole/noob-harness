@@ -12,7 +12,7 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None. Previous build routing decision DB-058 covers both repositories.
+- **Pending decision:** [Explain what a decision commits you to (decision DB-060)](DECISION_BRIEF.md). Proposal only, separate from the approved planning transitions.
 - **Single next action:** Apply approved planning transitions (decision DB-059) to both copies. [Auto Build progression report](modules/auto-build-progression/REPORT.md). Installation does not activate a run. Local-only checkpoints; no new off-machine backup verified.
 - **Verification:** Revision 1.49 build routing passed static checks and independent review. [Evidence](modules/document-maintenance/STATE.md#build-routing--12-december-2026). No live dispatch.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
