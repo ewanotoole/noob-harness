@@ -1,0 +1,10 @@
+# Explaining step changes · Proposal for decision DB-059
+
+The supplied Review auto-build skill chat showed “Independent M0 planning is continuing” before the first-meal design choice. The link between two setup gaps emerged only after the owner asked. This example establishes a communication need only. Consult current records for actual progress and authority.
+
+## Criteria and implementation scope
+
+- Put the common rule in section 17 and make it discoverable at entry and handoff. Use the approved route, current status, outcome and remaining obligations. Name the milestone and step in plain language, using recorded positions only. Give a short route ahead when the topic changes. Distinguish finished, paused, blocked and deferred work and state when important outstanding checks return.
+- Trigger only on entry into a different planning objective, including a pivot inside one activity or numbered stage. Explain the connection, why dependencies allow it now, intended outcome, practical limits and next owner involvement before substantive planning, dispatch for that step or the new question, whichever comes first. Reading records to determine readiness is allowed. Reorient on resumption if needed.
+- Reconcile the Auto Build parent reporting exceptions, worker controls, entry skills and examples. Parent delivers once, ideally in the previous completion summary. If the next step becomes known later, send a separate explanation first. For an internal pivot the worker must relay and await parent delivery before proceeding. Preserve urgent interventions, routing cards, quiet monitoring and existing authority checks. No routine owner acknowledgement.
+- Verify ordering on the login-to-design example, successive planning decisions, ordinary planning handoff, same-worker pivot and resumption. Check implementation-only changes, follow-ups on one planning question, retries and worker replacement within unchanged work add no transition. Test pending permission, held work, changed scope and milestone end without implying continuation. Check links, version references, protected edits and any selective installation. Use static scenarios only.

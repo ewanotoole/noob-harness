@@ -58,11 +58,15 @@ unfinished invocation can receive answers, steering or reconciled resumption. Ne
 invocation for another card. No assumed close operation/capacity release; pause if fresh creation or
 necessary review capacity is unavailable. Planning ends before a fresh implementation worker starts.
 
+Apply [planning transitions](../../../ORCHESTRATION_BOLT-ON.md#planning-transitions) before dispatch
+for a new planning topic and at any such switch within an activity. This is a required exception
+to quiet reporting for parent and worker.
+
 Read and apply Parent monitoring and reporting before monitoring. Default to no
 owner-facing commentary while a subagent activity is unfinished: no progress relays,
 keep-alives, "no change" notices or routine diagnostic/test/backup updates. Monitor
 through supported bounded waits/inventory and available cursors. Surface only the
-section's required interventions, explicit owner status requests and higher-priority
+section's required interventions, planning transitions, explicit owner status requests and higher-priority
 host-required updates. Give one short sourced summary after the activity completes
 its required closeout; retain required reports/cards. Do not announce the next launch.
 

@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.23 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.24 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -371,9 +371,22 @@ evidence. Never invent a close operation, delete history, or reuse a finished wo
 If fresh creation/review capacity or necessary control/monitoring is unavailable, pause and explain.
 Supported tool capacity and effective model settings require current evidence, not fixed promises.
 
+## Planning transitions
+
+The parent gives the [planning explanation](harness/17-communication.md#planning-transitions)
+once before dispatch for a new planning objective. Include it in the prior completion summary
+when ready, otherwise send it separately before dispatch. Count an accurate explanation
+already shown to the owner in the start report or handoff. Tell the worker which transition was covered.
+
+If the objective changes inside an activity, the worker first sends the parent the facts for
+that explanation and waits for the parent to confirm delivery before beginning the new planning
+work or presenting its question. If delivery cannot be established, hold that switch and report
+the coordination problem. Never delay urgent intervention. This exchange requires no owner reply
+and grants no permission. Recheck holds and all normal dispatch gates before proceeding.
+
 ## Parent monitoring and reporting
 
-**Task completion summaries only.** While an activity is unfinished, do not report
+**Keep routine progress quiet.** The planning transitions above are a required exception throughout this section. While an activity is unfinished, do not report
 subagent progress to the owner. Omit launch announcements, running/waiting notices,
 "no blocker/no decision/no new result" messages, partial review or test findings,
 diagnostic updates, checkpoint preparation, and routine backup/recovery narration.
@@ -385,7 +398,7 @@ Send one short completion summary only after the activity's required work and
 closeout have finished. Retain required reports, evidence links and the routing card;
 do not announce the next launch or add progress commentary after the summary.
 
-Before completion, surface only a required owner question/approval, an actionable
+Before completion, surface only a required planning transition, a required owner question/approval, an actionable
 blocker preventing authorised continuation, a safety/authority concern, uncertain
 execution requiring intervention, or a necessary stop/hold acknowledgement. Routine
 diagnosis within the worker's existing authority is not automatically a parent
@@ -429,7 +442,8 @@ Before writing parent commentary, classify it:
    development or imply a fresh check. If unchanged, say so briefly only when that update is required.
    A required question, meaningful update or completion can satisfy that cadence; do not add an extra
    keep-alive alongside it unless the host requires one. Do not hard-code a universal timer here.
-4. **Everything else.** Continue monitoring without commentary. Repeated "still running", "no card
+4. **Planning transition.** Apply the parent delivery procedure above, without launch narration.
+5. **Everything else.** Continue monitoring without commentary. Repeated "still running", "no card
    yet", "checking recovery" and routine child-progress summaries are omitted unless item3 applies.
 
 Track last-reported events/cursor and any host-required cadence in the current session; do not add
@@ -445,6 +459,7 @@ than repeating it on every wait. Worker quiet-reporting rules below still apply 
 
 ## Quiet activity reporting
 
+Relay required [planning transitions](#planning-transitions) before changing planning objectives.
 Send no routine running commentary to the parent: no plans, partial results, tool narration or
 keep-alives. Apply this to review delegates too. Keep evidence in normal records; do not add a
 commentary transcript or new return schema. Higher-priority communication requirements still apply.

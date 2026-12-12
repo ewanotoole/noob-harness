@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.49** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.50** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -101,7 +101,8 @@ Milestone completion ends the run.
 Keep that main chat open. Auto Build starts each successive activity in a fresh subagent,
 automatically applying the routing card's exact supported model and reasoning level. Missing or
 unsupported settings/capacity pause; no silent default or reuse of completed workers. The parent
-model stays as you selected it. Expect one short completion summary and
+model stays as you selected it. Before a new planning topic, expect a short explanation of where
+you are in the plan, what remains open and why that topic comes next. You still get a completion summary and
 questions when your input is needed. It grants no additional scope, spending or release permission.
 
 Say **"Pause Auto Build until I explicitly resume"** to hold progression, then **"Resume Auto Build"**

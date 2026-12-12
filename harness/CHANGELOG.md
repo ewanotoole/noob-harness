@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.50 — Planning transitions — 12 December 2026
+
+Ordinary planning and Auto Build 1.24 explain each change of planning objective before work or questions begin. Existing gates remain. Source decision DB-059.
+
 ## 1.49 — Build routing — 12 December 2026
 
 [DB-058](../docs/decisions/DB-058-build-routing.md) assigns ordinary builds to GPT-6.3 Astra Low and recommends GPT-6.1 Sol Medium for parent orchestration. Other activity recommendations and run controls remain unchanged.

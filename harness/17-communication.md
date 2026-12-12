@@ -16,6 +16,34 @@ At release, agree who initiates `health-check` and where reminders, if any, are 
 document is not a scheduled task. Create reminders only when the user requests them and report
 whether they were actually configured. Maintenance dates and reminder status live in `MAINTENANCE.md`.
 
+### Planning transitions
+
+Before starting a different planning step or asking its first question, whichever comes first,
+give the owner one short, plain-language explanation. Apply this even within one numbered stage,
+skill or activity, including a move from testing or investigation into planning.
+
+- **Where we are.** Name the milestone and its goal. Show how the previous and next steps fit
+  into the remaining plan. Use recorded names and positions only.
+- **What we're leaving.** Say what was settled, what remains open and when it will be revisited.
+  Distinguish stopped or deferred work from success. If the return point is unknown, say so.
+- **Where we're going and why now.** Name the next planning question. Explain what makes it
+  ready or why it can proceed independently of unfinished work. Say what it will produce,
+  any material limits and what the owner will need to decide, if anything.
+
+Check the current plan, evidence, permissions and holds first. If blocked, explain the blocker
+without implying work will start. On resumption check what was already explained and refresh
+missing or stale context. Combine with the previous outcome when possible. A task label or
+routing card alone is insufficient. Skip routine work and follow-ups on the same objective.
+No acknowledgement is needed. Preserve all approval, pause, stop and urgent intervention rules.
+In Auto Build use the [parent delivery procedure](../ORCHESTRATION_BOLT-ON.md#planning-transitions).
+
+Example for a booking project
+
+> We're still planning the first booking flow. We've agreed how customers reserve a slot.
+> Calendar syncing awaits the integration test, but we can plan cancellations independently
+> because the reservation already has a start time. I'll draft the cancellation choices next.
+> You'll choose the cutoff before we finish the booking rules.
+
 ### Question presentation
 
 Present questions requiring a user response through the native question interface whenever an
