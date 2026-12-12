@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.48 — Astra model pin — 12 December 2026
+
+Owner-requested current model reference/mapping replacement to GPT-6.3 Astra (`gpt-6.3-astra`). Reasoning levels, Sol, Auto Build 1.23 controls and historical evidence remain unchanged. Approval: DB-057. No run activated.
+
 ## 1.47 — Pending permission versus owner limits — 12 December 2026
 
 Auto Build 1.23 distinguishes pending action approval from an explicit independent owner run limit. Generic start confirmation does not establish agent-added exclusions. Existing approved exclusions, ambiguous-authority checks and stopped-run rules remain binding.

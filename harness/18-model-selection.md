@@ -1,6 +1,6 @@
 # 18. Selecting a model and reasoning level
 
-Use this harness lookup for [section 4](04-operating-model.md#model-recommendations-and-fresh-chat-advice) reminders and status reports. The owner pins GPT-6.1 Sol and GPT-6 Astra; do not migrate versions automatically. Recommendations never depend on the owner's currently selected model.
+Use this harness lookup for [section 4](04-operating-model.md#model-recommendations-and-fresh-chat-advice) reminders and status reports. The owner pins GPT-6.1 Sol and GPT-6.3 Astra; do not migrate versions automatically. Recommendations never depend on the owner's currently selected model.
 
 ## Establish the next task
 
@@ -11,17 +11,19 @@ Use STATUS and governing evidence for the actual next session, not the previous 
 | Row | Session or override | Recommendation |
 |---|---|---|
 | Build | Task sessions, single-session implementation, connect-pieces, health-check fixes, and non-material add/change/fix work | GPT-6.1 Sol · Medium |
-| Decide, design or review | Start-project discovery/requirements/architecture; planning; material add/change/fix assessments; completion/go-live reviews; diagnosis spanning modules | GPT-6 Astra · Medium |
-| Harness update | Operating-rule changes to AGENTS.md, harness/, .agents/skills/ (formerly skills/) or templates/, section 10 item 11 | GPT-6 Astra · Medium |
-| Consequence override | Session work covered by section 10 item 5, 6 or 7, including already-approved work | GPT-6 Astra · Medium |
-| Architecture or contract decision | Preparing a section 10 item 6 brief, including initial architecture/technology-stack selection | GPT-6 Astra · Extra High |
-| Bounded diagnostic escalation | Owner-authorised bounded pass whose Blocked brief classifies a reasoning/diagnosis problem under section 13 | GPT-6 Astra · Max |
+| Decide, design or review | Start-project discovery/requirements/architecture; planning; material add/change/fix assessments; completion/go-live reviews; diagnosis spanning modules | GPT-6.3 Astra · Medium |
+| Harness update | Operating-rule changes to AGENTS.md, harness/, .agents/skills/ (formerly skills/) or templates/, section 10 item 11 | GPT-6.3 Astra · Medium |
+| Consequence override | Session work covered by section 10 item 5, 6 or 7, including already-approved work | GPT-6.3 Astra · Medium |
+| Architecture or contract decision | Preparing a section 10 item 6 brief, including initial architecture/technology-stack selection | GPT-6.3 Astra · Extra High |
+| Bounded diagnostic escalation | Owner-authorised bounded pass whose Blocked brief classifies a reasoning/diagnosis problem under section 13 | GPT-6.3 Astra · Max |
 
 Apply all relevant rows: Astra Max > Astra Extra High > Astra Medium > Sol Medium. Max applies only to the authorised pass, not preparing its brief or a subsequent correction. Equal-result justification priority: bounded diagnosis, architecture/contract decision, consequence override, harness update, decide/design/review, build. Cite all applicable consequence items in numeric order.
 
 ## Verify the available choices
 
-Official sources checked **2026-11-30**: [Models](https://learn.chatgpt.com/docs/models) and [Model selection](https://developers.openai.com/api/docs/guides/model-selection.md). Verified identifiers include GPT-6.1 Sol (`gpt-6.1-sol`), GPT-6 Astra (`gpt-6-astra`), GPT-6.1 Terra (`gpt-6.1-terra`) and GPT-6 Luna (`gpt-6-luna`). Newer documented Sol/Astra versions do not override the owner's pins.
+Official sources checked **2026-11-30**: [Models](https://learn.chatgpt.com/docs/models) and [Model selection](https://developers.openai.com/api/docs/guides/model-selection.md). Verified identifiers include GPT-6.1 Sol (`gpt-6.1-sol`), GPT-6.1 Terra (`gpt-6.1-terra`) and GPT-6 Luna (`gpt-6-luna`). Newer documented Sol/Astra versions do not override the owner's pins.
+
+Owner pin updated 2026-12-12 to GPT-6.3 Astra (`gpt-6.3-astra`). The current delegate-tool listing confirms Medium (`medium`), Extra High (`xhigh`) and Max (`max`) support. This is tool-availability evidence; the 2026-11-30 official-source date above is unchanged and does not verify the newer pin or owner picker.
 
 Use actual client labels: Light in desktop/IDE, Low in CLI; Medium, High, Extra High, Max. A delegate tool's list does not establish the owner's picker. Unknown options require conditional advice, not an account inventory or a request to log settings. Never infer the current selection.
 

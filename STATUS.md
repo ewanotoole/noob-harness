@@ -12,9 +12,9 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None for DB-056; approved and implemented in both repositories.
+- **Pending decision:** None for DB-057; exact Astra replacement applied in both repositories.
 - **Single next action:** Await owner direction; [Auto Build progression report](modules/auto-build-progression/REPORT.md). Installation does not activate a run. Local-only checkpoints; no new off-machine backup verified.
-- **Verification:** Source 1.47 / Auto Build 1.23 and selective MealMind installation passed focused link, preservation and independent semantic review. [Evidence](modules/auto-build-progression/STATE.md). Live orchestration not tested.
+- **Verification:** Current Astra pin replaced in both copies at source/selective revision 1.48; reasoning unchanged. [Evidence](modules/document-maintenance/STATE.md#astra-pin-replacement--12-december-2026). Previous progression checks remain historical; no live orchestration test.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

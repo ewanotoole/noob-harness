@@ -151,7 +151,7 @@ contradiction before dispatch and explain a material change once. Never silently
 | Card label | Tool model / reasoning value |
 |---|---|
 | GPT-6.1 Sol | gpt-6.1-sol |
-| GPT-6 Astra | gpt-6-astra |
+| GPT-6.3 Astra | gpt-6.3-astra |
 | Medium | medium |
 | Extra High | xhigh |
 | Max | max; only the separately authorised bounded diagnostic pass |

@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Astra replacement outcome and local recovery](#astra-pin-replacement--12-december-2026); [owner report](MODEL_PIN_REPORT.md).
 - [Completed criteria and final recovery outcome](#final-combined-completion--11-december2026).
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
@@ -83,3 +84,13 @@ The temporary shared-file hold for this maintenance checkpoint/backup is release
 ## Post-stop review — 11 December 2026
 
 Owner-requested review and factual correction scope/results: [review](../../docs/maintenance/review-20261211.md). Existing maintenance criteria and product stop remain. No rule or runtime change; source regression40 passed/one platform skip. Publication/recovery verification follows the existing reviewed destinations and preserves private originals.
+
+## Astra pin replacement — 12 December 2026
+
+[DB-057](../../docs/decisions/DB-057-astra-model-pin.md) records the exact owner replacement instruction for both repositories; MealMind DB-126 records the same bounded authority. Entry trees were clean at source87705338b3d7929361632fc4703b61bc8e807e1c / MealMind e8b8eb6aaa21f673c34df94b912c23742e231719. Read current loading, authority/approval/preservation/change/completion/recovery/session policies, selected change-feature/build-next procedures and affected selection/mapping/specification sections. No operational application/data identified by current records; only guidance text changed. Source/installed adaptations were selectively preserved.
+
+Verification: an executed Python expected-diff comparison passed for all10 guidance files after newline normalization, allowing only model-name/identifier substitutions and the explicit tool-evidence paragraph. Old active names/IDs:0. Reasoning levels, fallback orders and gates are byte-equivalent under those permitted transformations. Changed-path checks preserve application/backend/backup-recovery files and existing archived decisions; direct Git comparisons verify MealMind STATUS/HANDOVER unchanged. Both `git -c core.whitespace=cr-at-eol diff --check` checks passed; this accommodates existing source CRLF. Current delegate-tool metadata verifies gpt-6.3-astra with medium/xhigh/max on12December; November official-document evidence was not falsely refreshed.
+
+Independent reviewer /root/review_model_pin inherited settings without overrides; hidden effective inheritance is not observable. Read-only primary-artifact review passed names/mappings/reasoning/safeguards and historical-residual classification; its single formatting finding (new CRLF paragraph in MealMind LF file) was corrected and rechecked. No product suite/live model dispatch: not applicable to this text-only replacement. No new dependency/cost/service/security/data change. Historical old model names remain only in approvals, changelogs, completed reports and actual past execution evidence.
+
+Recoverability: tracked entry originals remain in Git and ten byte-original copies were verified locally before mutation. Scoped local checkpoints follow; no upload attempted, no new off-machine coverage. Existing outgoing-history/privacy authority must be reconciled before a later backup. MealMind safe pause and all product/recovery gates remain binding. [Single-session plan](MODEL_PIN_PLAN.md) and [owner report](MODEL_PIN_REPORT.md).

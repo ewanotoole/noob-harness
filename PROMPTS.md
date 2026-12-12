@@ -203,7 +203,7 @@ For comparison, add: “Also compare the installed harness at [project folder], 
 
 Routine reminders follow [section 18](harness/18-model-selection.md). On request, discuss broader choices without changing settings or the pinned defaults. Official sources checked 2026-11-30: [Models](https://learn.chatgpt.com/docs/models) and [Model selection](https://developers.openai.com/api/docs/guides/model-selection.md).
 
-- Sol supports everyday coding; Astra suits demanding engineering/analysis. The owner's routine pins are GPT-6.1 Sol and GPT-6 Astra, even where newer versions are offered.
+- Sol supports everyday coding; Astra suits demanding engineering/analysis. The owner's routine pins are GPT-6.1 Sol and GPT-6.3 Astra, even where newer versions are offered.
 - GPT-6.1 Terra is a fast, efficient option for visual understanding and navigating apps; OpenAI's current software-engineering ordering puts Terra below Sol and Astra. It is not an engineering upgrade. Exact cost comparisons need current pricing evidence.
 - GPT-6 Luna suits focused, repeatable extraction/transformation tasks. It supports Max, not Ultra.
 - Light (desktop/IDE) or Low (CLI), Medium, High and Extra High are the actual labels; higher reasoning can increase time and usage. Max gives longer reasoning on one task. Ultra distributes divisible work across parallel subagents, rather than adding more single-agent reasoning beyond Max.

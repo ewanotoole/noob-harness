@@ -28,7 +28,7 @@ starts this described session; holds, platform confirmations and action approval
 
 For each permitted routing card in this confirmed run, this skill explicitly instructs the parent to
 set BOTH the subagent model and reasoning_effort to the card's exact pair under harness/18.
-Current mappings: GPT-6.1 Sol -> gpt-6.1-sol; GPT-6 Astra -> gpt-6-astra; Medium -> medium;
+Current mappings: GPT-6.1 Sol -> gpt-6.1-sol; GPT-6.3 Astra -> gpt-6.3-astra; Medium -> medium;
 Extra High -> xhigh; Max -> max only for its separately approved bounded diagnostic pass.
 Verify current tool support and card consistency first. Use fork_turns="none" with these overrides;
 full-history forks inherit settings and cannot implement this model-selection route. Missing,
