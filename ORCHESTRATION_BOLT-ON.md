@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.24 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.25 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -262,7 +262,8 @@ created by the parent only after explicit confirmation. SKILL names the underlyi
 never `auto-build`; do not recursively dispatch the launcher. If no next activity is defined, use
 the base no-next-task guidance. A malformed self-routing card pauses for correction, not dispatch.
 This exception changes only the reminder sentence; manual work retains ordinary new-chat advice.
-For example only:
+This example shows the worker return format. The parent keeps it internal during routine
+progression under [Parent monitoring and reporting](#parent-monitoring-and-reporting).
 
 ```text
 ---
@@ -310,7 +311,7 @@ implementation/progression remains prohibited; specialists cannot spawn descenda
    interruption and reconciliation; do not claim execution was prevented or automatically replay.
 4. Monitor via supported bounded subagent waits/inventory and incoming critical messages. Follow
    Parent monitoring and reporting; handle required questions, failures and holds promptly.
-5. Retain the final report/card and provide one short outcome using only that activity's accessible
+5. Retain the final report and card internally and provide one short outcome using only that activity's accessible
    result and evidence. Insufficient result context requires an explained pause, not enrichment from
    unrelated parent knowledge or separate project reads.
 
@@ -394,9 +395,15 @@ A new worker message, elapsed time, a changed snapshot, a passed check or a comp
 internal phase does not by itself justify parent commentary. Continue coordination
 and required record keeping without relaying that stream into the parent chat.
 
-Send one short completion summary only after the activity's required work and
-closeout have finished. Retain required reports, evidence links and the routing card;
-do not announce the next launch or add progress commentary after the summary.
+After required closeout, give one short, sourced completion summary. Keep the full worker
+report, evidence and routing card internally for validation and dispatch. During routine
+progression, never repeat the card, list its fields in prose or relay other completion details
+outside that summary. A worker's required report or reminder belongs in its own return.
+Do not announce the next launch. Include a required planning transition as described above.
+
+Keep the parent's initial status report, card and confirmation visible. Surface necessary
+questions with their decision consequences, blockers, holds and final stop or restart instructions,
+including the distinct context termination card. These duties do not require reposting a worker card.
 
 Before completion, surface only a required planning transition, a required owner question/approval, an actionable
 blocker preventing authorised continuation, a safety/authority concern, uncertain
@@ -413,7 +420,7 @@ Client-generated tool labels may remain visible. Never promise absolute silence.
 Monitoring is for coordination and control, not a running narration. Read this section before
 entering or resuming the parent monitoring loop. Keep detailed planning, test and recovery progress
 in the activity context and authoritative project records. Do not ask a worker for progress solely to
-generate parent commentary. Preserve the skill's normal final report and routing card.
+generate parent commentary. Keep the skill's normal final report and routing card in the worker return.
 
 Use supported compact bounded waits/status snapshots, retaining per-worker cursors where available
 to avoid retrieving already-delivered results. Inspect snapshots for questions, holds, failures,
@@ -432,9 +439,8 @@ Before writing parent commentary, classify it:
    permission evidence. Do not narrate each intermediate approval/backup step after the gate.
 2. **Completed activity.** Only after required work and closeout finish, give one short outcome
    grounded in that activity's completed result, with
-   relevant evidence/result links and any unresolved issue. Retain the full returned routing card for
-   dispatch; preserve any owner-facing report/card explicitly required by the invoked skill. Do not
-   paste the whole worker transcript or duplicate the same completion on subsequent snapshots.
+   relevant evidence links and any unresolved issue. Use the returned card internally, even
+   when the worker's skill requires a closing reminder. Do not repeat the completion on later snapshots.
 3. **Host-required interim update.** If higher-priority host instructions require commentary during
    ongoing work, comply at the least frequent cadence those instructions permit, using the shortest
    useful factual update (normally one sentence), without recapping subagent progress.

@@ -11,3 +11,9 @@ DB-056 fix-bug continuation completed: [regression and result](GATE_REGRESSION.m
 Single-session changed feature from and back to change-feature. [Approved decision DB-059](../../docs/decisions/DB-059-planning-transitions.md) and [criteria and checks](STEP_TRANSITIONS.md) govern. Entries cc6ddeb (maintenance branch) and 8e28f89 (MealMind main), selective 1.49. Update core, communication policy, planning and Auto Build skills, bolt-on, guides and version records. Review quiet reporting conflicts and planning order independently. Preserve original Git revisions and local settings, stage the selective merge separately, compare hashes before installation, check links and protected paths. No runtime, data, dependency, transfer or product changes. Owner checks the transition before the next planning question.
 
 Returned to change-feature after selective installation and independent review. [Report and owner checks](REPORT.md) and [verification](STATE.md#planning-transitions). Live behaviour untested.
+
+## Internal routing
+
+Single-session change-feature to build-next and back under [decision DB-061](../../docs/decisions/DB-061-internal-routing.md). Source dac516f and MealMind a061c54. Update the bolt-on and Auto Build skill together, plus version, guide and installation evidence. No dependencies or application changes.
+
+Check a normal Continue after planning and a ledger task. Require one sourced outcome, no repeated report, card or field list, and full internal validation before dispatch. Check new-topic explanation, same-topic silence, approval consequences, ambiguous card pause, start report and context-stop restart guidance. Compare both copies, local links, protected settings and diffs. Keep local checkpoints only.

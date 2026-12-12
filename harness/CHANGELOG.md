@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.52 — Internal routing — 12 December 2026
+
+Auto Build 1.25 keeps worker cards internal during routine progression. One short outcome, planning transitions, necessary decisions and start/stop guidance remain visible. Source decision DB-061.
+
 ## 1.51 — Decision consequences — 12 December 2026
 
 Decision questions explain immediate permission, intended duration and practical consequences, including significant reversal costs. Ordinary work and Auto Build retain their existing approval gates. Source decision DB-060.

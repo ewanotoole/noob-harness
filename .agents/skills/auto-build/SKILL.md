@@ -68,7 +68,10 @@ keep-alives, "no change" notices or routine diagnostic/test/backup updates. Moni
 through supported bounded waits/inventory and available cursors. Surface only the
 section's required interventions, planning transitions, explicit owner status requests and higher-priority
 host-required updates. Give one short sourced summary after the activity completes
-its required closeout; retain required reports/cards. Do not announce the next launch.
+its required closeout. Keep the worker report and full routing card internal for validation
+and dispatch. Never repeat the card, its fields or extra completion details in routine parent
+updates. Preserve planning transitions, decisions and their consequences, the initial report
+and confirmation, and required stop or restart guidance. Do not announce the next launch.
 
 Workers and reviewers apply Quiet activity reporting: no routine parent message stream. Deliver
 critical interventions promptly and normal final reports/cards. Apply harness/17 question waiting and disappeared-question recovery; do not duplicate still-answerable native questions;
