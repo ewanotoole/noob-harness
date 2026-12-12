@@ -1,5 +1,15 @@
 # Auto Build milestone progression report
 
+## Planning transitions · 12 December 2026
+
+Complete with limitations. Ready to try locally in noob-harness 1.50 and selectively in MealMind, including Auto Build 1.24. Previously, planning could switch topics silently. The [rule](../../harness/17-communication.md#planning-transitions) now requires the connection before work starts. Existing gates remain.
+
+**How you can check this yourself** — During the next authorised planning session, look for where you are, what remains open and why the next objective follows before the first new question. Follow-ups on that same question should need no repeated introduction. A hold should still block progression.
+
+Independent review, static comparisons, scoped validation and 21 context regression tests passed. [Evidence and limitations](STATE.md#planning-transitions). No live Auto Build trial, product release, dependencies, extra service cost or upload.
+
+## Earlier progression changes
+
 Implemented source harness 1.46 / Auto Build 1.22 and selectively installed in MealMind under [DB-055](../../docs/decisions/DB-055-auto-build-progression.md). Confirmed runs now default to permitted activities throughout the current approved milestone, including plan-project. Genuine decisions wait and can resume within the same valid run. Explicit limits and milestone/approval/technical stop gates remain.
 
 ## Verification and limitations

@@ -2,6 +2,8 @@
 
 ## Current obligations
 
+- [Planning transitions](#planning-transitions) under [decision DB-059](../../docs/decisions/DB-059-planning-transitions.md).
+
 - AB-GATE-01 (medium): planning-only boundary inferred from pending permission. Reproduced in [manual regression](GATE_REGRESSION.md). Original DB-055 correction did not prevent this path; targeted correction explicitly authorised 12 December 2026. One targeted correction completed and independently reviewed; resolved at the instruction level in 1.23, live compliance unverified.
 
 - [DB-055](../../docs/decisions/DB-055-auto-build-progression.md) implemented with explicit MealMind extension; [report](REPORT.md).
@@ -29,3 +31,14 @@ Explicit owner-authorised correction recorded in [DB-056](../../docs/decisions/D
 Single-session fix-bug/build-next handoff: canonical bolt-on and two skill pointers, version/changelog and installation evidence; [ten regression scenarios](GATE_REGRESSION.md). No code/runtime/data/dependencies or product execution. Source 1.47 / Auto Build 1.23 selectively installed. Required independent reviewer /root/review_gate_correction inherited settings and passed all ten scenarios. No blocking findings.
 
 Mechanical checks: validate_records on five source and five installed records returned zero findings. Three canonical files match; six originals verified by SHA256. Source and scoped MealMind harness diff checks passed. Whole MealMind diff found whitespace in concurrently edited backend STATE, left untouched and excluded from this checkpoint. Existing product activity is separate and was not controlled by this task. No live orchestration test. Exact recovery originals: MealMind .local/db056-originals. No new remote backup; historical outgoing transfer scopes still need review.
+
+## Planning transitions
+
+Preparation helper stopped in isolated candidate before installation. Windows cp1252 decoding failed at byte 0x9d reading UTF-8 maintenance evidence. Correction 1 uses explicit UTF-8 mode and preserves LF. No target write occurred.
+UTF-8 correction passed. Protected skill access required platform escalation. Interim link check during that partial copy reported the outstanding bolt-on anchor, resolved by completing the copy. MealMind diff check reported CRLF on four new lines in mixed and CRLF records. Correction 1 limits LF changes to those lines.
+
+12 December 2026. Correction passed. Reviewed source 6179518 and selective MealMind fc048d0. No product or runtime changes. Before editing, compared adaptations and verified ten hashes. Merged core, planning skill, guide and version references in place. Shared communication, bolt-on and Auto Build skill match after newline normalisation. Ten committed files match reviewed candidate bytes. Context settings, concurrent product work, backup exclusions, deferred checks and cleanup untouched.
+
+Independent reviewer /root/review inherited settings and passed planning-only scenarios. Clarified that private handoffs cannot count as owner delivery. Manual walkthrough confirmed testing to design explains remaining checks before dispatch, ordinary and same-stage decisions precede questions, internal pivots wait for delivery, stale context refreshes on resumption, same-topic retries and follow-ups stay quiet. Interrupted runs, exhausted permissions, outstanding cleanup, holds and milestone end cannot be bypassed. No tests changed. No live worker run, provider use or owner trial.
+
+Windows Python 3.13, python -B harness/validate_records.py with explicit records (14 source including approval and plan, 10 installed with --root ../MealMind) zero findings. git diff --check scoped passed. python -B -m unittest discover -s harness/tests -p test_context_guard.py passed 21. Checked all nine entry skill identities in both copies and unchanged operating routes. Prior handover preserved at cc6ddeb, lasting recovery restrictions retained via current references. Local-only checkpoints, combined outgoing approval review required before backup. No upload.

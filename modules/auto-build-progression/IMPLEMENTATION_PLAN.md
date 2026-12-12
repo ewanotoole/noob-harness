@@ -9,3 +9,5 @@ DB-056 fix-bug continuation completed: [regression and result](GATE_REGRESSION.m
 ## Planning transitions
 
 Single-session changed feature from and back to change-feature. [Approved decision DB-059](../../docs/decisions/DB-059-planning-transitions.md) and [criteria and checks](STEP_TRANSITIONS.md) govern. Entries cc6ddeb (maintenance branch) and 8e28f89 (MealMind main), selective 1.49. Update core, communication policy, planning and Auto Build skills, bolt-on, guides and version records. Review quiet reporting conflicts and planning order independently. Preserve original Git revisions and local settings, stage the selective merge separately, compare hashes before installation, check links and protected paths. No runtime, data, dependency, transfer or product changes. Owner checks the transition before the next planning question.
+
+Returned to change-feature after selective installation and independent review. [Report and owner checks](REPORT.md) and [verification](STATE.md#planning-transitions). Live behaviour untested.
