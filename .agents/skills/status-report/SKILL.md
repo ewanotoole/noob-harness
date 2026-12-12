@@ -45,7 +45,10 @@ know what to do next. Other action skills load context themselves; this skill is
    response. During explicitly invoked Auto Build setup or an activity in its run, use section 4
    of AGENTS.md's Auto Build reminder: keep the parent chat open. Recommend the underlying next
    work skill, never `auto-build`; the launcher handles confirmation after this read-only report
-   finishes. Invocation is not confirmation. The report remains read-only and ends after this block.
+   finishes. In Auto Build setup, identify the milestone, permitted progression and actual gates under
+   the bolt-on's [milestone boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary);
+   do not silently scope the run to only the first activity. Invocation is not confirmation.
+   The report remains read-only and ends after this block.
    Report existing handover readiness or gaps; do not write or
    repair a handover. An opening prompt may point only to records that actually exist.
 6. **Stop.** Do not edit any file (including status or handover), install, build, commit, push, deploy,

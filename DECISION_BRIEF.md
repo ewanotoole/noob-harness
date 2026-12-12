@@ -2,4 +2,4 @@
 
 **Status:** No decision pending.
 
-**Last decision recorded:** [DB-054 — Reassess inherited prerequisites](docs/decisions/DB-054-inherited-prerequisites.md), approved including selective MealMind installation.
+**Last decision recorded:** [DB-055 — Auto Build milestone progression](docs/decisions/DB-055-auto-build-progression.md), approved including selective MealMind installation.

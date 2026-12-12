@@ -8,6 +8,9 @@ description: On explicit request, run a fresh status-report, confirm sequential 
 Use only when explicitly invoked. Read the [bolt-on](../../../ORCHESTRATION_BOLT-ON.md) in full;
 it owns activation, settings, worker entry, lifecycle, quiet reporting, recovery and progress rules.
 No separate adoption brief is needed. Installation/invocation alone does not enable progression.
+Apply the bolt-on's [milestone progression boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary):
+default to permitted activities throughout the current approved milestone, including plan-project;
+honour narrower owner limits and genuine gates. Do not end a run merely because one activity finished.
 
 The parent completes a fresh read-only status-report itself, with the underlying next skill (never
 auto-build) and parent-open reminder. Then ask only: "Do you approve starting this Auto Build session?"

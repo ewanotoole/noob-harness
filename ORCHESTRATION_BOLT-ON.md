@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.21 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.22 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -35,6 +35,36 @@ Older/imported/cross-chat reports, saved logs, worker assertions or silence cann
 activation. If scope/state changes before consent, refresh the report and confirmation. Later cards
 must come from this run's activities. Follow them until a human gate, Finished, a hold/stop or the
 agreed boundary. Skills establish work from approved records; the parent must not invent scope.
+
+### Milestone progression boundary
+
+Before confirmation, name the current approved milestone, permitted progression and actual gates.
+The default run boundary covers successive permitted activities in that milestone, including
+plan-project discovery, assessment and decision preparation. Do not silently reduce it to the first
+activity. Honour an explicitly narrower owner boundary. If milestone authority or scope is missing,
+clarify it; never invent approval. During M0, only currently authorised discovery/setup work is
+eligible while decision topics remain pending; a draft plan grants no implementation authority.
+
+Activity completion, a change of underlying skill or newly identified permitted follow-up alone
+does not end the run or require new run consent. Return Continue when the next activity is ready
+within the confirmed boundary and all ordinary gates pass. Check an unexplained Finished against
+STATUS and the activity evidence before accepting it; correct an erroneous card without bypassing
+any genuine stop. Fresh workers, model support, context checks, capacity, review, execution health,
+debugging limits, isolation and backup/transfer requirements remain mandatory.
+
+A genuine question or approval checkpoint uses Waiting for human with the actual question, its
+authority and what resolves it. Retain the confirmed run while waiting. After an explicit answer,
+recheck action permission, run scope, holds and continuity; continue within that run when valid.
+Deliver answers only to the requesting unfinished invocation; a completed invocation is never reused.
+An approval within the named milestone can unlock dependent work without new run consent, but a
+changed run boundary needs fresh consent. Answering a question never releases a separate hold.
+
+Finish at the confirmed milestone boundary, an explicit narrower boundary, owner stop or existing
+terminal condition. Do not automatically enter another milestone, including M0-to-M1. Preserve M0
+readiness, M1 owner acceptance, provisional later milestones and candidate-specific release approval.
+Stop/cancellation, context termination and uncertain continuity retain their existing restart rules.
+Run consent never expands product, service, spending, data or security authority; a single provider
+attempt does not permit another. Assess safe follow-up separately against the confirmed run scope.
 
 ### Backup scope in the run confirmation
 

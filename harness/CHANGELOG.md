@@ -1,5 +1,10 @@
 # Harness revision history
 
+## 1.46 — Auto Build milestone progression — 12 December 2026
+
+Auto Build 1.22 defaults confirmed runs to permitted activities in the current approved milestone, including plan-project. Genuine questions preserve run continuity; explicit owner limits, milestone boundaries, action approvals and terminal controls remain binding. Installation never starts a run.
+
+
 ## 1.45 — Reassess inherited prerequisites — 11 December 2026
 
 Proportionality reviews reassess inherited setup conditions, safeguards, acceptance gates and recovery requirements. Binding conditions remain until validly amended; no blanket historical audit or new approval gate. Auto Build remains 1.21.

@@ -128,3 +128,7 @@ starts before M0 is complete. Update status and handover, checkpoint, then recom
 for M1. Give the owner a short explanation of how to ask for work, get status, and answer a brief.
 They do not need to learn the engineering file structure.
 
+Within confirmed Auto Build, apply the [milestone progression boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary).
+Before M0 is complete, return Continue for another permitted ready activity or Waiting for human
+for an actual question/approval gate. Completing a planning activity alone does not finish the run.
+M0 completion ends that milestone's run; the build-next recommendation does not launch M1 automatically.
