@@ -2,6 +2,8 @@
 
 ## Current obligations
 
+- [Internal routing](#internal-routing) under [decision DB-061](../../docs/decisions/DB-061-internal-routing.md).
+
 - [Planning transitions](#planning-transitions) under [decision DB-059](../../docs/decisions/DB-059-planning-transitions.md).
 
 - AB-GATE-01 (medium): planning-only boundary inferred from pending permission. Reproduced in [manual regression](GATE_REGRESSION.md). Original DB-055 correction did not prevent this path; targeted correction explicitly authorised 12 December 2026. One targeted correction completed and independently reviewed; resolved at the instruction level in 1.23, live compliance unverified.
@@ -42,3 +44,9 @@ UTF-8 correction passed. Protected skill access required platform escalation. In
 Independent reviewer /root/review inherited settings and passed planning-only scenarios. Clarified that private handoffs cannot count as owner delivery. Manual walkthrough confirmed testing to design explains remaining checks before dispatch, ordinary and same-stage decisions precede questions, internal pivots wait for delivery, stale context refreshes on resumption, same-topic retries and follow-ups stay quiet. Interrupted runs, exhausted permissions, outstanding cleanup, holds and milestone end cannot be bypassed. No tests changed. No live worker run, provider use or owner trial.
 
 Windows Python 3.13, python -B harness/validate_records.py with explicit records (14 source including approval and plan, 10 installed with --root ../MealMind) zero findings. git diff --check scoped passed. python -B -m unittest discover -s harness/tests -p test_context_guard.py passed 21. Checked all nine entry skill identities in both copies and unchanged operating routes. Prior handover preserved at cc6ddeb, lasting recovery restrictions retained via current references. Local-only checkpoints, combined outgoing approval review required before backup. No upload.
+
+## Internal routing
+
+12 December 2026. Source 472f63c and MealMind 847bb83. Independent reviewer /root/review inherited settings and passed the plan scenarios on the source diff and matching separate candidate. Worker report and reminder stay in the return even for ledger tasks. Same-topic completion gets one summary. A new objective gets its explanation, with decision effects in the question. Invalid signals pause. Initial report, confirmation, holds and context termination remain intact. Only the ambiguous parent relay wording and associated guidance changed.
+
+Windows Python record validation passed nine source and five installed paths. Compared installed instruction texts, exact settings bytes apart from the source version label, and unchanged MealMind product summaries and pending decision. Local preparation required UTF-8 and protected skill access. Mixed line endings required matching the installation header and correcting new STATE lines before the MealMind diff check passed. No application changes, sensitive data, dependencies or live runs. Static checks cannot establish live compliance or refresh a running parent's context. Local recovery only. Review combined outgoing permissions before any transfer.

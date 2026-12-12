@@ -17,3 +17,5 @@ Returned to change-feature after selective installation and independent review. 
 Single-session change-feature to build-next and back under [decision DB-061](../../docs/decisions/DB-061-internal-routing.md). Source dac516f and MealMind a061c54. Update the bolt-on and Auto Build skill together, plus version, guide and installation evidence. No dependencies or application changes.
 
 Check a normal Continue after planning and a ledger task. Require one sourced outcome, no repeated report, card or field list, and full internal validation before dispatch. Check new-topic explanation, same-topic silence, approval consequences, ambiguous card pause, start report and context-stop restart guidance. Compare both copies, local links, protected settings and diffs. Keep local checkpoints only.
+
+Returned to change-feature after [independent review and installation checks](STATE.md#internal-routing). [Owner report](INTERNAL_ROUTING_REPORT.md). Live behaviour unverified.
