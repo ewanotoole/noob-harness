@@ -96,3 +96,15 @@ Independent reviewer /root/review_model_pin inherited settings without overrides
 Recoverability: tracked entry originals remain in Git and ten byte-original copies were verified locally before mutation. Scoped local checkpoints follow; no upload attempted, no new off-machine coverage. Existing outgoing-history/privacy authority must be reconciled before a later backup. MealMind safe pause and all product/recovery gates remain binding. [Single-session plan](MODEL_PIN_PLAN.md) and [owner report](MODEL_PIN_REPORT.md).
 
 Checkpoint closeout: source dd185b0 and MealMind 6c3a42c save the scoped replacement locally. A concurrent MealMind PROJECT_RULES edit changed the parent context limit75→50 after entry; preserved byte-for-byte and excluded from this commit. MealMind therefore retains that unrelated working change. Source recovery remains local-only; no upload attempted. Final changed-file local-link checks passed80 source/62 MealMind existing local targets, allowing only unchanged template placeholders.
+
+## Build routing — 12 December 2026
+
+DB-058 single-session plan and acceptance criteria. Apply the shared lookup, mapping, prompt and skill changes selectively to MealMind under DB-127. Update installed walkthroughs locally. Retain both working context limits, project-specific guidance, history, backup boundaries and the MealMind hold. Check manual build, parent, worker, unsupported effort, override precedence and unchanged remaining rows against entry Git. No runtime change.
+
+### Module report
+
+Ordinary builds now use Astra Low. The owner selects Sol Medium for the parent. Python comparisons against entry commits adb8664a and 6c3a42c confirmed all five remaining activity rows unchanged, override order, both mapping tables, fresh dispatch and pause instructions. Selected record validation found no issues. Independent reviewer /root/review found no blocker. Restored the general comparison alongside the routing bullet as suggested. No reviewer overrides requested. Effective settings are hidden.
+
+### How you can check this yourself
+
+Compare [the lookup](../../harness/18-model-selection.md#session-lookup) and [dispatch mapping](../../ORCHESTRATION_BOLT-ON.md#model-and-reasoning-adherence). Ordinary build maps to low, planning to medium and an unavailable worker pair pauses. No live run, application tests, dependencies or transfer. No usage savings verified. Local recovery only.

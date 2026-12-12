@@ -143,6 +143,7 @@ cancellation keep their existing meaning; no backup can exceed their scope.
 
 ## Model and reasoning adherence
 
+Recommend GPT-6.1 Sol Medium for the owner-selected parent. Ordinary build workers use GPT-6.3 Astra Low.
 Validate each card against the actual next activity and harness/18-model-selection.md, including
 applicable consequence, architecture and diagnostic overrides. A Build label does not cancel an
 override; synthetic cleanup tests are not automatically destructive operational actions. Correct a
@@ -152,6 +153,7 @@ contradiction before dispatch and explain a material change once. Never silently
 |---|---|
 | GPT-6.1 Sol | gpt-6.1-sol |
 | GPT-6.3 Astra | gpt-6.3-astra |
+| Low or Light | low |
 | Medium | medium |
 | Extra High | xhigh |
 | Max | max; only the separately authorised bounded diagnostic pass |

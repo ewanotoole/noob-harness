@@ -1,6 +1,10 @@
 # Handover — Auto Build permission-gate correction installed
 
-12 December 2026. Current model guidance now uses GPT-6.3 Astra at revision 1.48 in source and selectively in MealMind; reasoning levels unchanged. [Report](modules/document-maintenance/MODEL_PIN_REPORT.md) and [evidence](modules/document-maintenance/STATE.md#astra-pin-replacement--12-december-2026). No run activated or product pause released. Local recovery only; STATUS retains owner direction as the next action. Earlier snapshots below are retained history.
+12 December 2026. [Build routing revision 1.49](modules/document-maintenance/STATE.md#build-routing--12-december-2026) applies to both copies. No run or upload. MealMind remains paused. STATUS owns the next action.
+
+## Previous updates
+
+12 December 2026. Model guidance switched to GPT-6.3 Astra at revision 1.48 in source and selectively in MealMind; reasoning levels unchanged. [Report](modules/document-maintenance/MODEL_PIN_REPORT.md) and [evidence](modules/document-maintenance/STATE.md#astra-pin-replacement--12-december-2026). No run activated or product pause released. Local recovery only; STATUS retains owner direction as the next action. Earlier snapshots below are retained history.
 
 12 December 2026. [DB-056](docs/decisions/DB-056-auto-build-pending-permission.md) corrected pending-permission versus explicit owner-limit handling in both installations. Ten semantic regression scenarios, independent review and scoped mechanical checks passed. [Current evidence](modules/auto-build-progression/STATE.md). No run activation or transfer. The earlier DB-055 result below is historical.
 

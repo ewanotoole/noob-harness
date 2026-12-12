@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.49 — Build routing — 12 December 2026
+
+[DB-058](../docs/decisions/DB-058-build-routing.md) assigns ordinary builds to GPT-6.3 Astra Low and recommends GPT-6.1 Sol Medium for parent orchestration. Other activity recommendations and run controls remain unchanged.
+
 ## 1.48 — Astra model pin — 12 December 2026
 
 Owner-requested current model reference/mapping replacement to GPT-6.3 Astra (`gpt-6.3-astra`). Reasoning levels, Sol, Auto Build 1.23 controls and historical evidence remain unchanged. Approval: DB-057. No run activated.

@@ -8,26 +8,28 @@ Use STATUS and governing evidence for the actual next session, not the previous 
 
 ## Session lookup
 
+For the Auto Build parent recommend GPT-6.1 Sol · Medium for orchestration only. The owner selects it manually. Keep parent settings unchanged. Routing cards and reminders describe the underlying activity using the rows below, independently of the parent.
+
 | Row | Session or override | Recommendation |
 |---|---|---|
-| Build | Task sessions, single-session implementation, connect-pieces, health-check fixes, and non-material add/change/fix work | GPT-6.1 Sol · Medium |
+| Build | Task sessions, single-session implementation, connect-pieces, health-check fixes, and non-material add/change/fix work | GPT-6.3 Astra · Low |
 | Decide, design or review | Start-project discovery/requirements/architecture; planning; material add/change/fix assessments; completion/go-live reviews; diagnosis spanning modules | GPT-6.3 Astra · Medium |
 | Harness update | Operating-rule changes to AGENTS.md, harness/, .agents/skills/ (formerly skills/) or templates/, section 10 item 11 | GPT-6.3 Astra · Medium |
 | Consequence override | Session work covered by section 10 item 5, 6 or 7, including already-approved work | GPT-6.3 Astra · Medium |
 | Architecture or contract decision | Preparing a section 10 item 6 brief, including initial architecture/technology-stack selection | GPT-6.3 Astra · Extra High |
 | Bounded diagnostic escalation | Owner-authorised bounded pass whose Blocked brief classifies a reasoning/diagnosis problem under section 13 | GPT-6.3 Astra · Max |
 
-Apply all relevant rows: Astra Max > Astra Extra High > Astra Medium > Sol Medium. Max applies only to the authorised pass, not preparing its brief or a subsequent correction. Equal-result justification priority: bounded diagnosis, architecture/contract decision, consequence override, harness update, decide/design/review, build. Cite all applicable consequence items in numeric order.
+Apply all relevant rows: Astra Max > Astra Extra High > Astra Medium > Astra Low. Max applies only to the authorised pass, not preparing its brief or a subsequent correction. Equal-result justification priority: bounded diagnosis, architecture/contract decision, consequence override, harness update, decide/design/review, build. Cite all applicable consequence items in numeric order.
 
 ## Verify the available choices
 
 Official sources checked **2026-11-30**: [Models](https://learn.chatgpt.com/docs/models) and [Model selection](https://developers.openai.com/api/docs/guides/model-selection.md). Verified identifiers include GPT-6.1 Sol (`gpt-6.1-sol`), GPT-6.1 Terra (`gpt-6.1-terra`) and GPT-6 Luna (`gpt-6-luna`). Newer documented Sol/Astra versions do not override the owner's pins.
 
-Owner pin updated 2026-12-12 to GPT-6.3 Astra (`gpt-6.3-astra`). The current delegate-tool listing confirms Medium (`medium`), Extra High (`xhigh`) and Max (`max`) support. This is tool-availability evidence; the 2026-11-30 official-source date above is unchanged and does not verify the newer pin or owner picker.
+Owner pin updated 2026-12-12 to GPT-6.3 Astra (`gpt-6.3-astra`). The current delegate-tool listing confirms Low (`low`), Medium (`medium`), Extra High (`xhigh`) and Max (`max`) support. This is tool-availability evidence; the 2026-11-30 official-source date above is unchanged and does not verify the newer pin or owner picker.
 
 Use actual client labels: Light in desktop/IDE, Low in CLI; Medium, High, Extra High, Max. A delegate tool's list does not establish the owner's picker. Unknown options require conditional advice, not an account inventory or a request to log settings. Never infer the current selection.
 
-If the recommended effort is absent, explicitly name the first evidenced offered option in this same-model preference order: Medium → High, Light/Low, Extra High; Extra High → High, Medium, Light/Low; Max → Extra High, High, Medium, Light/Low. These are the nearest eligible alternatives with higher effort winning ties. If the pinned model or every eligible alternative is unverified/unavailable, retain a conditional desired recommendation and state the limitation; never silently substitute models or efforts.
+If the recommended effort is absent, explicitly name the first evidenced offered option in this same-model preference order: Light/Low → Medium, High, Extra High; Medium → High, Light/Low, Extra High; Extra High → High, Medium, Light/Low; Max → Extra High, High, Medium, Light/Low. These are the nearest eligible alternatives with higher effort winning ties. If the pinned model or every eligible alternative is unverified/unavailable, retain a conditional desired recommendation and state the limitation; never silently substitute models or efforts.
 
 Before a reminder/status report recommends, a recorded source date over 60 days old requires a read-only official-docs lookup without project text in queries. Refresh sooner for contradictory evidence. Verify every changed OpenAI-model fact against a dated official source. Failed verification leaves the date unchanged: disclose stale evidence and qualify advice. Put source/date evidence in authorised task records or the read-only response. Do not block authorised work to obtain model preferences.
 
