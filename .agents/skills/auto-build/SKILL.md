@@ -11,6 +11,9 @@ No separate adoption brief is needed. Installation/invocation alone does not ena
 Apply the bolt-on's [milestone progression boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary):
 default to permitted activities throughout the current approved milestone, including plan-project;
 honour narrower owner limits and genuine gates. Do not end a run merely because one activity finished.
+Verify the provenance of narrower owner limits. Pending approval is not a permanent run exclusion;
+ordinary start confirmation does not establish an agent-added independent restriction. Recheck newly
+approved same-milestone work for continuation under the bolt-on before accepting Finished.
 
 The parent completes a fresh read-only status-report itself, with the underlying next skill (never
 auto-build) and parent-open reminder. Then ask only: "Do you approve starting this Auto Build session?"

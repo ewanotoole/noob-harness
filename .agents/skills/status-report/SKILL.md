@@ -48,6 +48,9 @@ know what to do next. Other action skills load context themselves; this skill is
    finishes. In Auto Build setup, identify the milestone, permitted progression and actual gates under
    the bolt-on's [milestone boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary);
    do not silently scope the run to only the first activity. Invocation is not confirmation.
+   Describe unapproved same-milestone work as awaiting its required approval, not permanently outside
+   the run. Identify the owner's explicit wording/choice for any independent narrower run limit;
+   generic confirmation of an agent-written report does not establish such a choice.
    The report remains read-only and ends after this block.
    Report existing handover readiness or gaps; do not write or
    repair a handover. An opening prompt may point only to records that actually exist.

@@ -12,9 +12,9 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None for DB-055; approved and implemented in both repositories.
+- **Pending decision:** None for DB-056; approved and implemented in both repositories.
 - **Single next action:** Await owner direction; [Auto Build progression report](modules/auto-build-progression/REPORT.md). Installation does not activate a run. Local-only checkpoints; no new off-machine backup verified.
-- **Verification:** Source 1.46 / Auto Build 1.22 and selective MealMind installation passed focused link, preservation and independent semantic review. [Evidence](modules/auto-build-progression/STATE.md). Live orchestration not tested.
+- **Verification:** Source 1.47 / Auto Build 1.23 and selective MealMind installation passed focused link, preservation and independent semantic review. [Evidence](modules/auto-build-progression/STATE.md). Live orchestration not tested.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

@@ -1,5 +1,10 @@
 # Harness revision history
 
+## 1.47 — Pending permission versus owner limits — 12 December 2026
+
+Auto Build 1.23 distinguishes pending action approval from an explicit independent owner run limit. Generic start confirmation does not establish agent-added exclusions. Existing approved exclusions, ambiguous-authority checks and stopped-run rules remain binding.
+
+
 ## 1.46 — Auto Build milestone progression — 12 December 2026
 
 Auto Build 1.22 defaults confirmed runs to permitted activities in the current approved milestone, including plan-project. Genuine questions preserve run continuity; explicit owner limits, milestone boundaries, action approvals and terminal controls remain binding. Installation never starts a run.

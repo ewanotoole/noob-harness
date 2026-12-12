@@ -2,4 +2,4 @@
 
 **Status:** No decision pending.
 
-**Last decision recorded:** [DB-055 — Auto Build milestone progression](docs/decisions/DB-055-auto-build-progression.md), approved including selective MealMind installation.
+**Last decision recorded:** [DB-056 — Pending permission and owner run limits](docs/decisions/DB-056-auto-build-pending-permission.md), approved including selective MealMind installation.

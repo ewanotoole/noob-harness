@@ -2,6 +2,8 @@
 
 ## Current obligations
 
+- AB-GATE-01 (medium): planning-only boundary inferred from pending permission. Reproduced in [manual regression](GATE_REGRESSION.md). Original DB-055 correction did not prevent this path; targeted correction explicitly authorised 12 December 2026. One targeted correction completed and independently reviewed; resolved at the instruction level in 1.23, live compliance unverified.
+
 - [DB-055](../../docs/decisions/DB-055-auto-build-progression.md) implemented with explicit MealMind extension; [report](REPORT.md).
 - [Proposed scope/checks](PROPOSAL.md); no run activation or downstream installation.
 - Preparation is local-only. No new remote recovery verified; local checkpoints provide recovery; combined outgoing authority review remains required before transfer.
@@ -19,3 +21,11 @@ Checks: python -B harness/validate_records.py on seven source rules/approval/pla
 Installation helper stopped at status-report comparison after writing two files because Git stored CRLF while text reading normalised LF. Diagnosed exact line-ending difference; one bounded correction normalised comparison and resumed remaining operations without overwriting preserved originals. Later whitespace findings corrected; no unresolved defect.
 
 Recovery: source entry db78e716 and MealMind entry bae5eba9; exact MealMind originals under ignored .local/db055-originals. Existing source/app local-only ancestry and transfer restrictions were not widened by installation approval; no upload or remote recovery claimed.
+
+## 12 December 2026 — DB-056 targeted correction
+
+Explicit owner-authorised correction recorded in [DB-056](../../docs/decisions/DB-056-auto-build-pending-permission.md). Reproduction failed for 1.22: agent-created planning boundary persisted after local source approval. Single targeted correction distinguishes pending permission from independent owner limits with identifiable provenance. No archived application approval or finished run reinterpreted.
+
+Single-session fix-bug/build-next handoff: canonical bolt-on and two skill pointers, version/changelog and installation evidence; [ten regression scenarios](GATE_REGRESSION.md). No code/runtime/data/dependencies or product execution. Source 1.47 / Auto Build 1.23 selectively installed. Required independent reviewer /root/review_gate_correction inherited settings and passed all ten scenarios. No blocking findings.
+
+Mechanical checks: validate_records on five source and five installed records returned zero findings. Three canonical files match; six originals verified by SHA256. Source and scoped MealMind harness diff checks passed. Whole MealMind diff found whitespace in concurrently edited backend STATE, left untouched and excluded from this checkpoint. Existing product activity is separate and was not controlled by this task. No live orchestration test. Exact recovery originals: MealMind .local/db056-originals. No new remote backup; historical outgoing transfer scopes still need review.

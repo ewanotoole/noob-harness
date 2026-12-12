@@ -1,4 +1,6 @@
-# Handover — Auto Build milestone progression installed
+# Handover — Auto Build permission-gate correction installed
+
+12 December 2026. [DB-056](docs/decisions/DB-056-auto-build-pending-permission.md) corrected pending-permission versus explicit owner-limit handling in both installations. Ten semantic regression scenarios, independent review and scoped mechanical checks passed. [Current evidence](modules/auto-build-progression/STATE.md). No run activation or transfer. The earlier DB-055 result below is historical.
 
 12 December 2026. [DB-055](docs/decisions/DB-055-auto-build-progression.md) approved with explicit MealMind installation extension and implemented. [Report](modules/auto-build-progression/REPORT.md) and [evidence](modules/auto-build-progression/STATE.md) own results. STATUS owns further direction. No run activated; existing product/deferred work remains separately governed. Local checkpoints only; no new off-machine recovery. Prior preparation snapshot is preserved in this chat and the proposal/approval records; completed earlier context below remains historical.
 

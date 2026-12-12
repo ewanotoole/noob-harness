@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.22 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.23 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -44,6 +44,22 @@ plan-project discovery, assessment and decision preparation. Do not silently red
 activity. Honour an explicitly narrower owner boundary. If milestone authority or scope is missing,
 clarify it; never invent approval. During M0, only currently authorised discovery/setup work is
 eligible while decision topics remain pending; a draft plan grants no implementation authority.
+
+Distinguish pending action permission from an independently chosen run limit. Work awaiting
+approval is a gate within the milestone, not a permanent exclusion: once its required approval is
+recorded, reassess it for continuation. Do not turn today's planning-only authority into a
+planning-only run or add that restriction to a decision merely because implementation is not yet
+approved. Describe such work as awaiting approval, rather than outside the run.
+
+An independent narrower owner limit needs identifiable owner wording or a separately explained
+boundary choice explicitly selected by the owner. Ordinary confirmation of an agent-written start
+report does not, by itself, establish that the owner wants an agent-added exclusion to persist after
+action approval. Before confirmation, correct that framing; before accepting a boundary-based
+Finished, check its provenance and current approval evidence. A genuine owner limit remains binding
+until explicitly changed, even if the underlying action is approved. Existing approved scope and
+action exclusions remain binding too. If provenance or authority is conflicting or unclear, ask a
+focused clarification before dependent work; never silently reinterpret archived approvals or a
+finished run. This distinction creates no automatic restart or permission for unapproved actions.
 
 Activity completion, a change of underlying skill or newly identified permitted follow-up alone
 does not end the run or require new run consent. Return Continue when the next activity is ready
