@@ -13,8 +13,8 @@
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None. [Decision consequences (decision DB-060)](docs/decisions/DB-060-decision-consequences.md) approved for both copies.
-- **Single next action:** Verify decision wording in both copies. Installation does not activate a run. Local-only checkpoints; no new off-machine backup verified.
-- **Verification:** Revision 1.50 planning transitions installed in both copies. [Checks and review](modules/auto-build-progression/STATE.md#planning-transitions). No live dispatch.
+- **Single next action:** Await owner direction. Local checkpoints only. Review outgoing authority before any backup.
+- **Verification:** Revision 1.51 installed in both copies. [Decision wording checks](modules/document-maintenance/STATE.md#decision-consequences). No live dispatch.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

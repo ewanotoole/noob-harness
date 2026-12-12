@@ -8,6 +8,8 @@ Single-session changed-feature maintenance from/returning to change-feature. Aut
 
 Read each question alone. A one-off synthetic test grants no future use. A milestone choice ends at review. A lasting meal design explains lost instructions despite planning-only authority. A delegated choice with unknown duration says so. Check stale or interrupted context, factual checks, fixed launch and backup wording, allowances, cleanup and unchanged gates. Validate records, routes, scoped diffs and context tests. No dependencies, product work or launch.
 
+Returned to change-feature with [DM8 checks](STATE.md#decision-consequences) and [report](DECISION_REPORT.md). No product handoff.
+
 ## Implementation and checks
 1. Prepare source policy matrix and lifecycle/template hooks, then check DM1/DM2 with representative scenarios and link validation.
 2. Prepare selective MealMind candidates separately in ignored .local/document-maintenance. Read exact affected sections; catalogue unique constraints and inbound links before removals/moves. Do not edit active records.

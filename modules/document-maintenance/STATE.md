@@ -1,12 +1,20 @@
 # Document maintenance — evidence
 
 ## Current obligations index
-- [Decision wording proposal](#decision-wording-proposal) approved for both copies.
+- [Decision consequences](#decision-consequences) installed in both copies. [Report](DECISION_REPORT.md).
 - [Astra replacement outcome and local recovery](#astra-pin-replacement--12-december-2026); [owner report](MODEL_PIN_REPORT.md).
 - [Completed criteria and final recovery outcome](#final-combined-completion--11-december2026).
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Decision consequences
+
+12 December 2026. DM8 passed static and independent review. Source 302c75b and MealMind 5864e75. Reviewer /root/review inherited settings and found no blockers in source and six candidate records. The later guide version link and evidence edits were checked locally. Compared original files and archive differences, preserved existing approval history and product edits. Python byte comparisons matched all seven installed files to reviewed candidates and committed blobs. MealMind git diff --check initially flagged CRLF on the edited guide line. Correction 1 used LF on that line alone and the scoped check passed. Both context edits remain outside commits.
+
+Windows Python 3.13.5. python -B harness/validate_records.py --root . on 13 source records and --root ../MealMind on seven installed records found zero issues. python -B -m unittest discover -s harness/tests -p test_context_guard.py passed 21. Checked all nine skill names and root references in each copy. Compared fixed launch wording and unchanged approval procedure through the backup section. No application code, data, dependency, security or contract changes. Live orchestration and owner trial not run.
+
+Walkthroughs against section 17 and brief readers passed. A one-off synthetic test ends with that run. A milestone preference expires at review. Planning a production design distinguishes permission now from losing instructions later. A relayed question with unknown duration states the uncertainty. A stale or interrupted question requires current authority and cannot infer consent. Routine facts stay short. No answer renews an exhausted allowance or cancels cleanup. Local Git only under decision DB-060. Before any transfer reconcile combined outgoing authority and exclusions. Prior handover retained at b7a4e3e.
 
 ## Decision wording proposal
 
