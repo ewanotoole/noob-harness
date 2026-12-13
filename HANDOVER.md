@@ -1,4 +1,8 @@
-# Concise approvals
+# Cumulative effort and independent work
+
+13 December 2026. [Cumulative effort and independent work (DB-064)](docs/decisions/DB-064-cumulative-effort.md). [Verification and local recovery](modules/document-maintenance/STATE.md#cumulative-effort-and-independent-work). Prior snapshot at 41a3671. Preserve the owner context-limit edit. No activation or publication. STATUS owns the next action.
+
+## Retained concise approvals
 
 13 December 2026. [Revision 1.54](docs/decisions/DB-063-concise-approvals.md) applies to both copies. [Checks and limits](modules/document-maintenance/STATE.md#concise-approvals). Prior snapshot at 843ce96. STATUS owns the next action.
 

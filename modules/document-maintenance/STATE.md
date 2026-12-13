@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Cumulative effort and independent work](#cumulative-effort-and-independent-work).
 - [Concise approvals](#concise-approvals).
 - [Health checks and navigation](#health-and-navigation).
 - [Decision consequences](#decision-consequences) installed in both copies. [Report](DECISION_REPORT.md).
@@ -9,6 +10,16 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Cumulative effort and independent work
+
+13 December 2026 · [Option A, DB-064](../../docs/decisions/DB-064-cumulative-effort.md). Source 1.55, Auto Build 1.26. Prior source 41a3671. The owner’s uncommitted context percentage remains separate from the version change.
+
+Shared section 8 wording, handoffs, verification, planning, build and sequential routing are compatible. Existing limits, activation, review and recovery requirements remain. Original hashes and candidate comparison retained locally. Local checkpoint only. Review combined outgoing history, authority and exclusions before transfer. Ignored originals and evidence remain local.
+
+Structured self-review of the nine approved scenarios against the installed text passed. The 21–36 proxy exceeds 28, replacements count once, missing estimates still trigger on the second extension, and a bounded safety repair retains its checks. Independent planning needs no favourable provider result. Shared writers, owner holds, required approval waits and exhausted attempts block unsafe routing. A resolved dependency prompts rechecking at a safe boundary. No live orchestration trial.
+
+Python -B -m unittest discover -s harness/tests ran 43 cases, 42 passed and the Windows symlink fixture skipped. Focused validate_records.py found no issues in 21 non-template records. Its additional missing-criteria finding on the blank template task T1 matches the unchanged placeholder in the original. No criterion was removed. Installed rule text and incoming links checked against option A. Prior versions remain in Git and exact local originals were preserved.
 
 ## Concise approvals
 

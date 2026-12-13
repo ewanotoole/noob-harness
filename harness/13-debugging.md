@@ -107,6 +107,8 @@ Do not expand approved scope or add verification infrastructure without applicab
 
 ### Verification proportionality
 
+Include enabling work, repairs and reviews across attempts under [cumulative effort](08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](08-modules.md#progress-around-an-unresolved-dependency). Mandatory stops, escalation and prior attempts still govern the affected work.
+
 Before substantial verification construction, establish actual operational use and data,
 resource value, credential permissions, possible financial exposure, account configuration,
 reversibility, repetition, attendance and a usable recovery route. Unknown facts remain unknown

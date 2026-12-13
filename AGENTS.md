@@ -184,6 +184,8 @@ Apply [bounded edge-case reviews](harness/13-debugging.md#bounded-edge-case-revi
 
 ### Proportionate verification and effort growth
 
+Apply [cumulative effort](harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](harness/08-modules.md#progress-around-an-unresolved-dependency) across related tasks, extensions and blocked handoffs. Preserve stops and approvals.
+
 For sections 8, 9 and 13, apply [verification proportionality and contracts](harness/13-debugging.md#verification-proportionality),
 the [effort checkpoint](harness/08-modules.md#verification-effort-checkpoint) and
 [assurance before broader use](harness/09-completion.md#assurance-before-broader-use).

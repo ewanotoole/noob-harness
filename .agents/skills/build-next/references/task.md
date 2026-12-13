@@ -20,7 +20,7 @@ Before changing implementation files:
    self-review. Critical or high findings reopen the task and block the active one.
 3. **Readiness.** The card is complete, its dependencies are Done, its open product details are settled (ask one
    focused question per gap; never guess) and its gated triggers have approval evidence. If only this task is
-   blocked, offer the next unblocked task.
+   blocked, select eligible independent work under section 8 after safe closeout. Keep the blocked task open and respect mandatory stops.
 
 ### 10A. End of a task session
 
@@ -52,6 +52,8 @@ and reconcile affected summaries without changing requirements, approvals or his
 
 
 ### Verification scope and effort
+
+Apply [cumulative effort](../../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../../harness/08-modules.md#progress-around-an-unresolved-dependency) across tasks and reviews. Record the disposition at the existing checkpoint before further investment.
 
 Apply the [verification contract](../../../../harness/13-debugging.md#verification-contract) before
 substantial suite construction and the [effort checkpoint](../../../../harness/08-modules.md#verification-effort-checkpoint)

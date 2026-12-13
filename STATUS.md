@@ -12,9 +12,9 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None. [Concise approvals (DB-063)](docs/decisions/DB-063-concise-approvals.md) approved for both copies.
+- **Pending decision:** None. [Cumulative effort and independent work (DB-064)](docs/decisions/DB-064-cumulative-effort.md) approved.
 - **Single next action:** Await owner direction. Local checkpoints only. Review outgoing authority before any backup.
-- **Verification:** Revision 1.54. [Concise approvals](modules/document-maintenance/STATE.md#concise-approvals). [Health and navigation checks](modules/document-maintenance/STATE.md#health-and-navigation). No live dispatch.
+- **Verification:** Revision 1.55. [Outcome review and recovery limits](modules/document-maintenance/STATE.md#cumulative-effort-and-independent-work). [Concise approvals](modules/document-maintenance/STATE.md#concise-approvals). [Health and navigation checks](modules/document-maintenance/STATE.md#health-and-navigation). No live dispatch.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

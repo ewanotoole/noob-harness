@@ -3,7 +3,7 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
@@ -11,6 +11,10 @@
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Cumulative effort and independent work
+
+DM12. Verify comparable cumulative estimates, unknowns, safe alternatives, single dispatch and hold precedence in both copies. [Checks](STATE.md#cumulative-effort-and-independent-work).
 
 ## Concise approvals
 

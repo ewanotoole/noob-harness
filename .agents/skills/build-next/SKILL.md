@@ -10,6 +10,8 @@ The root `AGENTS.md` rules and [loading protocol](../../../harness/LOADING.md) a
 
 ## Route the request
 
+At entry and before routing an extension, reopen or blocked handoff, apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency). Preserve existing gates and use the matching entry skill for the selected result.
+
 Planned milestone work starts here. New capability, changed behaviour, defect, connection or maintenance
 starts with `add-feature`, `change-feature`, `fix-bug`, `connect-pieces` or `maintenance-check` respectively.
 A complete existing implementation-plan handoff is entry evidence: continue here and load the originating

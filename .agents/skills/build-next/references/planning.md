@@ -77,6 +77,8 @@ review. Evidence invalidated by changes must be re-established; do not claim his
 
 ### Verification scope and effort
 
+Apply [cumulative effort](../../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../../harness/08-modules.md#progress-around-an-unresolved-dependency) across tasks and reviews. Record the disposition at the existing checkpoint before further investment.
+
 Apply the [verification contract](../../../../harness/13-debugging.md#verification-contract) before
 substantial suite construction and the [effort checkpoint](../../../../harness/08-modules.md#verification-effort-checkpoint)
 before further expensive work when its triggers occur. Keep local progress and worker health evidence

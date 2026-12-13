@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.25 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.26 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -37,6 +37,15 @@ must come from this run's activities. Follow them until a human gate, Finished, 
 agreed boundary. Skills establish work from approved records; the parent must not invent scope.
 
 ### Milestone progression boundary
+
+Before accepting Continue or declaring the milestone blocked, the parent checks the worker’s
+disposition under [cumulative effort](harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](harness/08-modules.md#progress-around-an-unresolved-dependency).
+The worker reports the smallest eligible alternative and blocked return condition through existing
+records and routing. Check actual independence, remaining effort, authority and the confirmed boundary.
+Only the parent can dispatch the next sequential activity after safe closeout, required recovery
+and all normal gates. If none qualifies, report the blocker and release condition. Never route
+around Waiting for human, an owner stop, a hold, an unresolved mandatory gate or uncertain execution.
+There is no new routing state, automatic restart or additional approval step.
 
 Before confirmation, name the current approved milestone, permitted progression and actual gates.
 The default run boundary covers successive permitted activities in that milestone, including

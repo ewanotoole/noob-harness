@@ -102,3 +102,30 @@ the revised bound needs a new evidence-based assessment, never a reset of histor
 Test duration may trigger this checkpoint without forcing a split. Context capacity still cannot
 determine task structure. Repeated assessment without useful new evidence follows the existing
 progress/blocker rules; it does not authorise endless planning or expanded verification.
+
+### Cumulative effort for one outcome
+
+For work spanning tasks or repeated attempts, name the smallest observable result that makes the work useful, the milestone it serves, and the evidence that ends it. Include prerequisite tooling, verification, repair and review serving that result. Follow the result across task splits, replacement approaches, reopens, chats and runs. Distinguish newly approved functionality and independently usable results. Do not pool the entire project or charge shared work twice.
+
+Use the original comparable estimate and its scope from the plan. Keep it alongside later bounds. At existing effort reviews, before extending or reopening the work, and when handing off an unresolved dependency, compare cumulative effort with that baseline. Use known actual effort plus the remaining forecast. Where actuals are unavailable, label a range of non-overlapping estimates as a planning proxy. Replace superseded forecasts for the same work, add only genuinely additional scope serving the outcome, and identify omissions and uncertainty. Never treat elapsed calendar time, machine runtime, owner attendance or money as engineering hours. Track material limits separately. No time sheets, retrospective reconstruction or new tracker.
+
+Reassess at the earliest existing trigger, when the comparable cumulative upper forecast exceeds twice the original upper estimate, or on a second unplanned extension for the same unresolved result, even without a reliable estimate. Count extensions of effort or new enabling work, not planned increments or administrative handoffs. A further breach of a revised bound or changed consequence reopens assessment. An unchanged threshold crossing does not repeatedly trigger the same review. Retain all earlier task limits and debugging counts.
+
+At the next safe boundary before committing more effort, record briefly in existing module STATE or the current planning assessment:
+
+- Original outcome and baseline, cumulative evidence, remaining uncertainty and reason for growth.
+- What the extra work would prove, what would remain blocked without it, whether inherited conditions still apply, and the least costly credible alternative.
+- Which approved work could progress independently, the relative benefit and cost of switching, and the chosen action with its bound, completion evidence and return trigger.
+
+Past investment is not a reason to continue. Prefer a useful independent result when further work cannot close the gap within a credible bound. Continuing requires a specific remaining question, new evidence or a testable approach, a finite allowance and a stopping condition. Repeated extensions without useful progress must stop. Preserve safe closeout, required safeguards and unresolved blockers. Notify the owner once per material delivery change, including what can still move forward. Apply existing approval triggers only.
+
+### Progress around an unresolved dependency
+
+When a dependency blocks progress, distinguish a restriction on the affected path from one on the whole activity, run or project. Identify what actually depends on the missing evidence. Before declaring the milestone blocked or automatically continuing another expansion, inspect the approved plan for useful work that can finish without assuming a favourable answer.
+
+1. Protect in-flight work, external resources, recovery and deadlines first. Save the blocked outcome, evidence and attempts, exact blocker, responsible party, release condition and first resumption check in their existing homes. Keep blocked work open.
+2. Check any alternative against current authority and milestone, owner limits, prerequisite outputs, shared contracts, files, runtime, data, staff or agent ownership, review and backup requirements. It must leave a useful result under either dependency outcome or clearly isolate reversible assumptions. A different file or task ID alone proves nothing. Exclude work that creates significant avoidable rework or requires a new permission.
+3. If permitted, select the smallest ready result that advances the milestone or removes another uncertainty. Use normal task refinement, the correct entry skill, planning transition and handoff. Keep one next action in STATUS and a return pointer in HANDOVER. This is sequential selection, never permission for simultaneous writers or extra agents. A material roadmap reorder or a binding change still requires the applicable brief.
+4. If nothing qualifies, report why and what will unblock work. At a real change in the dependency or completion of the independent work, recheck evidence, affected assumptions and priority. Resume only when the relevant conditions and authority hold. Do not poll unchanged blockers, manufacture planning cycles or count unrelated housekeeping as progress.
+
+An owner stop, a run-wide hold, uncertain execution, required immediate safety action or mandatory stop takes precedence. Never bypass a pending approval, a required Blocked brief, a debugging limit, an unanswered question that suspends the run or an independent review. A local dependency does not itself create a global hold. Separately authorised independent work outside a stopped run must respect the actual scope of the stop.

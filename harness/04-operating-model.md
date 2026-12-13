@@ -24,6 +24,8 @@ Use the auxiliary [health-check](../.agents/skills/health-check/SKILL.md) when t
 
 ### Internal handoffs
 
+At handoff, carry the original outcome and bound, cumulative assessment and any blocked return condition under [cumulative effort](08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](08-modules.md#progress-around-an-unresolved-dependency). A new handoff never resets effort or authorises a restart.
+
 The agent prepares the handoff in the implementation plan (`templates/IMPLEMENTATION_PLAN.md`),
 linking to authoritative records rather than copying them. Include the originating skill and request
 type, intended outcome, requirements and acceptance criteria, affected modules and boundaries,

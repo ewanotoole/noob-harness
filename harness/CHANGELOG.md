@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.55 — Cumulative effort and independent work — 13 December 2026
+
+Auto Build 1.26 checks the [outcome and eligible alternatives](08-modules.md#cumulative-effort-for-one-outcome) across related tasks before progression. Holds and existing gates remain binding. [Decision DB-064](../docs/decisions/DB-064-cumulative-effort.md).
+
 ## 1.54 - Concise approvals - 13 December 2026
 
 Link the full brief and ask one self-contained question with options, including in Auto Build. Show the full text in chat only on request. [Decision DB-063](../docs/decisions/DB-063-concise-approvals.md).

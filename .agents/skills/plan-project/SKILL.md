@@ -67,6 +67,8 @@ decision pending. No application implementation follows this first decision alon
 
 ## 5. Technology and delivery options
 
+Throughout setup, apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) before extending a route or treating a missing dependency as a milestone blocker. Name the useful result and the evidence needed to return.
+
 Before moving from discovery/planning into a substantial build, recommend whether a fresh chat would
 help and why. Prepare the agreed handover during authorised setup; changing chats is optional and
 does not waive setup decisions, M0 readiness or the later M1 owner checkpoint.

@@ -24,6 +24,8 @@ single-session work without a ledger. Missing legacy navigation does not block a
 
 ## Shared handoff and boundaries
 
+- **Across tasks or extensions:** [Observable outcome, milestone, completion evidence, original comparable estimate and scope, current forecast and uncertainty. Link the existing assessment, independent alternative and return condition where relevant.] Apply [cumulative effort](../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../harness/08-modules.md#progress-around-an-unresolved-dependency). Adjust saved-plan links.
+
 - **Date:**
 - **Request type:** Planned milestone work / New feature / Changed feature / Bug fix / Connection / Maintenance update
 - **Originating skill and user request:** [Skill; request reference or ROADMAP change entry]
