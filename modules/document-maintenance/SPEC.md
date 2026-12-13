@@ -3,7 +3,7 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
@@ -11,6 +11,10 @@
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Concise approvals
+
+DM11. In both copies, check a direct approval and an Auto Build relay. Each shows a link, one self-contained question and the choices. Keep current authority, duration and consequences visible. Show the full brief only on request. Preserve all eight recorded sections and explicit consent.
 
 ## Health and navigation
 
@@ -36,6 +40,8 @@ Policy semantics live in harness/05-records.md. Existing loader/session/build re
 Open MealMind STATUS/HANDOVER for current product work, then follow roadmap/plan/STATE navigation to gates/evidence. The installation record describes current harness provenance and adaptations without a rollout diary. No historical imperative is current merely because it was retained.
 
 ## Change history
+
+13 December 2026. [Concise approvals DB-063](../../docs/decisions/DB-063-concise-approvals.md) adds DM11.
 
 12 December 2026. [Decision DB-060](../../docs/decisions/DB-060-decision-consequences.md) adds DM8. Check the question alone against the [communication rule](../../harness/17-communication.md#decision-consequences).
 

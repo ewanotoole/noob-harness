@@ -1,3 +1,7 @@
+# Concise approvals
+
+13 December 2026. [Revision 1.54](docs/decisions/DB-063-concise-approvals.md) applies to both copies. [Checks and limits](modules/document-maintenance/STATE.md#concise-approvals). Prior snapshot at 843ce96. STATUS owns the next action.
+
 # Health checks and navigation
 
 13 December 2026. [Version 1.53](docs/decisions/DB-062-health-navigation.md) separates maintenance-check from read-only health-check. [Review and coverage](modules/document-maintenance/STATE.md#health-and-navigation). Prior handover at 251679d.

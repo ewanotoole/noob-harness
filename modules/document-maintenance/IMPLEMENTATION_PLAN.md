@@ -2,6 +2,10 @@
 
 Single-session changed-feature maintenance from/returning to change-feature. Authority: [DB-049](../../docs/decisions/DB-049-document-maintenance.md) and [DB-048](../../docs/decisions/DB-048-plan-navigation.md). Criteria: [SPEC](SPEC.md); evidence/attempts: [STATE](STATE.md). Source baseline5a992d4, existing untracked harness-audit excluded. Historical entry had an active worker. The owner now explicitly directs immediate completion after permanently stopping Auto Build; preserve all uncommitted work and selective1.44 changes.
 
+## Concise approvals
+
+Single-session change-feature handoff to build-next and back under [DB-063](../../docs/decisions/DB-063-concise-approvals.md). Source maintenance/privacy-cleanup-20261203 at 843ce96 and MealMind main at 71fd7ef. Check [DM11](SPEC.md#concise-approvals), the approval and communication rules, template, delegated reporting, links and version records. Preserve owner settings, local archive rules and concurrent work. Local Git recovery, no application or live trial, dependencies or transfer.
+
 ## Health and navigation
 
 Single-session changed feature from and returning to change-feature under [DB-062](../../docs/decisions/DB-062-health-navigation.md). No operational installation. Keep owner settings, product boundaries and archive differences. Compare separate candidates against local originals at 251679d. Update the two skills, current readers, validator, synthetic tests and affected navigation. Check routes, placement, stale pointers, regression suite, links and preservation before local checkpoint. No dependency or upload. [Criteria](SPEC.md#health-and-navigation) and [results](STATE.md#health-and-navigation).

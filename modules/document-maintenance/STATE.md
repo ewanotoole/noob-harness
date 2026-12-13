@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Concise approvals](#concise-approvals).
 - [Health checks and navigation](#health-and-navigation).
 - [Decision consequences](#decision-consequences) installed in both copies. [Report](DECISION_REPORT.md).
 - [Astra replacement outcome and local recovery](#astra-pin-replacement--12-december-2026); [owner report](MODEL_PIN_REPORT.md).
@@ -8,6 +9,14 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Concise approvals
+
+13 December 2026. [Decision DB-063](../../docs/decisions/DB-063-concise-approvals.md) covers both copies. [DM11](SPEC.md#concise-approvals).
+
+Section 17, the brief template and Auto Build relay instructions share the same change. Section 3 retains each local archive policy. Version and evidence records merged separately. Git originals at 843ce96 (source) and 71fd7ef (MealMind). Preserve owner context settings, current build, cleanup and backup restrictions. Local checkpoints only. No live approval or run requested.
+
+Independent review passed DM11 for direct and relayed approvals. The two eight-section chat examples would now show a link and one question with choices. Explicit consent, duration, consequences, all eight file sections, on-request display and fixed confirmations are preserved. Python 3.13 static parity checks and scoped validate_records.py passed (15 source and 8 application records). No live panel test.
 
 ## Health and navigation
 

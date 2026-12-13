@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.54 - Concise approvals - 13 December 2026
+
+Link the full brief and ask one self-contained question with options, including in Auto Build. Show the full text in chat only on request. [Decision DB-063](../docs/decisions/DB-063-concise-approvals.md).
+
 ## 1.53 — Health and navigation — 13 December 2026
 
 Use health-check for project reviews without a reminder and maintenance-check for operational checks. Scoped validation flags navigation drift for review. Other reminder triggers stay unchanged. Source decision DB-062.

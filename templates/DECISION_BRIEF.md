@@ -36,7 +36,8 @@
 the choice carry, or is that undecided? Include this and each option’s practical effect
 and significant reversal costs in the question itself. Follow
 [decision consequences](../harness/17-communication.md#decision-consequences).
-Adjust the link for the saved location.]
+Adjust the link for the saved location. Link to the completed brief when asking for
+approval. Show its full text in chat only on request.]
 
 ## 2. Why this is needed now
 

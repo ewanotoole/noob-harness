@@ -88,6 +88,12 @@ Make each decision question understandable on its own, including when another ag
 relays it in Auto Build. Use plain language, usually two or three short sentences plus
 the options. Check approved scope and any current brief first.
 
+When a Decision Brief is required, link to the full brief. Show only the link, a concise,
+self-contained question and its options in chat, including when relaying a worker's
+request in Auto Build. If the question panel cannot show a link, put the link alone
+immediately before the panel. Do not paste or recap the brief section by section
+unless the owner asks to see it in chat.
+
 - **What can happen now.** Say what the answer authorises and what still needs approval.
 - **What carries forward.** Say whether the choice ends with a test, lasts through a
   milestone or sets the intended direction for the finished product. If its future use
@@ -95,7 +101,7 @@ the options. Check approved scope and any current brief first.
 
 Describe the practical effect of each option, including any important loss or work
 involved in reversing it. For a single permission, explain what happens if declined.
-Keep this visible in the question and its choices even when a longer brief is linked.
+Keep this visible in the question and its choices even with the link to the full brief.
 Use the same approach for a product choice that grants no permission to act.
 
 For example, “This sets the intended design for the finished product. Today you’re

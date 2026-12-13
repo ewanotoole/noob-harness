@@ -3,6 +3,8 @@
 Present approval questions under [question presentation](17-communication.md#question-presentation):
 use the native interface when permitted, with a silent fallback to the normal response. This changes
 presentation only; the brief, explicit consent and recording requirements below still apply.
+Keep all eight sections in the file. Follow [decision consequences](17-communication.md#decision-consequences)
+for the link, short question and options in chat.
 
 For every approval checkpoint, create or update DECISION_BRIEF.md at the repository root using templates/DECISION_BRIEF.md. An approval checkpoint is an action on the "Approval always required" list in section 10, or an action or decision for which another harness section, skill, or approved project plan explicitly requires a Decision Brief.
 

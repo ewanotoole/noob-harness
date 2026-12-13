@@ -435,7 +435,9 @@ Before writing parent commentary, classify it:
    issue, a necessary owner hold/stop acknowledgement, or uncertain execution requiring intervention.
    Routine diagnosis within existing worker authority is not by itself a reporting event. State only what changed, its effect and any required action. Use native
    question routing when permitted and do not duplicate a question already visible in the activity
-   context. Preserve all required approval detail; brevity never substitutes for a Decision Brief or
+   context. For decisions requiring a brief, follow [decision consequences](harness/17-communication.md#decision-consequences).
+   Link the brief and relay only the question and options unless the owner asks for the full text.
+   Preserve all required approval detail in the file. Brevity never substitutes for a Decision Brief or
    permission evidence. Do not narrate each intermediate approval/backup step after the gate.
 2. **Completed activity.** Only after required work and closeout finish, give one short outcome
    grounded in that activity's completed result, with
