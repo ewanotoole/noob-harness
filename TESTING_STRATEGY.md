@@ -10,6 +10,8 @@
 
 ## Harness checks
 
+For health and navigation changes run `python -B -m unittest discover -s harness/tests` and [scoped navigation checks](harness/RECORD_VALIDATION.md#navigation-checks). Check that health-check stops without a card, maintenance-check retains operational duties and status-report retains its reminder.
+
 Context boundary gate: `python -B -m unittest discover -s harness/tests -p test_context_guard.py`.
 Use only isolated synthetic session/index fixtures for threshold changes (including 1%). Keep the
 normal PROJECT_RULES percentage unchanged. Check fixed report-boundary correlation, one-request

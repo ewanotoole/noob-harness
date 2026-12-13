@@ -11,7 +11,7 @@ The root `AGENTS.md` rules and [loading protocol](../../../harness/LOADING.md) a
 ## Route the request
 
 Planned milestone work starts here. New capability, changed behaviour, defect, connection or maintenance
-starts with `add-feature`, `change-feature`, `fix-bug`, `connect-pieces` or `health-check` respectively.
+starts with `add-feature`, `change-feature`, `fix-bug`, `connect-pieces` or `maintenance-check` respectively.
 A complete existing implementation-plan handoff is entry evidence: continue here and load the originating
 skill's applicable task-specific constraints, not completed assessment/setup steps again. Incomplete
 evidence returns to that entry skill before code changes. A handoff grants no permission or deployment.

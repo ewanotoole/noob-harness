@@ -83,7 +83,7 @@ waiving anything promised for that release.
 
 ### Maintenance (recurring during operational use, including local use)
 
-Use `health-check` on the interval in `MAINTENANCE.md` (monthly by default). A recorded due date is
+Use `maintenance-check` on the interval in `MAINTENANCE.md` (monthly by default). A recorded due date is
 not a scheduled task. Every update to an operational installation uses `go-live` before reaching users.
 Local operational use has the same protection and update gates; a local handover does not require hosting.
 
@@ -97,6 +97,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-13 | “The new project-health-report skill could then just be called health check.” “Then implement the navigation compliance checks in both and retrospectively fix the issues in MealMind.” | Separate project review and maintenance, check indexes and preserve other reminder rules. | Material under section 10(11) | [Health and navigation DB-062](docs/decisions/DB-062-health-navigation.md) approved |
 | 2026-12-12 | “Please make the amendments to noob-harness and MealMind” | Keep worker cards internal during routine progression. | Material under section 10(11) | [Internal routing DB-061](docs/decisions/DB-061-internal-routing.md) approved |
 | 2026-12-12 | “we need to propose a harness amendment so the consequences of a decision are better explained to the user - see the latest decision here. I wasn't sure if i was deciding something small for a test or a long term architecture decision. It doesn't need to be overly verbose, just clear.” “Please create a decision brief” | Explain immediate permission, intended duration and practical consequences in the question. | Material under section 10(11). | [Decision DB-060](docs/decisions/DB-060-decision-consequences.md) approved A |
 | 2026-12-12 | “we need another harness amendment to ensure that switching to a new step within a milestone is much more clearly explained to the user before it happens. I was really confused by the unclear context switch between that login testing phase and data design planning” | Clarified to cover transitions between planning topics. | Material under section 10(11). | [Decision DB-059](docs/decisions/DB-059-planning-transitions.md) approved A |

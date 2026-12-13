@@ -17,11 +17,11 @@ This is a setup procedure, not a skill. Use `plan-project` to initialise a new p
    do not invent a discovery path. Configure a loader only within the user's authorised scope,
    preserve its existing content, and do not change harness rules just to make them discoverable.
 3. Enumerate `.agents/skills/`, open each `SKILL.md` and check its declared name against its folder.
-   The current distribution contains **14 skills: nine core lifecycle skills and five auxiliary skills**.
+   The current distribution contains **15 skills: nine core lifecycle skills and six auxiliary skills**.
    The nine core skills are:
    `plan-project`, `status-report`, `build-next`, `add-feature`, `change-feature`, `fix-bug`,
-   `connect-pieces`, `go-live`, `health-check`.
-   The auxiliary skills are `auto-build` (optional progression between activities), `clean-harness`
+   `connect-pieces`, `go-live`, `maintenance-check`.
+   The auxiliary skills include `health-check` (read-only project review), `auto-build` (optional progression between activities), `clean-harness`
    (template maintenance), `show-dashboard` (open the local dashboard), and `check-harness`
    (read-only policy, link and workflow review), plus `harness-audit` (model-compatibility review). Report missing, additional
    or mismatched entries rather than assuming this count proves completeness. Inspect auxiliary

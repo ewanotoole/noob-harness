@@ -13,12 +13,14 @@ The owner may describe a request in plain English; the agent selects the skill a
 | Fix something broken or not as agreed | `fix-bug` |
 | Connect finished parts and check that they work together | `connect-pieces` |
 | Run final checks and release an initial version or an update | `go-live` |
-| Check security updates, backups, renewals and costs during operational use | `health-check` |
+| Check security updates, backups, renewals and costs during operational use | `maintenance-check` |
 
 `add-feature`, `change-feature` and `fix-bug` handle their own assessment and approval, then hand over
-to `build-next`, the shared build procedure. `connect-pieces` and `health-check` also use `build-next`
+to `build-next`, the shared build procedure. `connect-pieces` and `maintenance-check` also use `build-next`
 when code or dependencies need changing. `go-live` checks and deploys the approved result; a defect
 found there goes through `fix-bug` before the release checks are repeated.
+
+Use the auxiliary [health-check](../.agents/skills/health-check/SKILL.md) when the owner asks whether the project is on track, aligned and documented. It ends with one next action and no routing card. A short status report still uses status-report and its reminder. Operational security, updates and renewals use maintenance-check.
 
 ### Internal handoffs
 

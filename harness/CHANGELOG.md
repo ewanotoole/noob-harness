@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.53 — Health and navigation — 13 December 2026
+
+Use health-check for project reviews without a reminder and maintenance-check for operational checks. Scoped validation flags navigation drift for review. Other reminder triggers stay unchanged. Source decision DB-062.
+
 ## 1.52 — Internal routing — 12 December 2026
 
 Auto Build 1.25 keeps worker cards internal during routine progression. One short outcome, planning transitions, necessary decisions and start/stop guidance remain visible. Source decision DB-061.

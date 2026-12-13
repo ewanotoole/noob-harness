@@ -2,6 +2,10 @@
 
 Single-session changed-feature maintenance from/returning to change-feature. Authority: [DB-049](../../docs/decisions/DB-049-document-maintenance.md) and [DB-048](../../docs/decisions/DB-048-plan-navigation.md). Criteria: [SPEC](SPEC.md); evidence/attempts: [STATE](STATE.md). Source baseline5a992d4, existing untracked harness-audit excluded. Historical entry had an active worker. The owner now explicitly directs immediate completion after permanently stopping Auto Build; preserve all uncommitted work and selective1.44 changes.
 
+## Health and navigation
+
+Single-session changed feature from and returning to change-feature under [DB-062](../../docs/decisions/DB-062-health-navigation.md). No operational installation. Keep owner settings, product boundaries and archive differences. Compare separate candidates against local originals at 251679d. Update the two skills, current readers, validator, synthetic tests and affected navigation. Check routes, placement, stale pointers, regression suite, links and preservation before local checkpoint. No dependency or upload. [Criteria](SPEC.md#health-and-navigation) and [results](STATE.md#health-and-navigation).
+
 ## Decision consequences
 
 12 December 2026. Single-session changed feature from and returning to change-feature. [Decision DB-060](../../docs/decisions/DB-060-decision-consequences.md) covers [DM8](SPEC.md#acceptance-criteria). Start at maintenance/privacy-cleanup-20261203 b7a4e3e and MealMind main fc048d0, both harness 1.50. No app release. Apply section 17, section 3 and brief template changes, version references and installation evidence. Preserve concurrent settings, product records and local archive differences. Git originals, separate candidate and scoped local commits only.

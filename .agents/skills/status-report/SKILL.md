@@ -1,6 +1,6 @@
 ---
 name: status-report
-description: Give a read-only report of project progress, availability, backup status, pending decisions and the next action, including at the start of a new chat. Always stop after reporting.
+description: Give a short read-only status update on project progress, availability, backup status, pending decisions and the next action, including at the start of a new chat. Always stop after reporting.
 ---
 
 # Status Report
@@ -11,6 +11,8 @@ The rules in `AGENTS.md` apply. This skill is strictly read-only. Apply the [des
 
 Use when the owner asks where things stand, opens a new chat without asking for work, or wants to
 know what to do next. Other action skills load context themselves; this skill is optional before them.
+
+For a detailed project health or alignment review use `health-check` directly. Loading status records inside another skill does not trigger the status-report reminder.
 
 ## Procedure
 

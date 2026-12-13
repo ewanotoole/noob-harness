@@ -1,46 +1,44 @@
 ---
 name: health-check
-description: Check security updates, backups, renewals, errors and costs for released or operationally used software, including local installations. Pass updates to build-next and releases to go-live; never deploy here.
+description: Give a detailed, read-only project health review when asked whether delivery is on track, aligned and documented. Use for a traffic-light report across milestones, decisions, evidence and risks. Leave quick updates to status-report, opening the dashboard to show-dashboard and operational maintenance to maintenance-check.
 ---
 
-# Health Check
+# Project health report
 
-The rules in `AGENTS.md` apply. Use during operational use, including local use, or when the owner reports a
-security notice. This is a check-up, not a promise of continuous monitoring or an automatic schedule.
+Follow [session loading](../../../harness/LOADING.md) and the root rules directly. This is an auxiliary read-only review. Do not invoke status-report, start a server or follow up with maintenance. Deliver one report in chat. No edits, application tests, remote checks, fetch, scheduling or other actions. Use local Git with optional locks disabled. If the project is uninitialised, say so and record unknowns without inventing progress.
 
-## Procedure
+## Establish the evidence
 
-1. Load context under section 16. Read `PROJECT_RULES.md`, `MAINTENANCE.md`, `TECH_STACK.md`,
-   `TESTING_STRATEGY.md`, the owner guide and relevant module states. Identify the verified live
-   version, check-up scope and available access. Establish actual use under section 9. For an already
-   used local preview with no handover, protect its installation/data, record the gap and perform only
-   authorised safe checks; recommend `go-live` for the missing local handover. If there is neither a
-   release nor operational use, recommend a development/release skill without inventing an installation.
-2. Use the project's actual audit tooling to inspect runtime and dependency security notices and
-   available updates. Distinguish security patches, other patches, minor and major/breaking updates.
-   Record unavailable checks; an unavailable audit is not a clean result.
-3. Check backup evidence and perform an isolated restore check at the agreed interval, under the
-   permissions in section 10. Inspect renewals, actual costs against `PROJECT_RULES.md`, and existing
-   error logs/alerts where accessible. Do not subscribe, renew, send data to a new destination or
-   touch live data without the required approval. Highlight urgent findings promptly.
-4. Propose updates with impact and recommendation. Routine reversible local security/patch updates
-   may proceed within the approved scope and autonomy rules; major/breaking updates and any other
-   section 10 trigger need a decision brief. A patch label never overrides an approval trigger.
-   For approved updates, prepare the internal handoff in `templates/IMPLEMENTATION_PLAN.md`:
-   request type **Maintenance update**, return to **health-check**, on an appropriate branch in
-   an isolated workspace/runtime with safe data (a branch alone is insufficient), with full-suite
-   regression checks and rollback considerations. Invoke `build-next` from its
-   request check and resume here with its evidence. Defects use `fix-bug`; changed requirements
-   use `change-feature` or `add-feature`, with the relevant return destination.
-5. **Never deploy from this skill.** Updates to a released or operationally used application require `go-live`,
-   regression verification and a new explicitly approved Release brief. Standing approvals cannot
-   cover deployment. State what remains live and what is only prepared locally.
-6. Record the check date, actual checks/results, gaps, findings, update evidence and next due date in
-   `MAINTENANCE.md`. Confirm who will initiate the next check and whether a requested reminder is
-   actually configured. Do not create or reschedule reminders without the owner's request.
-7. Update status and handover, preserve recoverability under section 12, and report in plain English:
-   checked / not checked, urgent concerns, decisions with recommendations, local versus live changes,
-   and one next action. Use `go-live` when a tested update awaits release; otherwise point to the next
-   check-up. A check-up can finish with disclosed gaps; do not describe unchecked areas as healthy.
-   Apply section 4 fresh-chat guidance where appropriate and section 13 to repeated diagnosis failures without
-   resetting attempts when returning from another skill or session.
+- Start fresh from the current date, branch, revision and working changes. Compare the active milestone and task ledger with actual files, module evidence, approval limits, handover and pending brief. Follow open obligations across modules. Separate historical instructions from current ones.
+- Trace the latest related decisions and any amendments through the requirements, design or contracts, planned checks and owner guidance. Look for contradictory promises, missing acceptance evidence and outstanding documentation requests. State the scope sampled. Check local references where useful. Count only what you checked and distinguish file existence, section targets and meaning.
+- Compare recorded tests to the current candidate using relevant diffs or fingerprints. Attribute historical passes and owner observations. Check recovery receipts against local history, including exclusions and changes since recovery. A tracking branch may be stale. Separate source, private evidence and application data.
+- Check dated holds, cleanup, due maintenance and owner gates against the report date. Keep exact deadlines and time zones. If a deadline passed without closure evidence, report verification overdue and actual state unknown. Never infer that deletion, payment or release occurred.
+
+## Verify documentation navigation
+
+Apply the [document matrix](../../../harness/05-records.md#required-document-treatments). Run [scoped record checks](../../../harness/RECORD_VALIDATION.md#navigation-checks) on the roadmap, requirements, testing strategy and active module records where available. If unavailable, inspect manually and report the gap. Compare STATUS and HANDOVER with the latest approvals and actual ledger. Follow the first current pointer and the previous evidence link. Check the index is first, covers the required subjects, and separates history from active work. Report missing, displaced, incomplete or misleading navigation in section 3 with locations and consequences. Distinguish unconverted legacy records and intentional exemptions. Never infer readiness from valid links.
+
+## Rate consistently
+
+Rate each area against what is due at the current stage. Use a symbol **and** a word.
+
+| Rating | Evidence rule |
+|---|---|
+| 🟢 Green | Current evidence supports the applicable expectations. |
+| 🟡 Watch | A bounded concern needs follow-up but current progress can continue. |
+| 🟠 Amber | A material gap, recovery exposure or approaching deadline needs action. |
+| 🔴 Red | A required current gate is blocked, a duty is overdue or an urgent exposure is established. |
+| ⚪ Unknown / Later | Say which applies. Evidence is insufficient, or the check belongs to a later stage. |
+
+Use the most serious applicable finding for the overall verdict. If critical evidence is missing, explain the resulting risk. Avoid an overall green verdict when current health cannot be established. A planned future gate alone is no defect. Ratings describe project health and never change defect severity or authority.
+
+## Report in this order
+
+Open with project, review date, overall rating and a two-sentence verdict explaining the main reason and its effect on delivery. Surface urgent duties immediately. Keep the rest concise and link the evidence behind material claims.
+
+1. **Health dashboard** — Table with area, rating and a specific reason. Cover vision, requirements, architecture, decisions, documentation, testing, security and privacy, recovery, delivery and release readiness.
+2. **Where the project stands** — Show milestone steps and their evidenced states in a table, ledger progress, what can be tried and where, verified live use and the next owner checkpoint.
+3. **Documentation and alignment** — Summarise the decisions reviewed and their practical effects in a table. Identify gaps, stale guidance and conflicts. Distinguish approved design, implementation, verification and acceptance.
+4. **Issues requiring attention** — Rank by urgency and consequence. Give evidence, impact, responsible party if known, deadline and suggested disposition. Include recovery and verification gaps. Say when no material issue was found in scope.
+5. **Delivery outlook** — Assess progress towards the next usable outcome. Separate necessary gates from optional work. Only judge schedule against a current agreed baseline. Avoid inferring delay from decision counts or inventing completion percentages.
+6. **Recommended next action** — Give one safe action, its skill and first gate. Explain any conflict with STATUS, pending decision or handover gap. State what was checked and what remains unverified. Stop after the recommendation and scope limits. Omit the routing card, model advice and fresh-chat reminder.

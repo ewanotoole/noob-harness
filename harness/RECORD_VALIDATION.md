@@ -77,6 +77,12 @@ gated. Read-only requests report and stop without repairs. Recheck changed recor
 do not weaken tests, requirements, gates or approval meaning to obtain a clean result. Material
 unresolved contradictions block affected completion; unrelated legacy findings are disclosed.
 
+## Navigation checks
+
+During affected checkpoints and health-check reviews, include the relevant project records in the scoped command above. Check the [document matrix](05-records.md#required-document-treatments) whenever adding sections. Keep the index immediately after the introduction and insert new entries below it. Reconcile its links before closing work.
+
+The validator checks the roadmap, testing strategy, requirements, module specifications, obligations and plans with recognised Task or ID columns alongside Status. It flags missing, displaced, duplicate and empty indexes and some suspect current pointers into historical work. It recognises compact subject rows. Inspect other formats and legacy cases manually. Review the actual destination, subject coverage, active versus historical meaning, previous evidence, STATUS, handover and current approvals even on a clean result. Treat a warning as a request for review. Preserve archived decisions and existing legacy adoption rules. Report gaps without edits during read-only reviews.
+
 ## Tool regression checks
 
 ```text

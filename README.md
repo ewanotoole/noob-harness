@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.52** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.53** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -65,7 +65,8 @@ records and handles handoffs. You do not need to memorise this table.
 | Fix something broken or not as agreed | `fix-bug` |
 | Connect finished parts and check they work together | `connect-pieces` |
 | Run final checks and release an initial version or update | `go-live` |
-| Check updates, backups, renewals and costs during operational use | `health-check` |
+| Review project health and document alignment without a routing card | `health-check` (auxiliary) |
+| Check updates, backups, renewals and costs during operational use | `maintenance-check` |
 
 In a new chat, ask for `status-report` if you want orientation. It is read-only and stops after
 reporting. You can go straight to an action skill when you know what you want; it loads context
@@ -187,7 +188,7 @@ do not have to edit the engineering records. Ask for the owner guide whenever yo
 
 User-facing explanations and engineering detail are kept separate. The first working slice tests
 the plan early. `add-feature`, `change-feature`, `fix-bug`, and implementation needed by
-`connect-pieces` or `health-check` use one shared procedure in `build-next`; the agent transfers the
+`connect-pieces` or `maintenance-check` use one shared procedure in `build-next`; the agent transfers the
 necessary context. Testing, review, Git, security and documentation stay inside those procedures.
 Work that needs more than one session is divided into small build tasks recorded in a task ledger inside
 the implementation plan; you do not approve them.

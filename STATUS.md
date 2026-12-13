@@ -12,9 +12,9 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None. [Internal routing (decision DB-061)](docs/decisions/DB-061-internal-routing.md) approved for both copies.
+- **Pending decision:** None. [Health and navigation (decision DB-062)](docs/decisions/DB-062-health-navigation.md) approved for both copies.
 - **Single next action:** Await owner direction. Local checkpoints only. Review outgoing authority before any backup.
-- **Verification:** Revision 1.52 installed selectively in MealMind. [Internal routing checks](modules/auto-build-progression/STATE.md#internal-routing). No live dispatch.
+- **Verification:** Revision 1.53. [Health and navigation checks](modules/document-maintenance/STATE.md#health-and-navigation). No live dispatch.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

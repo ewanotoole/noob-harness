@@ -12,7 +12,7 @@ Maintain `OWNER_GUIDE.md` as the persistent plain-English guide to opening and s
 application, distinguishing local and live versions, access, safe checks and recovery. Verify its
 instructions where possible; identify steps only the owner can perform and record whether they
 actually tried them. Never imply user acceptance or a usability test that has not happened.
-At release, agree who initiates `health-check` and where reminders, if any, are arranged. A date in a
+At release, agree who initiates `maintenance-check` and where reminders, if any, are arranged. A date in a
 document is not a scheduled task. Create reminders only when the user requests them and report
 whether they were actually configured. Maintenance dates and reminder status live in `MAINTENANCE.md`.
 

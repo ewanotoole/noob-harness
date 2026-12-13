@@ -171,7 +171,7 @@ Keep existing identifiers/anchors and the preservation procedure above. No size 
 | HANDOVER | Replace with a concise current resumption snapshot, preserving its predecessor and relocating any unique lasting fact first. Keep only constraints/context needed for resumption and links to durable evidence; no accumulating completed-update narratives. | Meaningful checkpoint, interruption reconciliation or pause |
 | Archived decisions | Preserve immutable approval units and existing exceptions. Navigate through a decision index where one exists; do not add navigation or rewrite approved text inside archives. | Update index references when archiving; no archive retrofit |
 
-New records/templates use this matrix. Existing records adopt it during relevant authorised edits;
+At affected checkpoints apply [navigation checks](RECORD_VALIDATION.md#navigation-checks) and reconcile the actual linked guidance. New records/templates use this matrix. Existing records adopt it during relevant authorised edits;
 no automatic bulk migration or extra approval gate. Read-only reviews report deviations without
 repair. Missing/stale/ambiguous navigation expands reading before dependent action; absence never
 closes a duty. Verify actual destinations and applicability, not just file existence. Reconcile

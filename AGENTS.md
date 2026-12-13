@@ -29,7 +29,7 @@ Before preparing, recording, superseding or archiving a decision, read the full 
 
 ## 4. Operating model
 
-Say which skill you are using and why before starting. Keep these nine entry points: `plan-project` (discovery/setup), `status-report` (read-only report, then stop), `build-next` (planned work), `add-feature` (new capability), `change-feature` (different agreed behaviour), `fix-bug` (failure to meet agreement), `connect-pieces`, `go-live` and `health-check`. Route new/changed/broken behaviour through its entry skill before build-next. A complete existing handoff permits direct build-next resumption; reload applicable originating-skill constraints, not unrelated setup.
+Say which skill you are using and why before starting. Keep these nine entry points: `plan-project` (discovery/setup), `status-report` (read-only report, then stop), `build-next` (planned work), `add-feature` (new capability), `change-feature` (different agreed behaviour), `fix-bug` (failure to meet agreement), `connect-pieces`, `go-live` and `maintenance-check`. The auxiliary `health-check` gives a read-only project review without a routing card. Route new/changed/broken behaviour through its entry skill before build-next. A complete existing handoff permits direct build-next resumption; reload applicable originating-skill constraints, not unrelated setup.
 
 Read [operating-model details](harness/04-operating-model.md), selecting `Internal handoffs` before preparing/resuming a handoff and the relevant other subsection when invoking its procedure. The agent maintains context; never require the owner to transfer it. Handoffs grant no new permission. After M1, later provisional milestones wait for the owner's recorded continue/adjust decision.
 

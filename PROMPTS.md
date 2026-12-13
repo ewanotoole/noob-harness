@@ -37,6 +37,9 @@ files or paste a context packet. For a read-only check of routing, say:
 **Fallback when automatic skill discovery is unavailable**
 > Read AGENTS.md in full, then .agents/skills/plan-project/SKILL.md and follow it. I want to build: [idea].
 
+**Is the project on track, aligned and documented?**
+> Use health-check for a read-only project review with ratings, progress, navigation, risks, outlook and a next action without a routing card.
+
 **Where are we? (read-only)**
 > Use status-report. Tell me what works, what is live, any decisions or backup concerns, and the single next action. Then stop.
 
@@ -56,7 +59,7 @@ files or paste a context packet. For a read-only check of routing, say:
 > Use go-live to check this release and prepare the Release brief. Wait for my explicit release approval before deploying.
 
 **Monthly check-up**
-> Use health-check. Check updates, backups, renewals and costs. Tell me what was and wasn't checked. Prepare local updates within the agreed permissions; don't deploy them.
+> Use maintenance-check. Check updates, backups, renewals and costs. Tell me what was and wasn't checked. Prepare local updates within the agreed permissions; don't deploy them.
 
 ## Optional Auto Build
 

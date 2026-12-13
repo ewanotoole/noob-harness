@@ -28,6 +28,33 @@ class RecordChecks(unittest.TestCase):
         self.put(name, text)
         return {f['code'] for f in validator.inspect(self.root, [name])['findings']}
 
+    def test_navigation_location_and_exclusions(self):
+        for path in ('ROADMAP.md', 'TESTING_STRATEGY.md', 'docs/requirements/REQUIREMENTS.md',
+                     'modules/m/SPEC.md', 'modules/m/STATE.md'):
+            self.assertIn('missing-navigation', self.codes('# Title\n~~~\n## Subject navigation\n~~~', path))
+        self.assertFalse(self.codes('# Snapshot', 'docs/decisions/STATE.md'))
+        self.assertFalse(self.codes('# Handoff', 'modules/m/IMPLEMENTATION_PLAN.md'))
+        self.assertFalse(self.codes('# Intro\n## Current obligations\nNone, closed.', 'modules/m/STATE.md'))
+        self.assertFalse(self.codes('# A\n[Scope](#a) [Design](#a) [Owner](#a) [Risks](#a)', 'modules/m/SPEC.md'))
+        index = '## Testing navigation\n[Checks](#checks)\n'
+        self.assertFalse(self.codes('# Tests\nIntro\n' + index + '## Checks', 'TESTING_STRATEGY.md'))
+        self.assertEqual({'displaced-navigation'}, self.codes('## Checks\n' + index, 'TESTING_STRATEGY.md'))
+        self.assertIn('empty-navigation', self.codes('## Testing navigation\n## Checks', 'TESTING_STRATEGY.md'))
+        self.assertIn('duplicate-navigation', self.codes(index * 2 + '## Checks', 'TESTING_STRATEGY.md'))
+
+    def test_ledger_navigation_even_when_anchor_exists(self):
+        path = 'modules/m/IMPLEMENTATION_PLAN.md'
+        ledger = '\n## Ledger\n| ID | Status | Depends on |\n|---|---|---|\n| X | Ready | None |'
+        self.assertIn('missing-navigation', self.codes(ledger, path))
+        self.assertIn('missing-navigation', self.codes(ledger.replace('ID', 'Task').replace('Depends on', 'Dependency'), path))
+        nav = '## Plan navigation\n- **Current card:** [Task](#task)\n## Task'
+        self.assertFalse(self.codes(nav + ledger, path))
+        intro = 'The handoffs below are historical.\n'
+        self.assertEqual({'review-current-pointer'}, self.codes(intro + nav + ledger, path))
+        self.assertFalse(self.codes(intro + nav.replace('[Task]', 'None. [Task]') + ledger, path))
+        self.assertIn('review-current-pointer', self.codes(nav.replace('#task', '#retired').replace('## Task', '## Retired') + ledger, path))
+
+
     def test_clean_links_duplicate_headings_and_reference(self):
         self.put('target.md', '# Title\n## Again\n## Again\n<a id="explicit"></a>')
         self.assertEqual(set(), self.codes('[a](target.md#again-1) [b](target.md#explicit) [c][ref]\n[ref]: target.md#title'))

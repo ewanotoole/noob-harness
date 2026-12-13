@@ -1,12 +1,25 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Health checks and navigation](#health-and-navigation).
 - [Decision consequences](#decision-consequences) installed in both copies. [Report](DECISION_REPORT.md).
 - [Astra replacement outcome and local recovery](#astra-pin-replacement--12-december-2026); [owner report](MODEL_PIN_REPORT.md).
 - [Completed criteria and final recovery outcome](#final-combined-completion--11-december2026).
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Health and navigation
+
+13 December 2026. [DM9 and DM10](SPEC.md#health-and-navigation) under [the paired change](IMPLEMENTATION_PLAN.md#health-and-navigation). [Module report](HEALTH_NAVIGATION_REPORT.md). Prior independent reviews below cover earlier changes.
+
+DM9 passed. The six-section health-check is independent and card-free. The operational procedure moved intact to maintenance-check, with the existing handoffs, safety and approval rules. Status, milestones, ledger sessions and Auto Build retain their existing triggers. Checked skill names and setup inventories, prompts, short status, ambiguous project health versus maintenance, and operational security scenarios by static walkthrough. No live skill dispatch, product runtime, service access, payment, upload or new dependency.
+
+DM10 passed for the paired scope. Python -B -m unittest discover -s harness/tests -v on both isolated candidates ran 43 tests each, 42 passed and one skipped because the host could not create a symlink. Two new regression groups first failed on the previous tool. No existing tests weakened. The updated tool found misplaced testing, specification and plan indexes and two suspect current pointers before repair. Scope is explicit Markdown inputs only. Independent reviewer /root/review found three further stale labels in the backend index. Corrected finished-run attribution, earlier capture and deferred-ledger ordering, then reviewer confirmed the corrections and rechecked expanded navigation. No blocking findings. Reviewer inherited settings by default, effective settings unobservable.
+
+Source 251679d and original working bytes retained. MealMind keeps its own history, approval and recovery rules. Two pre-existing source-only legacy records (auto-build-context-stop SPEC and mealmind-context-installation STATE) remain for navigation adoption at their next relevant edit. No automatic starter migration. Owner context setting excluded. No change to backup procedure. Local recovery only. Return to change-feature. No outstanding approval for this change.
+
+Installed validation of 27 selected Markdown records found no findings. Two separate older source records identified above fall outside the MealMind retrospective work. Installed Python -B unittest discovery again passed 42 of 43 with only the symlink fixture skipped. Both skill definitions and matching inventories were checked.
 
 ## Decision consequences
 

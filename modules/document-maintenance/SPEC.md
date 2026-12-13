@@ -3,7 +3,7 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
@@ -11,6 +11,10 @@
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Health and navigation
+
+[Change DB-062](../../docs/decisions/DB-062-health-navigation.md). DM9 requires separate read-only project health and operational maintenance routes with the other reminder rules unchanged. DM10 requires scoped missing, misplaced and stale navigation diagnostics plus retrospective repair of affected MealMind guidance. Verify synthetic good and bad records, both skill inventories, the original counterexamples, archive preservation and actual link meaning. A valid link alone cannot certify current authority.
 
 ## Acceptance criteria
 
