@@ -24,6 +24,8 @@ single-session work without a ledger. Missing legacy navigation does not block a
 
 ## Shared handoff and boundaries
 
+- **Milestone:** [Lead STATE, original obligations and due checks, stable activity and outcome IDs, latest assessment and return triggers.] Apply [quality safeguards](../harness/MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) before changing work. Adjust saved links.
+
 - **Across tasks or extensions:** [Observable outcome, milestone, completion evidence, original comparable estimate and scope, current forecast and uncertainty. Link the existing assessment, independent alternative and return condition where relevant.] Apply [cumulative effort](../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../harness/08-modules.md#progress-around-an-unresolved-dependency). Adjust saved-plan links.
 
 - **Date:**

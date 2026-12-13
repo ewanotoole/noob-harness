@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.55** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.56** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -65,6 +65,7 @@ records and handles handoffs. You do not need to memorise this table.
 | Fix something broken or not as agreed | `fix-bug` |
 | Connect finished parts and check they work together | `connect-pieces` |
 | Run final checks and release an initial version or update | `go-live` |
+| Check milestone progress and protect deferred work | [milestone-review](harness/MILESTONE_REVIEW.md) (auxiliary) |
 | Review project health and document alignment without a routing card | `health-check` (auxiliary) |
 | Check updates, backups, renewals and costs during operational use | `maintenance-check` |
 

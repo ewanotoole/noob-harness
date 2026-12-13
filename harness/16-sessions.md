@@ -1,5 +1,7 @@
 ## 16. Session start and end
 
+For delivery, apply [milestone recording and checks](MILESTONE_REVIEW.md) before work and at closeout. Reconcile known identities, due obligations and interrupted work. Record entry before delivery and finish once at the safe boundary. Check triggers before selecting the next action. Read-only requests never write markers.
+
 At session start (including when going straight to an action skill):
 
 1. Read this file, `PROJECT_RULES.md` and the root status/roadmap records.

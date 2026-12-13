@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.26 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.27 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -90,6 +90,12 @@ readiness, M1 owner acceptance, provisional later milestones and candidate-speci
 Stop/cancellation, context termination and uncertain continuity retain their existing restart rules.
 Run consent never expands product, service, spending, data or security authority; a single provider
 attempt does not permit another. Assess safe follow-up separately against the confirmed run scope.
+
+### Milestone review routing
+
+Apply [the local check](harness/MILESTONE_REVIEW.md#checkpoints-and-routing) at initial report, closeout, resumption and before dispatch. Compare known IDs, scope and due protections. Only use a result for unchanged inputs. The worker finalises its event once and derives the display before returning a card. The parent checks the inline claim against cited evidence during closeout. Resolve missing proof with the current writer before accepting the card. Keep one writer, no new orchestration signals and no repeated reviewer for unchanged evidence.
+
+RECONCILE blocks new dispatch pending evidence reconciliation. REVIEW takes precedence over further delivery. The next eligible card names [milestone-review](.agents/skills/milestone-review/SKILL.md) under the decide/design/review row. Require a corrected card if inconsistent. Use the normal fresh progression worker after closeout, recovery, consent, model and context gates. That worker records its own review start and result, never a delivery count. No nested delegates, even specialists. Do not dispatch a reviewer merely for run end. Carry due work in STATUS and HANDOVER before further delivery. Run stops, holds, required human gates and context termination always prevail. No automatic restart or milestone crossing. Summarise material changes and end findings under normal reporting rules.
 
 ### Backup scope in the run confirmation
 

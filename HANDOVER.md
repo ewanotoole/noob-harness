@@ -1,4 +1,8 @@
-# Cumulative effort and independent work
+# Selective milestone review
+
+13 December 2026. [Selective milestone review (DB-065)](docs/decisions/DB-065-milestone-review.md). [Checks](modules/document-maintenance/STATE.md#selective-milestone-review). Prior snapshot 24ca145. No product baseline or run activation. Preserve the existing context edit. Local checkpoint only.
+
+## Retained outcome review
 
 13 December 2026. [Cumulative effort and independent work (DB-064)](docs/decisions/DB-064-cumulative-effort.md). [Verification and local recovery](modules/document-maintenance/STATE.md#cumulative-effort-and-independent-work). Prior snapshot at 41a3671. Preserve the owner context-limit edit. No activation or publication. STATUS owns the next action.
 

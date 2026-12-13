@@ -128,6 +128,8 @@ compaction, model/effort changes and handoffs never reset approvals or debugging
 
 ### Choosing a skill
 
+The auxiliary [milestone-review](../.agents/skills/milestone-review/SKILL.md) handles due or requested milestone assessments under the [review procedure](MILESTONE_REVIEW.md). It is distinct from health-check and mandatory completion reviews.
+
 - **Say which skill you are using, and why, in one line, before you start.** If the owner's request fits
   more than one, recommend one and explain; the owner may overrule you.
 - **Bug or amendment?** If the application is not doing what was agreed, it is a bug (`fix-bug`). If it is

@@ -39,6 +39,8 @@ delegate inheritance remain unchanged. Do not add routine per-activity approvals
 
 ## Dispatch and control
 
+Enforce [milestone review routing](../../../ORCHESTRATION_BOLT-ON.md#milestone-review-routing) before every dispatch and at closeout. The milestone-review worker is a fresh sequential activity using the review row and the same explicit progression overrides and controls. No nested delegation or routine extra model call for counting.
+
 Before accepting Continue or a milestone blocker, check the worker’s disposition under [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) and the [progression boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary). Only the parent may dispatch sequentially after closeout. An alternative cannot bypass a stop, hold, required review, backup or Waiting for human.
 
 Spawn one new worker for each next routing-card invocation, with the short project/run/launch/record

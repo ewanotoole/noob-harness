@@ -121,6 +121,8 @@ Past investment is not a reason to continue. Prefer a useful independent result 
 
 ### Progress around an unresolved dependency
 
+Apply [quality dispositions](MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) before selecting a shortcut or delay. Record [milestone triggers](MILESTONE_REVIEW.md#one-source-of-evidence) for material growth or an exhausted independent route.
+
 When a dependency blocks progress, distinguish a restriction on the affected path from one on the whole activity, run or project. Identify what actually depends on the missing evidence. Before declaring the milestone blocked or automatically continuing another expansion, inspect the approved plan for useful work that can finish without assuming a favourable answer.
 
 1. Protect in-flight work, external resources, recovery and deadlines first. Save the blocked outcome, evidence and attempts, exact blocker, responsible party, release condition and first resumption check in their existing homes. Keep blocked work open.

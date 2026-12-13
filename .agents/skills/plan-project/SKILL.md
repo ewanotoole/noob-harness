@@ -13,6 +13,8 @@ approves outcomes and meaningful trade-offs; the agent manages technical setup a
 
 ## 1. Inspect and verify the harness
 
+Apply [milestone recording](../../../harness/MILESTONE_REVIEW.md) to delivery planning. At initialisation create the first baseline in the lead module STATE before counted work, within record-keeping authority. Preserve an existing baseline and reconcile known work first. No read-only setup exercise writes events.
+
 Read `SETUP_CHECK.md` and run its safe checks. Inspect the environment, existing files and Git
 state. Confirm the project root and instruction-loading route; prove the nine skill files can be
 opened. Run the read-only status exercise and then return here only because setup was requested.

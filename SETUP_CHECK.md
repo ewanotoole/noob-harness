@@ -17,11 +17,11 @@ This is a setup procedure, not a skill. Use `plan-project` to initialise a new p
    do not invent a discovery path. Configure a loader only within the user's authorised scope,
    preserve its existing content, and do not change harness rules just to make them discoverable.
 3. Enumerate `.agents/skills/`, open each `SKILL.md` and check its declared name against its folder.
-   The current distribution contains **15 skills: nine core lifecycle skills and six auxiliary skills**.
+   The current distribution contains **16 skills: nine core lifecycle skills and seven auxiliary skills**.
    The nine core skills are:
    `plan-project`, `status-report`, `build-next`, `add-feature`, `change-feature`, `fix-bug`,
    `connect-pieces`, `go-live`, `maintenance-check`.
-   The auxiliary skills include `health-check` (read-only project review), `auto-build` (optional progression between activities), `clean-harness`
+   The auxiliary skills include `milestone-review` (Python 3.12+ local guard and delivery review), `health-check` (read-only project review), `auto-build` (optional progression between activities), `clean-harness`
    (template maintenance), `show-dashboard` (open the local dashboard), and `check-harness`
    (read-only policy, link and workflow review), plus `harness-audit` (model-compatibility review). Report missing, additional
    or mismatched entries rather than assuming this count proves completeness. Inspect auxiliary
@@ -39,7 +39,7 @@ This is a setup procedure, not a skill. Use `plan-project` to initialise a new p
    explicit-loading route; it does not prove automatic loading in a future fresh chat.
 6. Report Ready / Ready with limitations / Not ready, with each check's observed evidence and exact
    remaining action. Core harness readiness requires a verified instruction-loading route, all nine
-   readable core skills and a passing read-only exercise. Report the four auxiliary skills separately,
+   readable core skills and a passing read-only exercise. Report the seven auxiliary skills separately,
    including file completeness, prerequisites and unverified capabilities; missing auxiliary files
    mean the distribution is incomplete even if the core is ready. Missing prerequisites for the
    requested build make that build Not ready even if discovery works. Never claim the application

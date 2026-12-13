@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Selective milestone review](#selective-milestone-review).
 - [Cumulative effort and independent work](#cumulative-effort-and-independent-work).
 - [Concise approvals](#concise-approvals).
 - [Health checks and navigation](#health-and-navigation).
@@ -10,6 +11,16 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Selective milestone review
+
+13 December 2026 · [Decision DB-065](../../docs/decisions/DB-065-milestone-review.md). Source 1.56 from 24ca145. Keep the uncommitted context percentage separate. Starter has no application baseline.
+
+Auto Build 1.27. New helper, policy, tests and skill shared. Integrated references, settings, inventory, authority and version records merged separately. Local checkpoint only. Reconcile outgoing scope and authority before any transfer. Exact originals and staged candidates retained locally. No live run, service or publication.
+
+Python 3.13 isolated and installed harness/tests discovery ran 66 cases per copy. 64 passed, two Windows symlink fixtures skipped. The hard-link and simulated reparse checks passed. First candidate rejected the exclusion dash. Correction 1 allowed it only in the finish reference slot. The sandbox hard-link denial was an environment limitation, verified with link access. No fixture weakened. Scoped record validation passed outside the implementation template, whose blank T1 row remains a known placeholder. Changed template links inspected separately.
+
+Structured self-review checked steady and stalled progression, coalescing, stale summaries, interrupted and manual work, ownership of counts, new milestones, early exits, fresh owner requests, six classifications and missing proof. Deadline drift was rejected. Semantic checks retain essential investigations and original due checks, require equivalent protection before simplification and approval before any scope loss. Human waits, context stops, unavailable reviewers and sign-in holds take precedence. Counts cannot establish evidence quality, distinguish a wholly missing session or prove token savings. Live dispatch and application tests were outside scope.
 
 ## Cumulative effort and independent work
 

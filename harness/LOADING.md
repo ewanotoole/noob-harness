@@ -4,6 +4,8 @@ Read this protocol at session entry. Reuse it without reprinting when its comple
 
 ## 1. Establish the current task
 
+For delivery, check [milestone position](MILESTONE_REVIEW.md#checkpoints-and-routing), known launches and unresolved deferrals. For a due assessment load the auxiliary review skill. Preserve read-only and stop boundaries.
+
 1. Read the complete core `AGENTS.md`, `PROJECT_RULES.md`, current `STATUS.md`, `HANDOVER.md` and `DECISION_BRIEF.md`. Inspect Git status/branch and actual repository state. Preserve existing changes. Check actual operational use, backup position, pending decisions and cross-cutting obligations before action; labels alone do not establish safe isolation.
 2. Read the relevant roadmap milestone and any global gates (including M0 setup, M1 owner checkpoint and release scope where applicable). Use headings/search to locate them; a search result is navigation, not a substitute for the governing text. Do not load historical chats by default.
 3. Select the entry skill, then the session phase. `build-next` distinguishes planning, task, single-session and completion. An existing complete handoff permits direct resumption but still requires the originating skill's applicable task-specific constraints. Do not rerun unrelated discovery/setup merely because it originated the work.

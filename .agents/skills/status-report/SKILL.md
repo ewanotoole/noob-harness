@@ -16,6 +16,8 @@ For a detailed project health or alignment review use `health-check` directly. L
 
 ## Procedure
 
+Check the [milestone position](../../../harness/MILESTONE_REVIEW.md#checkpoints-and-routing) read-only on initialised projects. Report gaps, never fix them here. Where eligible, name milestone-review on the card if due before delivery. Preserve blocking questions, holds and activation requirements.
+
 1. Read `AGENTS.md`, `PROJECT_RULES.md`, `STATUS.md`, `ROADMAP.md`, `HANDOVER.md` and
    `DECISION_BRIEF.md`. Read the relevant module `SPEC.md` / `STATE.md`, and technology or testing
    records only as needed. If the project is uninitialised, say so and recommend `plan-project`.

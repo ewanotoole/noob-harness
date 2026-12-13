@@ -1,5 +1,7 @@
 ## 9. Definition of Done
 
+Before dependent use, completion or release, [check deferred protections](MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress). Before recommending milestone completion, route uncovered evidence through the [milestone gate](MILESTONE_REVIEW.md#checkpoints-and-routing). It replaces no acceptance or review duty.
+
 A task, feature or module is complete only when the following hold. (A build task that is one step
 of a larger piece of work follows "Build tasks in a ledger" below instead.)
 

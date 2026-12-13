@@ -1,0 +1,246 @@
+"""Read-only milestone review gate. See MILESTONE_REVIEW.md for the event format."""
+import argparse
+import json
+import re
+import stat
+from collections import Counter
+from pathlib import Path
+
+TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9_./:-]{0,119}")
+MODULE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,99}")
+SETTINGS = ("ACTIVITY_INTERVAL", "NO_PROGRESS_INTERVAL", "FULL_INTERVAL")
+CATEGORIES = set("plan replan design investigate build test fix integrate completion".split())
+EXCLUSIONS = set("administration backup status waiting support".split())
+ADVANCES = set("criterion output decision dependency increment executable removed".split())
+QUALITY = {
+    "unnecessary": {"proof"},
+    "covered": {"proof"},
+    "premature": {"why", "owner", "due", "proof"},
+    "simplifiable": {"alternative", "proof"},
+    "essential": {"why"},
+    "scope-reduction": {"brief"},
+}
+
+
+class Gap(ValueError):
+    pass
+
+
+def require(condition, reason):
+    if not condition:
+        raise Gap(reason)
+
+
+def plain(path, directory=False):
+    info = path.lstat()
+    require(not getattr(info, "st_file_attributes", 0) & stat.FILE_ATTRIBUTE_REPARSE_POINT,
+            "linked path")
+    if directory:
+        require(stat.S_ISDIR(info.st_mode), "unsafe directory")
+    else:
+        require(stat.S_ISREG(info.st_mode) and info.st_nlink == 1, "unsafe record")
+
+
+def read(path):
+    plain(path)
+    return path.read_text(encoding="utf-8-sig")
+
+
+def intervals(root):
+    lines = read(root / "PROJECT_RULES.md").splitlines()
+    values = []
+    for setting in SETTINGS:
+        key = "MILESTONE_REVIEW_" + setting
+        matches = [s.strip() for s in lines if s.strip().startswith(key)]
+        require(len(matches) == 1, "missing or repeated setting")
+        m = re.fullmatch(key + r"\s*=\s*([1-9][0-9]{0,8})", matches[0])
+        require(m, "bad setting")
+        values.append(int(m[1]))
+    require(values[2] % values[0] == 0, "incompatible intervals")
+    return values
+
+
+def unique(pairs):
+    require(len(dict(pairs)) == len(pairs), "duplicate field")
+    return dict(pairs)
+
+
+def records(root, milestone):
+    modules = root / "modules"
+    plain(modules, True)
+    for module in modules.iterdir():
+        if not MODULE.fullmatch(module.name):
+            continue
+        # Enumerate only public, ordinary module directories. Never follow a link.
+        if module.is_symlink() or module.is_junction():
+            raise Gap("linked module")
+        if not module.is_dir():
+            continue
+        plain(module, True)
+        path = module / "STATE.md"
+        try:
+            path.lstat()
+        except FileNotFoundError:
+            continue
+        headings = Counter()
+        entries = []
+        fence = None
+        for line in read(path).splitlines():
+            line = line.strip()
+            if fence:
+                if re.fullmatch(re.escape(fence[0]) + "{%d,}" % len(fence), line):
+                    fence = None
+                continue
+            match = re.match(r"(^~{3,}|^\x60{3,})", line)
+            if match:
+                fence = match[1]
+                continue
+            if re.match(r"^#{1,6} ", line):
+                title = line.split(" ", 1)[1].lower().strip()
+                headings[re.sub(r"\s+", "-", re.sub(r"[^\w -]", "", title))] += 1
+            if not re.match(r"^MR(?:\d|\s)", line):
+                continue
+            require(line.startswith("MR1 ") and len(line) <= 4096, "bad event header")
+            row = json.loads(line[4:], object_pairs_hook=unique)
+            require(isinstance(row, list) and len(row) >= 5 and
+                    isinstance(row[0], str) and TOKEN.fullmatch(row[0]), "bad event")
+            if row[0] == milestone:
+                entries.append(row)
+        require(not fence or not entries, "unclosed evidence fence")
+        for _, seq, kind, identity, anchor, *args in entries:
+            require(type(seq) is int and seq >= 0 and all(
+                isinstance(x, str) and TOKEN.fullmatch(x) for x in (kind, identity, anchor)
+            ), "bad event fields")
+            require(headings[anchor] == 1, "missing or ambiguous local evidence")
+            yield seq, kind, identity, f"modules/{module.name}/STATE.md#{anchor}", args
+
+
+def quality(items, deferred):
+    require(isinstance(items, list), "quality assessment missing")
+    seen = set()
+    for item in items:
+        require(isinstance(item, dict) and all(
+            isinstance(v, str) and v.strip() and v.strip().lower() not in {"?", "-", "tbd", "unknown"}
+            for v in item.values()), "incomplete protection")
+        choice = item.get("class")
+        require(choice in QUALITY and set(item) == QUALITY[choice] | {"class", "obligation"},
+                "missing or extra quality fields")
+        key = item["obligation"]
+        require(key not in seen, "conflicting disposition")
+        seen.add(key)
+        if choice == "premature":
+            require(deferred.setdefault(key, item["due"]) == item["due"], "changed deferral trigger")
+
+
+def derive(root, milestone, known):
+    require(TOKEN.fullmatch(milestone), "invalid milestone")
+    step, limit, full = intervals(root)
+    rows = sorted(records(root, milestone), key=lambda r: r[0])
+    require(rows and rows[0][1] == "baseline", "missing baseline")
+    ids, finished, credit, reasons = set(), set(), set(), set()
+    deferred = {}
+    total = since = streak = reviews = 0
+    active = previous_replan = last_inline = None
+    for index, (seq, kind, identity, evidence, args) in enumerate(rows):
+        require(seq == index, "sequence gap or duplicate")
+        if kind in {"baseline", "start", "signal", "inline"}:
+            require(identity not in ids, "repeated identity")
+            ids.add(identity)
+        if kind != "review":
+            require(all(isinstance(x, str) and (TOKEN.fullmatch(x) or
+                        (x == "-" and kind == "finish" and i == 2)) for i, x in enumerate(args)),
+                    "invalid arguments")
+        if kind == "baseline":
+            require(index == 0 and args in (["new"], ["self"], ["independent"]), "bad baseline")
+            last_review = evidence
+        elif kind == "signal":
+            require(not active and len(args) == 1 and args[0] in
+                    {"effort", "blocked", "exit", "owner"}, "bad signal")
+            reasons.add(args[0])
+        elif kind == "start":
+            require(not active and len(args) == 2, "overlap or bad start")
+            category, outcome = args
+            require(category in CATEGORIES | EXCLUSIONS | {"review"}, "bad category")
+            if category == "review":
+                require(reasons, "review lacks a trigger")
+            if category in CATEGORIES:
+                require(not reasons, "delivery crossed due review")
+                require(not since or since % step or last_inline == total, "missed inline check")
+            active = (identity, evidence.split("#")[0], index)
+        elif kind == "inline":
+            require(not active and not args and not reasons and since and
+                    since % step == 0 and last_inline != total, "invalid inline check")
+            last_inline = total
+        elif kind in {"finish", "review"}:
+            require(active and active[:2] == (identity, evidence.split("#")[0]), "unmatched result")
+            if kind == "review":
+                require(category == "review" and len(args) == 3 and
+                        type(args[0]) is int and args[0] == active[2] - 1 and
+                        args[1] in ("self", "independent") and reasons, "invalid review boundary")
+                quality(args[2], deferred)
+                require(evidence != last_review, "stale review evidence")
+                last_review = evidence
+                since = streak = 0
+                reviews += 1
+                previous_replan = None
+                reasons.clear()
+            elif category in EXCLUSIONS:
+                require(args == ["excluded", "none", "-"], "bad exclusion")
+            else:
+                require(category in CATEGORIES and len(args) == 3, "bad finish")
+                result, advance, ref = args
+                require(result in {"done", "failed", "blocked", "abandoned"}, "bad result")
+                total += 1
+                since += 1
+                if advance == "none":
+                    streak += 1
+                else:
+                    require(advance in ADVANCES and ref != "-" and
+                            (ref, evidence) not in credit, "invalid or repeated credit")
+                    credit.add((ref, evidence))
+                    streak = 0
+                # The outcome remains unresolved until there is an executable step.
+                if category == "replan" and advance != "executable":
+                    if previous_replan == outcome:
+                        reasons.add("replanning")
+                    previous_replan = outcome
+                else:
+                    previous_replan = None
+                if streak >= limit:
+                    reasons.add("no-progress")
+                if since >= full:
+                    reasons.add("interval")
+            finished.add(identity)
+            active = None
+        else:
+            raise Gap("unknown event")
+    require(not active, "unfinished activity or review")
+    require(set(known) <= finished, "known result absent")
+    position = f"MR-POS {milestone} {index} {total} {since} {streak} {reviews}"
+    displayed = [s.strip() for s in read(root / "STATUS.md").splitlines()
+                 if s.strip().startswith("MR-POS ")]
+    stale = displayed != [position]
+    return dict(decision="RECONCILE" if stale else "REVIEW" if reasons else "ALLOW",
+                reasons=(["stale display"] if stale else []) + sorted(reasons),
+                position=position, last_review=last_review, total=total, since=since,
+                without_advance=streak, reviews=reviews, next_seq=index + 1,
+                inline=bool(since and since % step == 0 and last_inline != total and not reasons))
+
+
+def check(root, milestone, known=()):
+    try:
+        return derive(root, milestone, known)
+    except Gap as exc:
+        return dict(decision="RECONCILE", reasons=[str(exc)])
+    except (ValueError, OSError, TypeError, RecursionError, OverflowError):
+        return dict(decision="RECONCILE", reasons=["invalid or unreadable record"])
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("milestone")
+    parser.add_argument("--known", action="append", default=[])
+    options = parser.parse_args()
+    result = check(Path.cwd(), options.milestone, options.known)
+    print(json.dumps(result))
+    raise SystemExit({"ALLOW": 0, "REVIEW": 10, "RECONCILE": 20}[result["decision"]])

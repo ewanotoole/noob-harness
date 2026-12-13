@@ -13,7 +13,7 @@ For the Auto Build parent recommend GPT-6.1 Sol · Medium for orchestration only
 | Row | Session or override | Recommendation |
 |---|---|---|
 | Build | Task sessions, single-session implementation, connect-pieces, maintenance-check fixes, and non-material add/change/fix work | GPT-6.3 Astra · Low |
-| Decide, design or review | Start-project discovery/requirements/architecture; planning; material add/change/fix assessments; completion/go-live reviews; diagnosis spanning modules | GPT-6.3 Astra · Medium |
+| Decide, design or review | Start-project discovery/requirements/architecture; planning; material add/change/fix assessments; milestone-review and completion/go-live reviews; diagnosis spanning modules | GPT-6.3 Astra · Medium |
 | Harness update | Operating-rule changes to AGENTS.md, harness/, .agents/skills/ (formerly skills/) or templates/, section 10 item 11 | GPT-6.3 Astra · Medium |
 | Consequence override | Session work covered by section 10 item 5, 6 or 7, including already-approved work | GPT-6.3 Astra · Medium |
 | Architecture or contract decision | Preparing a section 10 item 6 brief, including initial architecture/technology-stack selection | GPT-6.3 Astra · Extra High |
