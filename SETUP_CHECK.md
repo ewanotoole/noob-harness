@@ -95,7 +95,7 @@ This fallback still requires a fresh report and explicit progression confirmatio
 ## Loading verification
 
 During initial setup or an approved harness update, check affected local links/anchors, all installed
-skill identities and routes (currently 14), and consistency between core rules, policies and templates. Use
+skill identities and routes listed in step 3, and consistency between core rules, policies and templates. Use
 available read-only tooling or equivalent manual inspection; record checks and limitations.
 No particular checker script or runtime installation is required.
 Follow `harness/LOADING.md` for the explicit-loading fallback too: root rules are read in full,

@@ -1,0 +1,705 @@
+{
+  "source": "c506f19dc2fcd073a66b42e04d707acb8edab6e3",
+  "main": "c6c1433edf37ca6db364aa8716933505fcbf7789",
+  "files": {
+    ".agents/skills/add-feature/SKILL.md": {
+      "original": "3db9d4d00a965b5b0f8e8022980c73749be8a2b00817f1d4bfb6c0ce3b90ee09",
+      "action": "retain",
+      "starter": "3db9d4d00a965b5b0f8e8022980c73749be8a2b00817f1d4bfb6c0ce3b90ee09"
+    },
+    ".agents/skills/auto-build/SKILL.md": {
+      "original": "8c228af43ce559d2516b8db1b2e4046a1a1b5980b5f28cf7e9e4010f900016cc",
+      "action": "retain",
+      "starter": "8c228af43ce559d2516b8db1b2e4046a1a1b5980b5f28cf7e9e4010f900016cc"
+    },
+    ".agents/skills/build-next/SKILL.md": {
+      "original": "fcdbbf0a9a9115a889eb2f77670dbb5ba05f330e699acb54764bf535676b3ef8",
+      "action": "retain",
+      "starter": "fcdbbf0a9a9115a889eb2f77670dbb5ba05f330e699acb54764bf535676b3ef8"
+    },
+    ".agents/skills/build-next/references/completion.md": {
+      "original": "44c3767cd63ce6ac13bfda55d604203e82bfa0528a5cd81d25f19e3b6f71319b",
+      "action": "retain",
+      "starter": "44c3767cd63ce6ac13bfda55d604203e82bfa0528a5cd81d25f19e3b6f71319b"
+    },
+    ".agents/skills/build-next/references/entry.md": {
+      "original": "9e5185e10057378ad40395c0ae6ac6fe16d4053550a47f03f2ab222d7a796a03",
+      "action": "retain",
+      "starter": "9e5185e10057378ad40395c0ae6ac6fe16d4053550a47f03f2ab222d7a796a03"
+    },
+    ".agents/skills/build-next/references/planning.md": {
+      "original": "23ee30fa606441a471f8a609b606bb0df82b7ef5be5c0d47a6604d5e107e04cd",
+      "action": "retain",
+      "starter": "23ee30fa606441a471f8a609b606bb0df82b7ef5be5c0d47a6604d5e107e04cd"
+    },
+    ".agents/skills/build-next/references/specialists.md": {
+      "original": "4084f8dfeda7fd4e237643336273639868601cb664505127e13b0acd32ceffc6",
+      "action": "retain",
+      "starter": "4084f8dfeda7fd4e237643336273639868601cb664505127e13b0acd32ceffc6"
+    },
+    ".agents/skills/build-next/references/task.md": {
+      "original": "cf6b34470bd36613e1e19d8474b9b94a9293700108d39b0be5c3577784102f2d",
+      "action": "retain",
+      "starter": "cf6b34470bd36613e1e19d8474b9b94a9293700108d39b0be5c3577784102f2d"
+    },
+    ".agents/skills/build-next/references/work.md": {
+      "original": "f6aaafd7f90cf2ec183e4c83323c1435763bdf43a85bf08f869235e5668caf78",
+      "action": "retain",
+      "starter": "f6aaafd7f90cf2ec183e4c83323c1435763bdf43a85bf08f869235e5668caf78"
+    },
+    ".agents/skills/change-feature/SKILL.md": {
+      "original": "823b1459c8c9791871886ffc181d1f74e38b60460ed2b4c47b6add9790c884d8",
+      "action": "retain",
+      "starter": "823b1459c8c9791871886ffc181d1f74e38b60460ed2b4c47b6add9790c884d8"
+    },
+    ".agents/skills/check-harness/SKILL.md": {
+      "original": "8cd88630ef47173429ef40be5d3e63b13ba1c8857150289fe5656c6785a717ae",
+      "action": "retain",
+      "starter": "8cd88630ef47173429ef40be5d3e63b13ba1c8857150289fe5656c6785a717ae"
+    },
+    ".agents/skills/clean-harness/SKILL.md": {
+      "original": "396396ff670dfc3d86ecac3a57fbd4aa51a99e4f557b42b8115aeeb8ac7030d9",
+      "action": "retain",
+      "starter": "396396ff670dfc3d86ecac3a57fbd4aa51a99e4f557b42b8115aeeb8ac7030d9"
+    },
+    ".agents/skills/connect-pieces/SKILL.md": {
+      "original": "acdfabf15d4039a07867323773efd45f7380fbbc28c42828a6c0c829840338b6",
+      "action": "retain",
+      "starter": "acdfabf15d4039a07867323773efd45f7380fbbc28c42828a6c0c829840338b6"
+    },
+    ".agents/skills/fix-bug/SKILL.md": {
+      "original": "ba1708b85b9f4dd8e139a990fd71dfaf8b5a8783744116d90d14ce13278e6fd9",
+      "action": "retain",
+      "starter": "ba1708b85b9f4dd8e139a990fd71dfaf8b5a8783744116d90d14ce13278e6fd9"
+    },
+    ".agents/skills/go-live/SKILL.md": {
+      "original": "69bd3b245a3b3f592ccdb30b9196e097ae82ab9f214d85be28165319951fb4b6",
+      "action": "retain",
+      "starter": "69bd3b245a3b3f592ccdb30b9196e097ae82ab9f214d85be28165319951fb4b6"
+    },
+    ".agents/skills/harness-audit/SKILL.md": {
+      "original": "cf2008037c5d2b784349b6a814a2cc1c9d816f4a314774f8aa81441e1b1807d3",
+      "action": "retain",
+      "starter": "cf2008037c5d2b784349b6a814a2cc1c9d816f4a314774f8aa81441e1b1807d3"
+    },
+    ".agents/skills/health-check/SKILL.md": {
+      "original": "91d167b800c3bf60ed7f47e3cb0b62a54783a109aa407cda34dbd846fdced334",
+      "action": "retain",
+      "starter": "91d167b800c3bf60ed7f47e3cb0b62a54783a109aa407cda34dbd846fdced334"
+    },
+    ".agents/skills/maintenance-check/SKILL.md": {
+      "original": "10a22f52ac77ad369954ea7e32234437f17937477354f62483de69c5fc55b8b0",
+      "action": "retain",
+      "starter": "10a22f52ac77ad369954ea7e32234437f17937477354f62483de69c5fc55b8b0"
+    },
+    ".agents/skills/milestone-review/SKILL.md": {
+      "original": "c24f3c40811f02a51cae64b413b32730664fd974720a542fd9d06d2e92cbb6fb",
+      "action": "retain",
+      "starter": "c24f3c40811f02a51cae64b413b32730664fd974720a542fd9d06d2e92cbb6fb"
+    },
+    ".agents/skills/plan-project/SKILL.md": {
+      "original": "233bb4167356d05bb9bbf06b07a48be2e86498952b6100fcd19c90bff6d50a61",
+      "action": "retain",
+      "starter": "233bb4167356d05bb9bbf06b07a48be2e86498952b6100fcd19c90bff6d50a61"
+    },
+    ".agents/skills/show-dashboard/SKILL.md": {
+      "original": "8f38b9ad0c338e53385a642127c4c6c4f09548d0859b5486c408ddf2986b63c1",
+      "action": "retain",
+      "starter": "8f38b9ad0c338e53385a642127c4c6c4f09548d0859b5486c408ddf2986b63c1"
+    },
+    ".agents/skills/status-report/SKILL.md": {
+      "original": "10b12eeaee28f246b5605837091e9c91da89a38d7e10a4943084167b3e112188",
+      "action": "retain",
+      "starter": "10b12eeaee28f246b5605837091e9c91da89a38d7e10a4943084167b3e112188"
+    },
+    ".gitignore": {
+      "original": "a074353bdb22a71b4b1a700e412257556a34f263cf833fa1ace679d23434c25d",
+      "action": "retain",
+      "starter": "a074353bdb22a71b4b1a700e412257556a34f263cf833fa1ace679d23434c25d"
+    },
+    "AGENTS.md": {
+      "original": "37ca36d9dcd6f309d6e931c678943050bb5e9a224e54ed28f66ea552d1ae88fe",
+      "action": "retain",
+      "starter": "37ca36d9dcd6f309d6e931c678943050bb5e9a224e54ed28f66ea552d1ae88fe"
+    },
+    "DECISION_BRIEF.md": {
+      "original": "bd17cc2f8762e58ea74599fb620f4602d755839c5b6b24f04cc2c4dfbc5f6d51",
+      "action": "reset",
+      "starter": "7a0e2581099998cdc8f74386b98a2a29197235009080b72997b5a5040ca62461"
+    },
+    "HANDOVER.md": {
+      "original": "2d586c04d1bf56e10c7a4845113f75223020d7b6cacc78a686889f725636134e",
+      "action": "reset",
+      "starter": "6c1c8a00a6abab91ae8a4f98f598b2f519702db51cba54ed20c37a09a762405f"
+    },
+    "LITE_TRIAL.md": {
+      "original": "92db1fae050df60a1f24e3eabd8a3731520ea0ecb29c0dcf205e85a2ba05f6dd",
+      "action": "retain",
+      "starter": "92db1fae050df60a1f24e3eabd8a3731520ea0ecb29c0dcf205e85a2ba05f6dd"
+    },
+    "ORCHESTRATION_BOLT-ON.md": {
+      "original": "46027d1cf149b17d0fb4ba2014d623886cc8d1e3a0aafa8aadd69ee5f592bfe4",
+      "action": "retain",
+      "starter": "46027d1cf149b17d0fb4ba2014d623886cc8d1e3a0aafa8aadd69ee5f592bfe4"
+    },
+    "Open dashboard.cmd": {
+      "original": "fce45bd2dd38d83284d1738d0156c373c05e436857301ed81820f428eaa37666",
+      "action": "retain",
+      "starter": "fce45bd2dd38d83284d1738d0156c373c05e436857301ed81820f428eaa37666"
+    },
+    "PROJECT_RULES.md": {
+      "original": "cb9e6cf8c5627b140f70df3d173a7f6c9639fac1a8c384963b260d6bc5ccd21c",
+      "action": "reset",
+      "starter": "c94e13ef019afd95ad89187fe5cc769f79e8ad27aa1834cbbae34553331b5659"
+    },
+    "PROMPTS.md": {
+      "original": "122f88b21acd4c4ac8751471c81cb4dfbf07e6027f7eeeaed3c72a3a41a2cd1b",
+      "action": "normalise LF",
+      "starter": "6b376495342abbc55b81f5effd0430a6071174a11d809278aef007d099850565"
+    },
+    "README.md": {
+      "original": "2b973af8ed9d4d4af2e112db62551cb7506ba4452de0a7af8a6302aa6bbc9080",
+      "action": "retain",
+      "starter": "2b973af8ed9d4d4af2e112db62551cb7506ba4452de0a7af8a6302aa6bbc9080"
+    },
+    "ROADMAP.md": {
+      "original": "1b6514f1eb23ac1063ef56bafd34684c1050c2c5d85de8bd61c917c0cbdd9153",
+      "action": "reset",
+      "starter": "7f3c5755d368bb6bd13a16e0b6cfb0d77e7811a08c40bfb12cfa6dbda6a70d18"
+    },
+    "SETUP_CHECK.md": {
+      "original": "6eab54b71cf126e6d98b4f91358599951f2b0b74141899b1bcc4a443a760d15a",
+      "action": "normalise LF and refer to the 16-skill inventory in step 3",
+      "starter": "07c17d42ecb8af7b36fe5522c2f287c72103a1db555c8473c22a986ed71ddcfb"
+    },
+    "STATUS.md": {
+      "original": "db6b19243ef3e6464ce06abfe6773c020f61559554260941fc567726887738dc",
+      "action": "reset",
+      "starter": "5110dce40ddd649731e6b308ff6744d4e0e8e1c78a74da3b9797a2a28477f920"
+    },
+    "TECH_STACK.md": {
+      "original": "38e8238c1b2e4f0e629d63bf0fac54fd901d44f1870d731e24e99bc8865cc350",
+      "action": "retain",
+      "starter": "38e8238c1b2e4f0e629d63bf0fac54fd901d44f1870d731e24e99bc8865cc350"
+    },
+    "TESTING_STRATEGY.md": {
+      "original": "0bdb0d1bbea612cb4b5b32253e6789f26d9099a165d1ab4a4f33db72285908bf",
+      "action": "retain",
+      "starter": "0bdb0d1bbea612cb4b5b32253e6789f26d9099a165d1ab4a4f33db72285908bf"
+    },
+    "dashboard.html": {
+      "original": "1fbb52d3f1d93bdbbe99b0501437534e3c53618b99ce35115e84abfce3093564",
+      "action": "retain",
+      "starter": "1fbb52d3f1d93bdbbe99b0501437534e3c53618b99ce35115e84abfce3093564"
+    },
+    "dashboard.py": {
+      "original": "fe01a8623b5d824ed71f859f4e5276ce8da7cf9432adac1f7e12c96e7ca87862",
+      "action": "retain",
+      "starter": "fe01a8623b5d824ed71f859f4e5276ce8da7cf9432adac1f7e12c96e7ca87862"
+    },
+    "docs/architecture/ARCHITECTURE.md": {
+      "original": "652767800eea81fb2c327f0aa16eaadeeda10b94d49fbe798bd74dd799ef7152",
+      "action": "retain",
+      "starter": "652767800eea81fb2c327f0aa16eaadeeda10b94d49fbe798bd74dd799ef7152"
+    },
+    "docs/architecture/decisions/.gitkeep": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "retain",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/contracts/.gitkeep": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "retain",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/decisions/.gitkeep": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "retain",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/decisions/DB-047-auto-build-context-stop.md": {
+      "original": "2a1a32520d4551dceadec925ef3a86f3b169d63ae260098e38e20b621b2a6181",
+      "action": "omit"
+    },
+    "docs/decisions/DB-048-plan-navigation.md": {
+      "original": "c961f0ec4028704218284b656ca8bb6e8a6b6902216be09b4934a2e5ecb0dece",
+      "action": "omit"
+    },
+    "docs/decisions/DB-049-document-maintenance.md": {
+      "original": "f88d7c1a849db1eed2603638066cc7fa0a57fb1f73e49add3db48deba095837e",
+      "action": "omit"
+    },
+    "docs/decisions/DB-050-source-backup-repair.md": {
+      "original": "f1aad6da837f4cb31be42b12c30037003e0b673cd4b8f0affd51c3205e2632e7",
+      "action": "omit"
+    },
+    "docs/decisions/DB-051-harness-only-records.md": {
+      "original": "a04cd00fc5cd11bd3f6fec9926ee4e563e5e9ebcfbe174214b946f50867ee62f",
+      "action": "omit"
+    },
+    "docs/decisions/DB-052-proportionate-verification.md": {
+      "original": "2c3726095a971a3654aad13b58bcece2c44881c38928c09a3f1529590b8f8008",
+      "action": "omit"
+    },
+    "docs/decisions/DB-053-clean-starter-upload.md": {
+      "original": "08b7b8e304f662f4bb64c4654b6d8f996e81ab348ddaf50ea7bdd79911bbe07f",
+      "action": "omit"
+    },
+    "docs/decisions/DB-054-inherited-prerequisites.md": {
+      "original": "e70d83124ec4430d3668cfced3054cedb9b470f56259302044c5fd99efff5171",
+      "action": "omit"
+    },
+    "docs/decisions/DB-055-auto-build-progression.md": {
+      "original": "b1e5eb576ddfae84bfd7ac4fe019a8ed510c1d886c71270d387725776a4830de",
+      "action": "omit"
+    },
+    "docs/decisions/DB-056-auto-build-pending-permission.md": {
+      "original": "12b40f2acac1f5a51a5e85f2d89a3e3942aa7db6bc8eec3e8167c1ee53ee5324",
+      "action": "omit"
+    },
+    "docs/decisions/DB-057-astra-model-pin.md": {
+      "original": "e9b0db893e23dbef2947b69a3512ffa7dcdff8a3b150d0630e07110c4d609108",
+      "action": "omit"
+    },
+    "docs/decisions/DB-058-build-routing.md": {
+      "original": "9e7c75fc0b19a06b251e7d0b344770ca6229ad300cbf92e477dfc7b2dc722467",
+      "action": "omit"
+    },
+    "docs/decisions/DB-059-planning-transitions.md": {
+      "original": "982df2b31d1abc2ee780c2e3d433715c3c233ddc491f6f23eee67457b1674775",
+      "action": "omit"
+    },
+    "docs/decisions/DB-060-decision-consequences.md": {
+      "original": "cbfa0f2a19a4d5f35107d9e12858c91cbdf57723d79ae2d0166e12518b7657dc",
+      "action": "omit"
+    },
+    "docs/decisions/DB-061-internal-routing.md": {
+      "original": "2f12533d826c77937739a4f708a780fa6684a1385d11a34418a01ad340b7dbb1",
+      "action": "omit"
+    },
+    "docs/decisions/DB-062-health-navigation.md": {
+      "original": "55c38b5627127ec1baa6dd5fefa62b86d9037a27992b56c30ac2dda817a36304",
+      "action": "omit"
+    },
+    "docs/decisions/DB-063-concise-approvals.md": {
+      "original": "ba12b3ad016708344a6ce0f15138acb9675ed1f780e2fb4c20951038198d4be7",
+      "action": "omit"
+    },
+    "docs/decisions/DB-064-cumulative-effort.md": {
+      "original": "aae34690ef3d93e5e3c92f3815c4b2b6d4bbe3ff7c89110472b15234818bbadd",
+      "action": "omit"
+    },
+    "docs/decisions/DB-065-milestone-review.md": {
+      "original": "4950780d7f6fedb3d6d777bd0ae0e1fa6a46971d925e8846cc8bb4fb34aa317c",
+      "action": "omit"
+    },
+    "docs/decisions/DB-066-proportionate-verification.md": {
+      "original": "2c0a88f18c923b2b5b3870e8b9bb4768829ccaa1479afd4578bccf81de1d8da1",
+      "action": "omit"
+    },
+    "docs/decisions/DB-067-review-evidence.md": {
+      "original": "4c9953021c3daf7f80e3c99a9a96372595a7ac7499b1b349b27407467b775945",
+      "action": "omit"
+    },
+    "docs/decisions/DB-068-attended-automation.md": {
+      "original": "3494dbe80d20538fbc0f236ff2d026a528de54b8761ee56d1d76a32219f4a7c6",
+      "action": "omit"
+    },
+    "docs/decisions/DB-069-post-build-backup.md": {
+      "original": "add08f986b3f295693c663fe9036979fdf6371fb737bddc5518b458c6d7c4ee6",
+      "action": "omit"
+    },
+    "docs/decisions/DB-070-engineering-judgement.md": {
+      "original": "f69f93fd7bf19535d9b8aa5ef244fa30283fe538d73c3c9c31cfc64851ae9d8a",
+      "action": "omit"
+    },
+    "docs/decisions/DB-071-post-run-extension.md": {
+      "original": "b60bad57b2d8f2dc1fa36cdc1c6afe9166dc89d22ae2d96ead843181c26c62cd",
+      "action": "omit"
+    },
+    "docs/decisions/DB-072-proportionality.md": {
+      "original": "a35f36387ca9137692487b7be4d4fe6c91a72526dd5e6b5ca396aadbfa3c4c34",
+      "action": "omit"
+    },
+    "docs/decisions/DB-073-upload-160.md": {
+      "original": "2f53bd1372ae0c506db265583510b8d22426843f166db120aa90e41b3ee0e13c",
+      "action": "omit"
+    },
+    "docs/decisions/DB-074-publish-starter.md": {
+      "original": "48da9dba652d4045ce95a1d89dc641100e876b75fa231867aea486bc19a1c8f6",
+      "action": "omit"
+    },
+    "docs/decisions/README.md": {
+      "original": "fc8d850dc86ab13bca8b76ead89ea09c8c490b83166145705e6337513bc18690",
+      "action": "retain",
+      "starter": "fc8d850dc86ab13bca8b76ead89ea09c8c490b83166145705e6337513bc18690"
+    },
+    "docs/maintenance/DB-050-COMMIT_MAP.md": {
+      "original": "0de26fc1e6c963c558d1ee600c612cb91f01cc8647faebf73f77c7c7bf0f1758",
+      "action": "omit"
+    },
+    "docs/maintenance/auto-build-context-stop.md": {
+      "original": "64692493e0c8c36988f0cd2b84e91ee3af52a4d82d3f716bd5afb59e7dd4618a",
+      "action": "omit"
+    },
+    "docs/maintenance/clean-starter-20261211.json": {
+      "original": "7adba7d1e6efbead40c71d05bb427106025b222579dfec47a44d614abce18777",
+      "action": "omit"
+    },
+    "docs/maintenance/clean-starter-20261211.md": {
+      "original": "b5b0db02044bef04b4bc5d219d2b9d0231cf0cf76e1bcd919752721b221b7caf",
+      "action": "omit"
+    },
+    "docs/maintenance/review-20261211.md": {
+      "original": "df44e9dceb981e7855d00a7dc290347f0de07f7781b3c622f171f49c2e76618d",
+      "action": "omit"
+    },
+    "docs/requirements/.gitkeep": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "retain",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "harness/01-authority.md": {
+      "original": "188a53452b3934cca4f6171e9768f985fe48b26813fc6ef52458320efe8de6b8",
+      "action": "retain",
+      "starter": "188a53452b3934cca4f6171e9768f985fe48b26813fc6ef52458320efe8de6b8"
+    },
+    "harness/02-documentation.md": {
+      "original": "9c04f940207964d75bb1bba83cee53eebb9f5087f7f54228f98a47a2f2521077",
+      "action": "retain",
+      "starter": "9c04f940207964d75bb1bba83cee53eebb9f5087f7f54228f98a47a2f2521077"
+    },
+    "harness/03-approvals.md": {
+      "original": "4896f2b8f309f0af7a36ff6b535cabc0b81a980e2b63a6fdd936ae8650d45c84",
+      "action": "retain",
+      "starter": "4896f2b8f309f0af7a36ff6b535cabc0b81a980e2b63a6fdd936ae8650d45c84"
+    },
+    "harness/04-operating-model.md": {
+      "original": "60a01bc960f79bb5f370e4c50b1dd644483e7ab682a43605a2a63d6834f20c44",
+      "action": "normalise LF",
+      "starter": "f20073eccdd2f00b72d79011db5e7267978e11cfe9424b4a96d06fd4ec8bb803"
+    },
+    "harness/05-records.md": {
+      "original": "d0ec77fdd6b640bbd2031aed77c8a957b4ad48d3488361b635772c42c3cf273b",
+      "action": "retain",
+      "starter": "d0ec77fdd6b640bbd2031aed77c8a957b4ad48d3488361b635772c42c3cf273b"
+    },
+    "harness/06-requirements.md": {
+      "original": "686a602701a23b685d19efeedac470285e045227f59d66f385a865b53f596240",
+      "action": "retain",
+      "starter": "686a602701a23b685d19efeedac470285e045227f59d66f385a865b53f596240"
+    },
+    "harness/07-changes.md": {
+      "original": "a4041566e1f7409203b0f53d2b81cc59fd0416474bbae0d4579bb64669fe9b9e",
+      "action": "retain",
+      "starter": "a4041566e1f7409203b0f53d2b81cc59fd0416474bbae0d4579bb64669fe9b9e"
+    },
+    "harness/08-modules.md": {
+      "original": "d7267954dea1c26a8193227658cabc7b3ea09a30ed1341de56bb56e7c2f01084",
+      "action": "retain",
+      "starter": "d7267954dea1c26a8193227658cabc7b3ea09a30ed1341de56bb56e7c2f01084"
+    },
+    "harness/09-completion.md": {
+      "original": "4ed21fb2ec5f8cbc0acb7edbf47ff6bb340ca452f2a451410aff62386d6a878c",
+      "action": "retain",
+      "starter": "4ed21fb2ec5f8cbc0acb7edbf47ff6bb340ca452f2a451410aff62386d6a878c"
+    },
+    "harness/10-autonomy.md": {
+      "original": "352caaf4669caa26f7d1831a7340056b239c32cdb45274a53561db2029e47626",
+      "action": "retain",
+      "starter": "352caaf4669caa26f7d1831a7340056b239c32cdb45274a53561db2029e47626"
+    },
+    "harness/11-spending.md": {
+      "original": "6fa3329adfb4921cb9677e50731048cafffed187c9416ba51e98115960ba51ac",
+      "action": "retain",
+      "starter": "6fa3329adfb4921cb9677e50731048cafffed187c9416ba51e98115960ba51ac"
+    },
+    "harness/12-recovery.md": {
+      "original": "ea757cd525d65a7c7ff493655f27c3afb5ff85724604e72c9b6fe9e6e290bb23",
+      "action": "retain",
+      "starter": "ea757cd525d65a7c7ff493655f27c3afb5ff85724604e72c9b6fe9e6e290bb23"
+    },
+    "harness/13-debugging.md": {
+      "original": "3055c7894eb55ded1a6b90e366e4998649a88de96d360944a27a374965d874d2",
+      "action": "retain",
+      "starter": "3055c7894eb55ded1a6b90e366e4998649a88de96d360944a27a374965d874d2"
+    },
+    "harness/14-integration.md": {
+      "original": "cd4e976328e6ef64438e88f038f14c0f5e62f7452028f7be09457a6c7a798f46",
+      "action": "retain",
+      "starter": "cd4e976328e6ef64438e88f038f14c0f5e62f7452028f7be09457a6c7a798f46"
+    },
+    "harness/15-security.md": {
+      "original": "1028b7a9bb0bed6449fb102323fd9ce65d26b9d5d6ad7f6d2dbbd8a506d1f91e",
+      "action": "retain",
+      "starter": "1028b7a9bb0bed6449fb102323fd9ce65d26b9d5d6ad7f6d2dbbd8a506d1f91e"
+    },
+    "harness/16-sessions.md": {
+      "original": "be7f5aa69d4e1d00a1cf29475456ece5b26e7376d43d15b62b3740104fddb23e",
+      "action": "retain",
+      "starter": "be7f5aa69d4e1d00a1cf29475456ece5b26e7376d43d15b62b3740104fddb23e"
+    },
+    "harness/17-communication.md": {
+      "original": "f0a90561a0ada336f1ba5bb2de4d55c20a23f57ae30ea9d3f5c62104d4d16104",
+      "action": "retain",
+      "starter": "f0a90561a0ada336f1ba5bb2de4d55c20a23f57ae30ea9d3f5c62104d4d16104"
+    },
+    "harness/18-model-selection.md": {
+      "original": "4abbe131e50959650487ebefdff2b14fe16a79523942be09abb485ed92407a82",
+      "action": "normalise LF",
+      "starter": "067d245b1e39f349f7d22356723781c2578bf87b01850b46df4a09eb85f373d1"
+    },
+    "harness/CHANGELOG.md": {
+      "original": "8649de423ce0d04e7eda61f0b22a8852cd8c79eae236f0291b526266bc8f2d60",
+      "action": "reset",
+      "starter": "373ec290f7e6aa5fd8f56e464d3f01a84379b61cb27c3e3ef05f94a5c4a4ffcd"
+    },
+    "harness/LOADING.md": {
+      "original": "f8c63d19bf65ea0f2809ac95d7dcd511f2de2b3518e3764cbd59f8e05023452e",
+      "action": "retain",
+      "starter": "f8c63d19bf65ea0f2809ac95d7dcd511f2de2b3518e3764cbd59f8e05023452e"
+    },
+    "harness/MILESTONE_REVIEW.md": {
+      "original": "9b90e0b09910f5c820a2145e47bf9237ae91b4c5b3c4ae011dfe86136e1a2959",
+      "action": "retain",
+      "starter": "9b90e0b09910f5c820a2145e47bf9237ae91b4c5b3c4ae011dfe86136e1a2959"
+    },
+    "harness/RECORD_VALIDATION.md": {
+      "original": "fd2c0d01273894f01dd0c20dfa14832a8e1d5e1b6fb1e454fd74f612d49ad1fa",
+      "action": "retain",
+      "starter": "fd2c0d01273894f01dd0c20dfa14832a8e1d5e1b6fb1e454fd74f612d49ad1fa"
+    },
+    "harness/context_guard.py": {
+      "original": "649c33cae53abd36122f684f3ea01551dfb95654dc3735b236c240ce47c494ca",
+      "action": "retain",
+      "starter": "649c33cae53abd36122f684f3ea01551dfb95654dc3735b236c240ce47c494ca"
+    },
+    "harness/milestone_review_guard.py": {
+      "original": "9543a10718dbe4441cdb2f89a0bfe2641fc91c9019e05f24cdd0511022208034",
+      "action": "retain",
+      "starter": "9543a10718dbe4441cdb2f89a0bfe2641fc91c9019e05f24cdd0511022208034"
+    },
+    "harness/tests/test_context_guard.py": {
+      "original": "dfa0f06ea129214a0dc5f59d72e3e8101b20fcf6191d207d44c7ae41e6bc5672",
+      "action": "retain",
+      "starter": "dfa0f06ea129214a0dc5f59d72e3e8101b20fcf6191d207d44c7ae41e6bc5672"
+    },
+    "harness/tests/test_milestone_review.py": {
+      "original": "26812108edfaa31f2031393d5a613f620af25f8e1f097252b5e2634892c971b1",
+      "action": "retain",
+      "starter": "26812108edfaa31f2031393d5a613f620af25f8e1f097252b5e2634892c971b1"
+    },
+    "harness/tests/test_validate_records.py": {
+      "original": "a76efee672ea0ec23d4e4b97f5666946ff1d1db89928017e12d622789e2a4326",
+      "action": "retain",
+      "starter": "a76efee672ea0ec23d4e4b97f5666946ff1d1db89928017e12d622789e2a4326"
+    },
+    "harness/validate_records.py": {
+      "original": "e100acabe13de0f6e910ec75d12aeff47de3584205cb112739bdbec98d0fc582",
+      "action": "retain",
+      "starter": "e100acabe13de0f6e910ec75d12aeff47de3584205cb112739bdbec98d0fc582"
+    },
+    "modules/.gitkeep": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "retain",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "modules/auto-build-context-stop/IMPLEMENTATION_PLAN.md": {
+      "original": "09b3cea1e5944f9b05fa3f717aabe6243ec65a8c0f9f500700f641f058366924",
+      "action": "omit"
+    },
+    "modules/auto-build-context-stop/REPORT.md": {
+      "original": "11f715096b81360825c35266107deeead1666670a64f6cbaffb82a891f69812b",
+      "action": "omit"
+    },
+    "modules/auto-build-context-stop/SPEC.md": {
+      "original": "7d729cb29c477cd01ae3e8178051fa583a50cd5f679acff0d8d439ce5e9f7a22",
+      "action": "omit"
+    },
+    "modules/auto-build-context-stop/STATE.md": {
+      "original": "0d9bf3ec47eb5e47de53ef57086e1e9da3f31608a9d78ce7e9dbb3c95847893e",
+      "action": "omit"
+    },
+    "modules/auto-build-progression/GATE_REGRESSION.md": {
+      "original": "c7c42b5582e838c143ebb0b0c49656e9b26882d3491acf8530a28845fc4a0343",
+      "action": "omit"
+    },
+    "modules/auto-build-progression/IMPLEMENTATION_PLAN.md": {
+      "original": "2c7f74af3d5efd349431a2dbf77b2ff65c886751b87c2a8610e63ac887c4e70c",
+      "action": "omit"
+    },
+    "modules/auto-build-progression/INTERNAL_ROUTING_REPORT.md": {
+      "original": "97054f4e1406bd90fadccbac22bdb583dc63700c7eec32642ecb3866b424ddec",
+      "action": "omit"
+    },
+    "modules/auto-build-progression/PROPOSAL.md": {
+      "original": "164e0b9a904dbd976fe4ff4c152b61d6664b719cfce978bbb7a00aaf13d0328c",
+      "action": "omit"
+    },
+    "modules/auto-build-progression/REPORT.md": {
+      "original": "0c11a02317a896f438e376a0bc299b98866ef42ccee6a55763ae57dc50a767fa",
+      "action": "omit"
+    },
+    "modules/auto-build-progression/STATE.md": {
+      "original": "20b25fce436da85528918f4cd1b32fb92498ad513ad22cb30d57c121a9d4741d",
+      "action": "omit"
+    },
+    "modules/auto-build-progression/STEP_TRANSITIONS.md": {
+      "original": "87f916ea90a89c4a15f1677dd1718a23edc358da484f0bee1de48cd1b79cb101",
+      "action": "omit"
+    },
+    "modules/document-maintenance/DECISION_REPORT.md": {
+      "original": "64de36a3486b7d0456ba9238e4bfb64a855045ce109cb56c7a17cd58edeed51d",
+      "action": "omit"
+    },
+    "modules/document-maintenance/HEALTH_NAVIGATION_REPORT.md": {
+      "original": "9725efa619b56115d6fc0378f8a7370f58a38cda6acee76995ab10769c99be01",
+      "action": "omit"
+    },
+    "modules/document-maintenance/IMPLEMENTATION_PLAN.md": {
+      "original": "10c809818087626249d65c80ba126b134a53a013e0e898731a8f8b527cde3f79",
+      "action": "omit"
+    },
+    "modules/document-maintenance/MODEL_PIN_PLAN.md": {
+      "original": "869b55bda974c7706197a739a4487f466fc6f49e5c4dfebd8d48976d44cfc42a",
+      "action": "omit"
+    },
+    "modules/document-maintenance/MODEL_PIN_REPORT.md": {
+      "original": "3f45271b0fd5a44120d8d6186e1d524d7220154f7f428311cb02ff49458d32f2",
+      "action": "omit"
+    },
+    "modules/document-maintenance/REPORT.md": {
+      "original": "8ba358f16b289d5987341bd000a0d79ff8ea2499d6714a1277dadb4d316c54b8",
+      "action": "omit"
+    },
+    "modules/document-maintenance/SPEC.md": {
+      "original": "19c44fa46a173dea02d3464b7b410a908bf773ef1b3ecd4b37e1cef0212be883",
+      "action": "omit"
+    },
+    "modules/document-maintenance/STATE.md": {
+      "original": "a1a63aebce6bb4db91f43396e9a7862c01c7d33bc2921e69bb09dd6acdd94755",
+      "action": "omit"
+    },
+    "modules/mealmind-context-installation/STATE.md": {
+      "original": "87451129d215a3fed5d1bc52cdead98b00945f68c2cc40b1a32e4e1f5744d7e5",
+      "action": "omit"
+    },
+    "modules/plan-navigation/IMPLEMENTATION_PLAN.md": {
+      "original": "0898e6c30853492194fe893c12b95e5ecf648ebb92490fa46ff500c217351596",
+      "action": "omit"
+    },
+    "modules/plan-navigation/REPORT.md": {
+      "original": "fd720ef6f80917f07fadf00bf8bf1a22468f34564d0567c691928d69ca18e471",
+      "action": "omit"
+    },
+    "modules/plan-navigation/SPEC.md": {
+      "original": "8bff901f5a77862f9f94289876c6a412e0b8818e3d5a57e32a0ec4e98406887e",
+      "action": "omit"
+    },
+    "modules/plan-navigation/STATE.md": {
+      "original": "3759b8d43e6c469c771fe726d7f97c16b5abebfbbb14d20ad836cda5097a7e92",
+      "action": "omit"
+    },
+    "modules/proportionate-verification/IMPLEMENTATION_PLAN.md": {
+      "original": "3d236cc514c3359d1fee57a8b0ee7bdf37f94f8751760a3415f0c09e7b6d766c",
+      "action": "omit"
+    },
+    "modules/proportionate-verification/INHERITED_PREREQUISITES.md": {
+      "original": "a2f72497feaa7e99090fea35c3afd1e0cb21c44a221d2ddf2d89d3a3aa5a930c",
+      "action": "omit"
+    },
+    "modules/proportionate-verification/REPORT.md": {
+      "original": "7b3f17371100ab6c3ff7d29e03e37c293e49a127d544461f8358d6b12bb8b469",
+      "action": "omit"
+    },
+    "modules/proportionate-verification/REPORT_DB054.md": {
+      "original": "6c38ec43e61264efa9ebfb27bf4e14c854af6c9eb1347c904f5297713bdc120e",
+      "action": "omit"
+    },
+    "modules/proportionate-verification/STATE.md": {
+      "original": "1ca8d0515aca2b77c801b9ec978ee6ce9abb6a319c4b6d9de61d9eb7936759e5",
+      "action": "omit"
+    },
+    "src/.gitkeep": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "retain",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "templates/ADR.md": {
+      "original": "c449ecca9784f37393a1de9930d44c814f5d17bdb8f0df26393f23a6a8c62424",
+      "action": "retain",
+      "starter": "c449ecca9784f37393a1de9930d44c814f5d17bdb8f0df26393f23a6a8c62424"
+    },
+    "templates/CONTRACT.md": {
+      "original": "fe548dde889f024e87614eb5ef80745aba5b0d98116027b562fd75f7420fe8b4",
+      "action": "retain",
+      "starter": "fe548dde889f024e87614eb5ef80745aba5b0d98116027b562fd75f7420fe8b4"
+    },
+    "templates/DECISION_BRIEF.md": {
+      "original": "c55cd5e17e46bb66c293217b127b08ee41431b215f2aabbab5f9958dcff7978e",
+      "action": "retain",
+      "starter": "c55cd5e17e46bb66c293217b127b08ee41431b215f2aabbab5f9958dcff7978e"
+    },
+    "templates/DECISION_BRIEF_NONE.md": {
+      "original": "7a0e2581099998cdc8f74386b98a2a29197235009080b72997b5a5040ca62461",
+      "action": "retain",
+      "starter": "7a0e2581099998cdc8f74386b98a2a29197235009080b72997b5a5040ca62461"
+    },
+    "templates/HARNESS_INSTALLATION.md": {
+      "original": "89d69128be40248c3e832bd9ca4b6b34ac347b250fca10c07a590a995d72e38a",
+      "action": "retain",
+      "starter": "89d69128be40248c3e832bd9ca4b6b34ac347b250fca10c07a590a995d72e38a"
+    },
+    "templates/IMPLEMENTATION_PLAN.md": {
+      "original": "55a41fea227f83b39b260e486465325466e74e606461ff447f346b29c7cc87a5",
+      "action": "retain",
+      "starter": "55a41fea227f83b39b260e486465325466e74e606461ff447f346b29c7cc87a5"
+    },
+    "templates/MAINTENANCE.md": {
+      "original": "867aae0c173193a8320bc68c6c1c9f83533f709fe781ab37185247e020aea4ef",
+      "action": "retain",
+      "starter": "867aae0c173193a8320bc68c6c1c9f83533f709fe781ab37185247e020aea4ef"
+    },
+    "templates/MODULE_REPORT.md": {
+      "original": "378556e38e13dc4278a775e98287604124fa5db8b0319006ba66e5ebb971bcf5",
+      "action": "retain",
+      "starter": "378556e38e13dc4278a775e98287604124fa5db8b0319006ba66e5ebb971bcf5"
+    },
+    "templates/MODULE_SPEC.md": {
+      "original": "3a70deb75ddef51d5e4fe25a4812e6d75229d24364972376791d0489e098bd09",
+      "action": "retain",
+      "starter": "3a70deb75ddef51d5e4fe25a4812e6d75229d24364972376791d0489e098bd09"
+    },
+    "templates/MODULE_STATE.md": {
+      "original": "39491a60eebed8a8d0964aaf48680f1510a2d9bd919f71b22acd33954859537b",
+      "action": "retain",
+      "starter": "39491a60eebed8a8d0964aaf48680f1510a2d9bd919f71b22acd33954859537b"
+    },
+    "templates/OWNER_GUIDE.md": {
+      "original": "3a323f8983d0543e3ff8e7913f6470b9dff86284e592b5f636836712f577a86c",
+      "action": "retain",
+      "starter": "3a323f8983d0543e3ff8e7913f6470b9dff86284e592b5f636836712f577a86c"
+    },
+    "templates/REQUIREMENTS.md": {
+      "original": "4fb4ad677fad73fe823ad9ad712bf85e7606675977386886a377a4d1faedf8dc",
+      "action": "retain",
+      "starter": "4fb4ad677fad73fe823ad9ad712bf85e7606675977386886a377a4d1faedf8dc"
+    },
+    "tests/end-to-end/.gitkeep": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "retain",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/integration/.gitkeep": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "retain",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/unit/.gitkeep": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "retain",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "closeout": "Preservation commit additionally holds this excluded manifest, updated maintenance STATE and REPORT and the corrected SETUP_CHECK.md inventory reference. All other source hashes are fixed by the indicated source commit."
+}

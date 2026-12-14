@@ -22,7 +22,15 @@
 
 ## Starter publication
 
-14 December 2026. [DB-074](../../docs/decisions/DB-074-publish-starter.md). The source is a bare template with no operational data. Public maintenance 3f942a6 and default main c6c1433 were verified separately. The 1.60 maintenance receipt covers 151 paths including the 50% setting. Preserve the development checkout including prior attempts and all unresolved application, operational and recovery limits. Publish only a separate reviewed export. [Plan](IMPLEMENTATION_PLAN.md#starter-publication).
+14 December 2026. [DB-074](../../docs/decisions/DB-074-publish-starter.md). The source is a bare template with no operational data. Public maintenance 3f942a6 and default main c6c1433 were verified separately. The 1.60 maintenance receipt covers 151 paths including the 50% setting. Preserve the development checkout including prior attempts and all unresolved application, operational and recovery limits. Publish only a separate reviewed export. [Plan](IMPLEMENTATION_PLAN.md#starter-publication). [Exact export manifest](../../docs/maintenance/clean-starter-160.json) and [report](REPORT.md#starter-publication).
+
+Baseline c506f19 preserves 152 tracked files. Compared the 151 prior source hashes to the verified 3f942a6 receipt. Read and checked each original via git show against the checkout allowing only CRLF conversion. Retain 80 unchanged, normalise four text files to LF (including the setup correction), reset six and omit 62 decisions, maintenance or module records from the export only. Keep this manifest and closeout records in the preservation parent. For recovery use git show with the parent commit and exact path. For the original before closeout use c506f19. No removal from the development workspace.
+
+Reviewed main-only changes since 85a714f. Keep neutral startup language from c6c1433 plus new milestone guidance, current maintenance routing, 50% stop and 16 skills. Decision links in the exported changelog become plain history references. Independent reviewer /root/starter_review found one stale duplicate count in SETUP_CHECK.md. Replaced it with the step 3 reference. No dependency, installation, release of an application or run authority.
+
+Static scenarios against clean-harness and section 5: real use and unknown ownership prevent in-place cleanup. Missing Git, failed recovery or stale hashes block removal. An interruption requires reconciliation. Exhausted attempts and unresolved duties remain on maintenance. A backup alone leaves publication pending. Missing transfer authority retains the hold. Verified identical default content needs no further push. No live orchestration claim.
+
+Candidate python -B -m unittest discover -s harness/tests -v passed 65 of 67 with two host symlink skips. python -B harness/validate_records.py --root . on all 71 Markdown files found only the intentionally blank T1 example in templates/IMPLEMENTATION_PLAN.md, unchanged from main. No broken links reported. Inventory and SHA256 checks covered all 90 files and all 16 skill names. Outgoing history through c506f19 checked for private paths and credential patterns. Recheck final ancestry and clean tree before publication. No claim of remote success until fresh recovery.
 
 ## Version 1.60 backup
 

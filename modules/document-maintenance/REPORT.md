@@ -1,5 +1,13 @@
 # Document maintenance — completed report
 
+## Starter publication
+
+The clean 1.60 candidate includes proportionate engineering, the 50% context setting and normal default-branch publication at amendment closeout. Development evidence stays in Git. [Checks, review and limitations](STATE.md#starter-publication). No dependencies or new service costs.
+
+**How you can check this yourself**
+
+Open the default repository page and check the README revision, then download the default ZIP. Expect 1.60, an empty scope log, no pending decision, and 16 skills including clean-harness. Verify the public commit and fresh checkout before relying on publication.
+
 ## Proportionate engineering
 
 Ready to try locally in codex/proportionality-160. [Independent review and checks](STATE.md#proportionate-engineering) passed with two Windows symlink checks skipped. No new dependency, cost, form or review stage. Local Git only. Integration, backup, live execution and release excluded.
