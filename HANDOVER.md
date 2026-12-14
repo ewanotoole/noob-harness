@@ -1,6 +1,6 @@
 # Starter publication
 
-14 December 2026. [DB-074](docs/decisions/DB-074-publish-starter.md) supersedes the earlier main exclusion for the 1.60 release. [Check the publication evidence](modules/document-maintenance/STATE.md#starter-publication). Original maintenance snapshot at 3f942a6. Keep product obligations and ignored recovery material separate.
+14 December 2026. [DB-074](docs/decisions/DB-074-publish-starter.md) supersedes the earlier main exclusion for the 1.60 release. Default main 69fbbc9 verified by fresh clone. [Publication evidence](modules/document-maintenance/STATE.md#starter-publication). Original maintenance snapshot at 3f942a6. Keep product obligations and ignored recovery material separate.
 
 ## Earlier proportionality work
 

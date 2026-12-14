@@ -2,7 +2,7 @@
 
 ## Starter publication
 
-The clean 1.60 candidate includes proportionate engineering, the 50% context setting and normal default-branch publication at amendment closeout. Development evidence stays in Git. [Checks, review and limitations](STATE.md#starter-publication). No dependencies or new service costs.
+[Public main 69fbbc9](https://github.com/ewanotoole/noob-harness/commit/69fbbc991772aee12887e5ef390f5c9371e83d95) passed fresh default checkout and strict integrity checks on 14 December 2026. The clean 1.60 starter includes proportionate engineering, the 50% context setting and normal default-branch publication at amendment closeout. Development evidence stays in Git. [Checks, review and limitations](STATE.md#starter-publication). No dependencies or new service costs.
 
 **How you can check this yourself**
 
