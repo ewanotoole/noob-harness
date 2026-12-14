@@ -1,5 +1,13 @@
 # Document maintenance — completed report
 
+## Proportionate engineering
+
+Ready to try locally in codex/proportionality-160. [Independent review and checks](STATE.md#proportionate-engineering) passed with two Windows symlink checks skipped. No new dependency, cost, form or review stage. Local Git only. Integration, backup, live execution and release excluded.
+
+**How you can check this yourself**
+
+Consider a failed helper in a one-off attended trial. Expect a comparison with safe manual steps before a repair. If the same work exceeds two effort estimates, expect one assessment covering both and every required stop or review. A manual result still cannot establish unattended reliability.
+
 ## Engineering judgement
 
 Ready to try locally on the 1.59 branch. The existing guidance now challenges whether to build a solution from the outset, including during ordinary reviews. [Evidence and limits](STATE.md#engineering-judgement).

@@ -186,7 +186,7 @@ Apply [bounded edge-case reviews](harness/13-debugging.md#bounded-edge-case-revi
 
 For milestone delivery, follow [milestone checks](harness/MILESTONE_REVIEW.md) at entry, closeout and dispatch. Use the auxiliary [milestone-review](.agents/skills/milestone-review/SKILL.md) when due or requested. Protect [quality and deferred obligations](harness/MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) before reducing work. Read-only requests report gaps only.
 
-Apply [cumulative effort](harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](harness/08-modules.md#progress-around-an-unresolved-dependency) across related tasks, extensions and blocked handoffs. Preserve stops and approvals.
+Use [engineering judgement](harness/08-modules.md#engineering-judgement-and-proportionality) to choose the least complex reliable route and reuse valid assessments. Apply [cumulative effort](harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](harness/08-modules.md#progress-around-an-unresolved-dependency) across related tasks, extensions and blocked handoffs. Preserve stops and approvals.
 
 For sections 8, 9 and 13, apply [verification proportionality and contracts](harness/13-debugging.md#verification-proportionality),
 the [effort checkpoint](harness/08-modules.md#verification-effort-checkpoint) and

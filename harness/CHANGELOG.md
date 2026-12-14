@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.60 - Proportionate engineering - 14 December 2026
+
+[Choose the approach once](08-modules.md#engineering-judgement-and-proportionality) and [compare manual and automated methods](13-debugging.md#automation-for-attended-tests). Existing safeguards and Auto Build 1.28 remain. [Decision DB-072](../docs/decisions/DB-072-proportionality.md).
+
 ## 1.59 - Engineering judgement - 14 December 2026
 
 Consider existing options, owner capability and equivalent methods early. Test feasibility cheaply, challenge necessity in review and weigh total effort without letting sunk costs dictate the next step. Auto Build remains 1.28. [Decision DB-070](../docs/decisions/DB-070-engineering-judgement.md).

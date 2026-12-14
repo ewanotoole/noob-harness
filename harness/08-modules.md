@@ -1,5 +1,17 @@
 ## 8. Modular development and contracts
 
+### Engineering judgement and proportionality
+
+**Choose the approach.** Start with the outcome, credible failures and [evidence needed to decide](13-debugging.md#evidence-sufficiency). In ordinary planning and before proposing custom development, committing to new infrastructure or expanding supporting work, check existing evidence, available interfaces, standard tools and practical manual steps. If feasibility is uncertain, [test the assumption first](13-debugging.md#verification-proportionality).
+
+Among approaches meeting the criteria, safeguards and owner preferences, prefer the lowest overall complexity and effort across delivery, use and maintenance. Justify extra complexity by naming the benefit worth its cost or the credible risk the simpler approach cannot control. Explain why the simpler option falls short. General claims of robustness, best practice or possible future use alone are insufficient.
+
+**Reconsider when circumstances change.** Revisit assumptions when evidence, exposure or likely effort changes or a simpler route emerges. For the same outcome and circumstances, address overlapping [verification](#verification-effort-checkpoint) and [cumulative effort](#cumulative-effort-for-one-outcome) triggers together at the earliest applicable checkpoint. Cover each trigger's evidence, decision and obligations once. Reuse still-valid findings and update affected parts. Keep every required record, deadline, independent review, milestone signal, approval, execution control and stop.
+
+**Check sufficiency at existing reviews.** Challenge whether the solution is needed and whether the evidence covers intended use. Stop discretionary work when it does. For bounded routine changes with understood consequences use existing criteria, checks and records. Explain consequential choices there. No separate write-up, classification or review is required. All mandatory protections apply regardless of size.
+
+### Planning working increments
+
 - Break work into coherent user-facing capabilities or vertical slices where practical. A slice may
   include interface, logic, data handling and tests needed to deliver one usable capability.
 - Deliver a **thinnest working slice** first (roadmap milestone M1): the smallest end-to-end version
@@ -73,11 +85,13 @@ structure merely because interruption occurred. A larger window does not justify
 
 ### Verification effort checkpoint
 
+Across build phases and reviews apply [cumulative effort](#cumulative-effort-for-one-outcome) and [independent work selection](#progress-around-an-unresolved-dependency). Record the disposition at the existing checkpoint before further investment. At entry and checkpoints check [broader-use obligations](09-completion.md#assurance-before-broader-use) and evidence freshness. Reuse unaffected results only after checking impact on the candidate and environment. Re-establish invalidated results, honour fresh-run requirements and never describe reuse as a new run. Keep [long batch progress and health checks](13-debugging.md#long-batch-progress-and-execution-health). Reassessment alone neither starts structural replanning (step 3B) nor waives scope or criteria.
+
 Reassess material inherited prerequisites under [verification proportionality](13-debugging.md#verification-proportionality), including their continuing purpose and authority, before further work solely to satisfy them.
 
 Before budgeting for a new or failed test helper, [compare manual and automated support](13-debugging.md#automation-for-attended-tests) even when no effort threshold has been reached. Include the comparison in the existing assessment.
 
-Apply the [verification contract](13-debugging.md#verification-contract) before substantial testing.
+Apply the [verification contract](13-debugging.md#verification-contract) before substantial testing, including before building a large suite, custom test infrastructure or a costly batch. For routine checks use only applicable details in existing records.
 Functional scope can remain fixed while verification effort grows. Independently of structural
 decomposition, reassess proportionality when any of these default triggers occurs (explicit task
 contract adjustments must be justified before use):
@@ -109,9 +123,9 @@ progress/blocker rules; it does not authorise endless planning or expanded verif
 
 ### Cumulative effort for one outcome
 
-Start with the question the work must answer. Before proposing custom development, check whether existing evidence, an available interface, a standard tool or a practical manual step can answer it safely. Choose the simplest reliable approach that meets the criteria and fits the owner's preferences. If feasibility is uncertain, [test the assumption first](13-debugging.md#verification-proportionality). Apply this in ordinary planning and when revisiting a design, without a separate write-up or review.
+Apply [engineering judgement](#engineering-judgement-and-proportionality) when choosing or revisiting the route.
 
-For work spanning tasks or repeated attempts, name the smallest observable result that makes the work useful, the milestone it serves, and the evidence that ends it. Include development, supporting tools, testing, repair, documentation, review and owner interruptions. Include material token use or cost when available. Leave missing usage unknown without adding instrumentation. Follow the result across task splits, replacement approaches, reopens, chats and runs. Distinguish newly approved functionality and independently usable results. Do not pool the entire project or charge shared work twice.
+For work spanning tasks or repeated attempts, name the smallest observable result that makes the work useful, the milestone it serves, and the evidence that ends it. Include development, supporting tools, testing, repair, documentation, review, maintenance and owner interruptions. Include material token use or cost when available. Leave missing usage unknown without adding instrumentation. Follow the result across task splits, replacement approaches, reopens, chats and runs. Distinguish newly approved functionality and independently usable results. Do not pool the entire project or charge shared work twice.
 
 When estimating, use the smallest useful forecast in the existing plan or reply. Give a rough elapsed range to the result including checks, flag likely waits and uncertainty, and separate time awaiting replies from execution. Show the owner’s active time and number of interruptions separately. Include relevant measurable resource use, cost or limits, the outcome and the evidence that ends the work. Use comparable observations when available. Say unknown where necessary. Give human-equivalent hours only for an explicitly requested comparison.
 

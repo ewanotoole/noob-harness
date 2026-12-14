@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.59** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.60** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -80,7 +80,7 @@ stopping, reviewing and recovering work.
 ## Optional Auto Build
 
 Before each new activity, Auto Build checks the parent's latest reported context against the
-editable percentage in PROJECT_RULES.md (75% initially). When reached, it preserves the next action
+editable percentage in PROJECT_RULES.md (50% initially). When reached, it preserves the next action
 and shows an **Auto Build stopped** card directing you to invoke `$auto-build` in a fresh chat.
 Missing/unverified telemetry blocks dispatch with an explanation. This is a boundary precaution;
 it cannot guarantee avoiding compaction during a long activity. See the

@@ -1,6 +1,8 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Version 1.60 backup](#version-160-backup).
+- [Proportionate engineering](#proportionate-engineering).
 - [Post-run integration](#post-run-integration).
 - [Engineering judgement](#engineering-judgement).
 - [Attended test automation](#attended-test-automation).
@@ -16,6 +18,18 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Version 1.60 backup
+
+14 December 2026. [DB-073](../../docs/decisions/DB-073-upload-160.md) extends the earlier local limits for reviewed 4b457fe and necessary records. Public maintenance/privacy-cleanup-20261203 only. Include the exact 75% to 50% setting edit and align README. Preserve starter main. Check the ignored source-recovery receipt under .local/document-maintenance. Keep all earlier exclusions except the expressly included setting. Original histories, ignored evidence, other refs, runtime and data remain separate. No restart. The earlier local-only reports describe the pre-upload checks. Verify the receipt against HEAD before assuming fresh recovery.
+
+## Proportionate engineering
+
+14 December 2026. [DB-072](../../docs/decisions/DB-072-proportionality.md), [scope and checks](IMPLEMENTATION_PLAN.md#proportionate-engineering). Local codex/proportionality-160 from 1cb48d5. Shared sections 8 and 13, milestone challenge and four phase pointers only, with a core link. Local records and settings retained. Existing integration and backup cover earlier scope only. No operational use or application data in the isolated candidate. No run restart.
+
+Baseline python -B -m unittest discover -s harness/tests -q passed 65 of 67 with two skips outside the sandbox after Windows denied temporary hard-link creation. Environment restriction, no test change. Final python -B -m unittest discover -s harness/tests -v also passed 65 of 67 per copy. Windows could not create symlinks for the linked directory and symlink tests. No application, service or live checks. Source revision 1.60. Original checkout and its separate context edit remain untouched.
+
+Independent reviewer /root/review passed the policy scenarios. Routine checks use existing evidence. A failed attended helper prompts a manual comparison, demonstrated repetition can justify automation, and unattended recovery still needs automated proof. A browser observation leaves backend guarantees open. Growth and overlap share the earliest assessment while retaining independent review, signals and deadlines. Compared both shared policies and milestone guidance, checked unchanged thresholds, attempts, monitoring and quality dispositions against the base. Phase text moved to section 8 with explicit links. Review caught a stale starter pointer and MealMind line-ending churn. Corrected both and checked the focused diffs. Final git diff --cached --check and python -B harness/validate_records.py --root . on staged Markdown paths passed with zero findings across 20 records. [Report](REPORT.md#proportionate-engineering).
 
 ## Post-run integration
 
