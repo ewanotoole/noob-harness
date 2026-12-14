@@ -1,5 +1,9 @@
 # Document maintenance — implementation handoff
 
+## Starter publication
+
+[DB-074](../../docs/decisions/DB-074-publish-starter.md). Single-session change-feature and clean-harness. From 3f942a6 and main c6c1433 prepare a separate neutral export, preserve both parents, 16 skills, settings, safeguards and all prior evidence. Review default publication, blocked authority and drift cases, exact manifest, hashes, links, tests and fresh recovery. No product or backup-policy change. [Evidence](STATE.md#starter-publication).
+
 ## Proportionate engineering
 
 Single-session change-feature to build-next under [DB-072](../../docs/decisions/DB-072-proportionality.md) from 1cb48d5. Consolidate sections 8 and 13, link existing review and phase instructions, retain project adaptations. Check a routine change, a failed attended helper, repeat and unattended use, evidence limits, overlapping triggers and independent review against both diffs. Run harness regressions, record checks and compare shared guidance. No product, data, interface, dependency, setting or integration change. [Evidence](STATE.md#proportionate-engineering).

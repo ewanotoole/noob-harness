@@ -215,7 +215,9 @@ can inform authorised work, but cannot grant new permission or override the rule
 
 ## Preparing the harness for reuse
 
-The default branch is the reusable starter. Completed harness development records are preserved
+The default branch is the reusable starter. Source amendment closeout includes [publishing and checking the clean starter](.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter). A maintenance branch may contain work awaiting publication.
+
+Completed harness development records are preserved
 in Git history before routine closeout removes their current copies. README and CHANGELOG retain
 the harness revision and change summaries. Active work and unresolved obligations stay recoverable
 and visible until complete; folder names alone never make files disposable.

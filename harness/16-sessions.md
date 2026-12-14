@@ -49,6 +49,8 @@ records at closeout. Keep obligations before history, refresh links and current 
 apply [application harness record separation](05-records.md#harness-installation-records-in-application-projects)
 instead of appending completed-update narratives to product summaries.
 
+For each amendment to the reusable source harness, include [clean starter publication](../.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter) in normal closeout. Report the verified default revision or explicitly mark publication pending with the blocker. This step never publishes a project using the harness.
+
 For approved bare-template maintenance cleanup, apply the narrow [Git maintenance-history exception](05-records.md#bare-template-maintenance-history) to record locations and retained history; all other duties remain.
 
 Do not load historical chat logs by default. If information is missing from project records, ask the

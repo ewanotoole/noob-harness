@@ -23,7 +23,7 @@ cleanup. Preserve cumulative attempts and unknown history; never reset exhausted
 blocker. Keep active records until resolved. Current limitations belong in reusable guidance. Keep
 changelog version summaries, skills, policies and placeholders including modules/.gitkeep.
 
-If already clean, report and stop without writes, new commits, revision bumps or approval requests.
+For a cleanup-only request, stop without writes or approval requests if already clean. During source amendment closeout or an explicit publication request, also check [default-branch publication](#publish-the-clean-starter). A clean local tree alone cannot establish what users download.
 
 ## Review and preserve
 
@@ -71,3 +71,11 @@ A clean export can omit active records while the development workspace retains t
 Repeat read-only cleanup assessment: no new changes expected. Report version, recovery commit, remote
 verification status and actual checks. Never claim a scheduled or enforced background cleanup: this is
 an agent closeout procedure, invoked during authorised maintenance or explicitly by the owner.
+
+## Publish the clean starter
+
+For reusable source amendments, include the destination, public history and clean default-branch update in the original amendment decision where possible. Check existing authority first. No standing publication permission follows from this procedure. Never publish an installed application or assume a new destination.
+
+At normal closeout compare the approved starter with the remote default branch. If the exact reviewed contents and version are already verified there, finish without another commit or push. Otherwise preserve the maintenance evidence and check the separate candidate as above. Reconcile default-only changes and preserve both histories. Review outgoing history for private material. Stop on drift, failed checks, missing authority or uncertain recovery. Report the blocker and outstanding publication in the existing handover. Use the existing approval process for any uncovered transfer.
+
+Publish only the reviewed clean commit by fast-forward to the approved default branch. Keep tags and unrelated branches out. Verify remote HEAD and a fresh default checkout against the intended commit, full file inventory, bytes, version, settings and neutral startup records. Run strict Git integrity checks. Report the public link and verified revision, or the precise remaining gap. A maintenance backup alone never completes publication.

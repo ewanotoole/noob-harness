@@ -2,6 +2,8 @@
 
 ## 1.60 - Proportionate engineering - 14 December 2026
 
+Source amendment closeout now includes [clean default-branch publication](../.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter) and verification, subject to approval. Source decision DB-074.
+
 [Choose the approach once](08-modules.md#engineering-judgement-and-proportionality) and [compare manual and automated methods](13-debugging.md#automation-for-attended-tests). Existing safeguards and Auto Build 1.28 remain. [Decision DB-072](../docs/decisions/DB-072-proportionality.md).
 
 ## 1.59 - Engineering judgement - 14 December 2026

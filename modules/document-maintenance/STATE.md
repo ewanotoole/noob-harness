@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Starter publication](#starter-publication).
 - [Version 1.60 backup](#version-160-backup).
 - [Proportionate engineering](#proportionate-engineering).
 - [Post-run integration](#post-run-integration).
@@ -18,6 +19,10 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Starter publication
+
+14 December 2026. [DB-074](../../docs/decisions/DB-074-publish-starter.md). The source is a bare template with no operational data. Public maintenance 3f942a6 and default main c6c1433 were verified separately. The 1.60 maintenance receipt covers 151 paths including the 50% setting. Preserve the development checkout including prior attempts and all unresolved application, operational and recovery limits. Publish only a separate reviewed export. [Plan](IMPLEMENTATION_PLAN.md#starter-publication).
 
 ## Version 1.60 backup
 

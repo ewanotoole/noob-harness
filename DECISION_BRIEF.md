@@ -2,7 +2,7 @@
 
 **Status:** No decision pending.
 
-**Last decision recorded:** [Version 1.60 backup (DB-073)](docs/decisions/DB-073-upload-160.md). Approved and rejected briefs are archived in `docs/decisions/`.
+**Last decision recorded:** [Starter publication (DB-074)](docs/decisions/DB-074-publish-starter.md). Approved and rejected briefs are archived in `docs/decisions/`.
 
 The agent replaces this file with a new brief (from `templates/DECISION_BRIEF.md`) when it needs
 your approval. Approved or rejected briefs are archived and this text is restored. A request for
