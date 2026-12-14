@@ -1,5 +1,9 @@
 # Document maintenance — implementation handoff
 
+## Proportionate engineering
+
+Single-session change-feature to build-next under [DB-072](../../docs/decisions/DB-072-proportionality.md) from 1cb48d5. Consolidate sections 8 and 13, link existing review and phase instructions, retain project adaptations. Check a routine change, a failed attended helper, repeat and unattended use, evidence limits, overlapping triggers and independent review against both diffs. Run harness regressions, record checks and compare shared guidance. No product, data, interface, dependency, setting or integration change. [Evidence](STATE.md#proportionate-engineering).
+
 ## Engineering judgement
 
 Single-session change-feature to build-next under [DB-070](../../docs/decisions/DB-070-engineering-judgement.md) from e0a2b58. Apply the seven criteria to existing approval, discovery, planning, review and testing guidance. Compare both copies and local adaptations. Check form and JSON alternatives, uncertain capability, sunk effort, limited experiments and required safeguards through scenario review, record validation and harness regressions. Keep current work and backup scope isolated. [Results](STATE.md#engineering-judgement).
