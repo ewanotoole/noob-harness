@@ -1,5 +1,11 @@
 # Document maintenance — implementation handoff
 
+## Fresh review evidence
+
+Single-session bug fix from fix-bug to build-next and back under [DB-067](../../docs/decisions/DB-067-review-evidence.md), starting at 318294c. Apply the [new heading rule](../../harness/MILESTONE_REVIEW.md#one-source-of-evidence) within one milestone. Reproduce nonconsecutive reuse in synthetic fixtures, reject it, check valid reviews and run harness discovery. Verify guide and resumption pointers in their respective copies. No live app or working data involved. Keep concurrent edits separate. Recover scoped originals from Git. [Outcome and owner check](REPORT.md#fresh-review-evidence).
+
+## Previous maintenance context
+
 Single-session changed-feature maintenance from/returning to change-feature. Authority: [DB-049](../../docs/decisions/DB-049-document-maintenance.md) and [DB-048](../../docs/decisions/DB-048-plan-navigation.md). Criteria: [SPEC](SPEC.md); evidence/attempts: [STATE](STATE.md). Source baseline5a992d4, existing untracked harness-audit excluded. Historical entry had an active worker. The owner now explicitly directs immediate completion after permanently stopping Auto Build; preserve all uncommitted work and selective1.44 changes.
 
 ## Proportionate verification

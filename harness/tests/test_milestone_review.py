@@ -142,6 +142,18 @@ class MilestoneTests(unittest.TestCase):
         self.activity(anchor="event-2")
         self.check("RECONCILE")
 
+    def test_nonconsecutive_review_evidence_reuse(self):
+        self.event("signal", "first", "owner")
+        self.review()
+        first = self.check("ALLOW", reviews=1)["last_review"].split("#")[1]
+        self.event("signal", "second", "owner")
+        self.review()
+        self.check("ALLOW", reviews=2)
+        self.event("signal", "third", "owner")
+        self.event("start", "repeat", "review", "M0")
+        self.event("review", "repeat", self.seq - 2, "independent", [], anchor=first)
+        self.check("RECONCILE", reasons=["stale review evidence"])
+
     def test_unknown_anchor(self):
         self.activity(anchor="missing")
         self.check("RECONCILE")

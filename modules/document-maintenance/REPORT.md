@@ -1,5 +1,16 @@
 # Document maintenance — completed report
 
+## Fresh review evidence
+
+Ready to try locally in the 1.57.1 candidate. The checker used to remember only the most recent review. Reusing any earlier review location now pauses progress for reconciliation. [Results and limitations](STATE.md#fresh-review-evidence). No new dependency, cost, application test or live run.
+
+**How you can check this yourself**
+
+1. From the checkout root run `python -B harness/tests/test_milestone_review.py MilestoneTests.test_nonconsecutive_review_evidence_reuse`.
+2. Expect OK. The fictional first two reviews pass and reusing the first heading on the third review stops progression.
+
+## Previous maintenance context
+
 **Result:** Complete with documented legacy-validation limits. **Availability:** Ready to try locally; source document amendments1.41–1.43 and MealMind's existing1.44/Auto Build1.21 are preserved. No product release or Auto Build restart.
 
 ## Proportionate verification

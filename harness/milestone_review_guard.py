@@ -153,6 +153,7 @@ def derive(root, milestone, known):
         if kind == "baseline":
             require(index == 0 and args in (["new"], ["self"], ["independent"]), "bad baseline")
             last_review = evidence
+            review_evidence = {evidence}
         elif kind == "signal":
             require(not active and len(args) == 1 and args[0] in
                     {"effort", "blocked", "exit", "owner"}, "bad signal")
@@ -178,7 +179,8 @@ def derive(root, milestone, known):
                         type(args[0]) is int and args[0] == active[2] - 1 and
                         args[1] in ("self", "independent") and reasons, "invalid review boundary")
                 quality(args[2], deferred)
-                require(evidence != last_review, "stale review evidence")
+                require(evidence not in review_evidence, "stale review evidence")
+                review_evidence.add(evidence)
                 last_review = evidence
                 since = streak = 0
                 reviews += 1

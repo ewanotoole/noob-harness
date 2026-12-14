@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Fresh review evidence](#fresh-review-evidence).
 - [Proportionate verification](#proportionate-verification).
 - [Selective milestone review](#selective-milestone-review).
 - [Cumulative effort and independent work](#cumulative-effort-and-independent-work).
@@ -12,6 +13,14 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Fresh review evidence
+
+14 December 2026. [Approval](../../docs/decisions/DB-067-review-evidence.md) and [handoff](IMPLEMENTATION_PLAN.md#fresh-review-evidence). Medium defect MR-REUSE. The prior checker compared only the last review. A synthetic A, B, A sequence returned ALLOW. No previous correction found for this defect. Baseline at 318294c passed 64 tests with two Windows skips after allowing disposable hard links outside the sandbox. No product data or runtime involved.
+
+Attempt 1 resolved MR-REUSE. Windows Python 3.13.5, 318294c plus this guard and test. The final test_nonconsecutive_review_evidence_reuse failed against the original with ALLOW instead of RECONCILE and passed after tracking baseline and review paths per milestone. Two new reviews still count. python -B -m unittest discover -s harness/tests -q ran 67 tests, 65 passed and two symlink checks skipped. No new dependencies, external requests or changes to product data. Independent reviewer /root/review_guard checked both diffs, test sensitivity, navigation and scope. No blocking code findings. Separated historical introductions. Scoped record validation passed after link correction.
+
+The prior MealMind 1.57 merge at a368aad includes 4454c60. Superseded its pending action in STATUS and HANDOVER, preserving the earlier snapshot at 318294c. The 1.57.1 MealMind branch remains separate while main is busy. A synthetic baseline reuse after a valid review also returned RECONCILE. Keep the existing context edit separate. Review outgoing history and authority before backup. Local Git recovery only. This checkpoint excludes runtime, working data, account recovery and private evidence. [Report](REPORT.md#fresh-review-evidence).
 
 ## Proportionate verification
 

@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.57.1 - Fresh review evidence - 14 December 2026
+
+Reject reuse of any earlier review location in the milestone. Auto Build stays at 1.28. [Decision DB-067](../docs/decisions/DB-067-review-evidence.md).
+
 ## 1.57 — Proportionate verification — 14 December 2026
 
 Auto Build 1.28. [Delivery estimates](08-modules.md#cumulative-effort-for-one-outcome), [evidence reuse and owner time](13-debugging.md#evidence-sufficiency) and balanced review. [Decision DB-066](../docs/decisions/DB-066-proportionate-verification.md).
