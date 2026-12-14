@@ -4,6 +4,10 @@ Owner authority, verbatim: “Can you install to the MealMind project harness as
 
 ## Current obligations
 
+[Historical installation result](#observed-installation-and-verification) and [earlier limits](#installation-position-at-closeout). This source record carries no current authority for an installed project. Check its own records before acting.
+
+## Installation position at closeout
+
 Installation complete in MealMind local commit1eb1083, selective harness1.40 / Auto Build1.20. Ready to try locally. Parent chat 01a2416d-185a-7222-80e0-bf156d490e7c ended its activity safely at20:03:41 UTC and is idle, with owned processes stopped and no specialist active. Product T4c2a itself remains unfinished and paused; installation did not release the owner hold or resume work. No upload was performed; this amendment's off-machine recovery remains unverified.
 
 Candidate was prepared separately at `.local/mealmind-context-install/candidate`, originals at sibling `originals`, with reproducible preparation script and manifest. It was re-prepared and all original hashes rechecked after the observed safe pause before installation. Exact target originals/manifest are also preserved under MealMind's ignored `.local/context-stop-installation/20261210/`. Existing T4c2a stop/remaining gates persist; no T4c2b progression. User's excluded ROADMAP, pre-existing SETUP_CHECK change and untracked edge-case recovery material remain uncommitted/untouched by the checkpoint. SETUP_CHECK's new paragraph was staged separately from its prior working edit.

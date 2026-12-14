@@ -1,5 +1,13 @@
 # Document maintenance — implementation handoff
 
+## Delivery and records
+
+[DB-075](../../docs/decisions/DB-075-delivery-and-records.md). Single-session change-feature to build-next and clean-harness closeout. Start from public maintenance 0faf33e and clean main 69fbbc9. No operational application or working data. Prepare separate copies. Compare the reviewed shared diff with both previous trees, retain source-only upgrade, history, skills and publication rules, and exclude project records and settings from the port. Keep one active writer. Reconcile hashes before installing.
+
+Use the unchanged baseline, then isolated `python -B -m unittest discover -s harness/tests -q` on both copies. Include ledger cycles, partial parsing, historical linkage, size advisory, interrupted review, changing intervals and incomplete telemetry. Check all starter links, skill identities and neutral records, approval scope, resumption, prior evidence preservation, privacy and both parent histories. Require independent non-author review. Recheck hashes and stop on unexplained drift. No private transfer, data, service, automation activation or application release. Verify the public refs with separate fresh downloads and strict integrity. [Verification and return](STATE.md#delivery-and-records).
+
+**Return.** [Implementation result](STATE.md#delivery-and-records) to change-feature. Verify publication through clean-harness, retaining the earlier private and ignored exclusions. A default checkout must match the preservation manifest before claiming recovery.
+
 ## Starter publication
 
 [DB-074](../../docs/decisions/DB-074-publish-starter.md). Single-session change-feature and clean-harness. From 3f942a6 and main c6c1433 prepare a separate neutral export, preserve both parents, 16 skills, settings, safeguards and all prior evidence. Review default publication, blocked authority and drift cases, exact manifest, hashes, links, tests and fresh recovery. No product or backup-policy change. [Evidence](STATE.md#starter-publication).

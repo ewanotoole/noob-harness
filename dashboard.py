@@ -6,6 +6,8 @@ from pathlib import Path
 import re
 import webbrowser
 
+from harness.validate_records import ledger_tables
+
 ROOT = Path(__file__).resolve().parent
 COMPLETE = re.compile(r"^(?:done|complete[d]?|accepted|implemented)\b", re.I)
 
@@ -74,14 +76,27 @@ def render(root):
     status = read(root, "STATUS.md")
     fields = {k.strip(":"): clean(v) for k,v in re.findall(r"^- \*\*(.+?)\*\*\s*(.*)$", status, re.M)}
     roadmap = milestones(read(root, "ROADMAP.md"))
-    groups = defaultdict(list)
+    ledgers, active = [], []
     for path in sorted((root / "modules").glob("*/IMPLEMENTATION_PLAN.md")):
-        for row in tables(read(root, path.relative_to(root))):
-            task = row.get("task") or row.get("id", "")
-            outcome = row.get("outcome", row.get("observable result", ""))
-            if task and row.get("status") and "coverage parent" not in outcome.lower():
-                groups[path.parent.name].append((task, outcome, row["status"]))
-    tasks = [t for group in groups.values() for t in group if not re.match(r"^TC\b", t[0], re.I)]
+        for table in ledger_tables(read(root, path.relative_to(root))):
+            rows = []
+            for _, row in table['rows']:
+                task, status = clean(row['id']), clean(row['status'])
+                outcome = clean(row.get('outcome', ''))
+                review = bool(re.search(r'(?:^|\s)(?:TC|VC|HC|AC)$', task, re.I))
+                if review:
+                    task += ' · Completion review'
+                elif (table['scope'] == 'active' and not re.match(r'^(refined|deferred|historical)\b', status, re.I)
+                      and 'coverage parent' not in outcome.lower()):
+                    active.append(status)
+                rows.append('<div class="item"><h3>' + escape(task) + ' <span class="tag">' +
+                            escape(status) + '</span></h3>' + para(outcome or 'Outcome not recognised') + '</div>')
+            label = f"{path.parent.name} · {table['scope'].title()} · {clean(table['title'])}"
+            label += f" · {len(rows)} entries"
+            if table['skipped']:
+                label += f" · {len(table['skipped'])} unparsed"
+            ledgers.append(detail(label, ''.join(rows)))
+    tally = f"{sum(bool(COMPLETE.match(status)) for status in active)} / {len(active)}" if active else 'None marked'
     flags = {"x":"Complete", " ":"Open", "~":"In progress", "!":"Blocked", "-":"Deferred"}
     road_parts = []
     finished = 0
@@ -105,11 +120,12 @@ def render(root):
     for priority in sorted(requirement_groups,key=lambda p: {"Must":0,"Should":1,"Could":2}.get(p,3)):
         items = requirement_groups[priority]
         requirement_html += detail(f"{priority} · {len(items)}", "<ul>"+"".join(f"<li><strong>{escape(i)}</strong> {escape(d)} · {escape(s)}</li>" for i,d,s in items)+"</ul>")
-    ledgers = ""
-    for module, rows in groups.items():
-        ledgers += detail(module+" · "+str(len(rows))+" entries", "".join('<div class="item"><h3>'+escape(t)+' <span class="tag">'+escape(s)+'</span></h3>'+para(o)+'</div>' for t,o,s in rows))
+    ledgers = para("Only explicitly active ledger tasks enter the total. Review, historical, deferred "
+                   "and unclassified work are shown separately. Check the plan for unsupported formats.") + ''.join(ledgers)
+    requirement_html = para("Partial coverage of priority tables only. Check the requirements for prose "
+                            "and acceptance evidence.") + requirement_html
     pending = fields.get("Pending decision","")
-    metrics = [("Milestones complete",f"{finished} / {len(roadmap)}"),("Build tasks complete",f"{sum(bool(COMPLETE.match(t[2])) for t in tasks)} / {len(tasks)}"),("Owner decision","Unrecorded" if placeholder(pending) else "None" if re.match(r"^None\b",pending,re.I) else "Pending")]
+    metrics = [("Milestones complete",f"{finished} / {len(roadmap)}"),("Active build tasks",tally),("Owner decision","Unrecorded" if placeholder(pending) else "None" if re.match(r"^None\b",pending,re.I) else "Pending")]
     project = fields.get("Project and purpose",fields.get("Project",""))
     html = '<div class="eyebrow">Owner overview</div><h1>Project overview</h1>'
     for value in (project,fields.get("Stage / overall status",fields.get("Stage","")),fields.get("Availability","")):

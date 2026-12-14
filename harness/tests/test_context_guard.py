@@ -120,6 +120,19 @@ class ContextGuardTests(unittest.TestCase):
         with self.assertRaisesRegex(guard.GuardError, "snapshot_lag_exceeded"):
             self.decision()
 
+    def test_delay_requires_valid_newer_response(self):
+        payload = self.data[-2]["payload"]
+        for key in ("usage", "thread_token_usage"):
+            for invalid in (None, {}, {"total_tokens": False}, {"total_tokens": -1}):
+                with self.subTest(key=key, invalid=invalid):
+                    self.data.append({"type": "token_usage_record",
+                                      "payload": {**payload, key: invalid}})
+                    try:
+                        with self.assertRaises(guard.GuardError):
+                            self.decision()
+                    finally:
+                        self.data.pop()
+
     def test_model_change_blocks_old_window(self):
         self.data.append({"type": "token_usage_record", "payload": {
             "thread_id": self.thread, "session_id": self.thread, "model": "different"}})
@@ -135,6 +148,23 @@ class ContextGuardTests(unittest.TestCase):
         self.data[-2]["payload"]["thread_id"] = "other"
         with self.assertRaisesRegex(guard.GuardError, "response_correlation_unavailable"):
             self.decision()
+
+    def test_latest_invalid_count_never_falls_back(self):
+        self.data.append({"type": "event_msg", "payload": {"type": "token_count"}})
+        for value in (None, [], {}, "unknown"):
+            self.data[-1]["payload"]["info"] = value
+            with self.assertRaises(guard.GuardError):
+                self.decision()
+
+    def test_missing_or_invalid_totals_do_not_correlate(self):
+        record, info = self.data[-2]["payload"], self.data[-1]["payload"]["info"]
+        del record["thread_token_usage"], info["total_token_usage"]
+        with self.assertRaises(guard.GuardError):
+            self.decision()
+        for value in (None, {}, {"total_tokens": False}, {"total_tokens": -1}):
+            record["thread_token_usage"] = info["total_token_usage"] = value
+            with self.assertRaises(guard.GuardError):
+                self.decision()
 
     def test_cumulative_total_not_used(self):
         self.assertEqual(self.decision()["used_tokens"], 74)

@@ -45,6 +45,8 @@ an attempt count is zero or an action is approved.
 
 ## Historical evidence and completed work
 
+Group completed navigation by subject below current obligations. Keep the period and direct volume links here when using [linked module history](../harness/05-records.md#linked-module-history). Adjust for the saved location.
+
 [Date each entry. Past observations and commands are evidence, not current instructions.
 Point to the current plan for resumption; retain cumulative attempts and approval links.]
 

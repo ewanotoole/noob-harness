@@ -2,6 +2,12 @@
 
 Approval: [DB-047](../../docs/decisions/DB-047-auto-build-context-stop.md). Requirements for this harness-maintenance feature live here; product template requirements remain uninitialised.
 
+## Subject navigation
+
+- [Original scope and checks](#acceptance-criteria) and [design contract and limits](#contract).
+- [Owner check for the original version](REPORT.md#how-you-can-check-this-yourself) and [initial approval](../../docs/decisions/DB-047-auto-build-context-stop.md).
+- [Current configuration](../../PROJECT_RULES.md#auto-build-parent-context-limit) and [current checks](../document-maintenance/STATE.md#delivery-and-records). The 75% examples below describe the original installation.
+
 ## Acceptance criteria
 
 - C1: Read the explicit parent thread's indexed local rollout, verify session identity and never output transcript contents. Reject wrong/ambiguous/missing state. Bound reads and return a controlled BLOCK on incompatible input.

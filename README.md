@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.60** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.60.1** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -146,6 +146,14 @@ before reopening or transfer, and must be reconciled before any replacement acti
 - **A persistent owner guide.** `OWNER_GUIDE.md` is created during setup and becomes usable by M1:
   opening and stopping the application, local/live versions, access, safe checks and recovery.
 - **Recoverable work.** Verified checkpoints and an approved backup, with any gaps disclosed.
+
+## How the harness keeps work manageable
+
+- **Progress you can try.** Each full milestone review explains the earliest usable result, what still prevents it and whether you are closer. The agent gives a basis for elapsed-time forecasts, reports waits and your involvement separately, and says when timing is unknown.
+- **Current work first.** Open STATUS for the next step. Module indexes lead to open duties and earlier evidence. Completed checks may move to linked history after a preservation trial. Original citations still work. The agent checks growth at normal checkpoints and leaves mixed or unresolved records in place.
+- **Evidence you can trace.** The dashboard counts marked active work separately from historical ledgers and reviews. Partial coverage is visible. Small fixes and longer builds share the same minimum verification. A required check still has to pass.
+- **Decisions that keep their meaning.** Material annexes are tied to the version reviewed. An urgent choice can only take over after explicit resolution or owner-directed suspension of the current one. No unanswered question grants permission.
+- **Safe resumption.** A replacement reviewer can finish an interrupted review only after the previous work is confirmed stopped. Earlier events retain their original review intervals. Unreliable context readings block another automatic launch.
 
 ## Choosing a model and refreshing context
 

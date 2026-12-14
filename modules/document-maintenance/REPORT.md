@@ -1,5 +1,19 @@
 # Document maintenance — completed report
 
+## Delivery and records
+
+Version 1.60.1 with Auto Build 1.28.1. Working records separate current obligations from closed evidence. Milestone reviews compare progress towards a result the owner can try. The dashboard separates active task counts from prior reviews and deferred work. A replacement reviewer must preserve the original cutoff, and an incomplete context reading blocks a new launch.
+
+**How you can check this yourself**
+
+Open the [default branch](https://github.com/ewanotoole/noob-harness), check the README version and download it. Look for empty project status and decisions, all 16 skills and the dashboard. Ask for a read-only setup check. No application project, previous permissions or maintenance duties should appear as active work.
+
+[Checks and actual publication status](STATE.md#delivery-and-records). No additional dependency, spend, live orchestration test or application deployment.
+
+## Earlier releases
+
+The following reports refer to their own versions.
+
 ## Starter publication
 
 [Public main 69fbbc9](https://github.com/ewanotoole/noob-harness/commit/69fbbc991772aee12887e5ef390f5c9371e83d95) passed fresh default checkout and strict integrity checks on 14 December 2026. The clean 1.60 starter includes proportionate engineering, the 50% context setting and normal default-branch publication at amendment closeout. Development evidence stays in Git. [Checks, review and limitations](STATE.md#starter-publication). No dependencies or new service costs.

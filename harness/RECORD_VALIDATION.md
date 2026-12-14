@@ -45,11 +45,9 @@ need manual review. External URLs and template placeholders are not validated. A
 needs manual confirmation. Archived missing links, intentional exclusions and current defects have
 different remedies; never rewrite archived decisions to silence the checker.
 
-Task tables with `ID`, `Depends on`, `Status` are recognised. Optional `Criteria advanced`/`Criteria`
-and `Evidence` columns allow direct mapping checks. Dependencies are comma-separated IDs in that
-plan (`None`/`-` or `All` supported). Other formats/cross-plan references need semantic review.
-Done without a structured Evidence link is a review finding, not proof that evidence is absent.
-Existing STATE-based evidence and legacy notation remain valid; no bulk conversion is required.
+The checker and dashboard share one parser. Each recognised ledger has its own dependency namespace. A ledger needs `Status` and either `Task` or `ID`. An `ID` table also needs a recognised outcome or dependency column, or the explicit ledger marker below. This keeps ordinary requirement and defect registers out of task counts. Inspect ambiguous legacy tables such as `ID | Criteria | Status | Evidence` manually. Use comma-separated local IDs in `Depends on` (also `Dependency` or `Dependencies`), `None`, `-` or `All`. All means other rows in this table only. Legacy task titles after a spaced dash are ignored for matching. Explicit evidence links, criteria and outcome columns improve coverage. Inspect unparsed rows, prose dependencies and inter-ledger references manually. A missing structured evidence link does not prove missing evidence.
+
+Mark a ledger immediately before its header with `<!-- ledger: active -->`, `<!-- ledger: historical -->` or `<!-- ledger: deferred -->`. Update when the continuation changes. This selects dashboard coverage only. Unmarked ledgers are unclassified. Only recognised active work contributes to the task total. Completion reviews, retired work and parent coverage rows do not. Totals and partial priority-table coverage never prove readiness. Avoid bulk conversion of legacy records.
 
 Optional source fingerprints belong beside the relevant result in STATE:
 
@@ -78,6 +76,8 @@ do not weaken tests, requirements, gates or approval meaning to obtain a clean r
 unresolved contradictions block affected completion; unrelated legacy findings are disclosed.
 
 ## Navigation checks
+
+At 75% of the per-file limit (currently 1.5 MiB), the checker reports an advisory separately from findings. Use the [existing growth check](05-records.md#linked-module-history). Check affected history volumes explicitly, including destinations of forwarded links. An unchanged warning requires no new assessment. No inspection cap or mandatory evidence changes.
 
 During affected checkpoints and health-check reviews, include the relevant project records in the scoped command above. Check the [document matrix](05-records.md#required-document-treatments) whenever adding sections. Keep the index immediately after the introduction and insert new entries below it. Reconcile its links before closing work.
 

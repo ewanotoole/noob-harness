@@ -1,6 +1,25 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Delivery and records, checks and GitHub coverage](#delivery-and-records).
+- [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
+
+## Delivery and records
+
+14 December 2026. [DB-075](../../docs/decisions/DB-075-delivery-and-records.md) authorises the reviewed reusable changes and current GitHub closeout. Clean maintenance 0faf33e, main 69fbbc9 and remote maintenance 3f942a6. Existing 1.60 starter publication and earlier access limits preserved below. This is a bare distribution. No operational app, real working data, new provider, active run or credentials in the candidates. Pre-existing worktrees preserved. No change to the backup schedule, loss window, thresholds or application authority.
+
+**Compatibility.** Compared the reviewed changes to both tracked trees. Exact shared inputs for the tools, regression cases, skills, templates and common policy sections. Preserved upgrade checks in AGENTS and loading, the Git maintenance-history exception in the core and sections 3, 5 and 9, the two additional review skills, source-only recovery guidance, the 50% stop and existing setup inventory. The two source-specific paragraphs adjacent to new guidance required distinct matching contexts. Preflight stopped before edits and used the unchanged surrounding text on the other side. The existing five historical application references in the changelog remain unchanged. No new project records or installation assumptions enter the starter.
+
+**Checks.** Windows Python 3.13.5 with normal temporary folder permissions. Unchanged baseline ran 67 tests in 2.431 seconds. Separate maintenance and starter candidates each ran 83 tests, 81 passed with two skips, in 3.075 and 2.222 seconds respectively. Host could not create symlinks for linked-directory and linked-file cases. Hard-link and simulated reparse cases passed. No existing tests weakened. Scoped fixtures cover genuine cycles, separate tables, missing outcomes, historical evidence links, growth warnings, scheduled review changes, recovery of the original review and rejection of incomplete latest and delayed telemetry. This is isolated proof only. No live Auto Build, product execution or novice-owner exercise.
+
+**Reader defect, first correction.** The complete export scan identified an incorrect task classification in the reviewed parser. Requirements and defect registers can also have ID and Status. No prior correction identified for this case. The new shared regression observed a false task in the control and spurious incomplete coverage for the shipped requirements template. Require task-specific fields or an explicit ledger marker. Verify that a task table without a recognised dependency column still reports incomplete coverage. Both isolated copies then ran 84 tests, 82 passed and the same two symlink cases skipped. Reader documentation now identifies ambiguous legacy tables for manual review. No change to the approved ledger semantics. The two pre-existing navigation warnings in earlier maintenance records were corrected with historical pointers only.
+
+**Review.** Independent non-author /root/verify_noob_source checked source and starter, retained 16 skills and the 50% context stop, source-specific upgrade and recovery rules, neutral defaults and unchanged approval archives. The recognition wording was clarified and rechecked. All 133 development and 71 starter Markdown records were inspected. Only intentional blank outcome and criteria fields in the plan template. Dashboard rendered in memory. Earlier maintenance branch differences from source publication were checked against the last default tree. Existing-project use or uncertain provenance blocks cleaning, a failed original comparison or interrupted write requires reconciliation, and no active obligation, pending reply or attempt is reset. No automatic publication follows from a maintenance backup.
+
+**Preservation.** Scope the export from the prior verified default tree with the reviewed reusable changes. Retain the development workspace and its decision history intact. Recover each original using `git show <preservation-parent>:<path>` and the recorded manifest. The two public branches have separate purposes. Git metadata and the remote receipts establish exact coverage. A clean export grants no inherited approval. The latest post-publication verification belongs in this section.
+
+## Previous installations
+
 - [Starter publication](#starter-publication).
 - [Version 1.60 backup](#version-160-backup).
 - [Proportionate engineering](#proportionate-engineering).

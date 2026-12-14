@@ -79,7 +79,7 @@ do not remove them solely because this newer convention exists. Moving/changing 
 remains subject to section 10(11).
 
 **Replaceable summaries.** STATUS may refresh its current position; HANDOVER may be replaced under
-section 4; DECISION_BRIEF may reset only after resolution and archiving under section 3. These are
+section 4. DECISION_BRIEF resets after resolution and archiving. An [owner-directed suspension](03-approvals.md#scope-and-interruptions) preserves the unresolved original for return. These are
 bounded exceptions for current presentation, not deletion authority for lasting facts. Before
 replacement, relocate any sole evidence/constraint into its proper durable record and update
 inbound citations. A completed roadmap check must not cite a rolling handover as its only proof.
@@ -150,6 +150,19 @@ valid without an index: derive the reading set conservatively and add/update nav
 relevant authorised edits, not a mandatory bulk conversion. Keep the ledger and cards in the module
 plan; file length, context usage or anticipated compaction alone do not justify splitting tasks or
 files, deleting history, imposing a size target or weakening required reading.
+
+### Linked module history
+
+Keep the current obligations first and group them by outstanding work, including blockers, cumulative attempts, original deadlines, prior evidence, recovery and review gates. Refresh this view as duties open, change or close. Keep completed navigation below it, grouped by subject or period. During normal reconciliation check the first current and previous evidence links, contradictory current directions, duplicated narratives and inspection headroom. Record the result once and link from elsewhere.
+
+The [record checker](RECORD_VALIDATION.md#navigation-checks) advises at 75% of its inspection limit. Assess earlier if competing directions or repeated reading obstruct resumption. Do not repeat an unchanged, assessed warning to the owner. File size alone never requires a move or task split.
+
+Only after a separate candidate pilot demonstrably reduces the active file, preserves all historical citations and passes a fresh review of outstanding duties may the method be reused. During a safe authorised checkpoint with a demonstrated access problem:
+
+1. Select only complete, closed verification narratives. Preserve the entire original including working edits. Exclude mixed or uncertain sections, protected inputs, current directions, unresolved duties, necessary attempt history, approvals and active limits, milestone events and their evidence sections. The ledger, cards and decision archives stay in place.
+2. Treat `STATE-history-YYYY-MM.md` beside the module STATE as part of that record. Group by period and subject. Start a numbered volume at a closed-work boundary before the next group would exceed the inspection limit. Never create one file per session or a second task ledger.
+3. Inventory readers, all inbound and outbound links, heading suffixes, anchors and fingerprints. Preserve every original target with a direct link to its exact result. New citations link straight to the result. Repair relative links in editable records, never an archived decision. Put the volume index below current obligations and the old-to-new mapping with existing maintenance evidence.
+4. Compare unchanged content byte for byte or by hash. Review any link edits and recheck all affected readers, deadlines, counts and evidence against the original. Inspect both the current record and relevant volumes on relocation or reuse. If a check fails, leave the section in place and report the limit. Use scoped manual review for oversized records. Never discard evidence or increase the limit to silence a warning.
 
 ### Required document treatments
 

@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.60.1 — Resuming work and preserving evidence — 14 December 2026
+
+[Current obligations and linked history](05-records.md#linked-module-history), per-ledger checks and dashboard coverage, common implementation baselines, traceable decisions, elapsed-time guidance and progress towards an owner-usable result. Auto Build 1.28.1 checks incomplete readings, protects interrupted reviews and applies interval changes prospectively. Existing backup cadence, approvals, safety gates and owner stops remain in force. Source decision DB-075.
+
 ## 1.60 - Proportionate engineering - 14 December 2026
 
 Source amendment closeout now includes [clean default-branch publication](../.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter) and verification, subject to approval. Source decision DB-074.

@@ -3,7 +3,7 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
@@ -11,6 +11,10 @@
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Delivery and records
+
+[Decision DB-075](../../docs/decisions/DB-075-delivery-and-records.md). Keep active obligations first. Follow older evidence from a preserved citation, verify ledger boundaries and partial coverage, agree approval scope by version, and test the shared baseline, elapsed-time rule, prospective intervals and interrupted review. A malformed latest or delayed context reading must block dispatch. Preserve earlier triggers, stops, backups and the source-only installation and cleanup rules. Check both the development copy and a neutral default checkout. [Methods](IMPLEMENTATION_PLAN.md#delivery-and-records).
 
 ## Proportionate engineering
 
