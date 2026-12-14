@@ -103,7 +103,7 @@ MILESTONE_REVIEW_FULL_INTERVAL = 10
 ### Auto Build parent context limit
 
 ```text
-AUTO_BUILD_PARENT_CONTEXT_STOP_PERCENT = 75
+AUTO_BUILD_PARENT_CONTEXT_STOP_PERCENT = 50
 ```
 
 Editable integer percentage, 1–99, of the parent's latest reported context window. The
