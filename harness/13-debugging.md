@@ -134,6 +134,14 @@ permissions and limits remain mandatory until changed through existing authority
 not establish quality or permission. Manual recovery must be practical, attended and authorised;
 it does not establish automated recovery reliability.
 
+#### Automation for attended tests
+
+Before designing, building or repairing supporting automation, separate the behaviour being tested from the apparatus needed for trustworthy results and from administration such as setup and cleanup. If a helper fails, reconsider whether a person can safely complete and confirm that step before committing to a repair. A failed helper alone does not establish that the test is blocked.
+
+For a one-off or occasional attended test, prefer clear manual steps when an available person can reliably identify the target, perform the authorised action in time and confirm the result. For example, after a cleanup refusal, consider whether the operator can identify the exact temporary file and verify its removal. Stop on uncertainty. Keep required rehearsals, approvals, evidence, security and privacy protections. Seek an amendment before changing a binding method.
+
+Justify automation by gains in safety, accuracy, repeatability or evidence quality, or by effort saved across expected uses. Compare operator time, interruptions and error risk with the cost of building, testing, reviewing and maintaining the helper. Automate selectively as repetition warrants. For unattended steps, provide safeguards, recovery and verification that work without an operator. Apply risk-based protections to operational or high-consequence actions regardless of attendance. Manual intervention cannot prove that an automated behaviour works.
+
 ### Evidence sufficiency
 
 Separate the required protection from the chosen way to demonstrate it. Honour mandatory checks, named methods, approved conditions, independent review and acceptance. An agent’s discretionary example does not by itself create a permanent requirement. Check the source before changing a planned method. Apply [quality safeguards](MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) to reductions.

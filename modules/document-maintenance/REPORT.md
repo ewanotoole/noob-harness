@@ -1,5 +1,13 @@
 # Document maintenance — completed report
 
+## Attended test automation
+
+Ready to try locally in the 1.58 candidate. Planning and review now compare practical manual support before building or fixing automation. [Checks and limits](STATE.md#attended-test-automation).
+
+**How you can check this yourself**
+
+Consider a one-off attended test where a temporary file cannot be parsed. Expect a comparison with authorised manual removal and confirmation before a repair. If the test must demonstrate automatic recovery, manual removal cannot satisfy that requirement. No file needs to be deleted for this example.
+
 ## Fresh review evidence
 
 Ready to try locally in the 1.57.1 candidate. The checker used to remember only the most recent review. Reusing any earlier review location now pauses progress for reconciliation. [Results and limitations](STATE.md#fresh-review-evidence). No new dependency, cost, application test or live run.

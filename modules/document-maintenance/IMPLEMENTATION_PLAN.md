@@ -1,5 +1,9 @@
 # Document maintenance — implementation handoff
 
+## Attended test automation
+
+Single-session change-feature to build-next under [DB-068](../../docs/decisions/DB-068-attended-automation.md), starting at 7808b90. Compare an attended procedure before automating support work in section 13. Link from section 8 and milestone quality review. Check both copies, links, version records and harness regressions. Walk through failed cleanup, occasional and frequent use, unattended execution and mandatory recovery evidence. Keep approval limits, settings and active work separate. [Results](STATE.md#attended-test-automation).
+
 ## Fresh review evidence
 
 Single-session bug fix from fix-bug to build-next and back under [DB-067](../../docs/decisions/DB-067-review-evidence.md), starting at 318294c. Apply the [new heading rule](../../harness/MILESTONE_REVIEW.md#one-source-of-evidence) within one milestone. Reproduce nonconsecutive reuse in synthetic fixtures, reject it, check valid reviews and run harness discovery. Verify guide and resumption pointers in their respective copies. No live app or working data involved. Keep concurrent edits separate. Recover scoped originals from Git. [Outcome and owner check](REPORT.md#fresh-review-evidence).

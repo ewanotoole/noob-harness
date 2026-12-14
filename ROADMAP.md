@@ -97,6 +97,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-14 | "Make the harness amendments to noob harness and mealmind" | [Automation proportionality](modules/document-maintenance/STATE.md#attended-test-automation) | Material section 10(11) | [Approved DB-068](docs/decisions/DB-068-attended-automation.md) |
 | 2026-12-14 | "Proceed with the identified correction" | [Fresh review evidence and navigation](modules/document-maintenance/STATE.md#fresh-review-evidence) | Material section 10(11) | [Approved DB-067](docs/decisions/DB-067-review-evidence.md) |
 | 2026-12-14 | “Let's implement all seven changes in both noob-harness and MealMind, without interrupting the current Auto Build session. Keep the changes proportionate and avoid adding unnecessary bureaucracy.” | [DM14](modules/document-maintenance/SPEC.md#proportionate-verification) | Material section 10(11), approved. | [Proportionate verification (DB-066)](docs/decisions/DB-066-proportionate-verification.md) |
 | 2026-12-13 | "Make the change in noob-harness and mealmind" | Link the full brief and keep approval questions concise in both copies. | Material under section 10(11) | [Concise approvals DB-063](docs/decisions/DB-063-concise-approvals.md) approved |

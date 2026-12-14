@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Attended test automation](#attended-test-automation).
 - [Fresh review evidence](#fresh-review-evidence).
 - [Proportionate verification](#proportionate-verification).
 - [Selective milestone review](#selective-milestone-review).
@@ -13,6 +14,14 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Attended test automation
+
+14 December 2026. [Approval](../../docs/decisions/DB-068-attended-automation.md) and [plan](IMPLEMENTATION_PLAN.md#attended-test-automation). Source revision 1.58. Preserve the separate uncommitted context setting. The MealMind candidate includes its earlier review correction. Local recovery only pending reconciliation of outgoing history.
+
+Independent build review by the separate review agent passed both policy diffs and scenarios. Nested [the comparison](../../harness/13-debugging.md#automation-for-attended-tests) under proportionality as suggested. An attended refusal prompts comparison before repair. Uncertain identity stops removal. Repetition weighs operator burden against maintenance. Unattended protection and proof of automated behaviour remain required. Section 8 and milestone review lead to the same guidance. No new step for unaffected work.
+
+Python -B -m unittest discover -s harness/tests ran 67 tests with two skips and no failures in each checkout. These regressions cover tooling. Scenario review checks policy meaning. No product tests, operational use, data change, dependency, transfer or release. Original files recoverable at 7808b90. [Report](REPORT.md#attended-test-automation).
 
 ## Fresh review evidence
 

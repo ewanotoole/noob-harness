@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.58 - Attended test automation - 14 December 2026
+
+Compare manual support before building or repairing test helpers. Keep required safeguards and evidence. Auto Build stays at 1.28. [Decision DB-068](../docs/decisions/DB-068-attended-automation.md).
+
 ## 1.57.1 - Fresh review evidence - 14 December 2026
 
 Reject reuse of any earlier review location in the milestone. Auto Build stays at 1.28. [Decision DB-067](../docs/decisions/DB-067-review-evidence.md).
