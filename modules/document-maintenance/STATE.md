@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Proportionate verification](#proportionate-verification).
 - [Selective milestone review](#selective-milestone-review).
 - [Cumulative effort and independent work](#cumulative-effort-and-independent-work).
 - [Concise approvals](#concise-approvals).
@@ -11,6 +12,12 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Proportionate verification
+
+14 December 2026 · [Decision DB-066](../../docs/decisions/DB-066-proportionate-verification.md). Harness 1.57, Auto Build 1.28. Source from 196eb88. Preserve the owner’s uncommitted context threshold separately. [Examples and report](REPORT.md#proportionate-verification). MealMind has its own installation record and separate local branch.
+
+Independent non-author review of both isolated candidates covered all seven changes, no blockers. Clarified that discretionary relay queries stay with the unfinished worker. Walked through unchanged evidence, an altered close signal, missing consent, unknown time, additional interruptions, overlapping execution and a simpler design. Preserve named checks and distinct approvals. Python 3.13 unittest discovery in harness/tests hit a sandbox hard-link denial. Same fixtures with link access passed 64 of 66, two unsupported Windows symlink fixtures skipped. The blank implementation template T1 criterion remains an intentional placeholder. Local checkpoint only. No activation, application tests, new dependencies, services or transfer.
 
 ## Selective milestone review
 

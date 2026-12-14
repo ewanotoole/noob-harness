@@ -46,6 +46,8 @@ Example for a booking project
 
 ### Question presentation
 
+Before requesting extra owner work, apply [evidence sufficiency](13-debugging.md#evidence-sufficiency). Preserve mandatory questions and urgent safety instructions.
+
 Present questions requiring a user response through the native question interface whenever an
 available tool permits that use, including clarifications, preferences, decisions and approvals
 across all skills and delegated activities. Respect tool availability, mode restrictions and

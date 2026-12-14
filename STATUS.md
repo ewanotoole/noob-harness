@@ -12,10 +12,10 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None. [Selective milestone review (DB-065)](docs/decisions/DB-065-milestone-review.md) approved.
+- **Pending decision:** None. [Proportionate verification (DB-066)](docs/decisions/DB-066-proportionate-verification.md) approved.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** Await owner direction. Local checkpoints only. Review outgoing authority before any backup.
-- **Verification:** Revision 1.56. [Review controls](modules/document-maintenance/STATE.md#selective-milestone-review). [Outcome review and recovery limits](modules/document-maintenance/STATE.md#cumulative-effort-and-independent-work). [Concise approvals](modules/document-maintenance/STATE.md#concise-approvals). [Health and navigation checks](modules/document-maintenance/STATE.md#health-and-navigation). No live dispatch.
+- **Single next action:** After the active run, reconcile the isolated MealMind update with current main before adoption. Local checkpoints only. Review outgoing authority before any backup.
+- **Verification:** Revision 1.57. [Proportionate verification](modules/document-maintenance/STATE.md#proportionate-verification). [Review controls](modules/document-maintenance/STATE.md#selective-milestone-review). [Outcome review and recovery limits](modules/document-maintenance/STATE.md#cumulative-effort-and-independent-work). [Concise approvals](modules/document-maintenance/STATE.md#concise-approvals). [Health and navigation checks](modules/document-maintenance/STATE.md#health-and-navigation). No live dispatch.
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

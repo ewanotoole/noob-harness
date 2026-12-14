@@ -2,6 +2,10 @@
 
 Single-session changed-feature maintenance from/returning to change-feature. Authority: [DB-049](../../docs/decisions/DB-049-document-maintenance.md) and [DB-048](../../docs/decisions/DB-048-plan-navigation.md). Criteria: [SPEC](SPEC.md); evidence/attempts: [STATE](STATE.md). Source baseline5a992d4, existing untracked harness-audit excluded. Historical entry had an active worker. The owner now explicitly directs immediate completion after permanently stopping Auto Build; preserve all uncommitted work and selective1.44 changes.
 
+## Proportionate verification
+
+Single-session change-feature → build-next → change-feature, [DM14](SPEC.md#proportionate-verification). Compare isolated 1.56 copies, review the seven rules and examples, run harness tests and scoped navigation checks. Reconcile only reviewed paths against preserved Git originals. Keep MealMind work separate while Auto Build owns main. No runtime, new cost, product milestone, service or transfer.
+
 ## Concise approvals
 
 Single-session change-feature handoff to build-next and back under [DB-063](../../docs/decisions/DB-063-concise-approvals.md). Source maintenance/privacy-cleanup-20261203 at 843ce96 and MealMind main at 71fd7ef. Check [DM11](SPEC.md#concise-approvals), the approval and communication rules, template, delegated reporting, links and version records. Preserve owner settings, local archive rules and concurrent work. Local Git recovery, no application or live trial, dependencies or transfer.

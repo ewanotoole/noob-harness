@@ -2,6 +2,17 @@
 
 **Result:** Complete with documented legacy-validation limits. **Availability:** Ready to try locally; source document amendments1.41–1.43 and MealMind's existing1.44/Auto Build1.21 are preserved. No product release or Auto Build restart.
 
+## Proportionate verification
+
+14 December 2026 · [DM14](SPEC.md#proportionate-verification) · Ready to try locally. Forecasts now show delivery, waits and owner effort separately. Reviewers challenge unnecessary work as well as missed risks. [Checks and limitations](STATE.md#proportionate-verification). No new costs or dependencies. No live run tested.
+
+**How you can check this yourself.** Compare a proposed plan with these expected decisions. No real exercise is needed.
+
+- A 20-minute check runs during 30 minutes of other work. Allow 30 minutes for that overlap. Identify a further wait for a reply separately. Leave unknowns open and keep legacy hour estimates in their own units.
+- One planned interruption grows to three across workers. Reassess even if execution is faster. Compare a simpler design before extending. Keep any hard cap binding.
+- A successful editor walkthrough already demonstrates a visible cue. Skip a discretionary repeat for reassurance. A changed cue or failed save reopens affected evidence. Retain mandatory attended practice, consent, cleanup and independent review.
+- An untested access boundary still blocks dependent use even under time pressure. A worst-case timeout constrains safe operation without predicting average duration.
+
 ## What now works
 Implementation-plan navigation and fixed treatments for roadmap, STATE, requirements, specifications and testing strategy are installed. STATUS/HANDOVER are concise current snapshots.58 repeated harness-update sections were removed from MealMind root records while approvals, criteria, attempts and detailed evidence remain. One current installation record identifies provenance/adaptations. The approved harness-only logging exception prevents routine updates recreating product diaries.
 

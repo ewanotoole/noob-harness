@@ -60,6 +60,7 @@ approach is proposed. A single proposed action is sufficient. Remove the unused 
 
 ## 5. What it means for you
 
+- **Delivery and your involvement:** [Estimated elapsed range, waits, your active time and interruptions where relevant. Flag uncertainty.]
 - **Your ongoing responsibilities:**
 - **Costs to run and maintain** (within your limits in `PROJECT_RULES.md`?):
 - **Privacy and security:**

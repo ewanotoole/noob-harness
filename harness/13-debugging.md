@@ -134,6 +134,16 @@ permissions and limits remain mandatory until changed through existing authority
 not establish quality or permission. Manual recovery must be practical, attended and authorised;
 it does not establish automated recovery reliability.
 
+### Evidence sufficiency
+
+Separate the required protection from the chosen way to demonstrate it. Honour mandatory checks, named methods, approved conditions, independent review and acceptance. An agent’s discretionary example does not by itself create a permanent requirement. Check the source before changing a planned method. Apply [quality safeguards](MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) to reductions.
+
+Decide what evidence is enough for the affected behaviour before testing. Once met, reuse it within its proven scope. Reopen only for relevant changes to the candidate, environment or exposure, failed or unreliable evidence, a newly credible risk, or required freshness or review. A new worker or a wish for reassurance alone adds no evidence gap.
+
+Before adding an optional check, rehearsal or tool, identify the remaining credible failure, its consequence, the decision a different result could change and why existing or simpler evidence falls short. Choose the least burdensome reliable method and stop when the question is answered. Skip extras with no decision value. Investigate material uncertainty and keep affected gates closed until resolved. Distinguish worst-case limits used for safety from expected durations.
+
+Use owner time only for required participation or evidence the agent cannot reliably obtain. Consider prior interruptions across tasks. Automate equivalent checks and combine compatible steps into one representative exercise where safe. Before asking for additional participation, explain the specific gap and why the owner is needed. Repeat only the affected part. Preserve separate consents, independent observations, immediate safety actions and required attendance. Use existing notes for material choices, with no per-check form.
+
 ### Verification contract
 
 Before building a large suite, put a compact verification contract in the existing task card,
@@ -142,7 +152,7 @@ identify its criterion/invariant, credible failure consequence, why existing evi
 representative checks are insufficient, minimum evidence needed now and before later use,
 valid/invalid classes, boundaries/transitions and justified interactions. State method and evidence
 limits, generated case count or bounded formula, batches/upper bounds, separate construction/review
-and local execution estimates with uncertainty, completion condition, revisit trigger and authority.
+and local execution estimates [in comparable units](08-modules.md#cumulative-effort-for-one-outcome) with uncertainty, completion condition, revisit trigger and authority.
 Small routine work uses only applicable fields; do not create a second tracking system.
 
 Justify dimensions of large Cartesian fault matrices rather than multiplying every fault by every

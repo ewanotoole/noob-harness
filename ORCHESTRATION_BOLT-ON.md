@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.27 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.28 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -40,6 +40,7 @@ agreed boundary. Skills establish work from approved records; the parent must no
 
 Before accepting Continue or declaring the milestone blocked, the parent checks the worker’s
 disposition under [cumulative effort](harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](harness/08-modules.md#progress-around-an-unresolved-dependency).
+Workers apply [evidence sufficiency](harness/13-debugging.md#evidence-sufficiency) before requesting another exercise. Carry prior observations and owner interruptions across handoffs. For a discretionary repeat without a reason awaiting parent relay, clarify only with the same unfinished worker. Preserve direct native questions. Relay required questions and urgent safety instructions promptly. Preserve holds.
 The worker reports the smallest eligible alternative and blocked return condition through existing
 records and routing. Check actual independence, remaining effort, authority and the confirmed boundary.
 Only the parent can dispatch the next sequential activity after safe closeout, required recovery

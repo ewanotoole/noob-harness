@@ -3,7 +3,7 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
@@ -11,6 +11,10 @@
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Proportionate verification
+
+DM14. Compare like units and keep waits and interruptions visible across extensions. Require a decision that extra evidence can change. Reuse valid evidence, reopen affected risks, minimise owner work, compare simpler designs and challenge both excess and missing checks. Preserve binding gates. Check a repeated rehearsal and a changed failure path by hand against the [report](REPORT.md#proportionate-verification).
 
 ## Selective milestone review
 
@@ -48,6 +52,8 @@ Policy semantics live in harness/05-records.md. Existing loader/session/build re
 Open MealMind STATUS/HANDOVER for current product work, then follow roadmap/plan/STATE navigation to gates/evidence. The installation record describes current harness provenance and adaptations without a rollout diary. No historical imperative is current merely because it was retained.
 
 ## Change history
+
+14 December 2026. [Proportionate verification (DB-066)](../../docs/decisions/DB-066-proportionate-verification.md) adds DM14.
 
 13 December 2026. [Concise approvals DB-063](../../docs/decisions/DB-063-concise-approvals.md) adds DM11.
 

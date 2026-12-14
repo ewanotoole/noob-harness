@@ -12,7 +12,7 @@ The root `AGENTS.md` rules and [loading protocol](../../../harness/LOADING.md) a
 
 Apply [milestone checks](../../../harness/MILESTONE_REVIEW.md) at entry and closeout. Verify due protections before dependent tasks. Never start a delivery task over a due assessment.
 
-At entry and before routing an extension, reopen or blocked handoff, apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency). Preserve existing gates and use the matching entry skill for the selected result.
+At entry and before routing an extension, reopen or blocked handoff, apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency). Apply [evidence sufficiency](../../../harness/13-debugging.md#evidence-sufficiency) before new checks or owner exercises. Preserve existing gates and use the matching entry skill for the selected result.
 
 Planned milestone work starts here. New capability, changed behaviour, defect, connection or maintenance
 starts with `add-feature`, `change-feature`, `fix-bug`, `connect-pieces` or `maintenance-check` respectively.

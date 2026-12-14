@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.57 — Proportionate verification — 14 December 2026
+
+Auto Build 1.28. [Delivery estimates](08-modules.md#cumulative-effort-for-one-outcome), [evidence reuse and owner time](13-debugging.md#evidence-sufficiency) and balanced review. [Decision DB-066](../docs/decisions/DB-066-proportionate-verification.md).
+
 ## 1.56 — Milestone review — 13 December 2026
 
 Auto Build 1.27 adds [local counting, selective review and quality safeguards](MILESTONE_REVIEW.md). [Decision DB-065](../docs/decisions/DB-065-milestone-review.md).

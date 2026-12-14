@@ -6,6 +6,8 @@ Use this procedure for delivery work in manual sessions and Auto Build. The [rev
 
 At ordinary work selection and each review, compare the hardest open prerequisite with the proposed next step. Challenge easy-task selection, repeatedly postponed work, pressure to skip legitimate investigation, premature implementation and unresolved design risk. Trace the affected requirement, credible consequence, evidence and verification point. A time threshold invites review, never a target to beat. A difficult investigation may be the right next step even with no counted advance.
 
+Challenge both missing and excessive verification. Check whether repeated owner work, speculative cases or custom tooling could change a decision under [evidence sufficiency](13-debugging.md#evidence-sufficiency). On growth, compare simpler designs against the same protections before endorsing continuation. Keep an uncertain protection while resolving the gap. Its importance alone does not justify every proposed test. Use the existing assessment and dispositions.
+
 For **each** recommendation to omit, simplify or postpone work, identify the original obligation and use one classification below. Record the listed fields against primary evidence in the assessment. Never treat a classification or a successful guard result as permission.
 
 | Classification and code | Required evidence and action |
