@@ -97,6 +97,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-14 | "Please include 1.59 in the integration and backups for both repositories once the current Auto Build finishes, and coordinate this with the other chat." | Include engineering judgement after the owner stop. | Material section 10(4) | [Approved DB-071](docs/decisions/DB-071-post-run-extension.md) |
 | 2026-12-14 | "Make all seven of those amendments to both noob-harness and MealMind, without adding any more unnecessary bureaucracy or interrupting the current Auto Build session." | [Engineering judgement](modules/document-maintenance/STATE.md#engineering-judgement) | Material section 10(11) | [Approved DB-070](docs/decisions/DB-070-engineering-judgement.md) |
 | 2026-12-14 | "Once the current Auto Build finishes, integrate the correction into MealMind main and perform the usual backups for both repositories." | Include the newer guidance with the fix. | Material section 10(4) | [Post-build approval DB-069](docs/decisions/DB-069-post-build-backup.md) |
 | 2026-12-14 | "Make the harness amendments to noob harness and mealmind" | [Automation proportionality](modules/document-maintenance/STATE.md#attended-test-automation) | Material section 10(11) | [Approved DB-068](docs/decisions/DB-068-attended-automation.md) |

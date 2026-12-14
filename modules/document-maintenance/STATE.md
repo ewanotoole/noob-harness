@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Post-run integration](#post-run-integration).
 - [Engineering judgement](#engineering-judgement).
 - [Attended test automation](#attended-test-automation).
 - [Fresh review evidence](#fresh-review-evidence).
@@ -16,9 +17,15 @@
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
 
+## Post-run integration
+
+14 December 2026. [Extension DB-071](../../docs/decisions/DB-071-post-run-extension.md) supersedes earlier local-only integration limits for this one backup. Auto Build ended at the owner stop. Combined 1.57.1, 1.58 and 1.59 with Auto Build 1.28. Independent integration reviewer /root/postrun_verify found no blocking issues in the merged scope, decision pointers, protected settings or recovery notes. Prior independent checks are below. Integrated Windows Python 3.13.5 discovery (python -B -m unittest discover -s harness/tests -q) passed 65 of 67 with two symlink skips. No application execution or release. Preserve original private histories, local edits, ignored evidence and runtime/data exclusions.
+
+Fast-forwarded maintenance from e0a2b58 to 405370a with the 50% owner setting preserved separately. The approved outgoing history begins after 4f18910. Inspect the ignored recovery receipt under .local/document-maintenance for exact committed coverage. No default-branch change. Prior instructions to exclude 1.59 are historical.
+
 ## Engineering judgement
 
-14 December 2026. [Decision DB-070](../../docs/decisions/DB-070-engineering-judgement.md) and [plan](IMPLEMENTATION_PLAN.md#engineering-judgement). Isolated codex/engineering-judgement branch from e0a2b58. Local source candidate only. Keep the existing context edit in the original checkout. The earlier [backup](../../docs/decisions/DB-069-post-build-backup.md) still covers only the prior scope.
+14 December 2026. [Decision DB-070](../../docs/decisions/DB-070-engineering-judgement.md) and [plan](IMPLEMENTATION_PLAN.md#engineering-judgement). Isolated codex/engineering-judgement branch from e0a2b58. Local source candidate only. Keep the existing context edit in the original checkout. The original [backup decision](../../docs/decisions/DB-069-post-build-backup.md) covered only the prior scope until the [post-run extension](#post-run-integration).
 
 Independent build review by a separate reviewer passed all seven criteria in both copies. A supported browser can answer an initial question before bespoke development. Owner preferences inform the method. Equivalent inputs remain options unless risk or binding conditions restrict them. Existing reviews challenge necessity. Cumulative effort includes documentation, owner interruptions and available token evidence. Remaining cost can favour switching even late. A small feasibility result leaves integrated proof open. No new forms, gates or routine exercises.
 
