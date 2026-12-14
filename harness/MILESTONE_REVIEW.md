@@ -6,6 +6,8 @@ Use this procedure for delivery work in manual sessions and Auto Build. The [rev
 
 At ordinary work selection and each review, compare the hardest open prerequisite with the proposed next step. Challenge easy-task selection, repeatedly postponed work, pressure to skip legitimate investigation, premature implementation and unresolved design risk. Trace the affected requirement, credible consequence, evidence and verification point. A time threshold invites review, never a target to beat. A difficult investigation may be the right next step even with no counted advance.
 
+At each existing full review identify the earliest approved result the owner can try. Compare the remaining steps, hardest prerequisite and owner interruptions with the previous assessment. Name what actually moved closer and explain any increased distance despite credited work. Use observed elapsed time where available and [section 8](08-modules.md#cumulative-effort-for-one-outcome) for estimates. A working helper can advance its own requirement without demonstrating the product journey. Keep genuine investigation and due safeguards. No new scoring or separate review.
+
 Apply [engineering judgement](08-modules.md#engineering-judgement-and-proportionality) and [evidence sufficiency](13-debugging.md#evidence-sufficiency) to the proposed route. Check against actual delivery evidence whether anything needs building or repairing, including [test support](13-debugging.md#automation-for-attended-tests). Compare remaining effort and risk with the simplest viable alternative. Challenge both missing and excessive checks, including repeated owner work. Retain uncertain protections while resolving gaps. Reuse the existing assessment and dispositions.
 
 For **each** recommendation to omit, simplify or postpone work, identify the original obligation and use one classification below. Record the listed fields against primary evidence in the assessment. Never treat a classification or a successful guard result as permission.
@@ -30,7 +32,7 @@ Each milestone has one lead module and a single chronological sequence **across 
 At new project setup designate the first lead STATE before delivery starts. An established project needs a verified dated starting assessment, accountable reviewer and explicit cutoff. Never initialise a missing history to zero by assumption. On authorised milestone transition keep prior records and create the new baseline only after checking predecessor gates and carrying forward open obligations. Blank starter, read-only requests and unrelated harness maintenance do not create product history.
 
 ```text
-MR1 ["M0",0,"baseline","start-M0","starting-assessment","new"]
+MR1 ["M0",0,"baseline","start-M0","starting-assessment","new","5","3","10"]
 MR1 ["M0",1,"start","run1/L01","save-check","design","save"]
 MR1 ["M0",2,"finish","run1/L01","save-check","done","output","AC1"]
 MR1 ["M0",3,"signal","cost-change-1","cost-evidence","effort"]
@@ -44,6 +46,20 @@ MR1 ["M0",5,"review","run1/L02","review-one",3,"independent",[{"class":"prematur
 - Waiting, interrupted activities and partial reviews retain the original open start. Reconcile execution, ownership and evidence before resuming that work, never duplicate the count or start another delivery over it. A failed review never resets counts. Reconcile a replacement reviewer explicitly to the same review event and record the actual new invocation and identity, never reuse a completed worker.
 - Record a signal once per distinct reason and evidence at a safe boundary outside any start/finish pair. Codes: effort when section 8 growth changes a required output forecast, adds a prerequisite to the shortest route or invalidates the next result; blocked for a newly blocked mandatory dependency with no eligible alternative; exit before recommending milestone completion with unreviewed evidence; owner for each explicit fresh review request. If an active worker discovers a signal, retain it in its evidence and record it immediately after finishing. Coalesce concurrent reasons. Never resignal an unchanged reviewed circumstance. Preserve mandatory holds first.
 - Review result fields are the exact sequence **immediately before its start**, self or independent, and a list of quality dispositions. Each object has class, obligation and exactly the fields named in the quality table (proof, why, owner, due, alternative or brief as applicable). Use [] only when recommending no omissions, simplifications or postponements. Require a new evidence heading. Record the decision rationale and open duties in prose, not in the counter. Only a completed supported review resets interval and streak through its cutoff. Cumulative effort, lifetime count, attempts, unresolved risks and holds survive.
+
+### Prospective interval changes
+
+For a new baseline append the three verified interval values as decimal strings in inline, no-progress and full order. Legacy baselines retain their original form. Check that settings are unchanged against approved history, or reconstruct each boundary before relying on a legacy replay. Uncertain history requires reconciliation even if arithmetic passes.
+
+At a separately approved change, close any activity and satisfy due reviews and inline checks first. In the same checkpoint as the settings change, record one `intervals` event at the next sequence with the decision ID, evidence heading and verified old and new triples. For example, `MR1 ["M0",11,"intervals","DB-301","interval-change","5","3","10","4","3","8"]`. Earlier events retain their original thresholds. Preserve all counts. Apply new intervals on subsequent counted results, never retrospectively. Verify the decision and its effective boundary as well as the chain and current settings. A setting alone grants no permission.
+
+### Interrupted review replacement
+
+An unfinished review first returns RECONCILE. Resume the same unfinished reviewer when possible. If unavailable, the authorised writer must first verify the original worker, delegates and commands stopped, recover the saved state and outstanding review, and reconcile actual IDs, evidence, holds and consent. No replacement on uncertain execution, during a stop or in a read-only session. Preserve the original start, reasons, module and cutoff. Only reserve a fresh non-author for that same review after confirming all ordinary authority and recovery conditions.
+
+Record one `replace` event in that module with a unique new launch ID, new local evidence heading, the interrupted launch ID and literal `stopped`. For example, `MR1 ["M0",5,"replace","run2/L01","confirmed-stop","run1/L02","stopped"]` after example start 4 and **instead of** its result. Record the verified stop and both worker identities in the usual evidence as they become known. Reconcile the derived display, then require REVIEW with `recovery_only` matching the reserved ID and `cutoff` matching the sequence before the original start. Do not write another start. Confirm the reservation has never been dispatched before launching. A previously launched reservation can only resume its own unfinished invocation or require a newly reconciled replacement. No blind replay.
+
+The replacement records its independent result with its own ID, a fresh evidence heading and the original cutoff. Only that completed review accounts for the interrupted chain. Include closed IDs in later known-result checks. Until then supply earlier completed IDs and reconcile all interrupted and reserved identities separately. No delivery, extra credit, permission or counter reset follows from a reservation. A malformed, mismatched or stale state blocks dispatch.
 
 ## Checkpoints and routing
 

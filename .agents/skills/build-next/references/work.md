@@ -1,5 +1,7 @@
 # Implementation and checks
 
+Apply [shared implementation checks](../../../../harness/09-completion.md#shared-implementation-checks) on both single-session and task routes before implementation. Keep the task entry and bug reproduction rules. Planning alone requires the relevant design and record checks.
+
 ### 4. Verify prerequisites and contracts
 
 - Confirm required dependencies are ready.

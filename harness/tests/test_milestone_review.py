@@ -187,6 +187,61 @@ class MilestoneTests(unittest.TestCase):
             self.activity()
         self.check("REVIEW", inline=False)
 
+    def test_replacement_is_bound_to_the_interrupted_review(self):
+        self.activity()
+        self.event("signal", "urgent", "owner")
+        self.event("start", "first", "review", "M0")
+        self.check("RECONCILE")
+        self.event("replace", "second", "first", "stopped")
+        self.check("REVIEW", recovery_only="second", cutoff=3, total=1, reviews=0)
+        self.event("review", "second", 3, "independent", [])
+        self.check("ALLOW", reviews=1, total=1)
+        self.assertEqual(guard.check(self.root, "M0", ["first", "second"])["decision"], "ALLOW")
+
+    def test_replacement_cannot_bypass_interruption_or_cutoff(self):
+        self.event("signal", "urgent", "owner")
+        self.event("start", "first", "review", "M0")
+        self.event("replace", "second", "first", "stopped")
+        self.event("review", "second", 2, "independent", [])
+        self.check("RECONCILE", reasons=["invalid review boundary"])
+
+    def test_unconfirmed_stop_never_replaces(self):
+        self.event("signal", "urgent", "owner")
+        self.event("start", "first", "review", "M0")
+        self.event("replace", "second", "first", "unknown")
+        self.check("RECONCILE", reasons=["invalid review replacement"])
+
+    def test_cannot_replace_delivery(self):
+        self.event("start", "first", "build", "demo")
+        self.event("replace", "second", "first", "stopped")
+        self.check("RECONCILE", reasons=["invalid review replacement"])
+
+    def test_intervals_apply_at_recorded_boundaries(self):
+        for _ in range(5):
+            self.activity()
+        self.event("inline", "fifth")
+        self.event("intervals", "DB-301", "5", "3", "10", "4", "3", "8")
+        self.check("RECONCILE")
+        self.configure((4,3,8))
+        self.check("ALLOW", total=5, since=5, inline=False)
+        self.activity()
+        self.event("intervals", "DB-302", "4", "3", "8", "2", "3", "8")
+        self.configure((2,3,8))
+        self.check("ALLOW", since=6, inline=False)
+        self.activity()
+        self.activity()
+        self.check("REVIEW", total=8, reasons=["interval"])
+
+    def test_unknown_history_and_pending_checks_block_interval_change(self):
+        self.event("intervals", "DB-310", "unknown", "3", "10", "5", "3", "10")
+        self.check("RECONCILE", reasons=["unknown interval history"])
+
+    def test_settings_cannot_cancel_an_existing_review(self):
+        self.event("signal", "blocked1", "blocked")
+        self.event("intervals", "DB-311", "5", "3", "10", "4", "3", "8")
+        self.configure((4,3,8))
+        self.check("RECONCILE", reasons=["unsafe interval boundary"])
+
     def test_quality_dispositions_and_deferred_deadline(self):
         items = [dict({"class": k, "obligation": "R-"+k}, **{f: "proof-A" for f in fields})
                  for k, fields in guard.QUALITY.items()]

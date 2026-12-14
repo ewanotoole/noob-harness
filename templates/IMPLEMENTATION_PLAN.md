@@ -9,7 +9,7 @@
 > Work requiring multiple coherent increments also carries a task ledger and task cards (below); `build-next`
 > says when. Single-session work omits them.
 
-## Plan navigation (plans with a task ledger)
+## Plan navigation
 
 [Apply [plan navigation](../harness/05-records.md#plan-navigation); adjust this policy link for the
 saved module path. Keep pointers only, maintain them as work changes and omit this section for
@@ -101,6 +101,9 @@ Ordered. Later tasks stay outlines until the task before them ends. Status: Outl
 Reopened / Blocked. Done needs an evidence trace in the module `STATE.md` (verification log, by task ID). The last
 row is the completion session.
 
+[Mark the ledger active, historical or deferred as applicable under the record validation policy.]
+
+<!-- ledger: active -->
 | ID | Outcome (observable) | Criteria advanced | Depends on | Status | Evidence |
 |---|---|---|---|---|---|
 | T1 | | | None | Ready | [STATE result link when observed] |

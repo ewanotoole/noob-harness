@@ -36,6 +36,15 @@ def integer(value, positive=False):
     return value
 
 
+def usage_totals(record):
+    """Check both halves of a response even when its snapshot has yet to arrive."""
+    for field in ("usage", "thread_token_usage"):
+        counts = record.get(field)
+        if not isinstance(counts, dict):
+            raise GuardError("usage_unavailable")
+        integer(counts.get("total_tokens"))
+
+
 def indexed_path(home, thread):
     if not thread or not re.fullmatch(r"[a-zA-Z0-9_-]{1,128}", thread):
         raise GuardError("invalid_thread_id")
@@ -112,25 +121,30 @@ def check(rows, thread, boundary, percent):
     if len(positions) != 1:
         raise GuardError("boundary_missing_or_ambiguous")
     snapshots = [(n, e) for n, (e, h) in enumerate(rows)
-                 if e.get("type") == "event_msg" and e["payload"].get("type") == "token_count"
-                 and isinstance(e["payload"].get("info"), dict)]
+                 if e.get("type") == "event_msg" and e["payload"].get("type") == "token_count"]
     if not snapshots:
         raise GuardError("usage_unavailable")
     sn, snapshot = snapshots[-1]
-    info = snapshot["payload"]["info"]
-    last = info.get("last_token_usage")
-    if not isinstance(last, dict):
+    info = snapshot["payload"].get("info")
+    if not isinstance(info, dict):
         raise GuardError("usage_unavailable")
+    last = info.get("last_token_usage")
+    cumulative = info.get("total_token_usage")
+    if not isinstance(last, dict) or not isinstance(cumulative, dict):
+        raise GuardError("usage_unavailable")
+    integer(cumulative.get("total_tokens"))
     used = integer(last.get("total_tokens"))
     window = integer(info.get("model_context_window"), positive=True)
     records = [(n, e["payload"]) for n, (e, h) in enumerate(rows)
                if e.get("type") == "token_usage_record"]
     matches = [(n, r) for n, r in records if n < sn and r.get("thread_id") == thread
                and r.get("session_id") == thread and r.get("usage") == last
-               and r.get("thread_token_usage") == info.get("total_token_usage")]
+               and r.get("thread_token_usage") == cumulative]
     if not matches:
         raise GuardError("response_correlation_unavailable")
     rn, record = matches[-1]
+    # Python equality alone also matches booleans and floats to integer counts.
+    usage_totals(record)
     if rn <= positions[0]:
         raise GuardError("snapshot_precedes_boundary")
     newer = [(n, r) for n, r in records if n > rn]
@@ -140,6 +154,8 @@ def check(rows, thread, boundary, percent):
                                       r.get("thread_id") != thread or
                                       r.get("session_id") != thread for n, r in newer):
         raise GuardError("model_or_identity_changed")
+    for _, pending in newer:
+        usage_totals(pending)
     if any(n > rn and (e.get("type") == "compacted" or
                        e["payload"].get("type") in ("context_compacted", "contextCompaction"))
            for n, (e, h) in enumerate(rows)):

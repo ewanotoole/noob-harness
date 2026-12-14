@@ -60,7 +60,7 @@ approach is proposed. A single proposed action is sufficient. Remove the unused 
 
 ## 5. What it means for you
 
-- **Delivery and your involvement:** [Estimated elapsed range, waits, your active time and interruptions where relevant. Flag uncertainty.]
+- **Delivery and your involvement:** [Use the elapsed-time rule in section 8. State the basis or unknown, separate waits, owner time and interruptions. No inferred human hours.]
 - **Your ongoing responsibilities:**
 - **Costs to run and maintain** (within your limits in `PROJECT_RULES.md`?):
 - **Privacy and security:**
@@ -84,7 +84,7 @@ link engineering detail. Include explicit limits, conditions and recovery obliga
 
 ## 9. Technical annex (for the engineering record)
 
-- [Links to architecture, specification, contract, ADR or test-plan documents.]
+- [Link each material scope annex with its reviewed path and Git revision or SHA-256. Check scope and amendments under section 3.]
 - [Evidence for a Blocked brief: exact errors, attempts, hypotheses.]
 
 ## 10. Your response

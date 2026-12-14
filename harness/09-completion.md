@@ -8,7 +8,7 @@ of a larger piece of work follows "Build tasks in a ledger" below instead.)
 1. Its approved acceptance criteria have been checked.
 2. Relevant automated tests have actually been run and results observed.
 3. New and changed behaviour has appropriate tests.
-4. Relevant regression tests pass, or failures are explained and triaged.
+4. Applicable baselines and relevant regressions pass. Document unrelated failures, evidence of independence and triage. A failed or unavailable mandatory check blocks completion.
 5. Expected error and invalid-input cases are handled.
 6. Security and data-handling implications have been considered.
 7. Documentation, contracts and state records are updated and reconciled under "Reconcile current records with delivered work" below.
@@ -37,6 +37,10 @@ completion session. A completed task does not make anything releasable, and its 
 most Ready to try locally.
 
 For approved bare-template maintenance cleanup, apply the narrow [Git maintenance-history exception](05-records.md#bare-template-maintenance-history) to record locations and retained history; all other duties remain.
+
+### Shared implementation checks
+
+For single-session and ledger builds, before implementation establish current passing evidence for applicable existing checks, or explain why none applies. Honour mandatory fresh runs. Reuse only after checking inputs, environment and scope. Investigate missing or failing baselines under section 13 before dependent changes. Name failure-sensitive checks for the changed behaviour, run relevant regressions and preserve review and owner gates. Task entry review and bug reproduction remain additional requirements.
 
 ### Reconcile current records with delivered work
 

@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.28 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.28.1 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -97,6 +97,8 @@ attempt does not permit another. Assess safe follow-up separately against the co
 Apply [the local check](harness/MILESTONE_REVIEW.md#checkpoints-and-routing) at initial report, closeout, resumption and before dispatch. Compare known IDs, scope and due protections. Only use a result for unchanged inputs. The worker finalises its event once and derives the display before returning a card. The parent checks the inline claim against cited evidence during closeout. Resolve missing proof with the current writer before accepting the card. Keep one writer, no new orchestration signals and no repeated reviewer for unchanged evidence.
 
 RECONCILE blocks new dispatch pending evidence reconciliation. REVIEW takes precedence over further delivery. The next eligible card names [milestone-review](.agents/skills/milestone-review/SKILL.md) under the decide/design/review row. Require a corrected card if inconsistent. Use the normal fresh progression worker after closeout, recovery, consent, model and context gates. That worker records its own review start and result, never a delivery count. No nested delegates, even specialists. Do not dispatch a reviewer merely for run end. Carry due work in STATUS and HANDOVER before further delivery. Run stops, holds, required human gates and context termination always prevail. No automatic restart or milestone crossing. Summarise material changes and end findings under normal reporting rules.
+
+On an interrupted review apply [same-review recovery](harness/MILESTONE_REVIEW.md#interrupted-review-replacement). RECONCILE never permits dispatch. Only a reconciled REVIEW for an unused `recovery_only` reservation permits that exact replacement, with normal fresh consent where required, holds, launch inventory, reviewer independence, backup, model, capacity and context checks intact. Never start delivery or a second review over it. Record actual worker identities against both launch IDs. The replacement closes the original cutoff once.
 
 ### Backup scope in the run confirmation
 
@@ -218,7 +220,7 @@ the fixed boundary. Timestamps alone cannot prove freshness: token_count can be 
 tool result while describing generation before it. At most one subsequent unmeasured model request
 is permitted, with a consistent reported model. This is a bounded delayed snapshot, not exact live
 occupancy or the effective compaction trigger. Reads are bounded; incompatible/older log formats,
-missing boundaries, incomplete tails, rollover, model changes and unavailable data fail closed.
+missing boundaries, incomplete tails, rollover, model changes and unavailable data fail closed. An invalid newest snapshot or absent correlation totals block dispatch even with an older valid reading. The one-response allowance applies only to a delayed update with a valid correlated snapshot.
 
 Interpret the JSON result and exit status, not a tool success label alone:
 

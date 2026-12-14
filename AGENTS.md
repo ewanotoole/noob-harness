@@ -21,6 +21,8 @@ Before a material proposal, read [documentation policy](harness/02-documentation
 
 Every section 10 trigger, or other explicitly required checkpoint, needs a Decision Brief. Check complete existing approval evidence first; no duplicate approval for unchanged covered scope. Silence or a request for changes is not approval. One current decision at a time; one-page recommendation with viable alternatives when applicable, costs, reversibility and observable success. Before creating a brief, identify the exact trigger and authority gap; use the approval procedure's choice or permission-request mode. Approve coherent bounded outcomes, not individual engineering steps; existing exclusions and safety gates remain binding. Clarify product intent normally; investigate technical uncertainty safely rather than asking the owner to solve it.
 
+Use [section 3](harness/03-approvals.md#scope-and-interruptions) to bind material annexes to the reviewed version and preserve an explicitly suspended brief. Only one decision can be active.
+
 A platform-only confirmation for an already-approved routine backup uses the narrow procedure in
 [Platform confirmation and existing authority](harness/03-approvals.md#platform-confirmation-and-existing-authority)
 without a new Decision Brief. This does not establish missing project permission or waive any other checkpoint.
@@ -73,6 +75,8 @@ no automatic restart, new chat creation or release of holds.
 Keep facts once, elsewhere use links. STATUS owns the single next action; module STATE owns results/defects/attempts; the plan owns task cards; archived decisions own approvals; PROJECT_RULES owns limits; HANDOVER holds current resumption only. Read [record ownership and tier policy](harness/05-records.md) before creating/reorganising records or resolving ownership/tier questions. Never hide required evidence under Lite simplification. For conflicts, establish the newest approved authority against actual state; ask if permission remains unclear. Do not silently guess.
 
 Before any project-record edit, replacement, move or removal, read and apply [record preservation](harness/05-records.md#preserving-records-during-updates). Prefer targeted edits; account for removed content and check references before accepting a rewrite. Initialisation, summarisation and Git recoverability do not authorise loss of instructions, approved constraints, evidence or unresolved duties. Keep durable rules in policies and lasting evidence out of replaceable summaries.
+
+Apply [linked module history](harness/05-records.md#linked-module-history) for eligible closed STATE evidence. Keep current duties and original deadlines visible. Size alone never authorises relocation.
 
 For approved bare-template maintenance cleanup only, the [Git maintenance-history exception](harness/05-records.md#bare-template-maintenance-history) permits preserving completed harness records in verified Git history and removing their current-tree copies as part of approved maintenance closeout. Its bounded routine cleanup does not cover established projects, unresolved work or unpreserved data. `clean-harness` is an auxiliary maintenance skill, not a project lifecycle entry point.
 

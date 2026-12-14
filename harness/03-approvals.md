@@ -59,6 +59,14 @@ those boundaries under sections 7, 8 and 10; obtain approval for an uncovered tr
 This is not unlimited implementation authority, a standing approval, permission to relax acceptance
 criteria or a reset of debugging attempts. Existing narrow approvals stay narrow until explicitly amended.
 
+### Scope and interruptions
+
+For each new material annex, include its reviewed commit and path or exact SHA-256 in the brief before requesting approval. Cover every file defining scope, methods, limits or exclusions. Check that version, its links and subsequent approved amendments before acting. Preserve the original reference when archiving. Later edits grant no authority. For older records reconstruct the reviewed scope from primary evidence and retained history. Hold any disputed action until resolved.
+
+An urgent second decision never overwrites an open one. First protect existing deadlines and perform only already-authorised safety actions. Resolve the open brief or obtain an explicit owner direction to suspend it, preserving its ID, replies, conditions and dependent holds. Establish that the old question is no longer active before presenting another. Preserve the exact suspended text in a verified local checkpoint, with its revision and return condition in the responsible STATE and a pointer in HANDOVER. Where Git is unavailable use the agreed verified recovery copy. Reserve its ID. If preservation or question state is uncertain, pause the switch.
+
+Keep one current question and root brief. After resolving the urgent matter restore the suspended brief from that checkpoint, reconcile intervening changes, preserve replies and re-establish the pending question under section 17. Neither suspension nor a reply to another question grants consent. Never infer release of a hold or duplicate an answerable question.
+
 ### Platform confirmation and existing authority
 
 Before an approved external action, present the concrete payload, destination, exclusions and existing

@@ -28,7 +28,7 @@ Load [entry and safety](references/entry.md) for every build session, then selec
 | Multiple coherent increments are needed and no ledger exists | **Planning:** [step 3A](references/planning.md#3a-planning-session-work-that-needs-more-than-one-session), [prerequisites step 4](references/work.md#4-verify-prerequisites-and-contracts) | Outline, next action, reminder; no application code |
 | Material new evidence invalidates structural readiness, or unfinished structural planning is next | **Planning refinement:** [step 3B](references/planning.md#3b-refine-an-oversized-existing-task); finish before implementation | Checked breakdown or specific blocker, next action, reminder |
 | Ledger has an executable open task | **Task:** [entry step 2A](references/task.md#2a-task-session-start-baseline-and-entry-check), [work steps 4–8](references/work.md), [checkpoint 10A](references/task.md#10a-end-of-a-task-session) | Task summary, next action, reminder |
-| Every build task is Done | **Completion:** [checks step 6](references/work.md#6-test-continuously), [steps 9–11](references/completion.md) for the whole piece of work | Module Report, next skill, reminder |
+| Every build task is Done | **Completion:** [previous-task entry check](references/task.md#2a-task-session-start-baseline-and-entry-check) for the last increment, [checks step 6](references/work.md#6-test-continuously), [steps 9–11](references/completion.md) for the whole piece of work | Module Report, next skill, reminder |
 
 Read the selected complete sections, not all referenced files by default. Before changing session type
 or taking an action from another phase, load that phase's governing instructions. Completion deliberately

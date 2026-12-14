@@ -132,18 +132,32 @@ def quality(items, deferred):
             require(deferred.setdefault(key, item["due"]) == item["due"], "changed deferral trigger")
 
 
+def interval_set(fields):
+    require(len(fields) == 3 and all(isinstance(x, str) and re.fullmatch(r"[1-9][0-9]{0,8}", x)
+                                     for x in fields), "unknown interval history")
+    values = list(map(int, fields))
+    require(values[2] % values[0] == 0, "incompatible intervals")
+    return values
+
+
 def derive(root, milestone, known):
     require(TOKEN.fullmatch(milestone), "invalid milestone")
-    step, limit, full = intervals(root)
+    current = intervals(root)
     rows = sorted(records(root, milestone), key=lambda r: r[0])
     require(rows and rows[0][1] == "baseline", "missing baseline")
+    # The first amendment carries the verified original triple for legacy baselines.
+    changes = [args for _, kind, _, _, args in rows if kind == "intervals"]
+    step, limit, full = interval_set(changes[0][:3]) if changes else current
     ids, finished, credit, reasons = set(), set(), set(), set()
     deferred = {}
     total = since = streak = reviews = 0
-    active = previous_replan = last_inline = None
+    active = previous_replan = None
+    inline_due = False
+    interrupted = set()
+    recovery = {}
     for index, (seq, kind, identity, evidence, args) in enumerate(rows):
         require(seq == index, "sequence gap or duplicate")
-        if kind in {"baseline", "start", "signal", "inline"}:
+        if kind in {"baseline", "start", "signal", "inline", "replace", "intervals"}:
             require(identity not in ids, "repeated identity")
             ids.add(identity)
         if kind != "review":
@@ -151,9 +165,17 @@ def derive(root, milestone, known):
                         (x == "-" and kind == "finish" and i == 2)) for i, x in enumerate(args)),
                     "invalid arguments")
         if kind == "baseline":
-            require(index == 0 and args in (["new"], ["self"], ["independent"]), "bad baseline")
+            require(index == 0 and len(args) in (1, 4) and args[0] in ("new", "self", "independent"),
+                    "bad baseline")
+            if len(args) == 4:
+                require(interval_set(args[1:]) == [step, limit, full], "unknown interval history")
             last_review = evidence
             review_evidence = {evidence}
+        elif kind == "intervals":
+            require(not active and not reasons and not inline_due, "unsafe interval boundary")
+            require(re.fullmatch(r"DB-[0-9]+", identity) and len(args) == 6
+                    and interval_set(args[:3]) == [step, limit, full], "unknown interval history")
+            step, limit, full = interval_set(args[3:])
         elif kind == "signal":
             require(not active and len(args) == 1 and args[0] in
                     {"effort", "blocked", "exit", "owner"}, "bad signal")
@@ -166,12 +188,20 @@ def derive(root, milestone, known):
                 require(reasons, "review lacks a trigger")
             if category in CATEGORIES:
                 require(not reasons, "delivery crossed due review")
-                require(not since or since % step or last_inline == total, "missed inline check")
+                require(not inline_due, "missed inline check")
             active = (identity, evidence.split("#")[0], index)
+            if category == "review":
+                review_start = evidence
+        elif kind == "replace":
+            require(active and category == "review" and args == [active[0], "stopped"]
+                    and evidence.split("#")[0] == active[1] and evidence != review_start
+                    and evidence not in review_evidence, "invalid review replacement")
+            interrupted.add(active[0])
+            review_evidence.update((review_start, evidence))
+            active = (identity, active[1], active[2])
         elif kind == "inline":
-            require(not active and not args and not reasons and since and
-                    since % step == 0 and last_inline != total, "invalid inline check")
-            last_inline = total
+            require(not active and not args and not reasons and inline_due, "invalid inline check")
+            inline_due = False
         elif kind in {"finish", "review"}:
             require(active and active[:2] == (identity, evidence.split("#")[0]), "unmatched result")
             if kind == "review":
@@ -179,10 +209,15 @@ def derive(root, milestone, known):
                         type(args[0]) is int and args[0] == active[2] - 1 and
                         args[1] in ("self", "independent") and reasons, "invalid review boundary")
                 quality(args[2], deferred)
+                if interrupted:
+                    require(args[1] == "independent", "replacement requires independent review")
+                    finished.update(interrupted)
+                    interrupted.clear()
                 require(evidence not in review_evidence, "stale review evidence")
                 review_evidence.add(evidence)
                 last_review = evidence
                 since = streak = 0
+                inline_due = False
                 reviews += 1
                 previous_replan = None
                 reasons.clear()
@@ -194,6 +229,7 @@ def derive(root, milestone, known):
                 require(result in {"done", "failed", "blocked", "abandoned"}, "bad result")
                 total += 1
                 since += 1
+                inline_due = since % step == 0
                 if advance == "none":
                     streak += 1
                 else:
@@ -216,7 +252,11 @@ def derive(root, milestone, known):
             active = None
         else:
             raise Gap("unknown event")
-    require(not active, "unfinished activity or review")
+    require([step, limit, full] == current, "intervals disagree with project settings")
+    if active:
+        require(interrupted, "unfinished activity or review")
+        # A reserved replacement can only finish the same outstanding review.
+        recovery = dict(recovery_only=active[0], cutoff=active[2] - 1)
     require(set(known) <= finished, "known result absent")
     position = f"MR-POS {milestone} {index} {total} {since} {streak} {reviews}"
     displayed = [s.strip() for s in read(root / "STATUS.md").splitlines()
@@ -226,7 +266,7 @@ def derive(root, milestone, known):
                 reasons=(["stale display"] if stale else []) + sorted(reasons),
                 position=position, last_review=last_review, total=total, since=since,
                 without_advance=streak, reviews=reviews, next_seq=index + 1,
-                inline=bool(since and since % step == 0 and last_inline != total and not reasons))
+                inline=inline_due and not reasons, **recovery)
 
 
 def check(root, milestone, known=()):

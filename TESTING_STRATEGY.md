@@ -2,11 +2,15 @@
 
 ## Testing navigation
 
-- **Current checks by scope:** [Harness checks](#harness-checks)
+- **Current checks by scope:** [Harness checks](#harness-checks) · [Resumption](#harness-resumption-checks)
 - **Product check setup:** [Project-specific setup](#project-specific-test-setup)
 - **Proposed/unverified checks:** [Project setup](#project-specific-test-setup)
 - **Data and safety:** [Test data](#test-data)
 - **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
+
+## Harness resumption checks
+
+Use [the shared baseline](harness/09-completion.md#shared-implementation-checks) before implementation. Test ledger isolation, partial dashboard coverage, forwarded evidence, review replacement, interval history and invalid context readings with the isolated harness suite. Check the dashboard in memory. For an established project reconcile known activity IDs and obligations before and after. No live worker or product execution follows from a simulation.
 
 ## Harness checks
 
@@ -118,7 +122,7 @@ completion controls when customising this strategy under
 
 ## Where evidence lives
 
-- Per-module results and defects: `modules/<module>/STATE.md` (verification log).
+- Per-module results and defects: `modules/<module>/STATE.md` and its [linked historical evidence](harness/05-records.md#linked-module-history).
 - Whole-system results from final integration: `modules/<module>/STATE.md` for each module, plus the
   summary in the Release brief. Deployment attempts, outcomes and resulting verified live version
   live in `MAINTENANCE.md`; do not infer deployment success from local test results.

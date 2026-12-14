@@ -115,6 +115,8 @@ def check_navigation(file, lines, add):
             for line in lines[:first]):
         return
     headings = {expected.lower()}
+    if name == 'IMPLEMENTATION_PLAN.md':
+        headings.add('plan navigation (plans with a task ledger)')
     if name == 'STATE.md':
         headings.add('current obligations index')
     matches = [i for i, title in sections if title.lower() in headings]
@@ -149,9 +151,116 @@ def check_navigation(file, lines, add):
 
 
 
+def ledger_tables(text):
+    """One dependency namespace per physical table. Scope is never inferred from task status."""
+    aliases = {'task': 'id', 'dependency': 'depends on', 'dependencies': 'depends on',
+               'criteria advanced': 'criteria', 'criteria and named checks': 'criteria',
+               'annex criteria and named checks': 'criteria', 'approved outcomes advanced': 'criteria'}
+    title, scope, table = '', 'unclassified', None
+    for number, line in enumerate(visible_lines(text, keep_inline=True), 1):
+        if not line.lstrip().startswith('|'):
+            if table is not None:
+                yield table
+                table = None
+            if line.strip():
+                match = re.fullmatch(r'<!-- ledger: (active|historical|deferred) -->', line.strip())
+                scope = match[1] if match else 'unclassified'
+                heading = re.match(r'^#{1,6}\s+(.+)', line.strip())
+                if heading:
+                    title = heading[1]
+            continue
+        cells = [c.strip() for c in line.strip().strip('|').split('|')]
+        if table is None:
+            header = []
+            for value in cells:
+                label = value.lower()
+                if re.fullmatch(r'(?:(?:owner-checkable|observable) )?(?:outcome|result)'
+                                r'(?: \(observable\)| (?:and|/) (?:named )?checks?)?', label):
+                    label = 'outcome'
+                header.append(aliases.get(label, label))
+            # ID and Status alone also occur in requirements and defect registers.
+            task_fields = ('depends on' in header or 'outcome' in header or
+                           any(cell.lower() == 'task' for cell in cells) or scope != 'unclassified')
+            if task_fields and {'id', 'status'} <= set(header):
+                table = dict(title=title, scope=scope, header=header, line=number, rows=[], skipped=[])
+            scope = 'unclassified'
+            continue
+        if all(re.fullmatch(r'[:\- ]*', c) for c in cells):
+            continue
+        if len(cells) != len(header) or len(header) != len(set(header)):
+            table['skipped'].append(number)
+            continue
+        row = dict(zip(header, cells))
+        # Legacy task cells may include a title following a dash.
+        row['id'] = re.split(r'\s+[–—-]\s+', row['id'], maxsplit=1)[0].strip()
+        if not row['id'] or '[' in row['id'] or not row['status']:
+            table['skipped'].append(number)
+            continue
+        table['rows'].append((number, row))
+    if table is not None:
+        yield table
+
+
+def check_ledger(table, file, add):
+    for number in table['skipped']:
+        add(file, number, 'unsupported-row', 'Ledger row cannot be parsed safely.',
+            'Review missing fields or complex cells manually.', 'incomplete')
+    if 'depends on' not in table['header']:
+        add(file, table['line'], 'unparsed-dependencies', 'Dependency column not recognised.',
+            'Review prerequisites manually.', 'incomplete')
+    tasks = {}
+    for number, row in table['rows']:
+        key = row['id']
+        if key in tasks:
+            add(file, number, 'duplicate-task', f'Task {key} is repeated in this ledger.',
+                'Reconcile the duplicate without deleting history.')
+            continue
+        tasks[key] = (number, row)
+        for field in ('criteria', 'outcome'):
+            if field in row and not row[field]:
+                add(file, number, 'missing-' + field, f'Task {key} has no {field}.',
+                    'Check task intent and coverage in the plan.')
+        if re.match(r'^done\b', row['status'], re.I) and not links(row.get('evidence', '')):
+            add(file, number, 'evidence-review', f'Done task {key} has no structured evidence link.',
+                'Check its STATE evidence. Add a pointer during authorised work or disclose legacy coverage.')
+    graph = {}
+    for key, (number, row) in tasks.items():
+        raw = row.get('depends on', '').strip()
+        deps = [d.strip() for d in raw.split(',') if d.strip()]
+        if raw.lower() in ('', '-', 'none', 'not applicable'):
+            deps = []
+        if raw.lower() == 'all':
+            deps = [t for t in tasks if t != key]
+        graph[key] = deps
+        for dep in deps:
+            if dep not in tasks:
+                add(file, number, 'unknown-dependency', f'{key} references an unknown or unparsed task dependency.',
+                    'Check the dependency in this plan; qualify cross-plan dependencies for semantic review.')
+            elif (re.match(r'^(ready|in progress|done)\b', row['status'], re.I)
+                  and not re.match(r'^done\b', tasks[dep][1]['status'], re.I)):
+                add(file, number, 'dependency-status', f'{key} depends on {dep}, which is not Done.',
+                    'Reconcile readiness with actual prerequisite evidence; preserve gates.')
+    def cyclic(start):
+        stack, seen = list(graph[start]), set()
+        while stack:
+            item = stack.pop()
+            if item == start:
+                return True
+            if item not in seen:
+                seen.add(item)
+                stack.extend(graph.get(item, []))
+        return False
+    for key in graph:
+        if cyclic(key):
+            add(file, tasks[key][0], 'dependency-cycle', f'Task {key} participates in a dependency cycle.',
+                'Correct the plan within approved scope before executing dependent work.')
+
+
+
 def inspect(root, records):
     root = Path(root).resolve()
-    findings, coverage = [], []
+    findings, coverage, advisories = [], [], []
+    anchor_cache = {}
 
     def add(file, line, code, detail, action, level='finding'):
         findings.append(dict(file=file, line=line, code=code, detail=detail,
@@ -164,6 +273,9 @@ def inspect(root, records):
             if path.suffix.lower() != '.md':
                 raise ValueError('select Markdown records only')
             text = read_text(path)
+            size = path.stat().st_size
+            if size * 4 >= LIMIT * 3:
+                advisories.append(dict(file=file, bytes=size, limit=LIMIT, code='record-growth'))
         except (OSError, ValueError, UnicodeError):
             add(file, 1, 'unreadable-record', 'Selected record is missing, unsafe, oversized or unreadable.',
                 'Inspect the selected path safely; do not treat this as a clean check.', 'incomplete')
@@ -204,75 +316,19 @@ def inspect(root, records):
                         add(file, number, 'missing-target', 'Local link target does not exist.',
                             'Correct the link or locate the required evidence; classify archived/template links.')
                     elif u.fragment and dest.suffix.lower() == '.md':
-                        if unquote(u.fragment) not in anchors(read_text(dest)):
+                        if dest not in anchor_cache:
+                            anchor_cache[dest] = anchors(text if dest == path else read_text(dest))
+                        if unquote(u.fragment) not in anchor_cache[dest]:
                             add(file, number, 'missing-anchor', 'Heading/anchor was not found by the supported parser.',
                                 'Verify the heading manually, then correct the link if broken.')
                 except (OSError, ValueError, UnicodeError):
                     add(file, number, 'excluded-link', 'Local target could not be safely inspected.',
                         'Classify private/outside/unsupported evidence manually; do not copy it into records.', 'incomplete')
 
-        # Existing task ledgers, no new task store or universal identifier grammar.
-        tasks, header = {}, None
-        for number, line in enumerate(visible_lines(text, keep_inline=True), 1):
-            if not line.lstrip().startswith('|'):
-                header = None
-                continue
-            cells = [c.strip() for c in line.strip().strip('|').split('|')]
-            lower = [c.lower() for c in cells]
-            if {'id', 'status', 'depends on'}.issubset(lower):
-                header = lower
-                continue
-            if header is None or all(re.fullmatch(r'[:\- ]*', c) for c in cells):
-                continue
-            if len(cells) != len(header):
-                add(file, number, 'unsupported-row', 'Ledger row cannot be parsed safely.',
-                    'Review escaped pipes/complex cells manually.', 'incomplete')
-                continue
-            row = dict(zip(header, cells))
-            key = row['id']
-            if not key or '[' in key:
-                continue
-            if key in tasks:
-                add(file, number, 'duplicate-task', f'Task {key} is repeated in this plan.',
-                    'Reconcile current versus historical ledgers without deleting history.')
-            tasks[key] = (number, row)
-            criteria = row.get('criteria advanced', row.get('criteria'))
-            if criteria is not None and not criteria:
-                add(file, number, 'missing-criteria', f'Task {key} has no criterion mapping.',
-                    'Map approved criteria or explain enabling work.')
-            if row['status'].lower() == 'done' and not links(row.get('evidence', '')):
-                add(file, number, 'evidence-review', f'Done task {key} has no structured evidence link.',
-                    'Check its STATE evidence; add a pointer during authorised work or disclose legacy coverage.')
-        graph = {}
-        for key, (number, row) in tasks.items():
-            raw = row['depends on'].strip()
-            deps = [d.strip() for d in raw.split(',') if d.strip()]
-            if raw.lower() in ('', '-', 'none', 'not applicable'):
-                deps = []
-            if raw.lower() == 'all':
-                deps = [t for t in tasks if t != key]
-            graph[key] = deps
-            for dep in deps:
-                if dep not in tasks:
-                    add(file, number, 'unknown-dependency', f'{key} references an unknown or unparsed task dependency.',
-                        'Check the dependency in this plan; qualify cross-plan dependencies for semantic review.')
-                elif row['status'].lower() in ('ready', 'in progress', 'done') and tasks[dep][1]['status'].lower() != 'done':
-                    add(file, number, 'dependency-status', f'{key} depends on {dep}, which is not Done.',
-                        'Reconcile readiness with actual prerequisite evidence; preserve gates.')
-        def cyclic(start):
-            stack, seen = list(graph[start]), set()
-            while stack:
-                item = stack.pop()
-                if item == start:
-                    return True
-                if item not in seen:
-                    seen.add(item)
-                    stack.extend(graph.get(item, []))
-            return False
-        for key in graph:
-            if cyclic(key):
-                add(file, tasks[key][0], 'dependency-cycle', f'Task {key} participates in a dependency cycle.',
-                    'Correct the plan within approved scope before executing dependent work.')
+        task_rows = 0
+        for ledger in ledger_tables(text):
+            task_rows += len(ledger['rows'])
+            check_ledger(ledger, file, add)
 
         fingerprints = 0
         # Evidence is optional and lives only beside results in STATE, never in a second database.
@@ -297,8 +353,8 @@ def inspect(root, records):
             except (KeyError, TypeError, ValueError, OSError):
                 add(file, number, 'invalid-evidence', 'Fingerprint evidence is malformed or cannot be inspected safely.',
                     'Review the evidence source; do not claim candidate freshness.', 'incomplete')
-        coverage.append(dict(file=file, local_links=checked_links, task_rows=len(tasks), fingerprints=fingerprints))
-    return dict(findings=findings, coverage=coverage,
+        coverage.append(dict(file=file, local_links=checked_links, task_rows=task_rows, fingerprints=fingerprints))
+    return dict(findings=findings, coverage=coverage, advisories=advisories,
                 limitations=['Selected files only; no recursive scan or automatic fixes.',
                              'Common Markdown subset; complex links/tables and prose require review.',
                              'No approval, behaviour, full freshness or completion certification.',
@@ -317,6 +373,9 @@ def main():
     if args.json:
         print(json.dumps(result, indent=2))
     else:
+        for note in result['advisories']:
+            print(f"{note['file']} [advisory/record-growth] {note['bytes']} of {note['limit']} bytes. "
+                  "Assess access and remaining headroom. Size alone never requires a move.")
         for f in result['findings']:
             print(f"{f['file']}:{f['line']} [{f['level']}/{f['code']}] {f['detail']} {f['correction']}")
         print(f"Inspected {len(result['coverage'])} records; {len(result['findings'])} findings. Semantic review still required.")
