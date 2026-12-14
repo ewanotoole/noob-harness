@@ -1,0 +1,781 @@
+{
+  "source": "e75ae0328d70ca08f35fb2b42603c0aeff5827c0",
+  "main": "69fbbc991772aee12887e5ef390f5c9371e83d95",
+  "files": {
+    ".agents/skills/add-feature/SKILL.md": {
+      "action": "retain",
+      "original": "3db9d4d00a965b5b0f8e8022980c73749be8a2b00817f1d4bfb6c0ce3b90ee09",
+      "starter": "3db9d4d00a965b5b0f8e8022980c73749be8a2b00817f1d4bfb6c0ce3b90ee09"
+    },
+    ".agents/skills/auto-build/SKILL.md": {
+      "action": "retain",
+      "original": "147701b745a7dbed471b9cb9501c7a4fa6047599cebfda571cdb015dd1df8f5c",
+      "starter": "147701b745a7dbed471b9cb9501c7a4fa6047599cebfda571cdb015dd1df8f5c"
+    },
+    ".agents/skills/build-next/SKILL.md": {
+      "action": "retain",
+      "original": "d13d2d9290f270665e3396d44af09ff0f33133c38ef51c141db3441d38a1ca3a",
+      "starter": "d13d2d9290f270665e3396d44af09ff0f33133c38ef51c141db3441d38a1ca3a"
+    },
+    ".agents/skills/build-next/references/completion.md": {
+      "action": "retain",
+      "original": "44c3767cd63ce6ac13bfda55d604203e82bfa0528a5cd81d25f19e3b6f71319b",
+      "starter": "44c3767cd63ce6ac13bfda55d604203e82bfa0528a5cd81d25f19e3b6f71319b"
+    },
+    ".agents/skills/build-next/references/entry.md": {
+      "action": "retain",
+      "original": "9e5185e10057378ad40395c0ae6ac6fe16d4053550a47f03f2ab222d7a796a03",
+      "starter": "9e5185e10057378ad40395c0ae6ac6fe16d4053550a47f03f2ab222d7a796a03"
+    },
+    ".agents/skills/build-next/references/planning.md": {
+      "action": "retain",
+      "original": "23ee30fa606441a471f8a609b606bb0df82b7ef5be5c0d47a6604d5e107e04cd",
+      "starter": "23ee30fa606441a471f8a609b606bb0df82b7ef5be5c0d47a6604d5e107e04cd"
+    },
+    ".agents/skills/build-next/references/specialists.md": {
+      "action": "retain",
+      "original": "4084f8dfeda7fd4e237643336273639868601cb664505127e13b0acd32ceffc6",
+      "starter": "4084f8dfeda7fd4e237643336273639868601cb664505127e13b0acd32ceffc6"
+    },
+    ".agents/skills/build-next/references/task.md": {
+      "action": "retain",
+      "original": "cf6b34470bd36613e1e19d8474b9b94a9293700108d39b0be5c3577784102f2d",
+      "starter": "cf6b34470bd36613e1e19d8474b9b94a9293700108d39b0be5c3577784102f2d"
+    },
+    ".agents/skills/build-next/references/work.md": {
+      "action": "retain",
+      "original": "e336f9979078a41a019df6cc33e41a52efb4065a758692c77da6d55424b4bf2d",
+      "starter": "e336f9979078a41a019df6cc33e41a52efb4065a758692c77da6d55424b4bf2d"
+    },
+    ".agents/skills/change-feature/SKILL.md": {
+      "action": "retain",
+      "original": "823b1459c8c9791871886ffc181d1f74e38b60460ed2b4c47b6add9790c884d8",
+      "starter": "823b1459c8c9791871886ffc181d1f74e38b60460ed2b4c47b6add9790c884d8"
+    },
+    ".agents/skills/check-harness/SKILL.md": {
+      "action": "retain",
+      "original": "8cd88630ef47173429ef40be5d3e63b13ba1c8857150289fe5656c6785a717ae",
+      "starter": "8cd88630ef47173429ef40be5d3e63b13ba1c8857150289fe5656c6785a717ae"
+    },
+    ".agents/skills/clean-harness/SKILL.md": {
+      "action": "retain",
+      "original": "396396ff670dfc3d86ecac3a57fbd4aa51a99e4f557b42b8115aeeb8ac7030d9",
+      "starter": "396396ff670dfc3d86ecac3a57fbd4aa51a99e4f557b42b8115aeeb8ac7030d9"
+    },
+    ".agents/skills/connect-pieces/SKILL.md": {
+      "action": "retain",
+      "original": "acdfabf15d4039a07867323773efd45f7380fbbc28c42828a6c0c829840338b6",
+      "starter": "acdfabf15d4039a07867323773efd45f7380fbbc28c42828a6c0c829840338b6"
+    },
+    ".agents/skills/fix-bug/SKILL.md": {
+      "action": "retain",
+      "original": "ba1708b85b9f4dd8e139a990fd71dfaf8b5a8783744116d90d14ce13278e6fd9",
+      "starter": "ba1708b85b9f4dd8e139a990fd71dfaf8b5a8783744116d90d14ce13278e6fd9"
+    },
+    ".agents/skills/go-live/SKILL.md": {
+      "action": "retain",
+      "original": "69bd3b245a3b3f592ccdb30b9196e097ae82ab9f214d85be28165319951fb4b6",
+      "starter": "69bd3b245a3b3f592ccdb30b9196e097ae82ab9f214d85be28165319951fb4b6"
+    },
+    ".agents/skills/harness-audit/SKILL.md": {
+      "action": "retain",
+      "original": "cf2008037c5d2b784349b6a814a2cc1c9d816f4a314774f8aa81441e1b1807d3",
+      "starter": "cf2008037c5d2b784349b6a814a2cc1c9d816f4a314774f8aa81441e1b1807d3"
+    },
+    ".agents/skills/health-check/SKILL.md": {
+      "action": "retain",
+      "original": "91d167b800c3bf60ed7f47e3cb0b62a54783a109aa407cda34dbd846fdced334",
+      "starter": "91d167b800c3bf60ed7f47e3cb0b62a54783a109aa407cda34dbd846fdced334"
+    },
+    ".agents/skills/maintenance-check/SKILL.md": {
+      "action": "retain",
+      "original": "10a22f52ac77ad369954ea7e32234437f17937477354f62483de69c5fc55b8b0",
+      "starter": "10a22f52ac77ad369954ea7e32234437f17937477354f62483de69c5fc55b8b0"
+    },
+    ".agents/skills/milestone-review/SKILL.md": {
+      "action": "retain",
+      "original": "e24bc282a67f646caea79f2113f18014faa9a2672b0bb2be1c7aea069e574cea",
+      "starter": "e24bc282a67f646caea79f2113f18014faa9a2672b0bb2be1c7aea069e574cea"
+    },
+    ".agents/skills/plan-project/SKILL.md": {
+      "action": "retain",
+      "original": "233bb4167356d05bb9bbf06b07a48be2e86498952b6100fcd19c90bff6d50a61",
+      "starter": "233bb4167356d05bb9bbf06b07a48be2e86498952b6100fcd19c90bff6d50a61"
+    },
+    ".agents/skills/show-dashboard/SKILL.md": {
+      "action": "retain",
+      "original": "8f38b9ad0c338e53385a642127c4c6c4f09548d0859b5486c408ddf2986b63c1",
+      "starter": "8f38b9ad0c338e53385a642127c4c6c4f09548d0859b5486c408ddf2986b63c1"
+    },
+    ".agents/skills/status-report/SKILL.md": {
+      "action": "retain",
+      "original": "10b12eeaee28f246b5605837091e9c91da89a38d7e10a4943084167b3e112188",
+      "starter": "10b12eeaee28f246b5605837091e9c91da89a38d7e10a4943084167b3e112188"
+    },
+    ".gitignore": {
+      "action": "retain",
+      "original": "a074353bdb22a71b4b1a700e412257556a34f263cf833fa1ace679d23434c25d",
+      "starter": "a074353bdb22a71b4b1a700e412257556a34f263cf833fa1ace679d23434c25d"
+    },
+    "AGENTS.md": {
+      "action": "retain",
+      "original": "9c6f2b435ebf0ec251c777a044aece5df3e59e249cb9cb015ec8c301fac319b4",
+      "starter": "9c6f2b435ebf0ec251c777a044aece5df3e59e249cb9cb015ec8c301fac319b4"
+    },
+    "DECISION_BRIEF.md": {
+      "action": "use reviewed neutral starter content",
+      "original": "56ae76e78a30f5c398242387d7be5d15b8b69609c9cd18adcf1d2fc7c19cfaff",
+      "starter": "7a0e2581099998cdc8f74386b98a2a29197235009080b72997b5a5040ca62461"
+    },
+    "HANDOVER.md": {
+      "action": "use reviewed neutral starter content",
+      "original": "e70881e96d1d42c1daa4c6ffc3dfe9508f9638b0b8a5f7ba574ced14e2fc93fd",
+      "starter": "6c1c8a00a6abab91ae8a4f98f598b2f519702db51cba54ed20c37a09a762405f"
+    },
+    "LITE_TRIAL.md": {
+      "action": "retain",
+      "original": "92db1fae050df60a1f24e3eabd8a3731520ea0ecb29c0dcf205e85a2ba05f6dd",
+      "starter": "92db1fae050df60a1f24e3eabd8a3731520ea0ecb29c0dcf205e85a2ba05f6dd"
+    },
+    "ORCHESTRATION_BOLT-ON.md": {
+      "action": "retain",
+      "original": "329a844e0dfd4008afb8ba35178cdc08fca04a3d3f873795dc73ed5087f56881",
+      "starter": "329a844e0dfd4008afb8ba35178cdc08fca04a3d3f873795dc73ed5087f56881"
+    },
+    "Open dashboard.cmd": {
+      "action": "retain",
+      "original": "fce45bd2dd38d83284d1738d0156c373c05e436857301ed81820f428eaa37666",
+      "starter": "fce45bd2dd38d83284d1738d0156c373c05e436857301ed81820f428eaa37666"
+    },
+    "PROJECT_RULES.md": {
+      "action": "use reviewed neutral starter content",
+      "original": "58efd54153c153d8b9b5972e49037466cbf7b6e3962a2aab81acd56a26bea29d",
+      "starter": "c59378fa3cc4838781156c33d91a73c25a981af12f3daf390d9ee0dba4fc883f"
+    },
+    "PROMPTS.md": {
+      "action": "normalise LF",
+      "original": "122f88b21acd4c4ac8751471c81cb4dfbf07e6027f7eeeaed3c72a3a41a2cd1b",
+      "starter": "6b376495342abbc55b81f5effd0430a6071174a11d809278aef007d099850565"
+    },
+    "README.md": {
+      "action": "retain",
+      "original": "7b5f4ef343a81b58c733f68b37fc087fadb1885aac4fc9648ef686f763aa4c6c",
+      "starter": "7b5f4ef343a81b58c733f68b37fc087fadb1885aac4fc9648ef686f763aa4c6c"
+    },
+    "ROADMAP.md": {
+      "action": "use reviewed neutral starter content",
+      "original": "e0f0eb7aa05901555f49c49f462d1be73a1b34b4fbdcf857724f7de7b0f6c2ae",
+      "starter": "7f3c5755d368bb6bd13a16e0b6cfb0d77e7811a08c40bfb12cfa6dbda6a70d18"
+    },
+    "SETUP_CHECK.md": {
+      "action": "normalise LF",
+      "original": "f17e2da39c2aec9f332d843d7479cb488c812fd5e6b72343af68becef61b57ae",
+      "starter": "07c17d42ecb8af7b36fe5522c2f287c72103a1db555c8473c22a986ed71ddcfb"
+    },
+    "STATUS.md": {
+      "action": "use reviewed neutral starter content",
+      "original": "9b1022611d01474c01b98a1d3eb7d644ae0bbbdd94ff3e0160c2d53a043a7361",
+      "starter": "5110dce40ddd649731e6b308ff6744d4e0e8e1c78a74da3b9797a2a28477f920"
+    },
+    "TECH_STACK.md": {
+      "action": "retain",
+      "original": "38e8238c1b2e4f0e629d63bf0fac54fd901d44f1870d731e24e99bc8865cc350",
+      "starter": "38e8238c1b2e4f0e629d63bf0fac54fd901d44f1870d731e24e99bc8865cc350"
+    },
+    "TESTING_STRATEGY.md": {
+      "action": "retain",
+      "original": "5ce67393fab72393b1a10fc0b438f093b7cdea7b499fd4a17d17fcebd08bed3e",
+      "starter": "5ce67393fab72393b1a10fc0b438f093b7cdea7b499fd4a17d17fcebd08bed3e"
+    },
+    "dashboard.html": {
+      "action": "retain",
+      "original": "1fbb52d3f1d93bdbbe99b0501437534e3c53618b99ce35115e84abfce3093564",
+      "starter": "1fbb52d3f1d93bdbbe99b0501437534e3c53618b99ce35115e84abfce3093564"
+    },
+    "dashboard.py": {
+      "action": "retain",
+      "original": "2ca60dd6576976e2d983d1050251666dffb55b913d0d451f979026ec6d3c97e3",
+      "starter": "2ca60dd6576976e2d983d1050251666dffb55b913d0d451f979026ec6d3c97e3"
+    },
+    "docs/architecture/ARCHITECTURE.md": {
+      "action": "retain",
+      "original": "652767800eea81fb2c327f0aa16eaadeeda10b94d49fbe798bd74dd799ef7152",
+      "starter": "652767800eea81fb2c327f0aa16eaadeeda10b94d49fbe798bd74dd799ef7152"
+    },
+    "docs/architecture/decisions/.gitkeep": {
+      "action": "retain",
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/contracts/.gitkeep": {
+      "action": "retain",
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/decisions/.gitkeep": {
+      "action": "retain",
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/decisions/DB-047-auto-build-context-stop.md": {
+      "action": "omit from export only",
+      "original": "2a1a32520d4551dceadec925ef3a86f3b169d63ae260098e38e20b621b2a6181",
+      "starter": null
+    },
+    "docs/decisions/DB-048-plan-navigation.md": {
+      "action": "omit from export only",
+      "original": "c961f0ec4028704218284b656ca8bb6e8a6b6902216be09b4934a2e5ecb0dece",
+      "starter": null
+    },
+    "docs/decisions/DB-049-document-maintenance.md": {
+      "action": "omit from export only",
+      "original": "f88d7c1a849db1eed2603638066cc7fa0a57fb1f73e49add3db48deba095837e",
+      "starter": null
+    },
+    "docs/decisions/DB-050-source-backup-repair.md": {
+      "action": "omit from export only",
+      "original": "f1aad6da837f4cb31be42b12c30037003e0b673cd4b8f0affd51c3205e2632e7",
+      "starter": null
+    },
+    "docs/decisions/DB-051-harness-only-records.md": {
+      "action": "omit from export only",
+      "original": "a04cd00fc5cd11bd3f6fec9926ee4e563e5e9ebcfbe174214b946f50867ee62f",
+      "starter": null
+    },
+    "docs/decisions/DB-052-proportionate-verification.md": {
+      "action": "omit from export only",
+      "original": "2c3726095a971a3654aad13b58bcece2c44881c38928c09a3f1529590b8f8008",
+      "starter": null
+    },
+    "docs/decisions/DB-053-clean-starter-upload.md": {
+      "action": "omit from export only",
+      "original": "08b7b8e304f662f4bb64c4654b6d8f996e81ab348ddaf50ea7bdd79911bbe07f",
+      "starter": null
+    },
+    "docs/decisions/DB-054-inherited-prerequisites.md": {
+      "action": "omit from export only",
+      "original": "e70d83124ec4430d3668cfced3054cedb9b470f56259302044c5fd99efff5171",
+      "starter": null
+    },
+    "docs/decisions/DB-055-auto-build-progression.md": {
+      "action": "omit from export only",
+      "original": "b1e5eb576ddfae84bfd7ac4fe019a8ed510c1d886c71270d387725776a4830de",
+      "starter": null
+    },
+    "docs/decisions/DB-056-auto-build-pending-permission.md": {
+      "action": "omit from export only",
+      "original": "12b40f2acac1f5a51a5e85f2d89a3e3942aa7db6bc8eec3e8167c1ee53ee5324",
+      "starter": null
+    },
+    "docs/decisions/DB-057-astra-model-pin.md": {
+      "action": "omit from export only",
+      "original": "e9b0db893e23dbef2947b69a3512ffa7dcdff8a3b150d0630e07110c4d609108",
+      "starter": null
+    },
+    "docs/decisions/DB-058-build-routing.md": {
+      "action": "omit from export only",
+      "original": "9e7c75fc0b19a06b251e7d0b344770ca6229ad300cbf92e477dfc7b2dc722467",
+      "starter": null
+    },
+    "docs/decisions/DB-059-planning-transitions.md": {
+      "action": "omit from export only",
+      "original": "982df2b31d1abc2ee780c2e3d433715c3c233ddc491f6f23eee67457b1674775",
+      "starter": null
+    },
+    "docs/decisions/DB-060-decision-consequences.md": {
+      "action": "omit from export only",
+      "original": "cbfa0f2a19a4d5f35107d9e12858c91cbdf57723d79ae2d0166e12518b7657dc",
+      "starter": null
+    },
+    "docs/decisions/DB-061-internal-routing.md": {
+      "action": "omit from export only",
+      "original": "2f12533d826c77937739a4f708a780fa6684a1385d11a34418a01ad340b7dbb1",
+      "starter": null
+    },
+    "docs/decisions/DB-062-health-navigation.md": {
+      "action": "omit from export only",
+      "original": "55c38b5627127ec1baa6dd5fefa62b86d9037a27992b56c30ac2dda817a36304",
+      "starter": null
+    },
+    "docs/decisions/DB-063-concise-approvals.md": {
+      "action": "omit from export only",
+      "original": "ba12b3ad016708344a6ce0f15138acb9675ed1f780e2fb4c20951038198d4be7",
+      "starter": null
+    },
+    "docs/decisions/DB-064-cumulative-effort.md": {
+      "action": "omit from export only",
+      "original": "aae34690ef3d93e5e3c92f3815c4b2b6d4bbe3ff7c89110472b15234818bbadd",
+      "starter": null
+    },
+    "docs/decisions/DB-065-milestone-review.md": {
+      "action": "omit from export only",
+      "original": "4950780d7f6fedb3d6d777bd0ae0e1fa6a46971d925e8846cc8bb4fb34aa317c",
+      "starter": null
+    },
+    "docs/decisions/DB-066-proportionate-verification.md": {
+      "action": "omit from export only",
+      "original": "2c0a88f18c923b2b5b3870e8b9bb4768829ccaa1479afd4578bccf81de1d8da1",
+      "starter": null
+    },
+    "docs/decisions/DB-067-review-evidence.md": {
+      "action": "omit from export only",
+      "original": "4c9953021c3daf7f80e3c99a9a96372595a7ac7499b1b349b27407467b775945",
+      "starter": null
+    },
+    "docs/decisions/DB-068-attended-automation.md": {
+      "action": "omit from export only",
+      "original": "3494dbe80d20538fbc0f236ff2d026a528de54b8761ee56d1d76a32219f4a7c6",
+      "starter": null
+    },
+    "docs/decisions/DB-069-post-build-backup.md": {
+      "action": "omit from export only",
+      "original": "add08f986b3f295693c663fe9036979fdf6371fb737bddc5518b458c6d7c4ee6",
+      "starter": null
+    },
+    "docs/decisions/DB-070-engineering-judgement.md": {
+      "action": "omit from export only",
+      "original": "f69f93fd7bf19535d9b8aa5ef244fa30283fe538d73c3c9c31cfc64851ae9d8a",
+      "starter": null
+    },
+    "docs/decisions/DB-071-post-run-extension.md": {
+      "action": "omit from export only",
+      "original": "b60bad57b2d8f2dc1fa36cdc1c6afe9166dc89d22ae2d96ead843181c26c62cd",
+      "starter": null
+    },
+    "docs/decisions/DB-072-proportionality.md": {
+      "action": "omit from export only",
+      "original": "a35f36387ca9137692487b7be4d4fe6c91a72526dd5e6b5ca396aadbfa3c4c34",
+      "starter": null
+    },
+    "docs/decisions/DB-073-upload-160.md": {
+      "action": "omit from export only",
+      "original": "2f53bd1372ae0c506db265583510b8d22426843f166db120aa90e41b3ee0e13c",
+      "starter": null
+    },
+    "docs/decisions/DB-074-publish-starter.md": {
+      "action": "omit from export only",
+      "original": "48da9dba652d4045ce95a1d89dc641100e876b75fa231867aea486bc19a1c8f6",
+      "starter": null
+    },
+    "docs/decisions/DB-075-delivery-and-records.md": {
+      "action": "omit from export only",
+      "original": "84eee1d28982edf96379632ce65315c4baf2fb45b5c1f99722d3c29aad02f8bb",
+      "starter": null
+    },
+    "docs/decisions/README.md": {
+      "action": "retain",
+      "original": "fc8d850dc86ab13bca8b76ead89ea09c8c490b83166145705e6337513bc18690",
+      "starter": "fc8d850dc86ab13bca8b76ead89ea09c8c490b83166145705e6337513bc18690"
+    },
+    "docs/maintenance/DB-050-COMMIT_MAP.md": {
+      "action": "omit from export only",
+      "original": "0de26fc1e6c963c558d1ee600c612cb91f01cc8647faebf73f77c7c7bf0f1758",
+      "starter": null
+    },
+    "docs/maintenance/auto-build-context-stop.md": {
+      "action": "omit from export only",
+      "original": "64692493e0c8c36988f0cd2b84e91ee3af52a4d82d3f716bd5afb59e7dd4618a",
+      "starter": null
+    },
+    "docs/maintenance/clean-starter-160.json": {
+      "action": "omit from export only",
+      "original": "f94116eba4015b8dae6c4b644d3eb37a3eace6fe23f4a90629229c5526ffb07b",
+      "starter": null
+    },
+    "docs/maintenance/clean-starter-20261211.json": {
+      "action": "omit from export only",
+      "original": "7adba7d1e6efbead40c71d05bb427106025b222579dfec47a44d614abce18777",
+      "starter": null
+    },
+    "docs/maintenance/clean-starter-20261211.md": {
+      "action": "omit from export only",
+      "original": "b5b0db02044bef04b4bc5d219d2b9d0231cf0cf76e1bcd919752721b221b7caf",
+      "starter": null
+    },
+    "docs/maintenance/review-20261211.md": {
+      "action": "omit from export only",
+      "original": "df44e9dceb981e7855d00a7dc290347f0de07f7781b3c622f171f49c2e76618d",
+      "starter": null
+    },
+    "docs/requirements/.gitkeep": {
+      "action": "retain",
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "harness/01-authority.md": {
+      "action": "retain",
+      "original": "188a53452b3934cca4f6171e9768f985fe48b26813fc6ef52458320efe8de6b8",
+      "starter": "188a53452b3934cca4f6171e9768f985fe48b26813fc6ef52458320efe8de6b8"
+    },
+    "harness/02-documentation.md": {
+      "action": "retain",
+      "original": "9c04f940207964d75bb1bba83cee53eebb9f5087f7f54228f98a47a2f2521077",
+      "starter": "9c04f940207964d75bb1bba83cee53eebb9f5087f7f54228f98a47a2f2521077"
+    },
+    "harness/03-approvals.md": {
+      "action": "retain",
+      "original": "55dddbb59c6ab388958203910f94aa158200fb30db68120ce3264175196dd47a",
+      "starter": "55dddbb59c6ab388958203910f94aa158200fb30db68120ce3264175196dd47a"
+    },
+    "harness/04-operating-model.md": {
+      "action": "normalise LF",
+      "original": "60a01bc960f79bb5f370e4c50b1dd644483e7ab682a43605a2a63d6834f20c44",
+      "starter": "f20073eccdd2f00b72d79011db5e7267978e11cfe9424b4a96d06fd4ec8bb803"
+    },
+    "harness/05-records.md": {
+      "action": "retain",
+      "original": "fe259279b26666721728c40ce33a7d3a3601064a869190785cd94d0ecdb919cc",
+      "starter": "fe259279b26666721728c40ce33a7d3a3601064a869190785cd94d0ecdb919cc"
+    },
+    "harness/06-requirements.md": {
+      "action": "retain",
+      "original": "686a602701a23b685d19efeedac470285e045227f59d66f385a865b53f596240",
+      "starter": "686a602701a23b685d19efeedac470285e045227f59d66f385a865b53f596240"
+    },
+    "harness/07-changes.md": {
+      "action": "retain",
+      "original": "a4041566e1f7409203b0f53d2b81cc59fd0416474bbae0d4579bb64669fe9b9e",
+      "starter": "a4041566e1f7409203b0f53d2b81cc59fd0416474bbae0d4579bb64669fe9b9e"
+    },
+    "harness/08-modules.md": {
+      "action": "retain",
+      "original": "59d9f2db3ef1be2db92a54e673e44b3c6d6d8f9e1727d979fac7e77e0a0015d9",
+      "starter": "59d9f2db3ef1be2db92a54e673e44b3c6d6d8f9e1727d979fac7e77e0a0015d9"
+    },
+    "harness/09-completion.md": {
+      "action": "retain",
+      "original": "26a591b8efbaffacb965f3eaeecccc6ccb208feba82a78360009b5474cf5e12b",
+      "starter": "26a591b8efbaffacb965f3eaeecccc6ccb208feba82a78360009b5474cf5e12b"
+    },
+    "harness/10-autonomy.md": {
+      "action": "retain",
+      "original": "7074a0ead11577fd76acc40cfa71c75a4bb24d1859da670986edc9251b912403",
+      "starter": "7074a0ead11577fd76acc40cfa71c75a4bb24d1859da670986edc9251b912403"
+    },
+    "harness/11-spending.md": {
+      "action": "retain",
+      "original": "6fa3329adfb4921cb9677e50731048cafffed187c9416ba51e98115960ba51ac",
+      "starter": "6fa3329adfb4921cb9677e50731048cafffed187c9416ba51e98115960ba51ac"
+    },
+    "harness/12-recovery.md": {
+      "action": "retain",
+      "original": "ea757cd525d65a7c7ff493655f27c3afb5ff85724604e72c9b6fe9e6e290bb23",
+      "starter": "ea757cd525d65a7c7ff493655f27c3afb5ff85724604e72c9b6fe9e6e290bb23"
+    },
+    "harness/13-debugging.md": {
+      "action": "retain",
+      "original": "3055c7894eb55ded1a6b90e366e4998649a88de96d360944a27a374965d874d2",
+      "starter": "3055c7894eb55ded1a6b90e366e4998649a88de96d360944a27a374965d874d2"
+    },
+    "harness/14-integration.md": {
+      "action": "retain",
+      "original": "cd4e976328e6ef64438e88f038f14c0f5e62f7452028f7be09457a6c7a798f46",
+      "starter": "cd4e976328e6ef64438e88f038f14c0f5e62f7452028f7be09457a6c7a798f46"
+    },
+    "harness/15-security.md": {
+      "action": "retain",
+      "original": "1028b7a9bb0bed6449fb102323fd9ce65d26b9d5d6ad7f6d2dbbd8a506d1f91e",
+      "starter": "1028b7a9bb0bed6449fb102323fd9ce65d26b9d5d6ad7f6d2dbbd8a506d1f91e"
+    },
+    "harness/16-sessions.md": {
+      "action": "retain",
+      "original": "be7f5aa69d4e1d00a1cf29475456ece5b26e7376d43d15b62b3740104fddb23e",
+      "starter": "be7f5aa69d4e1d00a1cf29475456ece5b26e7376d43d15b62b3740104fddb23e"
+    },
+    "harness/17-communication.md": {
+      "action": "retain",
+      "original": "f0a90561a0ada336f1ba5bb2de4d55c20a23f57ae30ea9d3f5c62104d4d16104",
+      "starter": "f0a90561a0ada336f1ba5bb2de4d55c20a23f57ae30ea9d3f5c62104d4d16104"
+    },
+    "harness/18-model-selection.md": {
+      "action": "normalise LF",
+      "original": "4abbe131e50959650487ebefdff2b14fe16a79523942be09abb485ed92407a82",
+      "starter": "067d245b1e39f349f7d22356723781c2578bf87b01850b46df4a09eb85f373d1"
+    },
+    "harness/CHANGELOG.md": {
+      "action": "use reviewed neutral starter content",
+      "original": "273c77c26cad6dd88c47988288cd43abbdd4d9d454077bf7a06f6ec4e4a10d11",
+      "starter": "9f87b176051ac1a01b097fa925a38130366f8c95f2e25f53441b5cbf232a85d7"
+    },
+    "harness/LOADING.md": {
+      "action": "retain",
+      "original": "59bcf57558cd7b673d4674b45ee59cd0ecbbb8f5df7a86efbc8cf615524fcc82",
+      "starter": "59bcf57558cd7b673d4674b45ee59cd0ecbbb8f5df7a86efbc8cf615524fcc82"
+    },
+    "harness/MILESTONE_REVIEW.md": {
+      "action": "retain",
+      "original": "a72bbb447ef480f715797d36af7e0f02a9552d61160f6d76c48dc0f3e55d97eb",
+      "starter": "a72bbb447ef480f715797d36af7e0f02a9552d61160f6d76c48dc0f3e55d97eb"
+    },
+    "harness/RECORD_VALIDATION.md": {
+      "action": "retain",
+      "original": "5106e7bf7538b66e8f247569daf99b1b4447a747d05c45acb969bf18cacd82b0",
+      "starter": "5106e7bf7538b66e8f247569daf99b1b4447a747d05c45acb969bf18cacd82b0"
+    },
+    "harness/context_guard.py": {
+      "action": "retain",
+      "original": "6f46c28986bda08a0c710ad84de59d0d9c7f0a08fc66a9412a5800a3a0bde2e9",
+      "starter": "6f46c28986bda08a0c710ad84de59d0d9c7f0a08fc66a9412a5800a3a0bde2e9"
+    },
+    "harness/milestone_review_guard.py": {
+      "action": "retain",
+      "original": "d37628a4bcb7431616c90d3f3095d1dc34f08b06a1e070fa4032569d8a24e5ab",
+      "starter": "d37628a4bcb7431616c90d3f3095d1dc34f08b06a1e070fa4032569d8a24e5ab"
+    },
+    "harness/tests/test_context_guard.py": {
+      "action": "retain",
+      "original": "0de51108f4220eef470c84b3620503274b9945c9b96d06560ac1b87f66cfdc50",
+      "starter": "0de51108f4220eef470c84b3620503274b9945c9b96d06560ac1b87f66cfdc50"
+    },
+    "harness/tests/test_delivery_records.py": {
+      "action": "retain",
+      "original": "33a963629035403b9484c84c10e071ccd6ee36fcaafd5b7aedf3283993719187",
+      "starter": "33a963629035403b9484c84c10e071ccd6ee36fcaafd5b7aedf3283993719187"
+    },
+    "harness/tests/test_milestone_review.py": {
+      "action": "retain",
+      "original": "a629248e3e7c732c15e64cd7cbd278c9e7bb72be1b014c2c0784e4b7b6e10e7d",
+      "starter": "a629248e3e7c732c15e64cd7cbd278c9e7bb72be1b014c2c0784e4b7b6e10e7d"
+    },
+    "harness/tests/test_validate_records.py": {
+      "action": "retain",
+      "original": "a76efee672ea0ec23d4e4b97f5666946ff1d1db89928017e12d622789e2a4326",
+      "starter": "a76efee672ea0ec23d4e4b97f5666946ff1d1db89928017e12d622789e2a4326"
+    },
+    "harness/validate_records.py": {
+      "action": "retain",
+      "original": "7439326b8dfe643c9cd252f5b8b795c0bc908056e5faeef185a621a0f93a401e",
+      "starter": "7439326b8dfe643c9cd252f5b8b795c0bc908056e5faeef185a621a0f93a401e"
+    },
+    "modules/.gitkeep": {
+      "action": "retain",
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "modules/auto-build-context-stop/IMPLEMENTATION_PLAN.md": {
+      "action": "omit from export only",
+      "original": "09b3cea1e5944f9b05fa3f717aabe6243ec65a8c0f9f500700f641f058366924",
+      "starter": null
+    },
+    "modules/auto-build-context-stop/REPORT.md": {
+      "action": "omit from export only",
+      "original": "11f715096b81360825c35266107deeead1666670a64f6cbaffb82a891f69812b",
+      "starter": null
+    },
+    "modules/auto-build-context-stop/SPEC.md": {
+      "action": "omit from export only",
+      "original": "52d3ccf723a2370508ffa6a024c250e3f1f3b345dac09ea65e2ee4bc457fddf2",
+      "starter": null
+    },
+    "modules/auto-build-context-stop/STATE.md": {
+      "action": "omit from export only",
+      "original": "0d9bf3ec47eb5e47de53ef57086e1e9da3f31608a9d78ce7e9dbb3c95847893e",
+      "starter": null
+    },
+    "modules/auto-build-progression/GATE_REGRESSION.md": {
+      "action": "omit from export only",
+      "original": "c7c42b5582e838c143ebb0b0c49656e9b26882d3491acf8530a28845fc4a0343",
+      "starter": null
+    },
+    "modules/auto-build-progression/IMPLEMENTATION_PLAN.md": {
+      "action": "omit from export only",
+      "original": "2c7f74af3d5efd349431a2dbf77b2ff65c886751b87c2a8610e63ac887c4e70c",
+      "starter": null
+    },
+    "modules/auto-build-progression/INTERNAL_ROUTING_REPORT.md": {
+      "action": "omit from export only",
+      "original": "97054f4e1406bd90fadccbac22bdb583dc63700c7eec32642ecb3866b424ddec",
+      "starter": null
+    },
+    "modules/auto-build-progression/PROPOSAL.md": {
+      "action": "omit from export only",
+      "original": "164e0b9a904dbd976fe4ff4c152b61d6664b719cfce978bbb7a00aaf13d0328c",
+      "starter": null
+    },
+    "modules/auto-build-progression/REPORT.md": {
+      "action": "omit from export only",
+      "original": "0c11a02317a896f438e376a0bc299b98866ef42ccee6a55763ae57dc50a767fa",
+      "starter": null
+    },
+    "modules/auto-build-progression/STATE.md": {
+      "action": "omit from export only",
+      "original": "20b25fce436da85528918f4cd1b32fb92498ad513ad22cb30d57c121a9d4741d",
+      "starter": null
+    },
+    "modules/auto-build-progression/STEP_TRANSITIONS.md": {
+      "action": "omit from export only",
+      "original": "87f916ea90a89c4a15f1677dd1718a23edc358da484f0bee1de48cd1b79cb101",
+      "starter": null
+    },
+    "modules/document-maintenance/DECISION_REPORT.md": {
+      "action": "omit from export only",
+      "original": "64de36a3486b7d0456ba9238e4bfb64a855045ce109cb56c7a17cd58edeed51d",
+      "starter": null
+    },
+    "modules/document-maintenance/HEALTH_NAVIGATION_REPORT.md": {
+      "action": "omit from export only",
+      "original": "9725efa619b56115d6fc0378f8a7370f58a38cda6acee76995ab10769c99be01",
+      "starter": null
+    },
+    "modules/document-maintenance/IMPLEMENTATION_PLAN.md": {
+      "action": "omit from export only",
+      "original": "dbf103c04e86be28ed1173091760461e3aa1dd405fb921d1dc2a2f98ce89dbe4",
+      "starter": null
+    },
+    "modules/document-maintenance/MODEL_PIN_PLAN.md": {
+      "action": "omit from export only",
+      "original": "869b55bda974c7706197a739a4487f466fc6f49e5c4dfebd8d48976d44cfc42a",
+      "starter": null
+    },
+    "modules/document-maintenance/MODEL_PIN_REPORT.md": {
+      "action": "omit from export only",
+      "original": "3f45271b0fd5a44120d8d6186e1d524d7220154f7f428311cb02ff49458d32f2",
+      "starter": null
+    },
+    "modules/document-maintenance/REPORT.md": {
+      "action": "omit from export only",
+      "original": "c3a00ec18dbd35ee2c5bdec2db5917039581f2460cefaff7d06315f239b6bae4",
+      "starter": null
+    },
+    "modules/document-maintenance/SPEC.md": {
+      "action": "omit from export only",
+      "original": "2bac57c4bc0e00b4f2431bef047c0e973fe15e2c92c0d865278f6762cedd1ef6",
+      "starter": null
+    },
+    "modules/document-maintenance/STATE.md": {
+      "action": "omit from export only",
+      "original": "bb5b0d3851315f3812887f5192a26951483cd36bce5bb06c7a620955040ab25e",
+      "starter": null
+    },
+    "modules/mealmind-context-installation/STATE.md": {
+      "action": "omit from export only",
+      "original": "615fa881c63ff628f669912d6d0c79495640853b1c9e8282386075cfad0849b0",
+      "starter": null
+    },
+    "modules/plan-navigation/IMPLEMENTATION_PLAN.md": {
+      "action": "omit from export only",
+      "original": "0898e6c30853492194fe893c12b95e5ecf648ebb92490fa46ff500c217351596",
+      "starter": null
+    },
+    "modules/plan-navigation/REPORT.md": {
+      "action": "omit from export only",
+      "original": "fd720ef6f80917f07fadf00bf8bf1a22468f34564d0567c691928d69ca18e471",
+      "starter": null
+    },
+    "modules/plan-navigation/SPEC.md": {
+      "action": "omit from export only",
+      "original": "8bff901f5a77862f9f94289876c6a412e0b8818e3d5a57e32a0ec4e98406887e",
+      "starter": null
+    },
+    "modules/plan-navigation/STATE.md": {
+      "action": "omit from export only",
+      "original": "3759b8d43e6c469c771fe726d7f97c16b5abebfbbb14d20ad836cda5097a7e92",
+      "starter": null
+    },
+    "modules/proportionate-verification/IMPLEMENTATION_PLAN.md": {
+      "action": "omit from export only",
+      "original": "3d236cc514c3359d1fee57a8b0ee7bdf37f94f8751760a3415f0c09e7b6d766c",
+      "starter": null
+    },
+    "modules/proportionate-verification/INHERITED_PREREQUISITES.md": {
+      "action": "omit from export only",
+      "original": "a2f72497feaa7e99090fea35c3afd1e0cb21c44a221d2ddf2d89d3a3aa5a930c",
+      "starter": null
+    },
+    "modules/proportionate-verification/REPORT.md": {
+      "action": "omit from export only",
+      "original": "7b3f17371100ab6c3ff7d29e03e37c293e49a127d544461f8358d6b12bb8b469",
+      "starter": null
+    },
+    "modules/proportionate-verification/REPORT_DB054.md": {
+      "action": "omit from export only",
+      "original": "6c38ec43e61264efa9ebfb27bf4e14c854af6c9eb1347c904f5297713bdc120e",
+      "starter": null
+    },
+    "modules/proportionate-verification/STATE.md": {
+      "action": "omit from export only",
+      "original": "1ca8d0515aca2b77c801b9ec978ee6ce9abb6a319c4b6d9de61d9eb7936759e5",
+      "starter": null
+    },
+    "src/.gitkeep": {
+      "action": "retain",
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "templates/ADR.md": {
+      "action": "retain",
+      "original": "c449ecca9784f37393a1de9930d44c814f5d17bdb8f0df26393f23a6a8c62424",
+      "starter": "c449ecca9784f37393a1de9930d44c814f5d17bdb8f0df26393f23a6a8c62424"
+    },
+    "templates/CONTRACT.md": {
+      "action": "retain",
+      "original": "fe548dde889f024e87614eb5ef80745aba5b0d98116027b562fd75f7420fe8b4",
+      "starter": "fe548dde889f024e87614eb5ef80745aba5b0d98116027b562fd75f7420fe8b4"
+    },
+    "templates/DECISION_BRIEF.md": {
+      "action": "retain",
+      "original": "8a15ff4014a3cfa8a3286a0bdbd1b5c07d6acbdf91aed841ba7fe5db91bdecb7",
+      "starter": "8a15ff4014a3cfa8a3286a0bdbd1b5c07d6acbdf91aed841ba7fe5db91bdecb7"
+    },
+    "templates/DECISION_BRIEF_NONE.md": {
+      "action": "retain",
+      "original": "7a0e2581099998cdc8f74386b98a2a29197235009080b72997b5a5040ca62461",
+      "starter": "7a0e2581099998cdc8f74386b98a2a29197235009080b72997b5a5040ca62461"
+    },
+    "templates/HARNESS_INSTALLATION.md": {
+      "action": "retain",
+      "original": "89d69128be40248c3e832bd9ca4b6b34ac347b250fca10c07a590a995d72e38a",
+      "starter": "89d69128be40248c3e832bd9ca4b6b34ac347b250fca10c07a590a995d72e38a"
+    },
+    "templates/IMPLEMENTATION_PLAN.md": {
+      "action": "retain",
+      "original": "3682a198e5490ffac08e75ab60c608189f7a616135e42d99851949a7c149fd5b",
+      "starter": "3682a198e5490ffac08e75ab60c608189f7a616135e42d99851949a7c149fd5b"
+    },
+    "templates/MAINTENANCE.md": {
+      "action": "retain",
+      "original": "867aae0c173193a8320bc68c6c1c9f83533f709fe781ab37185247e020aea4ef",
+      "starter": "867aae0c173193a8320bc68c6c1c9f83533f709fe781ab37185247e020aea4ef"
+    },
+    "templates/MODULE_REPORT.md": {
+      "action": "retain",
+      "original": "378556e38e13dc4278a775e98287604124fa5db8b0319006ba66e5ebb971bcf5",
+      "starter": "378556e38e13dc4278a775e98287604124fa5db8b0319006ba66e5ebb971bcf5"
+    },
+    "templates/MODULE_SPEC.md": {
+      "action": "retain",
+      "original": "3a70deb75ddef51d5e4fe25a4812e6d75229d24364972376791d0489e098bd09",
+      "starter": "3a70deb75ddef51d5e4fe25a4812e6d75229d24364972376791d0489e098bd09"
+    },
+    "templates/MODULE_STATE.md": {
+      "action": "retain",
+      "original": "782286e79d06a3579bf329f4054f4b0ca23bafebac37f51c9f769d9018fc1d5b",
+      "starter": "782286e79d06a3579bf329f4054f4b0ca23bafebac37f51c9f769d9018fc1d5b"
+    },
+    "templates/OWNER_GUIDE.md": {
+      "action": "retain",
+      "original": "3a323f8983d0543e3ff8e7913f6470b9dff86284e592b5f636836712f577a86c",
+      "starter": "3a323f8983d0543e3ff8e7913f6470b9dff86284e592b5f636836712f577a86c"
+    },
+    "templates/REQUIREMENTS.md": {
+      "action": "retain",
+      "original": "4fb4ad677fad73fe823ad9ad712bf85e7606675977386886a377a4d1faedf8dc",
+      "starter": "4fb4ad677fad73fe823ad9ad712bf85e7606675977386886a377a4d1faedf8dc"
+    },
+    "tests/end-to-end/.gitkeep": {
+      "action": "retain",
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/integration/.gitkeep": {
+      "action": "retain",
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tests/unit/.gitkeep": {
+      "action": "retain",
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "starter": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

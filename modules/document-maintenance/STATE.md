@@ -18,6 +18,8 @@
 
 **Preservation.** Scope the export from the prior verified default tree with the reviewed reusable changes. Retain the development workspace and its decision history intact. Recover each original using `git show <preservation-parent>:<path>` and the recorded manifest. The two public branches have separate purposes. Git metadata and the remote receipts establish exact coverage. A clean export grants no inherited approval. The latest post-publication verification belongs in this section.
 
+**Export proof.** Development checkpoint e75ae0328d70ca08f35fb2b42603c0aeff5827c0 preserves 155 files. [Exact starter manifest](../../docs/maintenance/clean-starter-1601.json) compares Git contents with the reviewed 91-file candidate. Retain 81 paths, normalise four existing line endings, use six neutral versions and omit 64 development-only records from the export. Each changed or omitted original matched its Git retrieval. The manifest and this evidence stay in maintenance. Preserve both parents, including previous main 69fbbc9. History inspection through e75ae03 identified only two task-heading links resembling a credential pattern. Both were verified against the actual headings. The earlier 1.60 starter references in the historical changelog remain unchanged. No separate release of an application.
+
 ## Previous installations
 
 - [Starter publication](#starter-publication).
