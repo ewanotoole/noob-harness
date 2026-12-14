@@ -8,6 +8,12 @@ description: On explicit request, run a fresh status-report, confirm sequential 
 Use only when explicitly invoked. Read the [bolt-on](../../../ORCHESTRATION_BOLT-ON.md) in full;
 it owns activation, settings, worker entry, lifecycle, quiet reporting, recovery and progress rules.
 No separate adoption brief is needed. Installation/invocation alone does not enable progression.
+Apply the bolt-on's [milestone progression boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary):
+default to permitted activities throughout the current approved milestone, including plan-project;
+honour narrower owner limits and genuine gates. Do not end a run merely because one activity finished.
+Verify the provenance of narrower owner limits. Pending approval is not a permanent run exclusion;
+ordinary start confirmation does not establish an agent-added independent restriction. Recheck newly
+approved same-milestone work for continuation under the bolt-on before accepting Finished.
 
 The parent completes a fresh read-only status-report itself, with the underlying next skill (never
 auto-build) and parent-open reminder. Then ask only: "Do you approve starting this Auto Build session?"
@@ -22,7 +28,8 @@ starts this described session; holds, platform confirmations and action approval
 
 For each permitted routing card in this confirmed run, this skill explicitly instructs the parent to
 set BOTH the subagent model and reasoning_effort to the card's exact pair under harness/18.
-Current mappings: GPT-6.1 Sol -> gpt-6.1-sol; GPT-6 Astra -> gpt-6-astra; Medium -> medium;
+Recommend GPT-6.1 Sol Medium for the owner-selected parent. Ordinary build cards use GPT-6.3 Astra Low unless a higher row applies.
+Current mappings: GPT-6.1 Sol -> gpt-6.1-sol; GPT-6.3 Astra -> gpt-6.3-astra; Low or Light -> low; Medium -> medium;
 Extra High -> xhigh; Max -> max only for its separately approved bounded diagnostic pass.
 Verify current tool support and card consistency first. Use fork_turns="none" with these overrides;
 full-history forks inherit settings and cannot implement this model-selection route. Missing,
@@ -31,6 +38,10 @@ substitute versions/effort, select Ultra or fall back to sidebar chats. Parent s
 delegate inheritance remain unchanged. Do not add routine per-activity approvals for covered pairs.
 
 ## Dispatch and control
+
+Enforce [milestone review routing](../../../ORCHESTRATION_BOLT-ON.md#milestone-review-routing) before every dispatch and at closeout. The milestone-review worker is a fresh sequential activity using the review row and the same explicit progression overrides and controls. No nested delegation or routine extra model call for counting.
+
+Before accepting Continue or a milestone blocker, check the worker’s disposition under [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) and the [progression boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary). Only the parent may dispatch sequentially after closeout. An alternative cannot bypass a stop, hold, required review, backup or Waiting for human.
 
 Spawn one new worker for each next routing-card invocation, with the short project/run/launch/record
 entry from the bolt-on; end with Use <exact SKILL from the valid prior card>. Never hard-code
@@ -51,13 +62,20 @@ unfinished invocation can receive answers, steering or reconciled resumption. Ne
 invocation for another card. No assumed close operation/capacity release; pause if fresh creation or
 necessary review capacity is unavailable. Planning ends before a fresh implementation worker starts.
 
+Apply [planning transitions](../../../ORCHESTRATION_BOLT-ON.md#planning-transitions) before dispatch
+for a new planning topic and at any such switch within an activity. This is a required exception
+to quiet reporting for parent and worker.
+
 Read and apply Parent monitoring and reporting before monitoring. Default to no
 owner-facing commentary while a subagent activity is unfinished: no progress relays,
 keep-alives, "no change" notices or routine diagnostic/test/backup updates. Monitor
 through supported bounded waits/inventory and available cursors. Surface only the
-section's required interventions, explicit owner status requests and higher-priority
+section's required interventions, planning transitions, explicit owner status requests and higher-priority
 host-required updates. Give one short sourced summary after the activity completes
-its required closeout; retain required reports/cards. Do not announce the next launch.
+its required closeout. Keep the worker report and full routing card internal for validation
+and dispatch. Never repeat the card, its fields or extra completion details in routine parent
+updates. Preserve planning transitions, decisions and their consequences, the initial report
+and confirmation, and required stop or restart guidance. Do not announce the next launch.
 
 Workers and reviewers apply Quiet activity reporting: no routine parent message stream. Deliver
 critical interventions promptly and normal final reports/cards. Apply harness/17 question waiting and disappeared-question recovery; do not duplicate still-answerable native questions;

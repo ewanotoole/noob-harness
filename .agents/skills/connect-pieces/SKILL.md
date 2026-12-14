@@ -1,6 +1,6 @@
 ---
 name: connect-pieces
-description: Connect completed application parts and verify their interfaces and joint behaviour. Pass implementation to build-next; use go-live for release and health-check for maintenance.
+description: Connect completed application parts and verify their interfaces and joint behaviour. Pass implementation to build-next; use go-live for release and maintenance-check for maintenance.
 ---
 
 # Connect Pieces

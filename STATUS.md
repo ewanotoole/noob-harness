@@ -13,6 +13,7 @@
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None
+- **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
 - **Single next action:** Awaiting a project idea; use plan-project when requested
 - **Verification:** [Setup and verification evidence, or Not yet run]
 - **Limits and backup:** [PROJECT_RULES.md and current recovery evidence]

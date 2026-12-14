@@ -83,7 +83,7 @@ waiving anything promised for that release.
 
 ### Maintenance (recurring during operational use, including local use)
 
-Use `health-check` on the interval in `MAINTENANCE.md` (monthly by default). A recorded due date is
+Use `maintenance-check` on the interval in `MAINTENANCE.md` (monthly by default). A recorded due date is
 not a scheduled task. Every update to an operational installation uses `go-live` before reaching users.
 Local operational use has the same protection and update gates; a local handover does not require hosting.
 

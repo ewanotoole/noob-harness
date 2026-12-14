@@ -107,11 +107,21 @@ Do not expand approved scope or add verification infrastructure without applicab
 
 ### Verification proportionality
 
-Before substantial verification construction, establish actual operational use and data,
+For an open feasibility question, use existing evidence first. Before building reusable infrastructure, try the least costly safe, authorised experiment that can change the decision. Know what observation will settle it and stop there. If authority or a safe method is missing, keep that step closed. A browser check may establish that sign-in works while leaving server access controls unproved.
+
+Include enabling work, repairs and reviews across attempts under [cumulative effort](08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](08-modules.md#progress-around-an-unresolved-dependency). Mandatory stops, escalation and prior attempts still govern the affected work.
+
+Before substantial verification work, including custom test support or a commitment to an uncertain method, establish actual operational use and data,
 resource value, credential permissions, possible financial exposure, account configuration,
 reversibility, repetition, attendance and a usable recovery route. Unknown facts remain unknown
 until safely established. Prototype labels do not lower protection for real data. Free tier and
 absent payment details are context, not proof that charges are impossible.
+
+A proportionality review, including simplification or replacement of an execution route, must reassess material inherited prerequisites as well as test volume and tooling. Examine setup conditions, safeguards, acceptance gates and recovery requirements carried from the earlier approach. Identify each condition's authoritative source, the behaviour or invariant it protects, and whether its original assumptions and credible consequence of omission still apply to the actual candidate, data, exposure, attendance and recovery route. Approved status establishes authority, not continuing proportionality.
+
+Before investing further work solely to satisfy a questionable prerequisite, recommend retention, simpler equivalent evidence within existing authority, or an amendment/removal/deferral through the existing approval procedure. Explain the present consequence and any later-use trigger. Retain protections with credible consequences; rarity alone does not justify removal. Reassessment grants no waiver: binding criteria, explicit approval conditions and applicable security, privacy, data-integrity and release obligations remain in force until validly amended. Investigate technical uncertainty safely; do not ask the owner to solve it.
+
+Keep a concise rationale in the existing task/change assessment or STATE, proportionate to the material conditions affected. No new record type, routine historical audit, automatic approval checkpoint or repeated review of unaffected conditions is required. Use the existing approval procedure only when the proposed disposition changes binding scope, criteria or permissions or otherwise meets an approval trigger.
 
 Choose evidence for each affected behaviour; a project may contain several exposure levels:
 
@@ -126,6 +136,26 @@ permissions and limits remain mandatory until changed through existing authority
 not establish quality or permission. Manual recovery must be practical, attended and authorised;
 it does not establish automated recovery reliability.
 
+#### Automation for attended tests
+
+Before budgeting, designing, building or repairing test support, separate the behaviour under test, the apparatus needed for trustworthy evidence and administration such as setup and cleanup. Compare existing tools, manual steps and combinations under [engineering judgement](08-modules.md#engineering-judgement-and-proportionality). A failed helper alone does not block the test. Reconsider the failed step before repairing it.
+
+For one-off or occasional attended work, prefer straightforward manual steps when a willing, capable person can reliably identify the target, act within authority and time limits, recognise failure and confirm the result. For example, can the operator identify the exact temporary file and verify its authorised removal? Stop on uncertainty. Respect [owner preferences and ability](06-requirements.md). Never transfer engineering investigation or avoidable work to the owner.
+
+Prefer automation when a manual step cannot reliably meet a requirement or a specific gain in safety, accuracy, repeatability, evidence quality or effort justifies building, testing, reviewing, operating and maintaining it. Reuse suitable existing automation. Base expected reuse on approved plans, established recurring needs or observed repetition. Speculation alone is insufficient. Where methods provide adequate protection and evidence, minimise total burden including operator time, interruptions and error risk.
+
+Preserve approvals, required rehearsals, attendance, independent observations, evidence, security and privacy. Seek an amendment before changing a binding method. Manual intervention cannot prove automated behaviour. Unattended steps require safeguards, recovery and verification that work without an operator. Protect operational and high-consequence actions regardless of attendance.
+
+### Evidence sufficiency
+
+Separate the required protection from the chosen way to demonstrate it. Honour mandatory checks, named methods, approved conditions, independent review and acceptance. An agent’s discretionary example does not by itself create a permanent requirement. Check the source before changing a planned method. Apply [quality safeguards](MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) to reductions.
+
+Before testing, decide what will satisfy applicable requirements and resolve uncertainties that could change a decision for the intended use. Ground a credible failure in an identifiable mechanism under supported conditions, relevant evidence or a demonstrable violation of a required property. Investigate uncertain serious risks within bounds and keep affected protections in force. Reuse sufficient evidence within its proven scope. Reopen only for relevant changes to the candidate, environment or exposure, failed or unreliable evidence, a newly credible risk, or required freshness or review. A new worker or a wish for reassurance alone adds no evidence gap.
+
+Before adding an optional check, rehearsal or tool, identify the remaining credible failure, its consequence, the decision a different result could change and why existing or simpler evidence falls short. Choose the least burdensome reliable method and stop when the question is answered. Skip extras with no decision value. Investigate material uncertainty and keep affected gates closed until resolved. Distinguish worst-case limits used for safety from expected durations.
+
+Use owner time only for required participation or evidence the agent cannot reliably obtain. Consider prior interruptions across tasks. Apply [method selection](#automation-for-attended-tests) and combine compatible steps into one representative exercise where safe. Before asking for additional participation, explain the specific gap and why the owner is needed. Repeat only the affected part. Preserve separate consents, independent observations, immediate safety actions and required attendance. Use existing notes for material choices, with no per-check form.
+
 ### Verification contract
 
 Before building a large suite, put a compact verification contract in the existing task card,
@@ -134,7 +164,7 @@ identify its criterion/invariant, credible failure consequence, why existing evi
 representative checks are insufficient, minimum evidence needed now and before later use,
 valid/invalid classes, boundaries/transitions and justified interactions. State method and evidence
 limits, generated case count or bounded formula, batches/upper bounds, separate construction/review
-and local execution estimates with uncertainty, completion condition, revisit trigger and authority.
+and local execution estimates [in comparable units](08-modules.md#cumulative-effort-for-one-outcome) with uncertainty, completion condition, revisit trigger and authority.
 Small routine work uses only applicable fields; do not create a second tracking system.
 
 Justify dimensions of large Cartesian fault matrices rather than multiplying every fault by every

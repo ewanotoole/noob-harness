@@ -5,10 +5,15 @@ description: Guide discovery, agree requirements, technology, budget and backup 
 
 # Plan Project
 
+Before each new planning topic, apply [planning transitions](../../../harness/17-communication.md#planning-transitions),
+including moves between questions with different objectives inside one setup step.
+
 The rules in `AGENTS.md` apply. Discover the owner's needs before choosing a stack. The owner
 approves outcomes and meaningful trade-offs; the agent manages technical setup and records.
 
 ## 1. Inspect and verify the harness
+
+Apply [milestone recording](../../../harness/MILESTONE_REVIEW.md) to delivery planning. At initialisation create the first baseline in the lead module STATE before counted work, within record-keeping authority. Preserve an existing baseline and reconcile known work first. No read-only setup exercise writes events.
 
 Read `SETUP_CHECK.md` and run its safe checks. Inspect the environment, existing files and Git
 state. Confirm the project root and instruction-loading route; prove the nine skill files can be
@@ -63,6 +68,8 @@ record approved limits only in `PROJECT_RULES.md`. If changes are requested, rev
 decision pending. No application implementation follows this first decision alone.
 
 ## 5. Technology and delivery options
+
+Throughout setup, apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) before extending a route or treating a missing dependency as a milestone blocker. Name the useful result and the evidence needed to return.
 
 Before moving from discovery/planning into a substantial build, recommend whether a fresh chat would
 help and why. Prepare the agreed handover during authorised setup; changing chats is optional and
@@ -128,3 +135,7 @@ starts before M0 is complete. Update status and handover, checkpoint, then recom
 for M1. Give the owner a short explanation of how to ask for work, get status, and answer a brief.
 They do not need to learn the engineering file structure.
 
+Within confirmed Auto Build, apply the [milestone progression boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary).
+Before M0 is complete, return Continue for another permitted ready activity or Waiting for human
+for an actual question/approval gate. Completing a planning activity alone does not finish the run.
+M0 completion ends that milestone's run; the build-next recommendation does not launch M1 automatically.

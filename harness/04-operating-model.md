@@ -13,14 +13,18 @@ The owner may describe a request in plain English; the agent selects the skill a
 | Fix something broken or not as agreed | `fix-bug` |
 | Connect finished parts and check that they work together | `connect-pieces` |
 | Run final checks and release an initial version or an update | `go-live` |
-| Check security updates, backups, renewals and costs during operational use | `health-check` |
+| Check security updates, backups, renewals and costs during operational use | `maintenance-check` |
 
 `add-feature`, `change-feature` and `fix-bug` handle their own assessment and approval, then hand over
-to `build-next`, the shared build procedure. `connect-pieces` and `health-check` also use `build-next`
+to `build-next`, the shared build procedure. `connect-pieces` and `maintenance-check` also use `build-next`
 when code or dependencies need changing. `go-live` checks and deploys the approved result; a defect
 found there goes through `fix-bug` before the release checks are repeated.
 
+Use the auxiliary [health-check](../.agents/skills/health-check/SKILL.md) when the owner asks whether the project is on track, aligned and documented. It ends with one next action and no routing card. A short status report still uses status-report and its reminder. Operational security, updates and renewals use maintenance-check.
+
 ### Internal handoffs
+
+At handoff, carry the original outcome and bound, cumulative assessment and any blocked return condition under [cumulative effort](08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](08-modules.md#progress-around-an-unresolved-dependency). A new handoff never resets effort or authorises a restart.
 
 The agent prepares the handoff in the implementation plan (`templates/IMPLEMENTATION_PLAN.md`),
 linking to authoritative records rather than copying them. Include the originating skill and request
@@ -123,6 +127,8 @@ Do not create a new chat or change model/reasoning settings on the owner's behal
 compaction, model/effort changes and handoffs never reset approvals or debugging attempts.
 
 ### Choosing a skill
+
+The auxiliary [milestone-review](../.agents/skills/milestone-review/SKILL.md) handles due or requested milestone assessments under the [review procedure](MILESTONE_REVIEW.md). It is distinct from health-check and mandatory completion reviews.
 
 - **Say which skill you are using, and why, in one line, before you start.** If the owner's request fits
   more than one, recommend one and explain; the owner may overrule you.

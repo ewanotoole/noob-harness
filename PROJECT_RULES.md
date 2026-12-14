@@ -90,10 +90,20 @@ Changing model, effort or chat does not change spending/data permissions or rese
 
 [Anything the user has required that is not covered elsewhere.]
 
+### Milestone review settings
+
+```text
+MILESTONE_REVIEW_ACTIVITY_INTERVAL = 5
+MILESTONE_REVIEW_NO_PROGRESS_INTERVAL = 3
+MILESTONE_REVIEW_FULL_INTERVAL = 10
+```
+
+[Counting and quality safeguards](harness/MILESTONE_REVIEW.md). New projects inherit defaults without any project permissions.
+
 ### Auto Build parent context limit
 
 ```text
-AUTO_BUILD_PARENT_CONTEXT_STOP_PERCENT = 75
+AUTO_BUILD_PARENT_CONTEXT_STOP_PERCENT = 50
 ```
 
 Editable integer percentage, 1–99, of the parent's latest reported context window. The
@@ -104,7 +114,7 @@ change it. New projects inherit this procedure/default, without source-project p
 
 ## Installed optional orchestration template
 
-Auto Build 1.21 / harness 1.44 provides sequential fresh subagents with routing-card model/effort
+Auto Build 1.28 / harness 1.60 provides sequential fresh subagents with routing-card model/effort
 selection and bounded replanning, without a separate adoption brief. Every run still requires
 invocation, a fresh report and explicit confirmation. No product or maintenance approval is
 inherited from template history. See the bolt-on for the narrow automatic-settings exception.

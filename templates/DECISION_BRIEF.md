@@ -32,7 +32,12 @@
 
 ## 1. Decision required
 
-[State the choice or permission requested, and the exact approval trigger/checkpoint.]
+[State the choice or permission and exact trigger. What may happen now? How far will
+the choice carry, or is that undecided? Include this and each option’s practical effect
+and significant reversal costs in the question itself. Follow
+[decision consequences](../harness/17-communication.md#decision-consequences).
+Adjust the link for the saved location. Link to the completed brief when asking for
+approval. Show its full text in chat only on request.]
 
 ## 2. Why this is needed now
 
@@ -55,6 +60,7 @@ approach is proposed. A single proposed action is sufficient. Remove the unused 
 
 ## 5. What it means for you
 
+- **Delivery and your involvement:** [Estimated elapsed range, waits, your active time and interruptions where relevant. Flag uncertainty.]
 - **Your ongoing responsibilities:**
 - **Costs to run and maintain** (within your limits in `PROJECT_RULES.md`?):
 - **Privacy and security:**

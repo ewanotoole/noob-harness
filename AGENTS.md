@@ -29,7 +29,7 @@ Before preparing, recording, superseding or archiving a decision, read the full 
 
 ## 4. Operating model
 
-Say which skill you are using and why before starting. Keep these nine entry points: `plan-project` (discovery/setup), `status-report` (read-only report, then stop), `build-next` (planned work), `add-feature` (new capability), `change-feature` (different agreed behaviour), `fix-bug` (failure to meet agreement), `connect-pieces`, `go-live` and `health-check`. Route new/changed/broken behaviour through its entry skill before build-next. A complete existing handoff permits direct build-next resumption; reload applicable originating-skill constraints, not unrelated setup.
+Say which skill you are using and why before starting. Keep these nine entry points: `plan-project` (discovery/setup), `status-report` (read-only report, then stop), `build-next` (planned work), `add-feature` (new capability), `change-feature` (different agreed behaviour), `fix-bug` (failure to meet agreement), `connect-pieces`, `go-live` and `maintenance-check`. The auxiliary `health-check` gives a read-only project review without a routing card. Route new/changed/broken behaviour through its entry skill before build-next. A complete existing handoff permits direct build-next resumption; reload applicable originating-skill constraints, not unrelated setup.
 
 Read [operating-model details](harness/04-operating-model.md), selecting `Internal handoffs` before preparing/resuming a handoff and the relevant other subsection when invoking its procedure. The agent maintains context; never require the owner to transfer it. Handoffs grant no new permission. After M1, later provisional milestones wait for the owner's recorded continue/adjust decision.
 
@@ -172,6 +172,9 @@ Before a meaningful checkpoint/end read [session-end policy](harness/16-sessions
 
 ## 17. Communication standard
 
+Before switching planning topics, follow [planning transitions](harness/17-communication.md#planning-transitions)
+across all skills and handoffs, including Auto Build. Explain the change before starting that work or asking its first question.
+
 Present questions requiring a user response through the desktop app's native question interface whenever an available tool permits that use. Otherwise ask in the normal response without explaining the interface limitation. Keep required questions pending without voluntarily finalising; never infer or carry forward an unanswered choice. Avoid duplicate questions except the disappeared-question recovery allowed by the question-presentation policy. Follow [question presentation](harness/17-communication.md#question-presentation) for all skills, including approvals and delegated questions.
 
 Be concise and clear; separate facts, assumptions, recommendations and decisions. Apply [descriptive identifier guidance](harness/17-communication.md#descriptive-names-and-identifiers-in-summaries) in every standalone owner-facing summary and [task naming](harness/08-modules.md#task-identifiers) in plans. Evidence supports every availability/completion claim. Read [communication details](harness/17-communication.md) before owner-guide or release-maintenance instructions. Never imply an owner trial occurred or that a written date is a configured reminder; schedule only on request.
@@ -180,6 +183,10 @@ Be concise and clear; separate facts, assumptions, recommendations and decisions
 Apply [bounded edge-case reviews](harness/13-debugging.md#bounded-edge-case-reviews) when discovering, triaging or reviewing potential failures.
 
 ### Proportionate verification and effort growth
+
+For milestone delivery, follow [milestone checks](harness/MILESTONE_REVIEW.md) at entry, closeout and dispatch. Use the auxiliary [milestone-review](.agents/skills/milestone-review/SKILL.md) when due or requested. Protect [quality and deferred obligations](harness/MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) before reducing work. Read-only requests report gaps only.
+
+Use [engineering judgement](harness/08-modules.md#engineering-judgement-and-proportionality) to choose the least complex reliable route and reuse valid assessments. Apply [cumulative effort](harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](harness/08-modules.md#progress-around-an-unresolved-dependency) across related tasks, extensions and blocked handoffs. Preserve stops and approvals.
 
 For sections 8, 9 and 13, apply [verification proportionality and contracts](harness/13-debugging.md#verification-proportionality),
 the [effort checkpoint](harness/08-modules.md#verification-effort-checkpoint) and

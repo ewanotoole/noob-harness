@@ -11,7 +11,7 @@ Before changing implementation files:
 1. **Baseline.** Establish current passing evidence for the applicable existing checks in `TESTING_STRATEGY.md` (none yet: record Not applicable). Run checks without valid reusable candidate/environment-bound evidence, and honour explicit fresh-execution requirements. If they fail
    or cannot run, do not build on them: reopen the previous task (for the first task, treat it as a blocker) and
    apply `AGENTS.md` section 13 with the cumulative history.
-2. **Entry check.** Apply the evidence-reuse rule below; a new task alone does not invalidate existing results. First task: re-run the coverage check in 3A and read the plan as a reviewer (oversized tasks,
+2. **Entry check.** Apply the [evidence-reuse rule](../../../../harness/08-modules.md#verification-effort-checkpoint). A new task alone does not invalidate existing results. First task: re-run the coverage check in 3A and read the plan as a reviewer (oversized tasks,
    horizontal layers, criteria without a check, unscheduled gates). Later task: verify the previous task's named
    checks and compare its diff with its card, asking whether tests would still pass if the feature were broken,
    criteria lack tests, or changes exceed scope (step 9's review questions), plus stubs shown as working and
@@ -20,7 +20,7 @@ Before changing implementation files:
    self-review. Critical or high findings reopen the task and block the active one.
 3. **Readiness.** The card is complete, its dependencies are Done, its open product details are settled (ask one
    focused question per gap; never guess) and its gated triggers have approval evidence. If only this task is
-   blocked, offer the next unblocked task.
+   blocked, select eligible independent work under section 8 after safe closeout. Keep the blocked task open and respect mandatory stops.
 
 ### 10A. End of a task session
 
@@ -53,11 +53,4 @@ and reconcile affected summaries without changing requirements, approvals or his
 
 ### Verification scope and effort
 
-Apply the [verification contract](../../../../harness/13-debugging.md#verification-contract) before
-substantial suite construction and the [effort checkpoint](../../../../harness/08-modules.md#verification-effort-checkpoint)
-before further expensive work when its triggers occur. Keep local progress and worker health evidence
-under [long batch monitoring](../../../../harness/13-debugging.md#long-batch-progress-and-execution-health).
-An effort checkpoint is distinct from structural planning3B and grants no scope or criterion waiver.
-At entry/checkpoint assess evidence freshness and [broader-use obligations](../../../../harness/09-completion.md#assurance-before-broader-use).
-Reuse unaffected bound results after impact assessment; re-establish invalidated results and honour
-explicit fresh-execution requirements. Never describe reuse as a newly run check.
+Apply the [shared verification and effort instructions](../../../../harness/08-modules.md#verification-effort-checkpoint) at entry and checkpoints, before suite construction or further investment, and during long batches. Keep this phase's specific checks.

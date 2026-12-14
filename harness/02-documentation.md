@@ -10,7 +10,7 @@ Write for an intelligent non-specialist. Explain unfamiliar terms in plain Engli
 - Viable alternatives, with advantages, disadvantages and practical trade-offs when there is a genuine
   choice. For a single-action permission request, explain the action and consequence of declining;
   do not manufacture alternatives. Use the presentation modes in [approval policy](03-approvals.md).
-- Upfront effort, ongoing maintenance, hosting and likely costs (state estimates, assumptions and
+- [Delivery and owner effort](08-modules.md#cumulative-effort-for-one-outcome), ongoing maintenance, hosting and likely costs (state estimates, assumptions and
   the date prices were checked; do not invent prices).
 - Security, privacy and operational implications.
 - What becomes easier or harder in future.

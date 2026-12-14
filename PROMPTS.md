@@ -37,6 +37,9 @@ files or paste a context packet. For a read-only check of routing, say:
 **Fallback when automatic skill discovery is unavailable**
 > Read AGENTS.md in full, then .agents/skills/plan-project/SKILL.md and follow it. I want to build: [idea].
 
+**Is the project on track, aligned and documented?**
+> Use health-check for a read-only project review with ratings, progress, navigation, risks, outlook and a next action without a routing card.
+
 **Where are we? (read-only)**
 > Use status-report. Tell me what works, what is live, any decisions or backup concerns, and the single next action. Then stop.
 
@@ -56,7 +59,7 @@ files or paste a context packet. For a read-only check of routing, say:
 > Use go-live to check this release and prepare the Release brief. Wait for my explicit release approval before deploying.
 
 **Monthly check-up**
-> Use health-check. Check updates, backups, renewals and costs. Tell me what was and wasn't checked. Prepare local updates within the agreed permissions; don't deploy them.
+> Use maintenance-check. Check updates, backups, renewals and costs. Tell me what was and wasn't checked. Prepare local updates within the agreed permissions; don't deploy them.
 
 ## Optional Auto Build
 
@@ -203,7 +206,8 @@ For comparison, add: “Also compare the installed harness at [project folder], 
 
 Routine reminders follow [section 18](harness/18-model-selection.md). On request, discuss broader choices without changing settings or the pinned defaults. Official sources checked 2026-11-30: [Models](https://learn.chatgpt.com/docs/models) and [Model selection](https://developers.openai.com/api/docs/guides/model-selection.md).
 
-- Sol supports everyday coding; Astra suits demanding engineering/analysis. The owner's routine pins are GPT-6.1 Sol and GPT-6 Astra, even where newer versions are offered.
+- Sol supports everyday coding; Astra suits demanding engineering/analysis. The owner's routine pins are GPT-6.1 Sol and GPT-6.3 Astra, even where newer versions are offered.
+- Choose GPT-6.1 Sol Medium for the Auto Build parent. Ordinary builds use GPT-6.3 Astra Low (Light on desktop), subject to section 18 overrides.
 - GPT-6.1 Terra is a fast, efficient option for visual understanding and navigating apps; OpenAI's current software-engineering ordering puts Terra below Sol and Astra. It is not an engineering upgrade. Exact cost comparisons need current pricing evidence.
 - GPT-6 Luna suits focused, repeatable extraction/transformation tasks. It supports Max, not Ultra.
 - Light (desktop/IDE) or Low (CLI), Medium, High and Extra High are the actual labels; higher reasoning can increase time and usage. Max gives longer reasoning on one task. Ultra distributes divisible work across parallel subagents, rather than adding more single-agent reasoning beyond Max.

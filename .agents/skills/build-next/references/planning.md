@@ -77,11 +77,4 @@ review. Evidence invalidated by changes must be re-established; do not claim his
 
 ### Verification scope and effort
 
-Apply the [verification contract](../../../../harness/13-debugging.md#verification-contract) before
-substantial suite construction and the [effort checkpoint](../../../../harness/08-modules.md#verification-effort-checkpoint)
-before further expensive work when its triggers occur. Keep local progress and worker health evidence
-under [long batch monitoring](../../../../harness/13-debugging.md#long-batch-progress-and-execution-health).
-An effort checkpoint is distinct from structural planning3B and grants no scope or criterion waiver.
-At entry/checkpoint assess evidence freshness and [broader-use obligations](../../../../harness/09-completion.md#assurance-before-broader-use).
-Reuse unaffected bound results after impact assessment; re-establish invalidated results and honour
-explicit fresh-execution requirements. Never describe reuse as a newly run check.
+Apply the [shared verification and effort instructions](../../../../harness/08-modules.md#verification-effort-checkpoint) at entry and checkpoints, before suite construction or further investment, and during long batches. Keep this phase's specific checks.

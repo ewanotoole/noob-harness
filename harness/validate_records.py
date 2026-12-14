@@ -91,6 +91,64 @@ def links(line):
     return re.findall(r'(?<!!)\[[^\]]*\]\(\s*(<[^>]+>|[^\s)]+)(?:\s+"[^"]*")?\s*\)', line)
 
 
+def check_navigation(file, lines, add):
+    """Check selected project records only. Flag possible drift for semantic review."""
+    name = Path(file).name
+    expected = {'ROADMAP.md': 'Roadmap navigation',
+                'TESTING_STRATEGY.md': 'Testing navigation',
+                'docs/requirements/REQUIREMENTS.md': 'Subject navigation',
+                'REQUIREMENTS.md': 'Subject navigation'}.get(file)
+    if re.fullmatch(r'modules/[^/]+/[^/]+\.md', file):
+        expected = {'STATE.md': 'Current obligations', 'SPEC.md': 'Subject navigation'}.get(name)
+        if name == 'IMPLEMENTATION_PLAN.md' and any(
+                line.lstrip().startswith('|') and 'status' in (cells := {c.strip().lower() for c in line.split('|')})
+                and cells & {'id', 'task'} for line in lines):
+            expected = 'Plan navigation'
+    if not expected:
+        return
+    sections = [(i, m[1].strip()) for i, line in enumerate(lines)
+                if (m := re.match(r'^ {0,3}#{2,6}\s+(.+?)\s*$', line))]
+    first = sections[0][0] if sections else len(lines)
+    # Compact subject indexes use one linked row instead of a separate heading.
+    if expected == 'Subject navigation' and any(
+            len(links(line)) >= 4 and re.search(r'scope|criteria', line, re.I)
+            for line in lines[:first]):
+        return
+    headings = {expected.lower()}
+    if name == 'STATE.md':
+        headings.add('current obligations index')
+    matches = [i for i, title in sections if title.lower() in headings]
+    action = 'Review the document treatment and current evidence. Preserve historical records.'
+    if not matches:
+        add(file, 1, 'missing-navigation', f'Expected {expected} after the introduction.', action)
+        return
+    start = matches[0]
+    if start != first:
+        add(file, start + 1, 'displaced-navigation', 'Other sections precede the index.', action)
+    if len(matches) > 1:
+        add(file, matches[1] + 1, 'duplicate-navigation', 'Multiple current indexes.', action)
+    end = next((i for i, _ in sections if i > start), len(lines))
+    block = '\n'.join(lines[start + 1:end])
+    if not links(block) and not re.search(r'\b(None|Unknown)\b', block, re.I):
+        add(file, start + 1, 'empty-navigation', 'No pointers or explicit disposition found.', action)
+    if name != 'IMPLEMENTATION_PLAN.md':
+        return
+    retired = re.search(r'\b(?:handoffs?|cards?|directions)\b[^\n.]*\b(?:historical|retired|superseded)\b',
+                        '\n'.join(lines[:first]), re.I)
+    for i in range(start + 1, end):
+        label, _, value = lines[i].partition(':')
+        if not re.search(r'\b(active continuation|current (?:task|card|checkpoint))\b', label, re.I):
+            continue
+        if re.match(r'[\s*_-]*none\b', value, re.I):
+            continue
+        targets = links(value)
+        if targets and (re.search(r'historical|superseded|retired|deferred', targets[0], re.I)
+                        or retired and targets[0].startswith('#')):
+            add(file, i + 1, 'review-current-pointer',
+                'Current pointer may select retired work. Compare with STATUS, the ledger and STATE.', action)
+
+
+
 def inspect(root, records):
     root = Path(root).resolve()
     findings, coverage = [], []
@@ -111,6 +169,7 @@ def inspect(root, records):
                 'Inspect the selected path safely; do not treat this as a clean check.', 'incomplete')
             continue
         lines = visible_lines(text)
+        check_navigation(path.relative_to(root).as_posix(), lines, add)
         refs = {}
         for line in lines:
             m = re.match(r'^\s*\[([^\]]+)\]:\s*(<[^>]+>|\S+)', line)

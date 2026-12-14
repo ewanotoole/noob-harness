@@ -1,5 +1,7 @@
 ## 9. Definition of Done
 
+Before dependent use, completion or release, [check deferred protections](MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress). Before recommending milestone completion, route uncovered evidence through the [milestone gate](MILESTONE_REVIEW.md#checkpoints-and-routing). It replaces no acceptance or review duty.
+
 A task, feature or module is complete only when the following hold. (A build task that is one step
 of a larger piece of work follows "Build tasks in a ledger" below instead.)
 
@@ -17,6 +19,7 @@ of a larger piece of work follows "Build tasks in a ledger" below instead.)
     author (a separate review agent or a fresh session) checks the work against each acceptance
     criterion. Otherwise do a structured self-review that specifically looks for tests that would still
     pass if the feature were broken, criteria without tests, and changes outside the agreed scope.
+    In either review, challenge the need for the solution itself. Could an existing or simpler approach deliver the same result and protections? Flag avoidable complexity and its remaining cost alongside correctness findings. Use the existing review.
     This build review remains required; the optional whole-release review in `go-live` is additional.
     Use a fresh reviewer context and primary artifacts; a different model is optional and chosen
     by the user under section 4, never automatically selected by the implementing agent.
@@ -103,6 +106,8 @@ complete while critical acceptance criteria or critical/high-severity defects re
 Apply [bounded edge-case reviews](13-debugging.md#bounded-edge-case-reviews) to review scope, findings, deferral and stopping. Finishing a review does not itself satisfy the remaining Definition of Done or release gates.
 
 ### Assurance before broader use
+
+Reassess inherited prerequisites for the proposed use under [verification proportionality](13-debugging.md#verification-proportionality); recommend necessary amendments while preserving binding conditions until approved.
 
 Apply [verification proportionality](13-debugging.md#verification-proportionality). A preview with
 limited assurance states its intended use, observed checks and limitations. It cannot be complete

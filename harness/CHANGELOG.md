@@ -1,5 +1,78 @@
 # Harness revision history
 
+## 1.60 - Proportionate engineering - 14 December 2026
+
+Source amendment closeout now includes [clean default-branch publication](../.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter) and verification, subject to approval. Source decision DB-074.
+
+[Choose the approach once](08-modules.md#engineering-judgement-and-proportionality) and [compare manual and automated methods](13-debugging.md#automation-for-attended-tests). Existing safeguards and Auto Build 1.28 remain. Decision DB-072.
+
+## 1.59 - Engineering judgement - 14 December 2026
+
+Consider existing options, owner capability and equivalent methods early. Test feasibility cheaply, challenge necessity in review and weigh total effort without letting sunk costs dictate the next step. Auto Build remains 1.28. Decision DB-070.
+
+## 1.58 - Attended test automation - 14 December 2026
+
+Compare manual support before building or repairing test helpers. Keep required safeguards and evidence. Auto Build stays at 1.28. Decision DB-068.
+
+## 1.57.1 - Fresh review evidence - 14 December 2026
+
+Reject reuse of any earlier review location in the milestone. Auto Build stays at 1.28. Decision DB-067.
+
+## 1.57 — Proportionate verification — 14 December 2026
+
+Auto Build 1.28. [Delivery estimates](08-modules.md#cumulative-effort-for-one-outcome), [evidence reuse and owner time](13-debugging.md#evidence-sufficiency) and balanced review. Decision DB-066.
+
+## 1.56 — Milestone review — 13 December 2026
+
+Auto Build 1.27 adds [local counting, selective review and quality safeguards](MILESTONE_REVIEW.md). Decision DB-065.
+
+## 1.55 — Cumulative effort and independent work — 13 December 2026
+
+Auto Build 1.26 checks the [outcome and eligible alternatives](08-modules.md#cumulative-effort-for-one-outcome) across related tasks before progression. Holds and existing gates remain binding. Decision DB-064.
+
+## 1.54 - Concise approvals - 13 December 2026
+
+Link the full brief and ask one self-contained question with options, including in Auto Build. Show the full text in chat only on request. Decision DB-063.
+
+## 1.53 — Health and navigation — 13 December 2026
+
+Use health-check for project reviews without a reminder and maintenance-check for operational checks. Scoped validation flags navigation drift for review. Other reminder triggers stay unchanged. Source decision DB-062.
+
+## 1.52 — Internal routing — 12 December 2026
+
+Auto Build 1.25 keeps worker cards internal during routine progression. One short outcome, planning transitions, necessary decisions and start/stop guidance remain visible. Source decision DB-061.
+
+## 1.51 — Decision consequences — 12 December 2026
+
+Decision questions explain immediate permission, intended duration and practical consequences, including significant reversal costs. Ordinary work and Auto Build retain their existing approval gates. Source decision DB-060.
+
+## 1.50 — Planning transitions — 12 December 2026
+
+Ordinary planning and Auto Build 1.24 explain each change of planning objective before work or questions begin. Existing gates remain. Source decision DB-059.
+
+## 1.49 — Build routing — 12 December 2026
+
+DB-058 assigns ordinary builds to GPT-6.3 Astra Low and recommends GPT-6.1 Sol Medium for parent orchestration. Other activity recommendations and run controls remain unchanged.
+
+## 1.48 — Astra model pin — 12 December 2026
+
+Owner-requested current model reference/mapping replacement to GPT-6.3 Astra (`gpt-6.3-astra`). Reasoning levels, Sol, Auto Build 1.23 controls and historical evidence remain unchanged. Approval: DB-057. No run activated.
+
+## 1.47 — Pending permission versus owner limits — 12 December 2026
+
+Auto Build 1.23 distinguishes pending action approval from an explicit independent owner run limit. Generic start confirmation does not establish agent-added exclusions. Existing approved exclusions, ambiguous-authority checks and stopped-run rules remain binding.
+
+
+## 1.46 — Auto Build milestone progression — 12 December 2026
+
+Auto Build 1.22 defaults confirmed runs to permitted activities in the current approved milestone, including plan-project. Genuine questions preserve run continuity; explicit owner limits, milestone boundaries, action approvals and terminal controls remain binding. Installation never starts a run.
+
+
+## 1.45 — Reassess inherited prerequisites — 11 December 2026
+
+Proportionality reviews reassess inherited setup conditions, safeguards, acceptance gates and recovery requirements. Binding conditions remain until validly amended; no blanket historical audit or new approval gate. Auto Build remains 1.21.
+
+
 ## 1.44 — Proportionate verification and effort checkpoints — 11 December 2026
 
 Risk-based verification contracts, effort-growth reassessment, bounded local batch progress,

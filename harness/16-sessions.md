@@ -1,5 +1,7 @@
 ## 16. Session start and end
 
+For delivery, apply [milestone recording and checks](MILESTONE_REVIEW.md) before work and at closeout. Reconcile known identities, due obligations and interrupted work. Record entry before delivery and finish once at the safe boundary. Check triggers before selecting the next action. Read-only requests never write markers.
+
 At session start (including when going straight to an action skill):
 
 1. Read this file, `PROJECT_RULES.md` and the root status/roadmap records.
@@ -46,6 +48,8 @@ Check the [required document treatments](05-records.md#required-document-treatme
 records at closeout. Keep obligations before history, refresh links and current applicability, and
 apply [application harness record separation](05-records.md#harness-installation-records-in-application-projects)
 instead of appending completed-update narratives to product summaries.
+
+For each amendment to the reusable source harness, include [clean starter publication](../.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter) in normal closeout. Report the verified default revision or explicitly mark publication pending with the blocker. This step never publishes a project using the harness.
 
 For approved bare-template maintenance cleanup, apply the narrow [Git maintenance-history exception](05-records.md#bare-template-maintenance-history) to record locations and retained history; all other duties remain.
 

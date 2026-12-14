@@ -24,6 +24,10 @@ single-session work without a ledger. Missing legacy navigation does not block a
 
 ## Shared handoff and boundaries
 
+- **Milestone:** [Lead STATE, original obligations and due checks, stable activity and outcome IDs, latest assessment and return triggers.] Apply [quality safeguards](../harness/MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) before changing work. Adjust saved links.
+
+- **Across tasks or extensions:** [Observable outcome, milestone, completion evidence, original scope and current versus original elapsed range, waits, owner time and interruptions, relevant resource limits and uncertainty. Link the existing assessment, independent alternative and return condition where relevant.] Apply [cumulative effort](../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../harness/08-modules.md#progress-around-an-unresolved-dependency). Adjust saved-plan links.
+
 - **Date:**
 - **Request type:** Planned milestone work / New feature / Changed feature / Bug fix / Connection / Maintenance update
 - **Originating skill and user request:** [Skill; request reference or ROADMAP change entry]
@@ -166,12 +170,14 @@ This handoff never authorises deployment. Later releases go through `go-live` an
 
 ## Verification contract (compact, before substantial verification)
 
+During proportionality review, identify material inherited prerequisites, their authority and present purpose, and recommend retention, equivalent evidence or an approved amendment under section 13.
+
 Apply [verification contract](../harness/13-debugging.md#verification-contract) and the
 [effort checkpoint](../harness/08-modules.md#verification-effort-checkpoint); adjust saved-plan links.
 Ledger work keeps the applicable fields in each current card; do not duplicate shared facts.
 
 - **Actual exposure and recovery:** [Data/use, resource value, permissions, financial exposure, attendance, recovery]
-- **Coverage and method:** [Criterion/invariant, credible failure, why existing/simpler evidence is insufficient; classes/boundaries/interactions and evidence limits]
+- **Coverage and method:** [Criterion/invariant, credible failure, decision the result affects, why existing/simpler evidence is insufficient; classes/boundaries/interactions and evidence limits]
 - **Now versus later:** [Required current checks; any authorised deferral, consequence, owner, use trigger and gate]
 - **Bounded inventory:** [Groups/cases or formula, batches/upper bounds; source-dependent inventory checkpoint]
 - **Effort:** [Construction/review and execution estimated separately, uncertainty and justified trigger overrides]

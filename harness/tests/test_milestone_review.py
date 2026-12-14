@@ -1,0 +1,259 @@
+"""Synthetic milestone histories only. No network, model calls or application data."""
+import importlib.util
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+FILE = Path(__file__).resolve().parents[1] / "milestone_review_guard.py"
+SPEC = importlib.util.spec_from_file_location("review_guard", FILE)
+guard = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(guard)
+
+
+class MilestoneTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        self.status = self.root / "STATUS.md"
+        self.status.write_text("")
+        self.rules = self.root / "PROJECT_RULES.md"
+        self.configure()
+        self.seq = 0
+        self.event("baseline", "initial", "new")
+
+    def configure(self, values=(5, 3, 10)):
+        self.rules.write_text("".join(f"MILESTONE_REVIEW_{k} = {v}\n"
+                                      for k, v in zip(guard.SETTINGS, values)))
+
+    def event(self, kind, identity, *args, module="lead", anchor=None):
+        path = self.root / "modules" / module / "STATE.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        name = f"event-{self.seq}"
+        record = ["M0", self.seq, kind, identity, anchor or name, *args]
+        with path.open("a", encoding="utf8") as handle:
+            handle.write(f"## {name}\nEvidence\nMR1 {json.dumps(record)}\n")
+        self.seq += 1
+        return path
+
+    def activity(self, category="build", advance="increment", result="done",
+                 outcome="save", module="lead", identity=None, anchor=None):
+        ident = identity or f"run/L{self.seq}"
+        self.event("start", ident, category, outcome, module=module)
+        self.event("finish", ident, result, advance, "AC1", module=module, anchor=anchor)
+
+    def review(self, items=None):
+        last = self.seq - 1
+        name = f"review-{last}"
+        self.event("start", name, "review", "M0")
+        self.event("review", name, last, "independent", items or [])
+
+    def check(self, verdict, **expected):
+        result = guard.check(self.root, "M0")
+        if "position" in result and "stale display" in result["reasons"]:
+            self.status.write_text(result["position"] + "\n")
+            result = guard.check(self.root, "M0")
+        self.assertEqual(result["decision"], verdict, result)
+        for key, value in expected.items():
+            self.assertEqual(result[key], value)
+        return result
+
+    def test_periodic_and_reuse(self):
+        self.check("ALLOW", total=0)
+        for i in range(1, 25):
+            self.activity()
+            if i in (10, 20):
+                self.check("REVIEW", since=10, inline=False)
+                self.review()
+            else:
+                self.check("ALLOW", inline=i in (5, 15))
+                if i in (5, 15):
+                    self.event("inline", f"check-{i}")
+                    self.check("ALLOW", inline=False, since=5)
+        self.check("ALLOW", total=24, reviews=2, since=4)
+
+    def test_full_precedence_and_combined_reasons(self):
+        self.configure((3, 3, 3))
+        for result in ("failed", "blocked", "abandoned"):
+            self.activity("investigate", "none", result)
+        for reason in ("effort", "blocked", "owner", "exit"):
+            self.event("signal", reason+"-1", reason)
+        self.check("REVIEW", inline=False,
+                   reasons=["blocked", "effort", "exit", "interval", "no-progress", "owner"])
+        self.review()
+        self.check("ALLOW", since=0, total=3, without_advance=0)
+
+    def test_streak_cross_module_exclusions_and_restart(self):
+        self.activity("plan", "none", identity="manual-1")
+        for reason in guard.EXCLUSIONS:
+            self.event("start", reason, reason, "setup")
+            self.event("finish", reason, "excluded", "none", "-")
+        self.activity("design", "none", module="second")
+        self.check("ALLOW", total=2, without_advance=2)
+        self.activity("plan", "none")
+        self.check("REVIEW", total=3)
+        run = subprocess.run([sys.executable, "-B", str(FILE), "M0", "--known", "manual-1"],
+                             cwd=self.root, capture_output=True)
+        self.assertEqual(run.returncode, 10)
+        self.assertEqual(json.loads(run.stdout)["without_advance"], 3)
+        self.assertEqual(guard.check(self.root, "M0", ["lost"])["decision"], "RECONCILE")
+
+    def test_evidence_resets_streak_only(self):
+        for advance in ("none", "none", "criterion", "none"):
+            self.activity(advance=advance)
+        self.check("ALLOW", since=4, without_advance=1)
+
+    def test_replan_and_executable(self):
+        self.activity("replan", "none")
+        self.activity("replan", "executable")
+        self.check("ALLOW")
+        self.activity("replan", "none")
+        self.activity("replan", "none")
+        self.check("REVIEW", reasons=["replanning"])
+
+    def test_pending_then_same_id_resumes(self):
+        self.event("start", "manual-2", "plan", "save")
+        self.check("RECONCILE")
+        self.event("finish", "manual-2", "done", "output", "R1")
+        self.check("ALLOW", total=1)
+        self.activity(identity="manual-2")
+        self.check("RECONCILE")
+
+    def test_partial_review_and_wrong_boundary(self):
+        self.event("signal", "user1", "owner")
+        self.event("start", "r", "review", "M0")
+        self.check("RECONCILE")
+        self.event("review", "r", 0, "self", [])
+        self.check("RECONCILE")
+
+    def test_stale_display_and_new_milestone(self):
+        self.check("ALLOW")
+        self.activity()
+        self.assertIn("stale display", guard.check(self.root, "M0")["reasons"])
+        self.assertEqual(guard.check(self.root, "M1")["decision"], "RECONCILE")
+        self.check("ALLOW", total=1)
+
+    def test_duplicate_credit(self):
+        self.activity()
+        self.activity(anchor="event-2")
+        self.check("RECONCILE")
+
+    def test_nonconsecutive_review_evidence_reuse(self):
+        self.event("signal", "first", "owner")
+        self.review()
+        first = self.check("ALLOW", reviews=1)["last_review"].split("#")[1]
+        self.event("signal", "second", "owner")
+        self.review()
+        self.check("ALLOW", reviews=2)
+        self.event("signal", "third", "owner")
+        self.event("start", "repeat", "review", "M0")
+        self.event("review", "repeat", self.seq - 2, "independent", [], anchor=first)
+        self.check("RECONCILE", reasons=["stale review evidence"])
+
+    def test_unknown_anchor(self):
+        self.activity(anchor="missing")
+        self.check("RECONCILE")
+
+    def test_duplicate_sequence(self):
+        self.seq = 0
+        self.event("signal", "user", "owner", module="second")
+        self.check("RECONCILE")
+
+    def test_gap(self):
+        self.seq += 1
+        self.event("signal", "user", "owner")
+        self.check("RECONCILE")
+
+    def test_bypass_inline(self):
+        for _ in range(6):
+            self.activity()
+        self.check("RECONCILE")
+
+    def test_bypass_review(self):
+        self.event("signal", "g1", "blocked")
+        self.activity()
+        self.check("RECONCILE")
+
+    def test_settings(self):
+        for args in ((3, 3, 10), (0, 1, 5), (1, "x", 5)):
+            self.configure(args)
+            self.check("RECONCILE")
+        self.configure((5, 3, 5))
+        for _ in range(5):
+            self.activity()
+        self.check("REVIEW", inline=False)
+
+    def test_quality_dispositions_and_deferred_deadline(self):
+        items = [dict({"class": k, "obligation": "R-"+k}, **{f: "proof-A" for f in fields})
+                 for k, fields in guard.QUALITY.items()]
+        self.event("signal", "r1", "owner")
+        self.review(items)
+        self.check("ALLOW", reviews=1)
+        self.event("signal", "r2", "owner")
+        next(i for i in items if i["class"] == "premature")["due"] = "later"
+        self.review(items)
+        self.check("RECONCILE")
+
+    def test_missing_proof_and_attempted_waiver(self):
+        for item in [{"class": "covered"}, {"class": "essential", "why": "uncertain", "drop": "yes"},
+                     {"class": "premature", "due": "later"}, {"class": "scope-reduction"},
+                     {"class": "simplifiable", "alternative": "sample"}, {"class": "unnecessary"}]:
+            with self.assertRaises(guard.Gap):
+                guard.quality([dict(item, obligation="security")], {})
+
+    def test_invalid_record_and_fenced_example(self):
+        p = self.event("signal", "s1", "owner")
+        with p.open("a") as f:
+            f.write("~~~\nMR1 broken\n~~~\n")
+        self.check("REVIEW")
+        with p.open("a") as f:
+            f.write("MR1 broken\n")
+        self.check("RECONCILE")
+
+    def test_hardlink_and_private_path(self):
+        private = self.root / "modules/.local"
+        private.mkdir()
+        (private / "STATE.md").write_text("MR1 broken")
+        self.check("ALLOW")
+        os.link(self.rules, self.root / "other")
+        self.check("RECONCILE")
+
+    def test_reparse_rejected_even_without_symlink_privilege(self):
+        from types import SimpleNamespace
+        from unittest.mock import patch
+        fake = SimpleNamespace(st_file_attributes=guard.stat.FILE_ATTRIBUTE_REPARSE_POINT)
+        with patch.object(Path, "lstat", return_value=fake):
+            self.check("RECONCILE", reasons=["linked path"])
+
+    def test_owner_fresh_review_after_consumed_signal(self):
+        self.event("signal", "request-1", "owner")
+        self.review()
+        self.check("ALLOW")
+        self.event("signal", "request-2", "owner")
+        self.check("REVIEW", reasons=["owner"])
+
+    def test_reuse_and_trigger_on_next_milestone(self):
+        self.activity()
+        self.event("signal", "exit-1", "exit")
+        self.review()
+        self.check("ALLOW", since=0, total=1)
+        with (self.root / "modules/lead/STATE.md").open("a") as out:
+            out.write('## next\nMR1 ["M1",0,"baseline","first","next","new"]\n')
+        self.status.write_text("MR-POS M1 0 0 0 0 0")
+        self.assertEqual(guard.check(self.root, "M1")["total"], 0)
+        self.assertEqual(guard.check(self.root, "M0")["decision"], "RECONCILE")
+
+    def test_linked_directory(self):
+        try:
+            (self.root / "modules/link").symlink_to(self.root, target_is_directory=True)
+        except OSError:
+            self.skipTest("Host cannot create symlinks")
+        self.check("RECONCILE")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -12,11 +12,41 @@ Maintain `OWNER_GUIDE.md` as the persistent plain-English guide to opening and s
 application, distinguishing local and live versions, access, safe checks and recovery. Verify its
 instructions where possible; identify steps only the owner can perform and record whether they
 actually tried them. Never imply user acceptance or a usability test that has not happened.
-At release, agree who initiates `health-check` and where reminders, if any, are arranged. A date in a
+At release, agree who initiates `maintenance-check` and where reminders, if any, are arranged. A date in a
 document is not a scheduled task. Create reminders only when the user requests them and report
 whether they were actually configured. Maintenance dates and reminder status live in `MAINTENANCE.md`.
 
+### Planning transitions
+
+Before starting a different planning step or asking its first question, whichever comes first,
+give the owner one short, plain-language explanation. Apply this even within one numbered stage,
+skill or activity, including a move from testing or investigation into planning.
+
+- **Where we are.** Name the milestone and its goal. Show how the previous and next steps fit
+  into the remaining plan. Use recorded names and positions only.
+- **What we're leaving.** Say what was settled, what remains open and when it will be revisited.
+  Distinguish stopped or deferred work from success. If the return point is unknown, say so.
+- **Where we're going and why now.** Name the next planning question. Explain what makes it
+  ready or why it can proceed independently of unfinished work. Say what it will produce,
+  any material limits and what the owner will need to decide, if anything.
+
+Check the current plan, evidence, permissions and holds first. If blocked, explain the blocker
+without implying work will start. On resumption check what was already explained and refresh
+missing or stale context. Combine with the previous outcome when possible. A task label or
+routing card alone is insufficient. Skip routine work and follow-ups on the same objective.
+No acknowledgement is needed. Preserve all approval, pause, stop and urgent intervention rules.
+In Auto Build use the [parent delivery procedure](../ORCHESTRATION_BOLT-ON.md#planning-transitions).
+
+Example for a booking project
+
+> We're still planning the first booking flow. We've agreed how customers reserve a slot.
+> Calendar syncing awaits the integration test, but we can plan cancellations independently
+> because the reservation already has a start time. I'll draft the cancellation choices next.
+> You'll choose the cutoff before we finish the booking rules.
+
 ### Question presentation
+
+Before requesting extra owner work, apply [evidence sufficiency](13-debugging.md#evidence-sufficiency). Preserve mandatory questions and urgent safety instructions.
 
 Present questions requiring a user response through the native question interface whenever an
 available tool permits that use, including clarifications, preferences, decisions and approvals
@@ -53,6 +83,38 @@ route the actual reply to the requesting unfinished activity; only its owning sk
 records approval. This rule adds no questions or confirmation panels to reports or advisory
 reminders that need no reply. It cannot guarantee panel persistence across navigation, interruption,
 restart or platform-imposed turn completion.
+
+#### Decision consequences
+
+Make each decision question understandable on its own, including when another agent
+relays it in Auto Build. Use plain language, usually two or three short sentences plus
+the options. Check approved scope and any current brief first.
+
+When a Decision Brief is required, link to the full brief. Show only the link, a concise,
+self-contained question and its options in chat, including when relaying a worker's
+request in Auto Build. If the question panel cannot show a link, put the link alone
+immediately before the panel. Do not paste or recap the brief section by section
+unless the owner asks to see it in chat.
+
+- **What can happen now.** Say what the answer authorises and what still needs approval.
+- **What carries forward.** Say whether the choice ends with a test, lasts through a
+  milestone or sets the intended direction for the finished product. If its future use
+  is undecided, say so. “Planning only” leaves duration unclear.
+
+Describe the practical effect of each option, including any important loss or work
+involved in reversing it. For a single permission, explain what happens if declined.
+Keep this visible in the question and its choices even with the link to the full brief.
+Use the same approach for a product choice that grants no permission to act.
+
+For example, “This sets the intended design for the finished product. Today you’re
+approving the plan only. When a recipe is deleted, what should remain in past meals?”
+
+- **Meal facts only.** You can see what you ate, but history cannot restore the instructions.
+- **Full recipe.** You can recover the instructions from an old meal after deletion.
+
+Skip this explanation for routine factual checks. Keep the fixed Auto Build start
+question and the existing platform-only backup confirmation procedure unchanged.
+This adds no checkpoint and does not expand permission.
 
 ### Descriptive names and identifiers in summaries
 

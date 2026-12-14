@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.21 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.28 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -35,6 +35,68 @@ Older/imported/cross-chat reports, saved logs, worker assertions or silence cann
 activation. If scope/state changes before consent, refresh the report and confirmation. Later cards
 must come from this run's activities. Follow them until a human gate, Finished, a hold/stop or the
 agreed boundary. Skills establish work from approved records; the parent must not invent scope.
+
+### Milestone progression boundary
+
+Before accepting Continue or declaring the milestone blocked, the parent checks the worker’s
+disposition under [cumulative effort](harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](harness/08-modules.md#progress-around-an-unresolved-dependency).
+Workers apply [evidence sufficiency](harness/13-debugging.md#evidence-sufficiency) before requesting another exercise. Carry prior observations and owner interruptions across handoffs. For a discretionary repeat without a reason awaiting parent relay, clarify only with the same unfinished worker. Preserve direct native questions. Relay required questions and urgent safety instructions promptly. Preserve holds.
+The worker reports the smallest eligible alternative and blocked return condition through existing
+records and routing. Check actual independence, remaining effort, authority and the confirmed boundary.
+Only the parent can dispatch the next sequential activity after safe closeout, required recovery
+and all normal gates. If none qualifies, report the blocker and release condition. Never route
+around Waiting for human, an owner stop, a hold, an unresolved mandatory gate or uncertain execution.
+There is no new routing state, automatic restart or additional approval step.
+
+Before confirmation, name the current approved milestone, permitted progression and actual gates.
+The default run boundary covers successive permitted activities in that milestone, including
+plan-project discovery, assessment and decision preparation. Do not silently reduce it to the first
+activity. Honour an explicitly narrower owner boundary. If milestone authority or scope is missing,
+clarify it; never invent approval. During M0, only currently authorised discovery/setup work is
+eligible while decision topics remain pending; a draft plan grants no implementation authority.
+
+Distinguish pending action permission from an independently chosen run limit. Work awaiting
+approval is a gate within the milestone, not a permanent exclusion: once its required approval is
+recorded, reassess it for continuation. Do not turn today's planning-only authority into a
+planning-only run or add that restriction to a decision merely because implementation is not yet
+approved. Describe such work as awaiting approval, rather than outside the run.
+
+An independent narrower owner limit needs identifiable owner wording or a separately explained
+boundary choice explicitly selected by the owner. Ordinary confirmation of an agent-written start
+report does not, by itself, establish that the owner wants an agent-added exclusion to persist after
+action approval. Before confirmation, correct that framing; before accepting a boundary-based
+Finished, check its provenance and current approval evidence. A genuine owner limit remains binding
+until explicitly changed, even if the underlying action is approved. Existing approved scope and
+action exclusions remain binding too. If provenance or authority is conflicting or unclear, ask a
+focused clarification before dependent work; never silently reinterpret archived approvals or a
+finished run. This distinction creates no automatic restart or permission for unapproved actions.
+
+Activity completion, a change of underlying skill or newly identified permitted follow-up alone
+does not end the run or require new run consent. Return Continue when the next activity is ready
+within the confirmed boundary and all ordinary gates pass. Check an unexplained Finished against
+STATUS and the activity evidence before accepting it; correct an erroneous card without bypassing
+any genuine stop. Fresh workers, model support, context checks, capacity, review, execution health,
+debugging limits, isolation and backup/transfer requirements remain mandatory.
+
+A genuine question or approval checkpoint uses Waiting for human with the actual question, its
+authority and what resolves it. Retain the confirmed run while waiting. After an explicit answer,
+recheck action permission, run scope, holds and continuity; continue within that run when valid.
+Deliver answers only to the requesting unfinished invocation; a completed invocation is never reused.
+An approval within the named milestone can unlock dependent work without new run consent, but a
+changed run boundary needs fresh consent. Answering a question never releases a separate hold.
+
+Finish at the confirmed milestone boundary, an explicit narrower boundary, owner stop or existing
+terminal condition. Do not automatically enter another milestone, including M0-to-M1. Preserve M0
+readiness, M1 owner acceptance, provisional later milestones and candidate-specific release approval.
+Stop/cancellation, context termination and uncertain continuity retain their existing restart rules.
+Run consent never expands product, service, spending, data or security authority; a single provider
+attempt does not permit another. Assess safe follow-up separately against the confirmed run scope.
+
+### Milestone review routing
+
+Apply [the local check](harness/MILESTONE_REVIEW.md#checkpoints-and-routing) at initial report, closeout, resumption and before dispatch. Compare known IDs, scope and due protections. Only use a result for unchanged inputs. The worker finalises its event once and derives the display before returning a card. The parent checks the inline claim against cited evidence during closeout. Resolve missing proof with the current writer before accepting the card. Keep one writer, no new orchestration signals and no repeated reviewer for unchanged evidence.
+
+RECONCILE blocks new dispatch pending evidence reconciliation. REVIEW takes precedence over further delivery. The next eligible card names [milestone-review](.agents/skills/milestone-review/SKILL.md) under the decide/design/review row. Require a corrected card if inconsistent. Use the normal fresh progression worker after closeout, recovery, consent, model and context gates. That worker records its own review start and result, never a delivery count. No nested delegates, even specialists. Do not dispatch a reviewer merely for run end. Carry due work in STATUS and HANDOVER before further delivery. Run stops, holds, required human gates and context termination always prevail. No automatic restart or milestone crossing. Summarise material changes and end findings under normal reporting rules.
 
 ### Backup scope in the run confirmation
 
@@ -97,6 +159,7 @@ cancellation keep their existing meaning; no backup can exceed their scope.
 
 ## Model and reasoning adherence
 
+Recommend GPT-6.1 Sol Medium for the owner-selected parent. Ordinary build workers use GPT-6.3 Astra Low.
 Validate each card against the actual next activity and harness/18-model-selection.md, including
 applicable consequence, architecture and diagnostic overrides. A Build label does not cancel an
 override; synthetic cleanup tests are not automatically destructive operational actions. Correct a
@@ -105,7 +168,8 @@ contradiction before dispatch and explain a material change once. Never silently
 | Card label | Tool model / reasoning value |
 |---|---|
 | GPT-6.1 Sol | gpt-6.1-sol |
-| GPT-6 Astra | gpt-6-astra |
+| GPT-6.3 Astra | gpt-6.3-astra |
+| Low or Light | low |
 | Medium | medium |
 | Extra High | xhigh |
 | Max | max; only the separately authorised bounded diagnostic pass |
@@ -214,7 +278,8 @@ created by the parent only after explicit confirmation. SKILL names the underlyi
 never `auto-build`; do not recursively dispatch the launcher. If no next activity is defined, use
 the base no-next-task guidance. A malformed self-routing card pauses for correction, not dispatch.
 This exception changes only the reminder sentence; manual work retains ordinary new-chat advice.
-For example only:
+This example shows the worker return format. The parent keeps it internal during routine
+progression under [Parent monitoring and reporting](#parent-monitoring-and-reporting).
 
 ```text
 ---
@@ -262,7 +327,7 @@ implementation/progression remains prohibited; specialists cannot spawn descenda
    interruption and reconciliation; do not claim execution was prevented or automatically replay.
 4. Monitor via supported bounded subagent waits/inventory and incoming critical messages. Follow
    Parent monitoring and reporting; handle required questions, failures and holds promptly.
-5. Retain the final report/card and provide one short outcome using only that activity's accessible
+5. Retain the final report and card internally and provide one short outcome using only that activity's accessible
    result and evidence. Insufficient result context requires an explained pause, not enrichment from
    unrelated parent knowledge or separate project reads.
 
@@ -323,9 +388,22 @@ evidence. Never invent a close operation, delete history, or reuse a finished wo
 If fresh creation/review capacity or necessary control/monitoring is unavailable, pause and explain.
 Supported tool capacity and effective model settings require current evidence, not fixed promises.
 
+## Planning transitions
+
+The parent gives the [planning explanation](harness/17-communication.md#planning-transitions)
+once before dispatch for a new planning objective. Include it in the prior completion summary
+when ready, otherwise send it separately before dispatch. Count an accurate explanation
+already shown to the owner in the start report or handoff. Tell the worker which transition was covered.
+
+If the objective changes inside an activity, the worker first sends the parent the facts for
+that explanation and waits for the parent to confirm delivery before beginning the new planning
+work or presenting its question. If delivery cannot be established, hold that switch and report
+the coordination problem. Never delay urgent intervention. This exchange requires no owner reply
+and grants no permission. Recheck holds and all normal dispatch gates before proceeding.
+
 ## Parent monitoring and reporting
 
-**Task completion summaries only.** While an activity is unfinished, do not report
+**Keep routine progress quiet.** The planning transitions above are a required exception throughout this section. While an activity is unfinished, do not report
 subagent progress to the owner. Omit launch announcements, running/waiting notices,
 "no blocker/no decision/no new result" messages, partial review or test findings,
 diagnostic updates, checkpoint preparation, and routine backup/recovery narration.
@@ -333,11 +411,17 @@ A new worker message, elapsed time, a changed snapshot, a passed check or a comp
 internal phase does not by itself justify parent commentary. Continue coordination
 and required record keeping without relaying that stream into the parent chat.
 
-Send one short completion summary only after the activity's required work and
-closeout have finished. Retain required reports, evidence links and the routing card;
-do not announce the next launch or add progress commentary after the summary.
+After required closeout, give one short, sourced completion summary. Keep the full worker
+report, evidence and routing card internally for validation and dispatch. During routine
+progression, never repeat the card, list its fields in prose or relay other completion details
+outside that summary. A worker's required report or reminder belongs in its own return.
+Do not announce the next launch. Include a required planning transition as described above.
 
-Before completion, surface only a required owner question/approval, an actionable
+Keep the parent's initial status report, card and confirmation visible. Surface necessary
+questions with their decision consequences, blockers, holds and final stop or restart instructions,
+including the distinct context termination card. These duties do not require reposting a worker card.
+
+Before completion, surface only a required planning transition, a required owner question/approval, an actionable
 blocker preventing authorised continuation, a safety/authority concern, uncertain
 execution requiring intervention, or a necessary stop/hold acknowledgement. Routine
 diagnosis within the worker's existing authority is not automatically a parent
@@ -352,7 +436,7 @@ Client-generated tool labels may remain visible. Never promise absolute silence.
 Monitoring is for coordination and control, not a running narration. Read this section before
 entering or resuming the parent monitoring loop. Keep detailed planning, test and recovery progress
 in the activity context and authoritative project records. Do not ask a worker for progress solely to
-generate parent commentary. Preserve the skill's normal final report and routing card.
+generate parent commentary. Keep the skill's normal final report and routing card in the worker return.
 
 Use supported compact bounded waits/status snapshots, retaining per-worker cursors where available
 to avoid retrieving already-delivered results. Inspect snapshots for questions, holds, failures,
@@ -367,13 +451,14 @@ Before writing parent commentary, classify it:
    issue, a necessary owner hold/stop acknowledgement, or uncertain execution requiring intervention.
    Routine diagnosis within existing worker authority is not by itself a reporting event. State only what changed, its effect and any required action. Use native
    question routing when permitted and do not duplicate a question already visible in the activity
-   context. Preserve all required approval detail; brevity never substitutes for a Decision Brief or
+   context. For decisions requiring a brief, follow [decision consequences](harness/17-communication.md#decision-consequences).
+   Link the brief and relay only the question and options unless the owner asks for the full text.
+   Preserve all required approval detail in the file. Brevity never substitutes for a Decision Brief or
    permission evidence. Do not narrate each intermediate approval/backup step after the gate.
 2. **Completed activity.** Only after required work and closeout finish, give one short outcome
    grounded in that activity's completed result, with
-   relevant evidence/result links and any unresolved issue. Retain the full returned routing card for
-   dispatch; preserve any owner-facing report/card explicitly required by the invoked skill. Do not
-   paste the whole worker transcript or duplicate the same completion on subsequent snapshots.
+   relevant evidence links and any unresolved issue. Use the returned card internally, even
+   when the worker's skill requires a closing reminder. Do not repeat the completion on later snapshots.
 3. **Host-required interim update.** If higher-priority host instructions require commentary during
    ongoing work, comply at the least frequent cadence those instructions permit, using the shortest
    useful factual update (normally one sentence), without recapping subagent progress.
@@ -381,7 +466,8 @@ Before writing parent commentary, classify it:
    development or imply a fresh check. If unchanged, say so briefly only when that update is required.
    A required question, meaningful update or completion can satisfy that cadence; do not add an extra
    keep-alive alongside it unless the host requires one. Do not hard-code a universal timer here.
-4. **Everything else.** Continue monitoring without commentary. Repeated "still running", "no card
+4. **Planning transition.** Apply the parent delivery procedure above, without launch narration.
+5. **Everything else.** Continue monitoring without commentary. Repeated "still running", "no card
    yet", "checking recovery" and routine child-progress summaries are omitted unless item3 applies.
 
 Track last-reported events/cursor and any host-required cadence in the current session; do not add
@@ -397,6 +483,7 @@ than repeating it on every wait. Worker quiet-reporting rules below still apply 
 
 ## Quiet activity reporting
 
+Relay required [planning transitions](#planning-transitions) before changing planning objectives.
 Send no routine running commentary to the parent: no plans, partial results, tool narration or
 keep-alives. Apply this to review delegates too. Keep evidence in normal records; do not add a
 commentary transcript or new return schema. Higher-priority communication requirements still apply.

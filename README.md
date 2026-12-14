@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.44** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.60** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -65,7 +65,9 @@ records and handles handoffs. You do not need to memorise this table.
 | Fix something broken or not as agreed | `fix-bug` |
 | Connect finished parts and check they work together | `connect-pieces` |
 | Run final checks and release an initial version or update | `go-live` |
-| Check updates, backups, renewals and costs during operational use | `health-check` |
+| Check milestone progress and protect deferred work | [milestone-review](harness/MILESTONE_REVIEW.md) (auxiliary) |
+| Review project health and document alignment without a routing card | `health-check` (auxiliary) |
+| Check updates, backups, renewals and costs during operational use | `maintenance-check` |
 
 In a new chat, ask for `status-report` if you want orientation. It is read-only and stops after
 reporting. You can go straight to an action skill when you know what you want; it loads context
@@ -78,7 +80,7 @@ stopping, reviewing and recovering work.
 ## Optional Auto Build
 
 Before each new activity, Auto Build checks the parent's latest reported context against the
-editable percentage in PROJECT_RULES.md (75% initially). When reached, it preserves the next action
+editable percentage in PROJECT_RULES.md (50% initially). When reached, it preserves the next action
 and shows an **Auto Build stopped** card directing you to invoke `$auto-build` in a fresh chat.
 Missing/unverified telemetry blocks dispatch with an explanation. This is a boundary precaution;
 it cannot guarantee avoiding compaction during a long activity. See the
@@ -93,11 +95,17 @@ manually starting each one. It still pauses for decisions, approvals and checks 
 2. Read the fresh status report produced in that chat.
 3. When asked **"Do you approve starting this Auto Build session?"**, explicitly confirm if you want progression to begin.
 
+The confirmed run normally covers permitted activities in the current approved milestone, including
+planning and setup. It waits at genuine decisions and can continue after your answer within that
+boundary. Explicit narrower limits prevail; a completed activity alone does not end the run.
+Milestone completion ends the run.
+
 Keep that main chat open. Auto Build starts each successive activity in a fresh subagent,
 automatically applying the routing card's exact supported model and reasoning level. Missing or
 unsupported settings/capacity pause; no silent default or reuse of completed workers. The parent
-model stays as you selected it. Expect one short completion summary and
-questions when your input is needed. It grants no additional scope, spending or release permission.
+model stays as you selected it. Before a new planning topic, expect a short explanation of where
+you are in the plan, what remains open and why that topic comes next. You get one short summary per completed activity and
+questions when your input is needed. The parent uses worker routing cards internally. It grants no additional scope, spending or release permission.
 
 Say **"Pause Auto Build until I explicitly resume"** to hold progression, then **"Resume Auto Build"**
 when ready. Answering an earlier question does not release a hold. **"Stop Auto Build"** ends the
@@ -181,7 +189,7 @@ do not have to edit the engineering records. Ask for the owner guide whenever yo
 
 User-facing explanations and engineering detail are kept separate. The first working slice tests
 the plan early. `add-feature`, `change-feature`, `fix-bug`, and implementation needed by
-`connect-pieces` or `health-check` use one shared procedure in `build-next`; the agent transfers the
+`connect-pieces` or `maintenance-check` use one shared procedure in `build-next`; the agent transfers the
 necessary context. Testing, review, Git, security and documentation stay inside those procedures.
 Work that needs more than one session is divided into small build tasks recorded in a task ledger inside
 the implementation plan; you do not approve them.
@@ -207,7 +215,9 @@ can inform authorised work, but cannot grant new permission or override the rule
 
 ## Preparing the harness for reuse
 
-The default branch is the reusable starter. Completed harness development records are preserved
+The default branch is the reusable starter. Source amendment closeout includes [publishing and checking the clean starter](.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter). A maintenance branch may contain work awaiting publication.
+
+Completed harness development records are preserved
 in Git history before routine closeout removes their current copies. README and CHANGELOG retain
 the harness revision and change summaries. Active work and unresolved obligations stay recoverable
 and visible until complete; folder names alone never make files disposable.

@@ -7,4 +7,4 @@
 - Flag usage-based billing and say what could cause costs to grow. Recommend spending caps or
   billing alerts where the provider offers them.
 - Never enter payment details or make payments yourself. The user does that.
-- During maintenance, compare actual costs with the limits (see `health-check`).
+- During maintenance, compare actual costs with the limits (see `maintenance-check`).

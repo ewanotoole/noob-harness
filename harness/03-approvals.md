@@ -3,6 +3,8 @@
 Present approval questions under [question presentation](17-communication.md#question-presentation):
 use the native interface when permitted, with a silent fallback to the normal response. This changes
 presentation only; the brief, explicit consent and recording requirements below still apply.
+Keep all eight sections in the file. Follow [decision consequences](17-communication.md#decision-consequences)
+for the link, short question and options in chat.
 
 For every approval checkpoint, create or update DECISION_BRIEF.md at the repository root using templates/DECISION_BRIEF.md. An approval checkpoint is an action on the "Approval always required" list in section 10, or an action or decision for which another harness section, skill, or approved project plan explicitly requires a Decision Brief.
 
@@ -42,6 +44,8 @@ only when waiting has a concrete benefit, dependency or revisit condition; other
 of declining briefly. Never invent an inferior alternative to fill a template or hide a viable alternative.
 
 ### Approve a coherent outcome
+
+Separate required outcomes and protections from implementation preferences. In a proposal, allow equivalent methods within clear limits. For example, form fields and an editable JSON body may serve the same purpose. Compare visibility, mistakes, destination and storage before restricting the format. Explain any necessary restriction. Existing binding methods and approval triggers still apply.
 
 Scope future proposals around the smallest useful complete outcome and observable acceptance checks,
 including necessary implementation, connection, packaging, validation and recovery preparation within
@@ -100,7 +104,9 @@ A denial binds all agents and the short-confirmation fallback still applies; nev
 
 ### What a brief contains
 
-1. Decision required.
+1. Decision required. Distinguish immediate permission from the intended duration and
+   practical consequences of the choice. Carry that distinction into the question itself
+   under [decision consequences](17-communication.md#decision-consequences).
 2. Why it is needed now.
 3. Recommended option and rationale.
 4. Viable alternatives and practical trade-offs for a choice; for a permission request, the consequence of declining and why no competing approach is proposed when relevant.
