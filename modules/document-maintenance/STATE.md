@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Version 1.60 backup](#version-160-backup).
 - [Proportionate engineering](#proportionate-engineering).
 - [Post-run integration](#post-run-integration).
 - [Engineering judgement](#engineering-judgement).
@@ -17,6 +18,10 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Version 1.60 backup
+
+14 December 2026. [DB-073](../../docs/decisions/DB-073-upload-160.md) extends the earlier local limits for reviewed 4b457fe and necessary records. Public maintenance/privacy-cleanup-20261203 only. Include the exact 75% to 50% setting edit and align README. Preserve starter main. Check the ignored source-recovery receipt under .local/document-maintenance. Keep all earlier exclusions except the expressly included setting. Original histories, ignored evidence, other refs, runtime and data remain separate. No restart. The earlier local-only reports describe the pre-upload checks. Verify the receipt against HEAD before assuming fresh recovery.
 
 ## Proportionate engineering
 
