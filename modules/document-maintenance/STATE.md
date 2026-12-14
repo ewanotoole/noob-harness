@@ -20,6 +20,10 @@
 
 **Export proof.** Development checkpoint e75ae0328d70ca08f35fb2b42603c0aeff5827c0 preserves 155 files. [Exact starter manifest](../../docs/maintenance/clean-starter-1601.json) compares Git contents with the reviewed 91-file candidate. Retain 81 paths, normalise four existing line endings, use six neutral versions and omit 64 development-only records from the export. Each changed or omitted original matched its Git retrieval. The manifest and this evidence stay in maintenance. Preserve both parents, including previous main 69fbbc9. History inspection through e75ae03 identified only two task-heading links resembling a credential pattern. Both were verified against the actual headings. The earlier 1.60 starter references in the historical changelog remain unchanged. No separate release of an application.
 
+**Transfer hold.** 14 December 2026. Automatic approval review rejected the planned public main push of b4b7ca0 before execution because the owner requested GitHub backup but had not clearly approved public default publication. The earlier interpretation of DB-075 alone was too broad. No public transfer executed. Main b4b7ca0 and maintenance 989900c remain local. Preserve both histories and await [decision DB-076](../../docs/decisions/DB-076-public-branches.md) before proceeding.
+
+**Approval resolved.** On 14 December 2026 the owner chose A in [DB-076](../../docs/decisions/DB-076-public-branches.md) for the same public destination, exact starter b4b7ca0, maintenance through 989900c and required decision and factual closeout records. Preserve the denial and earlier response. Use the same transfer route and verify default plus maintenance separately.
+
 ## Previous installations
 
 - [Starter publication](#starter-publication).

@@ -12,9 +12,9 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None. [Source amendment and GitHub closeout DB-075](docs/decisions/DB-075-delivery-and-records.md) approved.
+- **Pending decision:** None. [Both public branches, DB-076 A](docs/decisions/DB-076-public-branches.md) approved.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** Verify clean publication and both public source refs under [the publication procedure](.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter).
+- **Single next action:** Verify the approved starter and maintenance branches under [the publication procedure](.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter).
 - **Verification:** [Version 1.60.1 checks and remaining limits](modules/document-maintenance/STATE.md#delivery-and-records).
 - **Limits and backup:** [Previous verified starter and maintenance positions](modules/document-maintenance/STATE.md#starter-publication). Later changes require their own verification.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
