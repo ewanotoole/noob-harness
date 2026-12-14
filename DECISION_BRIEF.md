@@ -2,7 +2,7 @@
 
 **Status:** No decision pending.
 
-**Last decision recorded:** [Attended automation (DB-068)](docs/decisions/DB-068-attended-automation.md). Approved and rejected briefs are archived in `docs/decisions/`.
+**Last decision recorded:** [Post-build backup (DB-069)](docs/decisions/DB-069-post-build-backup.md). Approved and rejected briefs are archived in `docs/decisions/`.
 
 The agent replaces this file with a new brief (from `templates/DECISION_BRIEF.md`) when it needs
 your approval. Approved or rejected briefs are archived and this text is restored. A request for
