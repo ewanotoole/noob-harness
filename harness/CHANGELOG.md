@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.59 - Engineering judgement - 14 December 2026
+
+Consider existing options, owner capability and equivalent methods early. Test feasibility cheaply, challenge necessity in review and weigh total effort without letting sunk costs dictate the next step. Auto Build remains 1.28. [Decision DB-070](../docs/decisions/DB-070-engineering-judgement.md).
+
 ## 1.58 - Attended test automation - 14 December 2026
 
 Compare manual support before building or repairing test helpers. Keep required safeguards and evidence. Auto Build stays at 1.28. [Decision DB-068](../docs/decisions/DB-068-attended-automation.md).

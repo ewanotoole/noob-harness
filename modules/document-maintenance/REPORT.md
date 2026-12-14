@@ -1,5 +1,13 @@
 # Document maintenance — completed report
 
+## Engineering judgement
+
+Ready to try locally on the 1.59 branch. The existing guidance now challenges whether to build a solution from the outset, including during ordinary reviews. [Evidence and limits](STATE.md#engineering-judgement).
+
+**How you can check this yourself**
+
+Consider an existing page that accepts editable JSON. Expect the agent to consider your comfort and the actual handling of private values before asking for a custom form. If a costly helper later fails, expect a comparison of remaining options. A cheaper route still has to satisfy the same protections.
+
 ## Attended test automation
 
 Ready to try locally in the 1.58 candidate. Planning and review now compare practical manual support before building or fixing automation. [Checks and limits](STATE.md#attended-test-automation).

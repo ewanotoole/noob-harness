@@ -19,6 +19,7 @@ of a larger piece of work follows "Build tasks in a ledger" below instead.)
     author (a separate review agent or a fresh session) checks the work against each acceptance
     criterion. Otherwise do a structured self-review that specifically looks for tests that would still
     pass if the feature were broken, criteria without tests, and changes outside the agreed scope.
+    In either review, challenge the need for the solution itself. Could an existing or simpler approach deliver the same result and protections? Flag avoidable complexity and its remaining cost alongside correctness findings. Use the existing review.
     This build review remains required; the optional whole-release review in `go-live` is additional.
     Use a fresh reviewer context and primary artifacts; a different model is optional and chosen
     by the user under section 4, never automatically selected by the implementing agent.

@@ -1,5 +1,9 @@
 # Document maintenance — implementation handoff
 
+## Engineering judgement
+
+Single-session change-feature to build-next under [DB-070](../../docs/decisions/DB-070-engineering-judgement.md) from e0a2b58. Apply the seven criteria to existing approval, discovery, planning, review and testing guidance. Compare both copies and local adaptations. Check form and JSON alternatives, uncertain capability, sunk effort, limited experiments and required safeguards through scenario review, record validation and harness regressions. Keep current work and backup scope isolated. [Results](STATE.md#engineering-judgement).
+
 ## Attended test automation
 
 Single-session change-feature to build-next under [DB-068](../../docs/decisions/DB-068-attended-automation.md), starting at 7808b90. Compare an attended procedure before automating support work in section 13. Link from section 8 and milestone quality review. Check both copies, links, version records and harness regressions. Walk through failed cleanup, occasional and frequent use, unattended execution and mandatory recovery evidence. Keep approval limits, settings and active work separate. [Results](STATE.md#attended-test-automation).

@@ -107,6 +107,8 @@ Do not expand approved scope or add verification infrastructure without applicab
 
 ### Verification proportionality
 
+For an open feasibility question, use existing evidence first. Before building reusable infrastructure, try the least costly safe, authorised experiment that can change the decision. Know what observation will settle it and stop there. If authority or a safe method is missing, keep that step closed. A browser check may establish that sign-in works while leaving server access controls unproved.
+
 Include enabling work, repairs and reviews across attempts under [cumulative effort](08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](08-modules.md#progress-around-an-unresolved-dependency). Mandatory stops, escalation and prior attempts still govern the affected work.
 
 Before substantial verification construction, establish actual operational use and data,

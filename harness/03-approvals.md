@@ -45,6 +45,8 @@ of declining briefly. Never invent an inferior alternative to fill a template or
 
 ### Approve a coherent outcome
 
+Separate required outcomes and protections from implementation preferences. In a proposal, allow equivalent methods within clear limits. For example, form fields and an editable JSON body may serve the same purpose. Compare visibility, mistakes, destination and storage before restricting the format. Explain any necessary restriction. Existing binding methods and approval triggers still apply.
+
 Scope future proposals around the smallest useful complete outcome and observable acceptance checks,
 including necessary implementation, connection, packaging, validation and recovery preparation within
 explicit boundaries. Distinguish work permitted now from named gated actions that require later approval.

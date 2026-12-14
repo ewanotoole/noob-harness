@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Engineering judgement](#engineering-judgement).
 - [Attended test automation](#attended-test-automation).
 - [Fresh review evidence](#fresh-review-evidence).
 - [Proportionate verification](#proportionate-verification).
@@ -14,6 +15,14 @@
 - [Approved scope](../../docs/decisions/DB-049-document-maintenance.md), [logging exception](../../docs/decisions/DB-051-harness-only-records.md), [source history repair](../../docs/decisions/DB-050-source-backup-repair.md).
 - [Retained recovery exclusions](#source-public-backup-and-fresh-recovery); original/private/ignored evidence remains outside committed-source backup.
 - [Owner report](REPORT.md). Earlier maintenance complete. Product work and live execution remain separate.
+
+## Engineering judgement
+
+14 December 2026. [Decision DB-070](../../docs/decisions/DB-070-engineering-judgement.md) and [plan](IMPLEMENTATION_PLAN.md#engineering-judgement). Isolated codex/engineering-judgement branch from e0a2b58. Local source candidate only. Keep the existing context edit in the original checkout. The earlier [backup](../../docs/decisions/DB-069-post-build-backup.md) still covers only the prior scope.
+
+Independent build review by a separate reviewer passed all seven criteria in both copies. A supported browser can answer an initial question before bespoke development. Owner preferences inform the method. Equivalent inputs remain options unless risk or binding conditions restrict them. Existing reviews challenge necessity. Cumulative effort includes documentation, owner interruptions and available token evidence. Remaining cost can favour switching even late. A small feasibility result leaves integrated proof open. No new forms, gates or routine exercises.
+
+Python -B -m unittest discover -s harness/tests ran 67 checks per copy, two skipped and no failures. The scenario review covers judgement beyond those mechanical checks. No application execution, new dependency, data change, transfer, release or Auto Build action. Local Git recovery only. [Owner examples](REPORT.md#engineering-judgement).
 
 ## Attended test automation
 
