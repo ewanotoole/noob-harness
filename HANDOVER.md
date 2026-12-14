@@ -1,6 +1,6 @@
 # Source amendment closeout
 
-14 December 2026. [Public branch choice DB-076 A](docs/decisions/DB-076-public-branches.md) now authorises b4b7ca0 and the maintenance records after the earlier denial. Verify both branches and fresh downloads before reporting success.
+14 December 2026. [Public branch choice DB-076 A](docs/decisions/DB-076-public-branches.md) resolved the earlier denial. [Clean default b4b7ca0](modules/document-maintenance/STATE.md#public-source-recovery) verified by fresh download. Confirm the maintenance receipt against HEAD separately before relying on it.
 
 Earlier source amendment scope. [Decision DB-075](docs/decisions/DB-075-delivery-and-records.md) covers the 1.60.1 amendment, public maintenance backup and clean starter publication. [Current records](modules/document-maintenance/STATE.md#delivery-and-records) distinguish preparation and verified publication. The prior 1.60 state is preserved at 0faf33e. STATUS owns the next action.
 

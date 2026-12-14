@@ -1,7 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
-- [Delivery and records, checks and GitHub coverage](#delivery-and-records).
+- [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
 - [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
 
 ## Delivery and records
@@ -23,6 +23,12 @@
 **Transfer hold.** 14 December 2026. Automatic approval review rejected the planned public main push of b4b7ca0 before execution because the owner requested GitHub backup but had not clearly approved public default publication. The earlier interpretation of DB-075 alone was too broad. No public transfer executed. Main b4b7ca0 and maintenance 989900c remain local. Preserve both histories and await [decision DB-076](../../docs/decisions/DB-076-public-branches.md) before proceeding.
 
 **Approval resolved.** On 14 December 2026 the owner chose A in [DB-076](../../docs/decisions/DB-076-public-branches.md) for the same public destination, exact starter b4b7ca0, maintenance through 989900c and required decision and factual closeout records. Preserve the denial and earlier response. Use the same transfer route and verify default plus maintenance separately.
+
+## Public source recovery
+
+14 December 2026. After explicit [DB-076 A](../../docs/decisions/DB-076-public-branches.md), the same public route fast-forwarded main from 69fbbc9 to [b4b7ca0](https://github.com/ewanotoole/noob-harness/commit/b4b7ca0c77311cdefa320994b9e9cb01949f6279). Main and GitHub HEAD matched. The original main and preservation 989900c are the two parents. At 19:34:43 UTC a fresh default clone passed full strict Git integrity, all 91 files matched exact bytes and the manifest retrieved from the preservation parent matched. Neutral startup, 16 skills, unchanged settings, 1.60.1 and Auto Build 1.28.1 confirmed. The downloaded starter ran 84 checks in 3.311 seconds, 82 passed with the two host symlink skips. No working changes. No further cleanup required on this tree.
+
+The approved public maintenance fast-forward includes the three retained earlier commits, the reviewed amendment, manifest, explicit branch decision 661ec23 and this factual closeout. Compare maintenance/privacy-cleanup-20261203 on GitHub with local HEAD and the matching ignored `.local/clean-starter-1601/maintenance-<commit>.json` receipt for verified commit, timestamp, strict fresh recovery and exact path hashes. An absent or stale receipt leaves later maintenance unverified. Default, maintenance, earlier private history and ignored evidence are separate. No other branch, tag, history rewrite, application or activation.
 
 ## Previous installations
 

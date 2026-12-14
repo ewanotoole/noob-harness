@@ -8,7 +8,7 @@ Version 1.60.1 with Auto Build 1.28.1. Working records separate current obligati
 
 Open the [default branch](https://github.com/ewanotoole/noob-harness), check the README version and download it. Look for empty project status and decisions, all 16 skills and the dashboard. Ask for a read-only setup check. No application project, previous permissions or maintenance duties should appear as active work.
 
-[Checks and actual publication status](STATE.md#delivery-and-records). No additional dependency, spend, live orchestration test or application deployment.
+[The clean starter](STATE.md#public-source-recovery) is published and verified. All 91 files matched and 82 of 84 checks passed. Windows could not create the two symlink fixtures. New detection checks keep requirement and defect registers out of task totals. [Scope and independent review](STATE.md#delivery-and-records). No additional dependency, spend, live orchestration test or application deployment.
 
 ## Earlier releases
 
