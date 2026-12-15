@@ -30,6 +30,10 @@
 
 **Recovery boundary.** No in-place cleanup. An unknown project, missing Git, failed original comparison, stale source, interruption or unresolved ownership blocks replacement. Preserve the development workspace and both original histories. Verify each original from the manifest's source commit with Git, then compare the separate default tree. The manifest itself stays only in maintenance and the preservation parent. Real permissions, elapsed savings, cancellation, live dispatch and owner trials were not tested. Existing exclusions remain. [Owner report](REPORT.md#outcome-delivery).
 
+**Installed source.** Checked all reviewed files against 59482a5. Installed suite passed 95 of 97 in 7.304 seconds with the same two skips. The in-memory dashboard rendered. All 136 records and 735 local references were inspected with the same two blank template findings.
+
+**Export preflight D77-2.** The local packaging script stopped before creating any index, manifest or branch change because a prefix check for main matched the maintenance branch. Branch inventory confirmed no checkout of main, main at b4b7ca0, clean maintenance at 59482a5. First correction compares complete branch lines. Verified the old false positive, the true main case and the actual worktree list. The stop protected all other worktrees. No change to shipped logic.
+
 ## Delivery and records
 
 14 December 2026. [DB-075](../../docs/decisions/DB-075-delivery-and-records.md) authorises the reviewed reusable changes and current GitHub closeout. Clean maintenance 0faf33e, main 69fbbc9 and remote maintenance 3f942a6. Existing 1.60 starter publication and earlier access limits preserved below. This is a bare distribution. No operational app, real working data, new provider, active run or credentials in the candidates. Pre-existing worktrees preserved. No change to the backup schedule, loss window, thresholds or application authority.
