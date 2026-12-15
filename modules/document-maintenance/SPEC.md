@@ -3,14 +3,28 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Product design and approvals](#product-design-and-approvals) · [Engineering methods](#engineering-methods) / [Outcome delivery](#outcome-delivery) / [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Delivery review](#delivery-review) · [Product design and approvals](#product-design-and-approvals) · [Engineering methods](#engineering-methods) / [Outcome delivery](#outcome-delivery) / [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
-- **Change history:** [Design amendment](../../docs/decisions/DB-080-product-design.md) · [Approved changes](#change-history)
+- **Change history:** [Decision DB-081](../../docs/decisions/DB-081-delivery-review.md) · [Design amendment](../../docs/decisions/DB-080-product-design.md) · [Approved changes](#change-history)
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Delivery review
+
+15 December 2026 · [Decision DB-081](../../docs/decisions/DB-081-delivery-review.md) · Local 1.65. Check the [seven scenarios](../../TESTING_STRATEGY.md#delivery-review-checks) against the existing procedures.
+
+1. Before a technical stop the existing independent review distinguishes the requirement, source, credible consequence, simpler proof and remaining investigation.
+2. One bounded approval includes predictable engineering steps. Changed risk and excluded actions stay gated.
+3. Identify observations that distinguish success from failure before building support.
+4. Compare the next usable result against the previous review and redirect stalled work.
+5. Recover a confirmed internal routing error once without repeating work, skipping a gate or reusing a completed worker.
+6. Keep current directions compact and consistent. Diagnose unsafe or stale records without exposing private contents or changing them.
+7. Explain who acts next and what releases a pause. Keep decision prompts concise.
+
+[Owner check](REPORT.md#delivery-review) · Existing deadlines, safe stops, task boundaries, recovery settings and authority continue throughout.
 
 ## Product design and approvals
 

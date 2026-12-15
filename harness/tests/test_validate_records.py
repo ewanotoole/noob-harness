@@ -28,6 +28,30 @@ class RecordChecks(unittest.TestCase):
         self.put(name, text)
         return {f['code'] for f in validator.inspect(self.root, [name])['findings']}
 
+    def test_resumption_drift_is_scoped_to_current_records(self):
+        action = "- **Single next action:** Follow the approved plan.\n"
+        self.assertIn('duplicate-next-action', self.codes(action * 2, 'STATUS.md'))
+        self.assertIn('copied-next-action', self.codes(action, 'HANDOVER.md'))
+        self.assertFalse(self.codes(action, 'STATUS.md'))
+        self.assertFalse(self.codes(action * 2, 'modules/example/REPORT.md'))
+        self.assertFalse(self.codes("~~~\n" + action + "~~~", 'HANDOVER.md'))
+        counts = "Two delivery finishes since recovery.\nOne later delivery finish and notes local."
+        self.assertIn('review-recovery-count', self.codes(counts, 'HANDOVER.md'))
+        self.assertFalse(self.codes("See current recovery in STATUS.", 'HANDOVER.md'))
+        self.assertEqual(self.codes(counts + '\n' + action, 'HANDOVER.md'),
+                         {'review-recovery-count', 'copied-next-action'})
+
+    def test_separate_current_navigation_from_historical_growth(self):
+        name = 'modules/example/STATE.md'
+        body = '# Example\n## Current obligations\n[Evidence](#first)\n## First\n'
+        for extra in ('', '[Earlier](#first)\n' * 50):
+            self.put(name, body + extra)
+            report = validator.inspect(self.root, [name])
+            self.assertFalse(report['findings'])
+            item = report['coverage'][0]
+            self.assertEqual(item['index_links'], 1)
+            self.assertEqual(item['bytes'], (self.root / name).stat().st_size)
+
     def test_navigation_location_and_exclusions(self):
         for path in ('ROADMAP.md', 'TESTING_STRATEGY.md', 'docs/requirements/REQUIREMENTS.md',
                      'modules/m/SPEC.md', 'modules/m/STATE.md'):
@@ -115,6 +139,29 @@ class RecordChecks(unittest.TestCase):
         text = '| ID | Depends on | Status | Evidence |\n|---|---|---|---|\n| `T1` | None | Done | [`result`](STATE.md#evidence) |'
         self.assertEqual(set(), self.codes(text))
         self.assertEqual(set(), self.codes('[`result`][]\n[result]: STATE.md#evidence'))
+
+    def test_linked_records_anchors_and_fingerprints_are_incomplete(self):
+        self.put('shared.md', '# private_sentinel')
+        alias = self.root / 'private_alias'
+        alias.hardlink_to(self.root / 'shared.md')
+        ref = '[link](shared.md#private_sentinel)\n<!-- harness-evidence ' + json.dumps(
+            {'files': {'shared.md': '0' * 64}}) + ' -->'
+        self.put('summary.md', ref)
+        result = validator.inspect(self.root, ['shared.md', 'summary.md'])
+        self.assertEqual([f['code'] for f in result['findings']], ['record-links'] * 3)
+        self.assertTrue(all(f['level'] == 'incomplete' for f in result['findings']))
+        self.assertEqual(result['coverage'][0]['fingerprints'], 0)
+        self.assertNotIn('private_', json.dumps(result))
+        self.assertEqual(alias.stat().st_nlink, 2)
+        self.assertEqual(alias.read_text(), '# private_sentinel')
+
+    def test_opened_file_is_rechecked_for_extra_links(self):
+        from types import SimpleNamespace
+        self.put('record.md', '# Example')
+        fake = SimpleNamespace(st_mode=(self.root/'record.md').stat().st_mode, st_nlink=2)
+        with patch.object(validator.os, 'fstat', return_value=fake):
+            result = validator.inspect(self.root, ['record.md'])
+        self.assertEqual(result['findings'][0]['code'], 'record-links')
 
     def test_nonregular_record_is_rejected_before_read(self):
         self.put('record.md', '# Text')

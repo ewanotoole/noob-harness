@@ -1,12 +1,27 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Delivery review](#delivery-review)
 - [Product design and approvals](#product-design-and-approvals)
 - [Backup timing](#backup-timing)
 - [Engineering methods](#engineering-methods). Earlier checks and limitations remain below.
 - [Outcome delivery and publication](#outcome-delivery). Preserve prior checks and limits below.
 - [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
 - [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
+
+## Delivery review
+
+**Review follow-up 1.** Shared validator reads could still open a second link through a selected record, referenced heading or fingerprint. Reproduced with a fictional alias and mocked descriptor. The initial reader returned changed-candidate or no finding. First correction refused both the path and opened file before reading. Both focused checks passed. No change to real file links by the checkers.
+
+15 December 2026 · [Decision DB-081](../../docs/decisions/DB-081-delivery-review.md) · [Plan](IMPLEMENTATION_PLAN.md#delivery-review). Baseline maintenance/privacy-cleanup-20261203 a7ce490, isolated tracked copy, Windows Python 3.13.5. Sandbox denied fixture hard-link creation. Same unmodified `python -B -m unittest discover -s harness/tests -q` with access ran 97 tests, 95 passed and two skipped. Existing checkpoint can report a generic path error on a multiply linked selection. Preserve refusal and diagnose the cause. No previous code correction for these new criteria.
+
+**Verification.** The new tests first failed on the original diagnostics, summary drift and missing coverage fields. Final `python -B -m unittest discover -s harness/tests -q` ran 104 tests in each isolated candidate with 102 passes and two Windows symlink skips. Existing hard-link checks were extended and retained. No weakened or removed test. Compared the [seven scenarios](../../TESTING_STRATEGY.md#delivery-review-checks) against both sets of instructions. The existing review challenges the method and redirects stalled work (1, 4). Compatible local checks share scope while new exposure stays gated (2). An ambiguous refusal cannot pass (3). Only one evidenced internal repair can proceed in a continuing run, never over uncertain effects, missing identity, a real stop or earlier gate (5). Summary and linked-input tests cover record drift (6). Waits identify the actor without repeating prompts (7). No live orchestration, panel, application or service checks.
+
+**Independent review.** Fresh non-author delivery_review, inherited settings without override, hidden values unverified. One high issue on indirect linked reads above, resolved and rechecked. Preserved original verification deadlines. No remaining blocker in either candidate. Reviewed selective deltas, tests, removals, [owner check](REPORT.md#delivery-review), single next action and handoff. Return to change-feature. No new dependency or service cost.
+
+**Preservation.** Maintenance a7ce490 preserves the previous handover. Retained source-specific upgrade, distribution and recovery rules and the 17 original skills, including all nine entry routes. No application milestone, imported project content or settings. Published 1.62 unchanged. Local maintenance 1.63 through 1.65 remains outside public recovery pending separate transfer authority. No public upload or starter export.
+
+**Installation.** Compared each of the 32 reviewed files with the installed bytes. No new link or navigation defect in the isolated tracked candidate. The scoped checker inspected 26 records and 520 references without findings. No application milestone. Dashboard rendered in memory. Live checkout inspection reported two incomplete checks involving multiple hard links, including repeated references. Used separately verified single-link inputs for full candidate coverage. Never treat that result as clearing a linked workspace or authorising a repair.
 
 ## Product design and approvals
 

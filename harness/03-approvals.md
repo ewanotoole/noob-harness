@@ -61,6 +61,16 @@ criteria or a reset of debugging attempts. Existing narrow approvals stay narrow
 
 For an attended or limited trial use the [bounded continuation rules](OUTCOMES.md#11-define-a-finite-continuation-envelope) in the original outcome and its pinned annex. Cover foreseeable variations explicitly and explain where fresh permission is required. A diagnostic allowance cannot expand the target, budget, credentials, data handling, deadline, correction allowance or cleanup authority.
 
+Before drafting a permission request, work backwards from the smallest observable result.
+Include foreseeable preparation, binding, packaging, rehearsal, correction within limits, review
+and recovery needed for that result. Combine compatible steps with the same purpose and exposure.
+Give a reason for any separate permission, such as a distinct user choice or an external action
+whose terms cannot yet be bounded. A local simulation and its request checks can share one
+approval while a public trial waits for an exact target and safeguards. Check all triggers across
+the combined scope. Preserve explicit exclusions, separate decisions where needed, immediate
+attendance, independent review, task boundaries and the earliest applicable backup. Never redefine
+a completed piece to postpone recovery.
+
 ### Scope and interruptions
 
 For each new material annex, include its reviewed commit and path or exact SHA-256 in the brief before requesting approval. Cover every file defining scope, methods, limits or exclusions. Check that version, its links and subsequent approved amendments before acting. Preserve the original reference when archiving. Later edits grant no authority. For older records reconstruct the reviewed scope from primary evidence and retained history. Hold any disputed action until resolved.

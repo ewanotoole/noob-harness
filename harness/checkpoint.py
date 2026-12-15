@@ -16,6 +16,16 @@ else:
     import validate_records as records
 
 
+class CheckpointError(Exception):
+    """Only report fixed diagnostics and input positions, never raw arguments or stderr."""
+
+    def __init__(self, code, message, number=None):
+        super().__init__(message)
+        self.report = dict(error=message, code=code)
+        if number is not None:
+            self.report["record_number"] = number
+
+
 def git(root, *args):
     env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_NO_LAZY_FETCH="1", GIT_LITERAL_PATHSPECS="1")
     run = subprocess.run(["git", "--no-optional-locks", "-c", "core.fsmonitor=false",
@@ -26,7 +36,7 @@ def git(root, *args):
 
 def snapshot(root):
     if git(root, "rev-parse", "--show-prefix").strip():
-        raise ValueError("use the repository root")
+        raise CheckpointError("repository-root", "Run from the Git repository root.")
     head = git(root, "rev-parse", "--verify", "HEAD").strip()
     branch = git(root, "branch", "--show-current").strip()
     lines = git(root, "status", "--porcelain=v1", "--no-renames", "-z",
@@ -35,32 +45,47 @@ def snapshot(root):
 
 
 def checked_revision(root, value, head):
-    if not re.fullmatch(r"[a-f0-9]{40}|[a-f0-9]{64}", value):
-        raise ValueError("expected full commit ID")
-    if git(root, "rev-parse", "--verify", value + "^{commit}").strip() != value:
-        raise ValueError("not a commit")
-    git(root, "merge-base", "--is-ancestor", value, head)
+    try:
+        if (re.fullmatch(r"[a-f0-9]{40}|[a-f0-9]{64}", value)
+                and git(root, "rev-parse", "--verify", value + "^{commit}").strip() == value):
+            git(root, "merge-base", "--is-ancestor", value, head)
+            return
+    except subprocess.CalledProcessError:
+        pass
+    raise CheckpointError("revision", "Verify full local ancestor commit IDs for base and recovery.")
 
 
-def fingerprint(root, name):
-    path = records.safe_path(root, name)
-    if not path.exists():
-        return None
-    if path.stat().st_nlink != 1:
-        raise ValueError("linked record")
-    return hashlib.sha256(records.read_bytes(path)).hexdigest()
+def fingerprint(root, name, number):
+    try:
+        path = records.safe_path(root, name)
+        if not path.exists():
+            return None
+        return hashlib.sha256(records.read_bytes(path)).hexdigest()
+    except records.RecordLinks as exc:
+        raise CheckpointError("record-links", "Unexpected hard link count. Check the record "
+                              "before editing and rerun after safe reconciliation.", number) from exc
+    except (OSError, ValueError) as exc:
+        raise CheckpointError("record-read", "Check record access, type and size.", number) from exc
 
 
 def inspect(root, options):
-    names = []
-    for value in options.records:
-        if ".." in Path(value).parts:
-            raise ValueError("outside record")
-        path = records.safe_path(root, value)
-        if path.suffix.lower() != ".md":
-            raise ValueError("Markdown only")
-        names.append(path.relative_to(root).as_posix())
-    names = list(dict.fromkeys(names))
+    positions = {}
+    for number, value in enumerate(options.records, 1):
+        try:
+            if ".." in Path(value).parts:
+                raise ValueError
+            path = records.safe_path(root, value)
+            if path.suffix.lower() != ".md":
+                raise ValueError
+            positions.setdefault(path.relative_to(root).as_posix(), number)
+        except (OSError, ValueError) as exc:
+            raise CheckpointError("record-selection", "Use public project-relative Markdown "
+                                  "paths without traversal or redirection.", number) from exc
+    names = list(positions)
+
+    def fingerprints():
+        return {name: fingerprint(root, name, number) for name, number in positions.items()}
+
     head, branch, status = snapshot(root)
     source = dict(head=head, branch=branch or None,
                   staged=sum(code[0] not in " ?" for code in status.values()),
@@ -78,7 +103,7 @@ def inspect(root, options):
         # Count path occurrences in ordinary commits. Merges still count in the total.
         changes.update(git(root, "log", "--no-merges", "--format=", "--name-only",
                            "-z", span, "--", *names).split("\0"))
-    hashes = {name: fingerprint(root, name) for name in names}
+    hashes = fingerprints()
     source["selected"] = {name: dict(sha256=digest, status=status.get(name, "").strip(),
                                     commits=changes[name] if options.base else None)
                           for name, digest in hashes.items()}
@@ -87,9 +112,9 @@ def inspect(root, options):
     counts = Counter(item["code"] for item in report["findings"])
     incomplete = sum(item["level"] == "incomplete" for item in report["findings"])
     if (snapshot(root) != (head, branch, status)
-            or hashes != {name: fingerprint(root, name) for name in names}
+            or hashes != fingerprints()
             or gate != milestone.check(root, options.milestone, options.known)):
-        raise ValueError("changed inputs")
+        raise CheckpointError("changed-inputs", "Inputs changed. Reconcile the current snapshot and rerun.")
     result = dict(git=source, milestone=gate,
                   records=dict(coverage=report["coverage"], findings=counts,
                                incomplete=incomplete, advisories=report["advisories"]),
@@ -112,8 +137,12 @@ def main():
         parser.error("Python 3.12+ required")
     try:
         result, code = inspect(Path.cwd().resolve(), options)
-    except (OSError, ValueError, UnicodeError, subprocess.SubprocessError, RecursionError):
-        result, code = {"error": "Check repository, revisions, safe paths and concurrent changes."}, 2
+    except CheckpointError as exc:
+        result, code = exc.report, 2
+    except (OSError, subprocess.SubprocessError):
+        result, code = dict(code="access", error="Check Git availability and local read access."), 2
+    except (ValueError, RecursionError):
+        result, code = dict(code="invalid-input", error="Inspect record encoding and structure."), 2
     print(json.dumps(result, sort_keys=True))
     return code
 

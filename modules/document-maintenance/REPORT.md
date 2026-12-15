@@ -1,5 +1,31 @@
 # Document maintenance — completed report
 
+## Delivery review
+
+15 December 2026 · Local 1.65 / Auto Build 1.31 · [Decision DB-081](../../docs/decisions/DB-081-delivery-review.md) · [Verification](STATE.md#delivery-review)
+
+**Ready to try locally.** The published default remains 1.62. This maintenance branch has no new publication permission.
+
+The agent groups related work, checks whether a test can distinguish failure from success and challenges a technical stop against the next result you can try. It can repair one verified internal handoff mistake within a confirmed run. Your permissions, actual stops and independent reviews still apply. The checker now explains several failures that used to share one message. Active pointers are updated by duty while evidence remains available by subject.
+
+### How you can check this yourself
+
+- Read the [trial example](../../TESTING_STRATEGY.md#delivery-review-checks). A missing reply alone must leave removal unproved. A proposed test can collect missing evidence once its own safeguards and permissions are satisfied.
+- Compare [project status](../../STATUS.md) and [handover](../../HANDOVER.md). There should be one direction, no competing recovery counts and a direct route to the relevant evidence.
+- When a run pauses, look for what works, who acts next and the event that allows work to continue. An unanswered question stays pending.
+
+New tests first exposed missing diagnostics and conflicting summaries. In each isolated copy 102 harness tests passed and two Windows symlink tests were skipped. No new dependency, service or charge. No live run, owner exercise or product testing. The checks cannot guarantee future agent decisions or measure time savings.
+
+**Working directory limitation.** Some files have extra hard links. Direct checks report incomplete coverage there. The isolated candidate passed the new checks. Use the [safe comparison procedure](../../harness/RECORD_VALIDATION.md#local-checkpoint-summary) if this recurs. A snapshot cannot clear a live safety stop.
+
+### Keeping the current reading short
+
+Update the [current pointer by duty](../../harness/05-records.md#keep-the-reading-path-short) and keep supporting links by subject.
+Track navigation separately from file size. If protected event history eventually prevents
+safe inspection, test any proposed period-based reader on an isolated copy against the complete
+sequence, missing volumes, approvals, deadlines and existing links before seeking migration
+authority. No history migration is part of this change.
+
 ## Product design and approvals
 
 15 December 2026 · Local 1.64 · [Decision DB-080](../../docs/decisions/DB-080-product-design.md) · [Checks and limits](STATE.md#product-design-and-approvals).

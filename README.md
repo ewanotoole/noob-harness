@@ -1,9 +1,14 @@
 # N.O.O.B Harness
 
-Harness revision: **1.64** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.65** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
+
+During Auto Build the agent explains who needs to act and what would allow work to continue.
+Before a technical stop, the reviewer challenges the proposed method against the result you need.
+Related preparation can share one decision. A verified internal handoff mistake can be corrected
+once within the same confirmed run. Your stops, real approval boundaries and safety limits still apply.
 
 ## About the N.O.O.B harness
 

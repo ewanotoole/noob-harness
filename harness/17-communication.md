@@ -44,6 +44,20 @@ Example for a booking project
 > because the reservation already has a start time. I'll draft the cancellation choices next.
 > You'll choose the cutoff before we finish the booking rules.
 
+### Blockers and waits
+
+At a material change or when asked for status, lead with what works for the user and what
+still cannot be done. Say whether work is continuing, waiting or stopped, who acts next and
+what event allows progress. If the agent owns the investigation, give its next check and say
+whether the owner needs to act. If stopped, explain the smallest safe route back without
+promising an automatic restart. Link technical evidence instead of repeating it.
+
+For example, “The local check passed. The online test is paused because the same reply can mean
+two things. I’m checking whether the service records distinguish them. No action is needed from you.”
+Only say this when that work is active. For a pending question identify the existing prompt on
+request. Keep the [brief format](#decision-consequences), urgent safety messages, native question
+rules and fixed start and backup confirmations. No additional updates for unchanged waits.
+
 ### Question presentation
 
 Before requesting extra owner work, apply [evidence sufficiency](13-debugging.md#evidence-sufficiency). Preserve mandatory questions and urgent safety instructions.

@@ -22,7 +22,7 @@ dependent actions. State None only after verification, and Unknown where unresol
 |---|---|---|
 | | | |
 
-Maintain this index at meaningful checkpoints without removing historical evidence. Existing STATE
+Maintain this index at meaningful checkpoints without removing historical evidence. [Refresh by duty](../harness/05-records.md#keep-the-reading-path-short) and keep supporting links below it. Existing STATE
 files without an index remain supported: use current status/handover and inspect headings and relevant
 history; expand to broader reading if necessary. Absence from an index never proves an issue is closed,
 an attempt count is zero or an action is approved.

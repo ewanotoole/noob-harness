@@ -97,6 +97,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-15 | “Please implement your recommendations in [project name withheld] and noob-harness. We also need to deal with documentation growth after this, specifically finding a more sustainable solution.” | [Delivery review](modules/document-maintenance/SPEC.md#delivery-review), local maintenance only. Project name withheld. | Material, section 10(11) | [Approved DB-081](docs/decisions/DB-081-delivery-review.md) |
 | 2026-12-15 | “All reusable changes, including the brief format, approval rules and design skill (recommended)” | [Product design and approvals](modules/document-maintenance/SPEC.md#product-design-and-approvals) for local maintenance only | Material, section 10(11) | [Approved DB-080](docs/decisions/DB-080-product-design.md) |
 | 2026-12-15 | "Proceed with implementation" | [Four techniques for the existing worker](modules/document-maintenance/SPEC.md#engineering-methods) | Material, sections 10(3), (4), (11) | [Approved DB-078 A](docs/decisions/DB-078-engineering-methods.md) |
 | 2026-12-15 | "Noob harness should be aligned with the later version in mealmind" | [Keep a worker responsible for one useful result](modules/document-maintenance/SPEC.md#outcome-delivery) and publish the clean 1.61 starter | Material, sections 10(3), (4), (11) | [Approved DB-077 A](docs/decisions/DB-077-outcome-delivery.md) |

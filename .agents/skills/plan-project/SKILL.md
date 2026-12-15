@@ -71,7 +71,7 @@ and relevant regulation flags. Link technical detail. Obtain approval and archiv
 record approved limits only in `PROJECT_RULES.md`. If changes are requested, revise and keep the
 decision pending. No application implementation follows this first decision alone.
 
-For an assessed proposal, keep [one writer](../../../harness/OUTCOMES.md#1-one-accountable-worker) through related challenge and briefing. Before proposing an attended test compare [recoverability](../../../harness/OUTCOMES.md#9-design-attended-tests-for-recovery), [owner involvement](../../../harness/OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded alternatives](../../../harness/OUTCOMES.md#11-define-a-finite-continuation-envelope) using the existing plan. Keep the consent and attendance gates independent.
+For an assessed proposal, keep [one writer](../../../harness/OUTCOMES.md#1-one-accountable-worker) through related challenge and briefing. Before proposing test support, [distinguish the expected observations](../../../harness/13-debugging.md#design-the-decisive-observation-first) and [scope the complete outcome](../../../harness/03-approvals.md#approve-a-coherent-outcome). Before proposing an attended test compare [recoverability](../../../harness/OUTCOMES.md#9-design-attended-tests-for-recovery), [owner involvement](../../../harness/OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded alternatives](../../../harness/OUTCOMES.md#11-define-a-finite-continuation-envelope) using the existing plan. Keep the consent and attendance gates independent.
 
 ## 5. Technology and delivery options
 

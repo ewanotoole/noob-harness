@@ -26,6 +26,14 @@ class Gap(ValueError):
     pass
 
 
+class LinkedRecord(Gap):
+    def __init__(self, path):
+        super().__init__("multiple hard links")
+        # Called only on the two fixed root files or a validated public module name.
+        self.record = (f"modules/{path.parent.name}/STATE.md"
+                       if path.name == "STATE.md" else path.name)
+
+
 def require(condition, reason):
     if not condition:
         raise Gap(reason)
@@ -38,7 +46,10 @@ def plain(path, directory=False):
     if directory:
         require(stat.S_ISDIR(info.st_mode), "unsafe directory")
     else:
-        require(stat.S_ISREG(info.st_mode) and info.st_nlink == 1, "unsafe record")
+        require(stat.S_ISREG(info.st_mode), "unsafe record")
+        if info.st_nlink > 1:
+            raise LinkedRecord(path)
+        require(info.st_nlink == 1, "unsafe record")
 
 
 def read(path):
@@ -333,6 +344,8 @@ def derive(root, milestone, known):
 def check(root, milestone, known=()):
     try:
         return derive(root, milestone, known)
+    except LinkedRecord as exc:
+        return dict(decision="RECONCILE", reasons=[str(exc)], record=exc.record)
     except Gap as exc:
         return dict(decision="RECONCILE", reasons=[str(exc)])
     except (ValueError, OSError, TypeError, RecursionError, OverflowError):

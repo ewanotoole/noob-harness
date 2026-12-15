@@ -28,7 +28,7 @@ In the existing handoff link the outcome and criteria, authority including amend
 
 ## 5. Update only records whose facts changed
 
-Use the [record matrix](05-records.md#required-document-treatments). Record intermediate findings and decisions once in their proper home. Keep a proposal provisional until reviewed. Reconcile the resulting direction once at a meaningful boundary. Check unchanged records for consistency without rewriting them. Record required approval, safety, cleanup, review, failure, attempt, milestone and recovery facts immediately. A pause must leave a resumable state.
+Use the [record matrix](05-records.md#required-document-treatments). Record intermediate findings and decisions once in their proper home. [Refresh active pointers](05-records.md#keep-the-reading-path-short) without accumulating old directions. Keep a proposal provisional until reviewed. Reconcile the resulting direction once at a meaningful boundary. Check unchanged records for consistency without rewriting them. Record required approval, safety, cleanup, review, failure, attempt, milestone and recovery facts immediately. A pause must leave a resumable state.
 
 ## 6. Reuse local mechanical checks
 
@@ -36,7 +36,7 @@ Use the optional [checkpoint summary](RECORD_VALIDATION.md#local-checkpoint-summ
 
 ## 7. Justify a new activity
 
-Before dispatch, establish the distinct result, why this worker cannot finish it, what new evidence, authority, expertise or independence is needed, and what ends the activity. Use the existing card or evidence. If nothing distinguishes the next activity, finish within scope or state the blocker. A new task ID, updated estimate, extra example, repeated assessment or desire to change models does not justify a worker. Keep the [structural replanning test](08-modules.md#structural-readiness-and-build-progression) and all genuine boundaries.
+Before returning a continuation and again before dispatch, establish the distinct result, why this worker cannot finish it, what new evidence, authority, expertise or independence is needed, and what ends the activity. Use the existing card or evidence. If nothing distinguishes the next activity, finish within scope or state the blocker. For a confirmed premature closeout only, follow [Auto Build handoff recovery](../ORCHESTRATION_BOLT-ON.md#recover-a-premature-handoff). A new task ID, updated estimate, extra example, repeated assessment or desire to change models does not justify a worker. Keep the [structural replanning test](08-modules.md#structural-readiness-and-build-progression) and all genuine boundaries.
 
 ## 8. Measure administrative effort proportionately
 
@@ -44,7 +44,7 @@ When effort grows or at an existing full review, compare available observations 
 
 ## 9. Design attended tests for recovery
 
-Before committing to the method, walk through a correct entry, an ordinary mistake, interruption and an uncertain external result. Prefer existing controls. Check syntax, format, correct target, authority, window and editor readiness before consuming a one-use opportunity wherever possible. Make required fields, readiness, submission, wait, failure and the next safe action observable. Preserve safe diagnostic categories and evidence of the last confirmed step without recording secrets or raw responses. Test the chosen boundaries with fictional inputs. Do not promise resumption if the actual client cannot support it.
+First [test whether the observation distinguishes success from failure](13-debugging.md#design-the-decisive-observation-first). Before committing to the method, walk through a correct entry, an ordinary mistake, interruption and an uncertain external result. Prefer existing controls. Check syntax, format, correct target, authority, window and editor readiness before consuming a one-use opportunity wherever possible. Make required fields, readiness, submission, wait, failure and the next safe action observable. Preserve safe diagnostic categories and evidence of the last confirmed step without recording secrets or raw responses. Test the chosen boundaries with fictional inputs. Do not promise resumption if the actual client cannot support it.
 
 ## 10. Include owner effort in the engineering choice
 

@@ -342,6 +342,18 @@ class MilestoneTests(unittest.TestCase):
         self.check("ALLOW")
         os.link(self.rules, self.root / "other")
         self.check("RECONCILE")
+        result = guard.check(self.root, "M0")
+        self.assertEqual(result["reasons"], ["multiple hard links"])
+        self.assertEqual(result["record"], "PROJECT_RULES.md")
+        self.assertNotIn("other", json.dumps(result))
+
+    def test_module_link_is_identified_without_exposing_alias(self):
+        record = self.root / "modules/lead/STATE.md"
+        os.link(record, self.root / "sensitive_alias")
+        result = guard.check(self.root, "M0")
+        self.assertEqual(result["decision"], "RECONCILE")
+        self.assertEqual(result["record"], "modules/lead/STATE.md")
+        self.assertNotIn("sensitive_alias", json.dumps(result))
 
     def test_reparse_rejected_even_without_symlink_privilege(self):
         from types import SimpleNamespace

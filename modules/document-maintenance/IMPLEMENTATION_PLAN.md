@@ -1,5 +1,13 @@
 # Document maintenance — implementation handoff
 
+## Delivery review
+
+Returned to change-feature with [local evidence and outstanding recovery](STATE.md#delivery-review).
+
+15 December 2026. Changed feature from change-feature to build-next and back, one single-session amendment under [Decision DB-081](../../docs/decisions/DB-081-delivery-review.md). Clean maintenance/privacy-cleanup-20261203 a7ce490. Uninitialised source, no operational app or data. Keep local 1.63 and 1.64, public 1.62 and its separate release controls.
+
+Use isolated copies of tracked inputs. Apply the [criteria](SPEC.md#delivery-review) to policies, Auto Build and review readers, checkpoint tools, instructions and regressions. After the seven changes, compare active navigation and handover with durable evidence. Preserve chronology, approvals, counters, readers and every unresolved duty. No new dependency or application change. Run baseline and final harness suites, scenario checks, links, dashboard and fresh non-author review. Compare with originals before selective install. Recover from the named Git revision, retaining newer edits. [Evidence](STATE.md#delivery-review) · [Return and manual checks](REPORT.md#delivery-review).
+
 ## Product design and approvals
 
 Return to change-feature with [local results](STATE.md#product-design-and-approvals) and [owner checks](REPORT.md#product-design-and-approvals).

@@ -1,5 +1,13 @@
 # Harness revision history
 
+## 1.65 — Delivery review and Auto Build 1.31 — 15 December 2026
+
+[Challenge technical stops](MILESTONE_REVIEW.md#challenge-a-technical-stop) against the next usable
+result. [Scope complete outcomes](03-approvals.md#approve-a-coherent-outcome) and [design decisive checks](13-debugging.md#design-the-decisive-observation-first).
+[Recover a premature handoff](../ORCHESTRATION_BOLT-ON.md#recover-a-premature-handoff) only within
+the confirmed run. [Explain waits](17-communication.md#blockers-and-waits) and [check current records](RECORD_VALIDATION.md#navigation-checks)
+with safer diagnostics. Existing approvals, safeguards and backup timing continue.
+
 ## 1.64 — Product design and approvals — 15 December 2026
 
 [Product design](../.agents/skills/product-design/SKILL.md) starts with the owner's selected

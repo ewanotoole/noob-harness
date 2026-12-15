@@ -2,11 +2,25 @@
 
 ## Testing navigation
 
-- **Current checks by scope:** [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
+- **Current checks by scope:** [Delivery review](#delivery-review-checks) · [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
 - **Product check setup:** [Project-specific setup](#project-specific-test-setup)
 - **Proposed/unverified checks:** [Project setup](#project-specific-test-setup)
 - **Data and safety:** [Test data](#test-data)
 - **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
+
+## Delivery review checks
+
+For harness maintenance, use fictional scenarios with the existing harness suite. These are checks on the procedure and tools. Live agent behaviour needs separate observation.
+
+| Changed condition | Expected result |
+|---|---|
+| One service is required, one revision is merely proposed | Challenge the extra condition. Retain an explicit revision requirement or request an amendment. |
+| A local package needs a rehearsal and a later public trial | Include predictable local steps together. Require explicit coverage of exposure, costs and cleanup. |
+| A running handler and a retired route can give the same refusal | Reject that success test before building. Seek an independent observation or report uncertainty. |
+| Helpers pass twice while the same user step remains blocked | Compare with the previous route and redirect to discriminating evidence or explain why the investigation remains essential. |
+| A worker returns early with an invalid continuation | Reconcile before one fresh recovery if eligible. Refuse duplicate recovery, missing identity, unknown effects, active holds and expired consent. |
+| Two summaries disagree or a file has a second link | Reconcile current pointers with primary evidence. Diagnose failed checks safely and preserve the original records and gates. |
+| Waiting for a choice versus investigating versus stopped | Identify the actor and next event without reissuing an answerable question or claiming work is running. |
 
 ## Engineering method examples
 

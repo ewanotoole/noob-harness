@@ -150,6 +150,18 @@ permissions and limits remain mandatory until changed through existing authority
 not establish quality or permission. Manual recovery must be practical, attended and authorised;
 it does not establish automated recovery reliability.
 
+#### Design the decisive observation first
+
+Before proposing or building a helper, simulation or rehearsal, walk one success and one plausible
+failure through the intended observation. What would each return, and what independent evidence
+would tell them apart? Include interruption or an uncertain external effect when applicable.
+If the observations could be identical, change the test before investing in tooling. For example,
+a running service and a removed one might both return an empty refusal. Check authenticated
+inventory and an independent route observation. If still ambiguous, report unknown.
+A simulated response tests local handling only. Do not require the real result before proposing
+an authorised way to observe it. Establish safety, authority and cleanup before acting. Use the
+existing plan or verification contract, with no extra form.
+
 #### Attended test design
 
 Before preparing or repairing a helper, apply [recoverable test design](OUTCOMES.md#9-design-attended-tests-for-recovery), [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded continuation](OUTCOMES.md#11-define-a-finite-continuation-envelope). Investigate a recurring operator difficulty as evidence about the chosen method. Compare a simpler route before building another helper. If a valid result already exists, rerun only for changed inputs, a credible uncovered failure or a mandatory fresh-execution requirement.

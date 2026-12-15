@@ -27,6 +27,41 @@ For **each** recommendation to omit, simplify or postpone work, identify the ori
 
 At entry and before dependent implementation, use, acceptance or release, check due obligations against the proposed action. Missing proof blocks the affected action. Repeated deferrals require explicit challenge against the **original** trigger. Cite the original assessment for unchanged open items. Only a separately authorised change can supersede a binding condition. Even an approved change does not rewrite the earlier history. Never remove, weaken or silently delay mandatory checks, security, privacy, data integrity, financial controls, regression, independent reviews, owner acceptance or release gates. Never credit deferral alone as delivery.
 
+### Challenge a technical stop
+
+At each full review, finish the comparison with the last review in plain language. What can the
+user now do or what necessary uncertainty was resolved? Which dependency still prevents the next
+usable result? Count decisions and helper checks at their true scope. If the same step still cannot
+be tried, redirect effort to the smallest observation that changes the route. Continue a difficult
+investigation only with a distinct question, credible way to settle it and stopping condition.
+Preserve useful independent work and [all deferral conditions](#preserve-quality-before-claiming-progress).
+
+Before treating a technical difficulty as terminal, the writer and existing independent milestone
+reviewer must challenge it against primary evidence. The reviewer independently tries to disprove
+the proposed stop. Cover these questions once in the existing assessment.
+
+1. Which exact approved behaviour or safeguard is at risk, and at what point is proof required?
+2. Which source makes the condition binding? Distinguish owner choice, approved contract,
+   observed platform limit and an agent's proposed method. Trace inherited restrictions to their origin.
+3. Under the actual exposure, how could omission hurt someone? State the credible consequence
+   and uncertainty. Missing documentation alone cannot establish impossibility.
+4. What simpler equivalent evidence or bounded trial could distinguish the outcomes? Compare
+   with the existing route. Separate prerequisites to proposing a test from facts only it can establish.
+5. What safe investigation is still available, who can perform it and what result changes the decision?
+
+For example, requiring one trusted service need not imply a database must identify each release.
+Test whether all permitted versions enforce the same protections. A newly accepted risk or an
+explicit single-version rule still needs the owner's decision before departure.
+
+Finish permitted investigation within the existing activity where possible. Otherwise route one
+distinct justified next result, an approval for a concrete change or an evidenced stop with a
+release condition. Never infer consent, grant access or ask the owner to research an engineering gap.
+Stop unsafe work immediately. Owner stops, actual holds, time limits, uncertain execution and exhausted
+attempts take precedence. This challenge gives no extra diagnostic attempt. Use the existing blocked
+signal for a newly blocked mandatory dependency with no alternative. Reuse a still-valid independent
+challenge for unchanged evidence. If necessary review evidence is unavailable, keep progression paused
+and explain the gap. Do not launch a review merely because a run ends.
+
 ## One source of evidence
 
 Use Python 3.12+ from the project root. Run `python -B harness/milestone_review_guard.py M0` with the actual milestone. Pass each current known completed launch, manual entry or completed ledger activity as `--known ID` when reconciling. Compare with run and ledger evidence since adoption, including interruptions. The helper reads only PROJECT_RULES.md, STATUS.md and ordinary modules/<name>/STATE.md files. Reserve these for public project records inside the checkout. Never use private inputs, links or execution from records. It cannot discover a wholly unrecorded session, prove the truth of a claim or adjudicate permissions.
