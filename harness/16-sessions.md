@@ -42,7 +42,7 @@ For sessions that changed the project, apply [record triggers](05-records.md#req
    Follow [record validation](RECORD_VALIDATION.md): run focused supported mechanical checks where
    available, disclose missing coverage and review prose/authority/evidence semantically. Read-only
    requests only report; authorised factual corrections preserve scope, history and concurrent edits.
-6. Leave the repository in a clear, recoverable state. Apply [session-closeout backup verification](12-recovery.md#session-closeout-verification): verify a covered remote checkpoint or explicitly record local-only coverage and the next recovery action. Do not imply ignored evidence or working data is backed up by a code push.
+6. Leave the repository in a clear, recoverable state. Check [backup timing](12-recovery.md#backup-timing) and distinguish planned local accumulation from overdue recovery. Apply [session-closeout backup verification](12-recovery.md#session-closeout-verification): verify a covered remote checkpoint or explicitly record local-only coverage and the next recovery action. Do not imply ignored evidence or working data is backed up by a code push.
 
 Check the [required document treatments](05-records.md#required-document-treatments) for affected
 records at closeout. Keep obligations before history, refresh links and current applicability, and

@@ -91,7 +91,7 @@ activates a run. Report unavailable controls and unverified interruption honestl
 ## Covered backup control handoff
 
 Follow the bolt-on's [Parent-owned routine backups](../../../ORCHESTRATION_BOLT-ON.md#parent-owned-routine-backups)
-when the run explicitly includes backup scope. Workers prepare/review and freeze checkpoints;
+when the run explicitly includes backup scope and [backup is due](../../../harness/12-recovery.md#backup-timing). Workers prepare/review and freeze checkpoints;
 the parent verifies and executes covered transfers and recovery in the consenting conversation.
 Required backup requests/results are control messages, exempt from quiet-progress suppression.
 No new activity or completion before mandatory recovery passes. Denials bind every agent;

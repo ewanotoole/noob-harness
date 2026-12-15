@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.63 — Backup frequency and Auto Build 1.30 — 15 December 2026
+
+[Local checkpoints and verified remote backups](12-recovery.md#backup-timing) at whole-piece completion, earlier gates or the configured delivery limit. Existing project schedules require explicit amendment.
+
 ## 1.62 — Focused engineering methods — 15 December 2026
 
 The existing worker can [compare causes](13-debugging.md#when-more-than-one-cause-fits),

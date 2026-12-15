@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.62** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.63** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -145,7 +145,7 @@ before reopening or transfer, and must be reconciled before any replacement acti
   even without a formal release. A preview label is not permission to edit your working installation.
 - **A persistent owner guide.** `OWNER_GUIDE.md` is created during setup and becomes usable by M1:
   opening and stopping the application, local/live versions, access, safe checks and recovery.
-- **Recoverable work.** Verified checkpoints and an approved backup, with any gaps disclosed.
+- **Recoverable work.** Local commits preserve individual tasks. [Remote backups](harness/12-recovery.md#backup-timing) cover completed pieces and milestones, or ten delivery activities by default, whichever comes first. Earlier safeguards still apply.
 
 ## How the harness keeps work manageable
 

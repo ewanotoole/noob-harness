@@ -150,9 +150,9 @@ Limits live in PROJECT_RULES; absent limits mean zero. Before a cost-bearing act
 
 ## 12. Git, recoverability and backup
 
-Before edits inspect branch/status and preserve existing changes. Before checkpoint/backup or changing recovery arrangements read [recovery policy](harness/12-recovery.md) and applicable project backup procedure. Review/test focused changes, exclude secrets/unrelated work, commit and push verified checkpoints only to the approved destination, never force. Follow any approved separate-snapshot restrictions. Local commits/configured remotes do not prove off-machine recovery. Disclose missing/unverified backup or absent Git and use agreed recovery; never claim an unperformed backup.
+Before edits inspect branch/status and preserve existing changes. Before checkpoint/backup or changing recovery arrangements read [recovery policy](harness/12-recovery.md) and applicable project backup procedure. Review/test focused changes, exclude secrets/unrelated work, commit locally at meaningful checkpoints and push only when [backup timing](harness/12-recovery.md#backup-timing) requires it, only to the approved destination, never force. Follow any approved separate-snapshot restrictions. Local commits/configured remotes do not prove off-machine recovery. Disclose missing/unverified backup or absent Git and use agreed recovery; never claim an unperformed backup.
 
-For new projects, default to [one aligned reviewed Git history](harness/12-recovery.md#aligned-history-default-for-new-projects), with privacy checked before commits. Verify covered session-closeout backups or report the gap; inventory important material Git does not cover and distinguish file recovery from runtime/data recovery. Existing approved exceptions remain until an explicitly approved migration changes them.
+For new projects, default to [one aligned reviewed Git history](harness/12-recovery.md#aligned-history-default-for-new-projects), with privacy checked before commits. Verify covered backups when due or report the gap; inventory important material Git does not cover and distinguish file recovery from runtime/data recovery. Existing approved exceptions remain until an explicitly approved migration changes them.
 
 ## 13. Testing, debugging and blocked work
 

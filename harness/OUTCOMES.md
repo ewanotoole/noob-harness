@@ -17,10 +17,10 @@ A triggered milestone review still requires its full procedure. Use the [interna
 | Boundary | Required action |
 |---|---|
 | Interim work within an unfinished activity | Preserve meaningful, reviewed progress locally in Git. A local save does not establish off-machine protection. Reconcile interruption before resuming. |
-| Completed outcome or substantial session | Complete the existing verified checkpoint and covered remote recovery. Internal advice alone has no separate writer closeout. |
+| Substantial session or completed outcome | Commit reviewed changes locally. Apply [backup timing](12-recovery.md#backup-timing) for remote recovery. Internal advice alone has no separate writer closeout. |
 | Earlier mandatory recovery | Verify recovery before any step that already requires it, including an applicable trial, attendance, consequential action, handoff or release gate. Stop that path on a gap. |
 
-The earliest applicable requirement wins. Keep approved cadence, loss window, exact payload, platform consent and parent-owned backups. No grouping completed activities, postponing recovery or omitting evidence to reduce prompts.
+The earliest applicable requirement wins. Keep approved cadence, loss window, exact payload, platform consent and parent-owned backups. Group intermediate commits until the first trigger. Never delay due recovery or omit evidence.
 
 ## 4. Carry verified references forward
 

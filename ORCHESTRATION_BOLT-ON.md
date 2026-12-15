@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.29 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.30 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -139,6 +139,11 @@ reconfirm them because this wording changed. Manual work and required recovery g
 
 ## Parent-owned routine backups
 
+Worker and parent check [backup timing](harness/12-recovery.md#backup-timing) before handoff
+and dispatch. Below the limit with no earlier trigger, accept verified local commits and recorded
+local-only coverage without a transfer request. Carry the count across launches. Use the following
+handoff only when due. A due or uncertain mandatory recovery still blocks progression.
+
 For a run explicitly confirmed with backup scope, workers prepare the required checkpoint under
 the existing project review/privacy/recovery procedure, then request backup from the parent
 before attempting a transfer. This is a required control handoff, exempt from quiet-progress
@@ -159,9 +164,10 @@ sealing, transfer or recovery.
 The parent submits the concrete action through the normal platform approval route, identifying
 direct run consent and exact payload/destination/exclusions. It performs the existing backup and
 recovery checks and relays observed results to the same unfinished worker. Mandatory recovery
-must pass before task completion or another activity. Factual closeout additions follow the same
-process within explicit consent. An already-verified identical checkpoint requires no duplicate
-transfer unless the existing procedure requires it; changed files or expired checks still do.
+must pass before task completion or another activity. Include known closeout records before sealing. Later factual notes follow
+the same timing rules and require coverage by explicit consent before transfer. An already-verified identical checkpoint requires no duplicate
+transfer unless the existing procedure requires it. Changed files or expired checks require fresh
+verification when backup is due.
 
 Platform denial binds the transfer across all agents. Never move a denied action to another agent,
 wrapper, command, account or route to evade it. Apply section 3's short-confirmation fallback where

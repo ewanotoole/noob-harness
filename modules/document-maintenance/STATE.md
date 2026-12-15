@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Backup timing](#backup-timing)
 - [Engineering methods](#engineering-methods). Earlier checks and limitations remain below.
 - [Outcome delivery and publication](#outcome-delivery). Preserve prior checks and limits below.
 - [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
@@ -333,3 +334,13 @@ Ordinary builds now use Astra Low. The owner selects Sol Medium for the parent. 
 ### How you can check this yourself
 
 Compare [the lookup](../../harness/18-model-selection.md#session-lookup) and [dispatch mapping](../../ORCHESTRATION_BOLT-ON.md#model-and-reasoning-adherence). Ordinary build maps to low, planning to medium and an unavailable worker pair pauses. No live run, application tests, dependencies or transfer. No usage savings verified. Local recovery only.
+
+## Backup timing
+
+15 December 2026 · [Approved amendment](../../docs/decisions/DB-079-backup-cadence.md). Local 1.63, Auto Build 1.30.
+Selective timing change only. Retain existing branch, privacy, consent, recovery checks, attempts and earlier obligations. No application or operational data change. Local checkpoint pending verified remote coverage.
+
+**Checks.** Candidate is the 17-path policy and record change against 43e4062. Windows Python 3.13, `python -B -m unittest discover -s harness/tests -q` ran 97, 95 passed and two skipped after the sandbox denied a temporary hard link. Focused record validation and whitespace checks passed. Independent read-only review found no blocker. Clarified that later edits require fresh verification when due.
+
+**Policy walkthrough, no live transfer.** Nine ordinary delivery finishes stay local across runs, an excluded review adds zero, and the tenth finish triggers recovery even if blocked. An earlier whole-piece completion and milestone at the same revision require one verified backup. A denial keeps the obligation open. Later receipt notes alone stay local. The interval does not replace an earlier risk gate. These are agent instructions, without background automation.
+Prior maintenance receipt names 43e4062 and the default remains beb59b4 locally. Public maintenance backup and starter publication require separate authority. Keep prior release evidence and exclusions.

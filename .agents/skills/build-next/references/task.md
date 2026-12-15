@@ -33,8 +33,8 @@ Before changing implementation files:
    check if the outline grew.
 4. Update `STATUS.md` (active task; next action naming the next task, or the completion session) and, where they
    changed, `ROADMAP.md`, contracts, ADRs and the owner guide.
-5. Commit as a verified checkpoint, excluding secrets and unrelated user changes, and push to the approved remote
-   if configured (never force); record the result.
+5. Commit a verified local checkpoint, excluding secrets and unrelated user changes. Include this closeout in
+   [backup timing](../../../../harness/12-recovery.md#backup-timing). Record local coverage or complete and verify a due backup.
 6. Tell the owner in plain sentences what now works, how to check it (or that there is nothing to try yet), anything
    needing their decision, and the next action naming the skill. This is not a Module Report. End with the
    fresh-chat reminder.

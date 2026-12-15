@@ -12,10 +12,10 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None. [Engineering methods and public update DB-078 A](docs/decisions/DB-078-engineering-methods.md) approved.
+- **Pending decision:** None. [Backup timing](docs/decisions/DB-079-backup-cadence.md) approved. [Engineering methods and public update DB-078 A](docs/decisions/DB-078-engineering-methods.md) approved.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** No publication pending. Before the next authorised amendment check both branch tips against the [current recovery evidence](modules/document-maintenance/STATE.md#public-engineering-methods).
-- **Verification:** [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
+- **Single next action:** Resolve public transfer authority before backing up the local maintenance amendment. No publication authorised.
+- **Verification:** [Local 1.63](modules/document-maintenance/STATE.md#backup-timing). [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
 - **Limits and backup:** [Clean 1.62 default beb59b4 and maintenance recovery](modules/document-maintenance/STATE.md#public-engineering-methods). Match the maintenance receipt to the latest commit separately.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

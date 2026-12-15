@@ -20,6 +20,12 @@ If these are not filled in, the limit is **zero**: nothing that costs money happ
 
 ## Backup
 
+```text
+BACKUP_ACTIVITY_INTERVAL = 10
+```
+
+[Backup timing and counting](harness/12-recovery.md#backup-timing). Positive whole number of closed delivery activities between verified backups at most. Earlier triggers still apply. Changes require approval. New projects inherit the default without transfer permission.
+
 - **Remote repository:** [Not configured / provider and private repository name]
 - **Owner account:** [Whose account holds it]
 - **If the user declined a remote backup:** accepted risk recorded on [date] in [DB-###]
@@ -28,7 +34,7 @@ If these are not filled in, the limit is **zero**: nothing that costs money happ
 - **Data backup/restore evidence:** [Pointer to module STATE and maintenance log when created]
 - **History model and approval:** [Aligned reviewed local/remote history for a new project / approved exception and its decision; preserve existing arrangements]
 - **Approved refs and outgoing scope:** [Branches/tags, included history, privacy conditions and exclusions]
-- **Acceptable loss window and cadence:** [Agreed tolerance; covered backups at substantial session closeout; recovery-test interval and responsible owner]
+- **Acceptable loss window and cadence:** [Agreed tolerance; whole-piece and activity limits above, plus earlier requirements; recovery-test interval and responsible owner]
 - **Backup procedure / exception upkeep:** [Procedure link; source-to-backup mapping if needed; migration trigger and pending decision, or Not applicable]
 
 ### Recovery coverage inventory
@@ -115,7 +121,7 @@ not that decision's project permissions.
 
 ## Installed optional orchestration template
 
-Auto Build 1.29 / harness 1.62 provides sequential fresh subagents with routing-card model/effort
+Auto Build 1.30 / harness 1.63 provides sequential fresh subagents with routing-card model/effort
 selection and bounded replanning, without a separate adoption brief. Every run still requires
 invocation, a fresh report and explicit confirmation. No product or maintenance approval is
 inherited from template history. See the bolt-on for the narrow automatic-settings exception.

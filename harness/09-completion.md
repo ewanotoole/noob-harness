@@ -13,8 +13,8 @@ of a larger piece of work follows "Build tasks in a ledger" below instead.)
 6. Security and data-handling implications have been considered.
 7. Documentation, contracts and state records are updated and reconciled under "Reconcile current records with delivered work" below.
 8. Known limitations and remaining risks are recorded.
-9. The changes are saved in a recoverable Git state (and pushed to the approved remote, if one
-   exists; see section 12).
+9. The changes are committed locally and all [due remote backups](12-recovery.md#backup-timing) verified
+   under the approved recovery arrangement, including whole-piece completion.
 10. **Independent review is done.** Where the platform supports it, a reviewer other than the code's
     author (a separate review agent or a fresh session) checks the work against each acceptance
     criterion. Otherwise do a structured self-review that specifically looks for tests that would still
