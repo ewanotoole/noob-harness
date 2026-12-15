@@ -133,6 +133,12 @@ references in the same way when used; never invent an expansion for an undocumen
 Later references within that summary may be shorter when unambiguous. Qualify references with
 the module or plan name when the same identifier could refer to different work.
 
+At existing reports and handoffs, distinguish three facts briefly. Say what the task demonstrated
+and where, what the parent outcome now enables or rules out, and what still prevents milestone
+acceptance. If nothing is newly usable, say so. A decision to abandon a route can be useful even
+when the capability remains unavailable. Give one next action and link the evidence. Avoid
+completion percentages derived from activity counts or extra progress messages.
+
 Keep task progress separate from acceptance-check results: one task may advance several checks,
 and one check may need several tasks. Task completion alone does not establish that all checks
 passed, that a feature is complete or that a release is approved. Preserve established identifiers

@@ -6,6 +6,8 @@ Apply the [activity decision](../../../../harness/OUTCOMES.md#7-justify-a-new-ac
 
 Work without a ledger and with one coherent outcome uses this step. Multiple coherent increments use 3A, and in a later task session the active card is the plan.
 
+First [choose the next outcome](../../../../harness/08-modules.md#choose-the-next-outcome). Link the milestone outcome and exit evidence in the shared handoff. Check why this result takes priority before committing to tasks or test support. Keep the parent across refinements and changes of method.
+
 Create or update an implementation plan from `templates/IMPLEMENTATION_PLAN.md`. List intended files,
 changes, tests, risks, shared-file impacts and any routine dependencies to be added.
 
@@ -36,7 +38,7 @@ Write no application code.
    criteria in the ledger rather than editing the roadmap), checks named before any code, dependencies, and files in
    and out of scope. Write task 1's card in full; leave the rest as outlines.
 2. **Coverage.** Every criterion in scope is advanced by a task with a named check; every task traces to a criterion
-   or states why it is enabling work, and the outline does not contradict the approved architecture or contracts
+   or identifies the parent outcome it enables and why it is necessary now. Check that the outline does not contradict the approved architecture or contracts
    (step 4). Record the result.
 3. **Gates and open details.** Note each task's section 10 triggers and unsettled product details. Raise what blocks
    task 1 now, one at a time under `AGENTS.md` section 3; schedule the rest to be raised before the first task that

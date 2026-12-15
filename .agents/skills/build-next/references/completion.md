@@ -36,7 +36,7 @@ If Git is unavailable, record that limitation and the recovery approach.
 
 Single-session work and the completion session use this step.
 
-Write a **Module Report** from `templates/MODULE_REPORT.md`. It must include "How you can check this
+Explain what the tested work enables, any decision it settles and what the milestone still needs. Write a **Module Report** from `templates/MODULE_REPORT.md`. It must include "How you can check this
 yourself" in plain steps, what passed, failed, was not run or blocked, what is not done, and any routine
 dependencies added or costs incurred.
 

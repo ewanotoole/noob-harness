@@ -27,6 +27,28 @@ For **each** recommendation to omit, simplify or postpone work, identify the ori
 
 At entry and before dependent implementation, use, acceptance or release, check due obligations against the proposed action. Missing proof blocks the affected action. Repeated deferrals require explicit challenge against the **original** trigger. Cite the original assessment for unchanged open items. Only a separately authorised change can supersede a binding condition. Even an approved change does not rewrite the earlier history. Never remove, weaken or silently delay mandatory checks, security, privacy, data integrity, financial controls, regression, independent reviews, owner acceptance or release gates. Never credit deferral alone as delivery.
 
+### Reconsider the milestone
+
+At each existing full review compare the parent outcome and the earliest owner-checkable
+result with the previous review. Identify the task evidence, the decision or capability that
+changed and the milestone conditions still outstanding. Include cumulative effort and owner
+interruptions across related activities. A conclusive negative result can eliminate an option.
+An inconclusive result leaves the question open. Neither demonstrates the desired behaviour.
+
+When successive reviews leave the same usable result distant or further away, reassess the
+milestone structure in this review, even if helpers received advancement credit. Trace the
+blocking dependency to its source. Compare keeping the route with a thinner end-to-end
+demonstration, a different order of permitted outcomes and deferring optional preparation.
+Consider whether a prerequisite belongs at a later gate. Apply the [selection comparison](08-modules.md#choose-the-next-outcome)
+and the quality dispositions above. Explain why an option is unavailable if no alternative fits.
+
+Record the conclusion with the existing review and return one next action. Retain the route
+only with a specific remaining question, useful evidence and a stopping condition. Otherwise
+redirect within authority, propose a material change under [section 7](07-changes.md) or stop
+with the precise release condition. Preserve all original criteria, owners, deadlines, attempts,
+M0 exit, M1 owner acceptance and release gates. Do not move work across a binding boundary by
+renaming it. No new review signal, arbitrary time or activity cap, automatic split or reset.
+
 ### Challenge a technical stop
 
 At each full review, finish the comparison with the last review in plain language. What can the
@@ -85,6 +107,26 @@ MR1 ["M0",5,"review","run1/L02","review-one",3,"independent",[{"class":"prematur
 - Waiting, interrupted activities and partial reviews retain the original open start. Reconcile execution, ownership and evidence before resuming that work, never duplicate the count or start ordinary delivery over it. Only the explicit [owner-directed review exception](#owner-directed-review-exception) supports one named intervening activity. A failed review never resets counts. Reconcile a replacement reviewer explicitly to the same review event and record the actual new invocation and identity, never reuse a completed worker.
 - Record a signal once per distinct reason and evidence at a safe boundary outside any start/finish pair. Codes: effort when section 8 growth changes a required output forecast, adds a prerequisite to the shortest route or invalidates the next result; blocked for a newly blocked mandatory dependency with no eligible alternative; exit before recommending milestone completion with unreviewed evidence; owner for each explicit fresh review request. If an active worker discovers a signal, retain it in its evidence and record it immediately after finishing. Coalesce concurrent reasons. Never resignal an unchanged reviewed circumstance. Preserve mandatory holds first.
 - Review result fields are the exact sequence **immediately before its start**, self or independent, and a list of quality dispositions. Each object has class, obligation and exactly the fields named in the quality table (proof, why, owner, due, alternative or brief as applicable). Use [] only when recommending no omissions, simplifications or postponements. Require a new evidence heading. Record the decision rationale and open duties in prose, not in the counter. Only a completed supported review resets interval and streak through its cutoff. Cumulative effort, lifetime count, attempts, unresolved risks and holds survive.
+
+### Activity by outcome
+
+Use the existing final field of a delivery start for the [parent outcome](08-modules.md#choose-the-next-outcome).
+Retain the exact approved identity on a reserved interim activity and the original key on
+replans. Preserve past rows and the meaning of every advance. For a scoped read-only summary
+add `--outcome save` to the usual guard command. Repeat the flag only for verified aliases of the
+same result. Pass the same known IDs. Keys are exact, public and scoped to one milestone.
+
+The optional `outcome_activity` groups closed delivery invocations across workers, review intervals
+and modules, including failed, blocked, abandoned and authorised interim finishes. Duplicate keys
+count once. It omits review and administrative entries. First and last finish numbers delimit
+observations, not elapsed work. Any unmatched key gives `unmatched_keys` instead of partial totals.
+A RECONCILE decision withholds the summary. The ordinary decision, cutoffs, inline duties,
+exceptions, counters and exit codes are unchanged.
+
+Check the actual activities and cost evidence. A reused or broad key cannot establish attribution.
+A key match cannot prove complete history, time spent, owner effort, task completion, outcome
+value or readiness. Keep those judgements with the writer and reviewer. No retroactive credit.
+Apply existing advancement rules at the original closeout.
 
 ### Independent review within an outcome
 

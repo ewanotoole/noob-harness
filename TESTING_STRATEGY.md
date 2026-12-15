@@ -2,11 +2,15 @@
 
 ## Testing navigation
 
-- **Current checks by scope:** [Delivery review](#delivery-review-checks) · [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
+- **Current checks by scope:** [Milestone outcomes](#milestone-outcome-checks) · [Delivery review](#delivery-review-checks) · [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
 - **Product check setup:** [Project-specific setup](#project-specific-test-setup)
 - **Proposed/unverified checks:** [Project setup](#project-specific-test-setup)
 - **Data and safety:** [Test data](#test-data)
 - **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
+
+## Milestone outcome checks
+
+Use fictional decisions and the existing harness suite. At an ordinary planning choice compare a repeated simulation with an authorised check that distinguishes two causes. Repeat with the check gated. Expect a permitted prerequisite or a justified pause, never an assumed grant. Trace one outcome through investigation, two tasks, a helper and review. Verify distinct delivery counts across modules, restarts and aliases, excluding reviews and administration. Report unknown coverage for missing identifiers. Compare ordinary and filtered guard decisions, including an exception and unsafe history. Check that a negative observation can eliminate one route, ambiguity leaves it open and repeated lack of movement prompts structural reconsideration even with credited tasks. Retain the original acceptance and owner checkpoints.
 
 ## Sustainable records
 

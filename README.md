@@ -1,9 +1,14 @@
 # N.O.O.B Harness
 
-Harness revision: **1.66** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.67** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
+
+Before choosing tasks, the agent compares what each available result would let you do or decide.
+For example, a local save can work while persistence after a restart remains open. Progress reports
+explain that difference. When several reviews leave the same result out of reach, the agent
+reconsiders how the milestone is organised. You still decide material changes.
 
 During Auto Build the agent explains who needs to act and what would allow work to continue.
 Before a technical stop, the reviewer challenges the proposed method against the result you need.

@@ -161,7 +161,27 @@ def interval_set(fields):
     return values
 
 
-def derive(root, milestone, known):
+def outcome_activity(rows, outcomes):
+    """Summarise exact keys from the already validated stream, without inferring value."""
+    wanted = {outcomes} if isinstance(outcomes, str) else set(outcomes)
+    if not wanted:
+        return {}
+    starts = {identity: args for _, kind, identity, _, args in rows
+              if kind in {"start", "interim"} and args[0] in CATEGORIES and args[1] in wanted}
+    missing = wanted.difference(args[1] for args in starts.values())
+    if missing:
+        # Avoid a misleading partial total or echoing unrecognised user input.
+        return dict(unmatched_keys=len(missing))
+
+    finishes = [(seq, starts[identity][0], args[0], args[1])
+                for seq, kind, identity, _, args in rows if kind == "finish" and identity in starts]
+    return dict(finishes=len(finishes), first_finish=finishes[0][0], last_finish=finishes[-1][0],
+                categories=Counter(row[1] for row in finishes),
+                results=Counter(row[2] for row in finishes),
+                advances=Counter(row[3] for row in finishes))
+
+
+def derive(root, milestone, known, *, outcomes=()):
     require(TOKEN.fullmatch(milestone), "invalid milestone")
     current = intervals(root)
     rows = sorted(records(root, milestone), key=lambda r: r[0])
@@ -343,17 +363,20 @@ def derive(root, milestone, known):
     displayed = [s.strip() for s in read(root / "STATUS.md").splitlines()
                  if s.strip().startswith("MR-POS ")]
     stale = displayed != [position]
-    return dict(decision="RECONCILE" if stale or return_due else "REVIEW" if reasons else "ALLOW",
-                reasons=(["stale display"] if stale else []) +
-                        (["review return required"] if return_due else []) + sorted(reasons),
-                position=position, last_review=last_review, total=total, since=since,
-                without_advance=streak, reviews=reviews, next_seq=index + 1,
-                inline=inline_due and not reasons, **recovery)
+    result = dict(decision="RECONCILE" if stale or return_due else "REVIEW" if reasons else "ALLOW",
+                  reasons=(["stale display"] if stale else []) +
+                          (["review return required"] if return_due else []) + sorted(reasons),
+                  position=position, last_review=last_review, total=total, since=since,
+                  without_advance=streak, reviews=reviews, next_seq=index + 1,
+                  inline=inline_due and not reasons, **recovery)
+    if outcomes and result["decision"] != "RECONCILE":
+        result["outcome_activity"] = outcome_activity(rows, outcomes)
+    return result
 
 
-def check(root, milestone, known=()):
+def check(root, milestone, known=(), *, outcomes=()):
     try:
-        return derive(root, milestone, known)
+        return derive(root, milestone, known, outcomes=outcomes)
     except LinkedRecord as exc:
         return dict(decision="RECONCILE", reasons=[str(exc)], record=exc.record)
     except volumes.Invalid as exc:
@@ -368,7 +391,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("milestone")
     parser.add_argument("--known", action="append", default=[])
+    parser.add_argument("--outcome", action="append", default=[], metavar="KEY",
+                        help="summarise delivery finishes for one outcome, repeat for verified aliases")
     options = parser.parse_args()
-    result = check(Path.cwd(), options.milestone, options.known)
+    result = check(Path.cwd(), options.milestone, options.known, outcomes=options.outcome)
     print(json.dumps(result))
     raise SystemExit({"ALLOW": 0, "REVIEW": 10, "RECONCILE": 20}[result["decision"]])

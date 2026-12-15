@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Milestone outcomes](#milestone-outcomes)
 - [Sustainable records](#sustainable-records)
 - [Delivery review](#delivery-review)
 - [Product design and approvals](#product-design-and-approvals)
@@ -9,6 +10,18 @@
 - [Outcome delivery and publication](#outcome-delivery). Preserve prior checks and limits below.
 - [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
 - [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
+
+## Milestone outcomes
+
+15 December 2026 · [DB-083](../../docs/decisions/DB-083-milestone-outcomes.md) · [Plan](IMPLEMENTATION_PLAN.md#milestone-outcomes). Verified clean maintenance/privacy-cleanup-20261203 855162d, no application or private-file action. Separate tracked candidates, Windows Python 3.13.5. Baseline `python -B -m unittest discover -s harness/tests -q` ran 109 tests in each, 107 passed with two Windows symlink skips.
+
+**Checks.** New focused tests failed on the absent reporting option and passed after implementation. The same full baseline command ran 113 tests, 111 passed and two Windows symlink tests skipped. Multiple workers, modules, alias duplication, excluded work, unknown keys, blocked results, interim recovery, stale inputs, damaged sealed evidence and unchanged review routing covered. No existing test removed or weakened. The starter roadmap insert initially missed a full stop in the expected text. Verified the exact original line and preserved it.
+
+**Scenario review.** The [five criteria](SPEC.md#milestone-outcomes) follow the same result from roadmap to handoff, task, reporting and review. A permitted restart test outranks another identical simulation. Without permission the protective boundary wins. A reliable failure eliminates the method, an ambiguous reply leaves it open. Neither closes the user journey. Two reviews still waiting for the same result require comparison of a thinner slice, permitted resequencing or retaining the current route with decisive evidence. No extra cadence, automatic rewrite, score or approval step.
+
+**Review and return.** Fresh non-author outcome_review, inherited settings without override, hidden values unverified. All five criteria covered. Linked both current manual walkthroughs from the owner checks and retained historical examples. Reviewer confirmed the changes and reported no remaining blocker. Compared all changed instructions, new and removed pointers, links, dashboard totals and guard behaviour with the original. No existing test weakened. The two empty T1 cells in the reusable plan are template prompts only. No active ledger depended on them. No live run or owner acceptance measured. [Report](REPORT.md#milestone-outcomes). Return to change-feature.
+
+**Limits.** All nine entry routes and source-specific setup and recovery rules retained. The source maintenance project has no product milestone or baseline. Original summaries remain at 855162d. Local maintenance changes after 43e4062 await separate public transfer authority. No export or publication.
 
 ## Sustainable records
 

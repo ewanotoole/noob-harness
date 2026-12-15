@@ -12,6 +12,60 @@ Among approaches meeting the criteria, safeguards and owner preferences, prefer 
 
 At route selection compare [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice). Before a separate planning activity, apply [the dispatch test](OUTCOMES.md#7-justify-a-new-activity). Keep routine questions inside the current boundary and do not create a planning pass solely for a change of skill.
 
+### Choose the next outcome
+
+Apply before dividing a milestone into tasks, including discovery and setup without a ledger,
+and whenever choosing between routes or committing to more supporting work. Do this within
+the existing planning, handoff or review. For one clear result use the existing objective and
+evidence. Reuse a current comparison until its facts, alternatives or effort change.
+
+| Level | What to establish | Where |
+|---|---|---|
+| Milestone | Capability or setup result, acceptance conditions and first thing the owner can try | Existing roadmap |
+| Intermediate outcome | What becomes possible or which consequential uncertainty is settled, dependencies and the evidence to stop | Short entries under that milestone, linked from the plan |
+| Task | A tested increment and its contribution to the selected outcome | Existing handoff or ledger and card |
+| Activity | The particular investigation, preparation, build or verification performed | Existing evidence and activity identity |
+
+**Work backwards.** Identify the earliest useful result and the hardest remaining prerequisite.
+Before detailing tasks, name the few outcomes needed to reach it, in dependency order. For each
+state what observable fact would let someone act differently. For a decision, identify what a
+positive result enables, what a negative result rules out and what would remain inconclusive.
+An outcome may be a single task or span modules and runs. A helper earns a separate outcome
+only if it independently enables use or resolves a consequential decision. Otherwise name the
+parent result and why the helper is necessary. Avoid outcome hierarchies within outcomes.
+
+**Compare before committing.** First protect urgent duties, binding order, holds and due gates.
+For a real choice, compare the proposed outcome with the strongest permitted alternative
+(including deferring optional work) against the same current facts.
+
+- What can the owner do sooner, which dependency clears, or which result would change the route?
+- What fails if each waits? Consider deadlines, risk, avoidable rework and the value of a
+  well-supported negative finding. Separate essential protection from a preferred method.
+- Compare remaining work including helpers, review, recovery, cost, owner interruptions and
+  uncertainty. Prefer the smallest reliable step with the greatest useful effect on that route.
+  If options deliver the same benefit, prefer lower total burden. Ignore sunk effort.
+
+Explain the choice and when to revisit the alternative in a sentence in the existing handoff or
+assessment. If only one option is viable, give the constraint. If none qualifies, apply
+[blocked work selection](#progress-around-an-unresolved-dependency) and the [technical stop challenge](MILESTONE_REVIEW.md#challenge-a-technical-stop). No invented alternatives, numerical
+score, new tracker, approval round or extra planning session. A material change to milestone
+scope, sequencing, safeguards or the owner experience still requires the applicable decision.
+
+**Keep the parent visible.** Use a stable name and link, with the same public outcome key in
+new delivery starts for its enabling work. Identify the immediate task or experiment separately.
+Carry the original exit evidence and [cumulative effort](#cumulative-effort-for-one-outcome)
+through splits, failed approaches, renewed permissions and changes of worker. Attribute shared
+work once and link other beneficiaries. Preserve existing keys, exceptions and histories.
+For earlier labels, record their relationship once in the existing plan when verified. Include
+only the relevant activities if a label served several purposes. Never relabel to reset a limit.
+A common outcome cannot merge independent reviews, authorisations, backup triggers or task boundaries.
+
+**Example.** Someone needs to reopen a saved draft after a restart. A second in-memory demo and
+a permitted restart check both exercise saving. Only the restart check can settle persistence,
+so choose it first. If the draft disappears, that observation can eliminate a storage approach.
+The draft journey remains unproved. If restarting is unsafe, preserve the restriction and assess
+a safe prerequisite or independent alternative.
+
 ### Planning working increments
 
 - Break work into coherent user-facing capabilities or vertical slices where practical. A slice may
@@ -127,7 +181,7 @@ progress/blocker rules; it does not authorise endless planning or expanded verif
 
 Apply [engineering judgement](#engineering-judgement-and-proportionality) when choosing or revisiting the route.
 
-For work spanning tasks or repeated attempts, name the smallest observable result that makes the work useful, the milestone it serves, and the evidence that ends it. Include development, supporting tools, testing, repair, documentation, review, maintenance and owner interruptions. Include material token use or cost when available. Leave missing usage unknown without adding instrumentation. Follow the result across task splits, replacement approaches, reopens, chats and runs. Distinguish newly approved functionality and independently usable results. Do not pool the entire project or charge shared work twice.
+For work spanning tasks or repeated attempts, use the [selected parent outcome](#choose-the-next-outcome). Include related discovery and supporting work even without a ledger. Name the smallest observable result that makes the work useful, the milestone it serves, and the evidence that ends it. Include development, supporting tools, testing, repair, documentation, review, maintenance and owner interruptions. Include material token use or cost when available. Leave missing usage unknown without adding instrumentation. Follow the result across task splits, replacement approaches, reopens, chats and runs. Distinguish newly approved functionality and independently usable results. Do not pool the entire project or charge shared work twice.
 
 When estimating, use the smallest useful forecast in the existing plan or reply. Give a rough elapsed range to the result including checks, flag likely waits and uncertainty, and separate time awaiting replies from execution. Show the owner’s active time and number of interruptions separately. Include relevant measurable resource use, cost or limits, the outcome and the evidence that ends the work. Use comparable observations when available. Name the basis for an elapsed range. If no defensible forecast is available, say unknown and give observed timing at the next existing checkpoint. Give human-equivalent hours only for an explicitly requested comparison.
 

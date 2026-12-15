@@ -1,5 +1,12 @@
 # Harness revision history
 
+## 1.67 — Milestone outcomes and Auto Build 1.33 — 15 December 2026
+
+[Choose outcomes before tasks](08-modules.md#choose-the-next-outcome), compare alternatives and
+follow [supporting work across activities](MILESTONE_REVIEW.md#activity-by-outcome). Separate
+task proof, outcome evidence and remaining acceptance. [Revisit the milestone](MILESTONE_REVIEW.md#reconsider-the-milestone)
+at existing reviews when the first useful result stays distant. No new gate or change to event history.
+
 ## 1.66 — Sustainable evidence and Auto Build 1.32 — 15 December 2026
 
 [Automatic rotation](VOLUMES.md) at authorised closeout, with compatible legacy reading, verified links, inventories and chronological milestone checks.

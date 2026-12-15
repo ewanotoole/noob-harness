@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.32 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.33 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -93,6 +93,16 @@ Run consent never expands product, service, spending, data or security authority
 attempt does not permit another. Assess safe follow-up separately against the confirmed run scope.
 
 ### Outcome and handoff boundary
+
+Before the first delivery launch and each Continue, verify the [selected outcome](harness/08-modules.md#choose-the-next-outcome)
+against the current plan and evidence. Require a reason to prioritise it, the dependency or decision
+this activity will change, cumulative effort and the observation that ends the work. Reuse a still-valid
+comparison. If only a helper is named, resolve the gap within the unfinished activity or use the
+existing handoff rules. Never invent a new card or dispatch merely to fill a form. Honour required
+reviews and immediate safety work first. Carry the same parent link through existing launch records.
+Apply [milestone reconsideration](harness/MILESTONE_REVIEW.md#reconsider-the-milestone) at the existing review.
+In the usual short completion summary distinguish the finished work from what is now possible and
+what remains gated. No extra message, review, backup delay or authority follows.
 
 The sole writer handles [automatic record rotation](harness/VOLUMES.md#normal-closeout) at ordinary closeout. The parent verifies history integrity before dispatch. No new activity or consent for covered rotation.
 

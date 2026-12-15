@@ -16,7 +16,7 @@
 
 ## 1. What now works
 
-[In plain English: what you can now do that you could not before.]
+[What was tested, what the parent outcome now enables or rules out and which milestone conditions remain. If nothing new is usable, explain why.]
 
 ## 2. How you can check this yourself
 

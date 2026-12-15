@@ -1,5 +1,19 @@
 # Document maintenance — completed report
 
+## Milestone outcomes
+
+15 December 2026 · Local 1.67 / Auto Build 1.33 · **Ready to try locally** · [Checks and limitations](STATE.md#milestone-outcomes)
+
+Planning now identifies the decision or capability a task serves and compares it with the best permitted alternative. Supporting work follows the same outcome across handoffs. Existing reviews revisit the milestone if the next usable result stays distant. Status reports distinguish the tested step, what it enables and the remaining acceptance conditions.
+
+### How you can check this yourself for milestone outcomes
+
+1. Review the [restart example](../../harness/08-modules.md#choose-the-next-outcome). If saving has already been simulated, the next check should settle whether data survives a restart, subject to permission.
+2. Follow the [implementation plan](../../templates/IMPLEMENTATION_PLAN.md#shared-handoff-and-boundaries) to see where the reason for that choice and the original effort stay visible.
+3. On an initialised project the [optional summary](../../harness/MILESTONE_REVIEW.md#activity-by-outcome) counts recorded work. This bare starter has no application baseline. No public release was made.
+
+The isolated suite passed 111 tests with two Windows symlink skips. No new dependency, service or charge. The local examples verify the procedure and history reader. Future live agent choices, time savings and owner experience remain untested.
+
 ## Sustainable records
 
 15 December 2026 · **Ready to try locally** · [Results and limits](STATE.md#sustainable-records) · [Reader and writer instructions](../../harness/VOLUMES.md)

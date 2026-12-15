@@ -22,6 +22,9 @@ checks to durable evidence rather than a replaceable handover.
 
 ### M0 — Discovery and project setup
 
+[Identify the setup decisions that unlock the first usable result. Give each a short name,
+dependency and decisive evidence. Include what would rule a route out. Use the existing checklist below.]
+
 - [ ] Requirements documented, prioritised and approved.
 - [ ] Project tier, spending limits and regulation flags recorded in `PROJECT_RULES.md`.
 - [ ] Architecture, technology and delivery plan approved.
@@ -36,6 +39,8 @@ checks to durable evidence rather than a replaceable handover.
 
 - **Outcome:** The smallest end-to-end version of the most important workflow, running for real
   (it may be rough), so the owner can see and try it.
+- **Intermediate outcomes:** [In dependency order, name each capability or decision, the first result the owner can try and the evidence needed to stop.] Apply [outcome selection](harness/08-modules.md#choose-the-next-outcome) here and in later milestones.
+
 - **Dependencies:** M0.
 - **Module:** [module-name]
 - **Acceptance criteria:**
@@ -97,6 +102,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-15 | “Implement your recommendations in both harnesses” | [Milestone outcomes](modules/document-maintenance/SPEC.md#milestone-outcomes), local maintenance | Material, section 10(11) | [Approved DB-083](docs/decisions/DB-083-milestone-outcomes.md) |
 | 2026-12-15 | “I approve Option A for both [application name withheld] and noob-harness. Please go ahead and implement the changes in both, including the migration of existing [application name withheld] records.” | Local reusable records, name withheld | Material 10(11) | [Option A](docs/decisions/DB-082-record-growth.md) |
 | 2026-12-15 | “Please implement your recommendations in [project name withheld] and noob-harness. We also need to deal with documentation growth after this, specifically finding a more sustainable solution.” | [Delivery review](modules/document-maintenance/SPEC.md#delivery-review), local maintenance only. Project name withheld. | Material, section 10(11) | [Approved DB-081](docs/decisions/DB-081-delivery-review.md) |
 | 2026-12-15 | “All reusable changes, including the brief format, approval rules and design skill (recommended)” | [Product design and approvals](modules/document-maintenance/SPEC.md#product-design-and-approvals) for local maintenance only | Material, section 10(11) | [Approved DB-080](docs/decisions/DB-080-product-design.md) |

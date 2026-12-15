@@ -29,13 +29,13 @@ Before changing implementation files:
 2. Replace `HANDOVER.md` with what the next session must know: relevant decision pointers, unresolved
    assumptions, deviations from the card and why, and fragile areas. Preserve lasting facts in their
    authoritative records and the previous handover in Git or a verified local copy.
-3. Write the next task's card in full and adjust later outlines within approved boundaries; repeat the 3A size
+3. Check what the completed work changes for its parent outcome. If the next choice changed, [choose the next outcome](../../../../harness/08-modules.md#choose-the-next-outcome) within scope. Write the next task's card in full and adjust later outlines within approved boundaries; repeat the 3A size
    check if the outline grew.
 4. Update `STATUS.md` (active task; next action naming the next task, or the completion session) and, where they
    changed, `ROADMAP.md`, contracts, ADRs and the owner guide.
 5. Commit a verified local checkpoint, excluding secrets and unrelated user changes. Include this closeout in
    [backup timing](../../../../harness/12-recovery.md#backup-timing). Record local coverage or complete and verify a due backup.
-6. Tell the owner in plain sentences what now works, how to check it (or that there is nothing to try yet), anything
+6. Distinguish the tested task, what its parent outcome now enables and remaining milestone gates. Tell the owner in plain sentences what now works, how to check it (or that there is nothing to try yet), anything
    needing their decision, and the next action naming the skill. This is not a Module Report. End with the
    fresh-chat reminder.
 

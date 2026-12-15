@@ -44,6 +44,23 @@ class Rotation(unittest.TestCase):
         writer.stage(self.folder, plan)
         return next(self.folder.glob("*.json"))
 
+    def test_activity_totals_survive_sealing_and_stop_on_damage(self):
+        closed = self.old + (b'MR1 ["M0",1,"start","a","check-in","investigate","restore"]\n'
+                             b'MR1 ["M0",2,"finish","a","check-in","done","none","-"]\n')
+        self.state.write_bytes(self.raw.replace(self.old, closed) +
+                               b'MR1 ["M0",3,"start","b","still-open","build","restore"]\n'
+                               b'MR1 ["M0",4,"finish","b","still-open","done","increment","AC1"]\n')
+        (self.root/"STATUS.md").write_text("MR-POS M0 4 2 2 0 0\n")
+        before = guard.check(self.root, "M0", outcomes=["restore"])
+        self.assertEqual(before["outcome_activity"]["finishes"], 2)
+        writer.stage(self.folder, self.plan({"check-in":sv.digest(closed)}))
+        self.assertEqual(before, guard.check(self.root, "M0", outcomes=["restore"]))
+        path = next(self.folder.glob("STATE-sealed-*.md"))
+        path.write_bytes(path.read_bytes() + b"altered")
+        result = guard.check(self.root, "M0", outcomes=["restore"])
+        self.assertEqual(result["decision"], "RECONCILE")
+        self.assertNotIn("outcome_activity", result)
+
     def test_threshold_legacy_no_eligible_and_oversized(self):
         n = sv.LIMIT-len(self.raw)
         self.assertFalse(self.plan(incoming=n-1)[0]["due"])

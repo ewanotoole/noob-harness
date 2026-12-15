@@ -75,7 +75,9 @@ For an assessed proposal, keep [one writer](../../../harness/OUTCOMES.md#1-one-a
 
 ## 5. Technology and delivery options
 
-Throughout setup, apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) before extending a route or treating a missing dependency as a milestone blocker. Name the useful result and the evidence needed to return.
+Throughout setup, [choose the next outcome](../../../harness/08-modules.md#choose-the-next-outcome) before commissioning an investigation or a helper, even without a build ledger. In the roadmap name the intermediate capabilities or decisions, what depends on each and how each ends. Use short entries under the existing milestone. Include the first owner-checkable result and flag an unnecessarily distant one.
+
+Apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) before extending a route or treating a missing dependency as a milestone blocker. Name the useful result and the evidence needed to return.
 
 Before moving from discovery/planning into a substantial build, recommend whether a fresh chat would
 help and why. Prepare the agreed handover during authorised setup; changing chats is optional and

@@ -12,10 +12,10 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None. [Sustainable records DB-082](docs/decisions/DB-082-record-growth.md) approved.
+- **Pending decision:** None. [Milestone outcomes DB-083](docs/decisions/DB-083-milestone-outcomes.md) approved.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** Resolve public transfer authority before backing up local maintenance versions 1.63 through 1.66. No publication authorised.
-- **Verification:** [Local 1.65](modules/document-maintenance/STATE.md#delivery-review) · [Local 1.64](modules/document-maintenance/STATE.md#product-design-and-approvals) · [Local 1.63](modules/document-maintenance/STATE.md#backup-timing). [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
+- **Single next action:** Resolve public transfer authority before backing up local maintenance versions 1.63 through 1.67. No publication authorised.
+- **Verification:** [Local 1.67](modules/document-maintenance/STATE.md#milestone-outcomes) · [Local 1.66](modules/document-maintenance/STATE.md#sustainable-records) · [Local 1.65](modules/document-maintenance/STATE.md#delivery-review) · [Local 1.64](modules/document-maintenance/STATE.md#product-design-and-approvals) · [Local 1.63](modules/document-maintenance/STATE.md#backup-timing). [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
 - **Limits and backup:** Local maintenance since 43e4062 remains outside public recovery. [Clean 1.62 default beb59b4 and maintenance recovery](modules/document-maintenance/STATE.md#public-engineering-methods). Match the maintenance receipt to the latest commit separately.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

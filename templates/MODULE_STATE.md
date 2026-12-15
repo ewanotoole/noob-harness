@@ -41,6 +41,10 @@ an attempt count is zero or an action is approved.
 
 ## Progress against acceptance criteria
 
+[Use existing evidence entries to link the stable parent and record what changed for it.
+Carry earlier costs, owner interruptions and unsettled work across handoffs. Link the previous
+assessment for repeated work. Keep the criterion results below distinct from activity counts.]
+
 | Criterion ID | Status (Not started / In progress / Passed / Failed / Blocked / N/A) | Evidence |
 |---|---|---|
 | | | |

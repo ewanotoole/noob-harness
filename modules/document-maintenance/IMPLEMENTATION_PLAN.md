@@ -1,5 +1,15 @@
 # Document maintenance — implementation handoff
 
+## Milestone outcomes
+
+Return to change-feature with [results and recovery](STATE.md#milestone-outcomes) and [owner checks](REPORT.md#milestone-outcomes).
+
+Single-session changed feature, change-feature to build-next and back. [DB-083](../../docs/decisions/DB-083-milestone-outcomes.md) · [Criteria](SPEC.md#milestone-outcomes). Start at maintenance/privacy-cleanup-20261203 855162d. No operational application or real working data identified. Use isolated tracked copies and fictional histories.
+
+**Outcome.** Make upcoming work choices traceable to a result the owner can use or a decision that changes the route. Apply one shared rule through existing plan, dispatch, review and reporting readers. Use optional read-only grouping of existing event keys to expose effort across handoffs. Avoid a new ledger or scheduling system, which would increase maintenance and duplicate evidence. Keep examples reusable. No changes to public distribution or real projects.
+
+**Exit.** Run focused examples and full harness suites, check mandatory readers, compare guard and dashboard behaviour, verify scoped links and independent review before selective installation. Preserve originals in Git. No new dependencies. Keep the maintenance branch local pending public transfer authority.
+
 ## Sustainable records
 
 Return to change-feature with [evidence](STATE.md#sustainable-records) and [manual checks](REPORT.md#sustainable-records).

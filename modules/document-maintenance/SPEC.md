@@ -3,14 +3,24 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Delivery review](#delivery-review) · [Product design and approvals](#product-design-and-approvals) · [Engineering methods](#engineering-methods) / [Outcome delivery](#outcome-delivery) / [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Milestone outcomes](#milestone-outcomes) · [Delivery review](#delivery-review) · [Product design and approvals](#product-design-and-approvals) · [Engineering methods](#engineering-methods) / [Outcome delivery](#outcome-delivery) / [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
-- **Change history:** [Decision DB-081](../../docs/decisions/DB-081-delivery-review.md) · [Design amendment](../../docs/decisions/DB-080-product-design.md) · [Approved changes](#change-history)
+- **Change history:** [DB-083](../../docs/decisions/DB-083-milestone-outcomes.md) · [Decision DB-081](../../docs/decisions/DB-081-delivery-review.md) · [Design amendment](../../docs/decisions/DB-080-product-design.md) · [Approved changes](#change-history)
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Milestone outcomes
+
+15 December 2026 · [DB-083](../../docs/decisions/DB-083-milestone-outcomes.md). [Scenarios](../../TESTING_STRATEGY.md#milestone-outcome-checks) apply to discovery, planned builds, independent review and automatic progression.
+
+1. Define the result between milestone and tasks, its dependency and observable exit. Include an evidence-based decision against a route.
+2. Choose between eligible outcomes before allocating work. Show the consequence of postponing each and why the selected option is preferable.
+3. Attribute helpers, attempts, costs, waits and owner work to the parent across splits and restarts. Summarise recorded finishes on demand without double counting or changing gate results.
+4. Distinguish task evidence, parent result and remaining milestone acceptance in handoffs and reports. An inconclusive test leaves its question open.
+5. At repeated stalled reviews reassess the milestone itself. Retain all approvals, safe stops, criteria and existing review timing. No new workflow layer or tracker.
 
 ## Sustainable records
 
@@ -98,9 +108,15 @@ DM11. In both copies, check a direct approval and an Auto Build relay. Each show
 Policy semantics live in harness/05-records.md. Existing loader/session/build readers reference the matrix. Update applicable templates/root starter records, never impose a size threshold or another task database. In MealMind adopt in ROADMAP, STATUS, HANDOVER, PROJECT_RULES, backend-foundation IMPLEMENTATION_PLAN/STATE/SPEC, requirements and TESTING_STRATEGY; maintain a concise docs/harness/INSTALLATION.md. Preserve archived decisions and dedicated evidence records. No broad document/database redesign. New projects start with blocks; existing records adopt during relevant authorised edits. All named MealMind records are expressly in this migration scope.
 
 ## Owner check
+
+See the [milestone outcome walkthrough](REPORT.md#milestone-outcomes) for the choice, evidence and remaining gates.
+
+**Earlier installation check**
 Open MealMind STATUS/HANDOVER for current product work, then follow roadmap/plan/STATE navigation to gates/evidence. The installation record describes current harness provenance and adaptations without a rollout diary. No historical imperative is current merely because it was retained.
 
 ## Change history
+
+15 December 2026. [Milestone outcomes](#milestone-outcomes) for local 1.67 / Auto Build 1.33.
 
 15 December 2026. [Engineering methods](#engineering-methods) for 1.62. Auto Build remains 1.29.
 
