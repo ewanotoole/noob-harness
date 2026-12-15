@@ -15,6 +15,21 @@
 - Apply section 3's redaction rule to every quotation, error capture, feedback entry and approval
   record. Never preserve a raw secret to satisfy an evidence or historical-record requirement.
 
+### Check the protection on the affected path
+
+For a credible risk in the changed behaviour, identify what must stay protected, who may act
+and where the application enforces that rule before the effect. Follow the configured path
+to that point. A hidden control or a policy declaration alone cannot establish enforcement.
+
+Use existing evidence first. For example, for a private draft, compare an allowed edit with a
+denied edit using authorised isolated fictional accounts and equivalent valid inputs. Check that
+the intended rule caused the denial, that the draft stayed unchanged on denial and that the
+reply disclosed no protected content. A denial caused by invalid input leaves access unproved.
+
+Match the check to the risk. Use the existing result to distinguish design, inspected controls
+and observed protection. Keep unverified obligations open. This grants no new access, data use,
+external testing or permission to retain sensitive evidence.
+
 ### How secrets reach the project
 
 1. Never ask the user to paste a secret into chat, code or documents.

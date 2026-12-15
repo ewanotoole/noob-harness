@@ -30,6 +30,20 @@ When a defect occurs (the `fix-bug` skill runs this procedure, adding triage and
 Never disable, weaken or delete a test merely to make the suite pass. If a test is incorrect, explain
 why and replace it with a valid test.
 
+#### When more than one cause fits
+
+During diagnosis, ask what observation would change the proposed fix. For each plausible cause,
+predict what you would see and what would rule it out. Prefer the smallest authorised observation
+that separates the predictions. Start with existing evidence or compare a working case with a
+failing one, changing one relevant condition at a time. If the cause is clear, skip this comparison.
+
+For example, a saved title still looks old. In an isolated fixture, compare the saved value with
+the value the view received. A new saved value rules out a missing write for that example.
+If storage is current but the view receives an old value, check the read or refresh path.
+If the view receives the new value but still shows the old one, check display logic. If the observation cannot distinguish the causes, keep them open. Carry useful evidence
+into the existing defect entry. Never replay an uncertain write or use diagnosis to extend
+[attempt limits](#when-you-are-stuck).
+
 ### When you are stuck
 
 After **two unsuccessful, materially different attempts** at the same issue, stop the modification

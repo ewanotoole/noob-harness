@@ -115,7 +115,7 @@ not that decision's project permissions.
 
 ## Installed optional orchestration template
 
-Auto Build 1.29 / harness 1.61 provides sequential fresh subagents with routing-card model/effort
+Auto Build 1.29 / harness 1.62 provides sequential fresh subagents with routing-card model/effort
 selection and bounded replanning, without a separate adoption brief. Every run still requires
 invocation, a fresh report and explicit confirmation. No product or maintenance approval is
 inherited from template history. See the bolt-on for the narrow automatic-settings exception.

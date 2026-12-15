@@ -30,9 +30,14 @@ tests. Record exact commands and actual outcomes in the module `STATE.md`. If a 
 why. For checks supporting completion, retain the concise result trace or evidence gap required by
 `TESTING_STRATEGY.md`. Do not imply an unrun check passed.
 
+For a new or changed user interaction, use the applicable [interface checks](../../../../harness/UI.md).
+For a connected journey, [trace the result to its consumer](../../../../harness/14-integration.md#trace-the-result-to-its-consumer).
+Use these within the relevant checks above. Skip unrelated guidance.
+
 ### 7. Debug and recover
 
-Follow `AGENTS.md` section 13. Log attempts from the first attempt in the module `STATE.md`. After
+Follow `AGENTS.md` section 13. When causes compete, [compare their predictions](../../../../harness/13-debugging.md#when-more-than-one-cause-fits).
+Log attempts from the first attempt in the module `STATE.md`. After
 two unsuccessful, materially different attempts, stop the modification loop and prepare a **Blocked
 brief**. Distinguish diagnostic problems from access/environment/product blockers. An owner-authorised diagnostic pass and any justified correction follow section 13's
 bounded procedure; never reset attempt history or begin another automatic retry cycle. Never remove
@@ -41,7 +46,8 @@ or weaken a test to obtain a pass.
 ### 8. Review security and quality
 
 Consider input validation, access control, sensitive data, secret handling, dependency risk, error
-messages and logging (`AGENTS.md` section 15). Review the diff for unintended changes, hard-coded
+messages and logging (`AGENTS.md` section 15). For affected protections, [check enforcement](../../../../harness/15-security.md#check-the-protection-on-the-affected-path).
+Review the diff for unintended changes, hard-coded
 secrets, debug leftovers and unrelated edits. Do not claim a security audit unless one was performed.
 
 ### Verification and record evidence

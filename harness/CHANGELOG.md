@@ -1,5 +1,13 @@
 # Harness revision history
 
+## 1.62 — Focused engineering methods — 15 December 2026
+
+The existing worker can [compare causes](13-debugging.md#when-more-than-one-cause-fits),
+[follow a connected result](14-integration.md#trace-the-result-to-its-consumer),
+[check a protection](15-security.md#check-the-protection-on-the-affected-path) and
+[assess an affected interaction](UI.md) within normal checks. Auto Build 1.29, permissions,
+attempt limits and independent reviews are unchanged. Source decision DB-078.
+
 ## 1.61 — One worker per useful result — 15 December 2026
 
 [Outcome delivery](OUTCOMES.md) keeps related assessment, challenge and proposal together, checks the need for handovers and considers owner effort and recovery in attended tests. Auto Build 1.29 preserves [independent reviews and bounded exceptions](MILESTONE_REVIEW.md#independent-review-within-an-outcome). The optional [local checkpoint summary](RECORD_VALIDATION.md#local-checkpoint-summary) combines read-only checks. Existing permissions, recovery and stops apply. Source decision DB-077.

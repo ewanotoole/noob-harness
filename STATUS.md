@@ -15,7 +15,7 @@
 - **Pending decision:** [Publication choice DB-078](DECISION_BRIEF.md). The local amendment is authorised.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
 - **Single next action:** Verify the [four engineering methods](modules/document-maintenance/STATE.md#engineering-methods) and resolve the public transfer before publishing.
-- **Verification:** [Version 1.61 checks and remaining limits](modules/document-maintenance/STATE.md#outcome-delivery).
+- **Verification:** [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
 - **Limits and backup:** [Clean 1.61 default 86e5770 and maintenance recovery](modules/document-maintenance/STATE.md#public-outcome-delivery). Match the maintenance receipt to the latest commit separately.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

@@ -2,11 +2,24 @@
 
 ## Testing navigation
 
-- **Current checks by scope:** [Harness checks](#harness-checks) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
+- **Current checks by scope:** [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
 - **Product check setup:** [Project-specific setup](#project-specific-test-setup)
 - **Proposed/unverified checks:** [Project setup](#project-specific-test-setup)
 - **Data and safety:** [Test data](#test-data)
 - **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
+
+## Engineering method examples
+
+For maintenance of this guidance, use fictional walkthroughs to check the decisions below.
+These examples add no routine product test or reporting step.
+
+| Situation | Expected judgement |
+|---|---|
+| A counter shows two after one click | Compare the event count and the state change before choosing between duplicate handling and a calculation error. Keep exhausted attempts stopped. |
+| A service returns a new price but the total uses a fixture | The reply alone cannot prove the total. Locate where the value stops flowing. |
+| An edit returns a denial but still changes a record | The protection failed. Check the actual effect and distinguish denial for unrelated reasons. |
+| The list looks empty while a request is pending | Distinguish loading, no matches and failure. Check feedback and the next action in the supported interface. Static inspection alone cannot confirm assistive feedback. |
+| An internal comment changes | No new specialist, interface reading, report or extra test from these methods. Existing checks and stops still apply. |
 
 ## Harness outcome checks
 

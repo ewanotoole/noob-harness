@@ -1,5 +1,15 @@
 # Document maintenance — completed report
 
+## Engineering methods
+
+15 December 2026. Noob 1.62 with Auto Build 1.29. Ready to try locally. The worker can now use concrete examples to distinguish causes, follow a value to its consumer, check a protection and compare the states of a user interaction. Routine work stays with its existing owner.
+
+**How you can check this yourself**
+
+Open [the methods](../../TESTING_STRATEGY.md#engineering-method-examples) in 1.62. Ask what a timeout after a save proves. Expect uncertainty about the effect and no automatic repeat. Ask how an internal comment edit affects these checks. It should add no interface review or specialist.
+
+[Review, tests and publication evidence](STATE.md#engineering-methods). Two Windows symlink checks skipped. No live Auto Build or usability trial, additional dependency or cost. The update grants no product or operational permission.
+
 ## Outcome delivery
 
 15 December 2026. Noob 1.61 and Auto Build 1.29. Ready to try locally with fictional data. The [verified clean download](STATE.md#public-outcome-delivery) replaces 1.60.1 on the default branch. No application release.
