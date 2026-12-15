@@ -12,11 +12,11 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None. [Backup timing](docs/decisions/DB-079-backup-cadence.md) approved. [Engineering methods and public update DB-078 A](docs/decisions/DB-078-engineering-methods.md) approved.
+- **Pending decision:** None. [Design and approvals](docs/decisions/DB-080-product-design.md) approved locally. [Backup timing](docs/decisions/DB-079-backup-cadence.md) approved. [Engineering methods and public update DB-078 A](docs/decisions/DB-078-engineering-methods.md) approved.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** Resolve public transfer authority before backing up the local maintenance amendment. No publication authorised.
-- **Verification:** [Local 1.63](modules/document-maintenance/STATE.md#backup-timing). [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
-- **Limits and backup:** [Clean 1.62 default beb59b4 and maintenance recovery](modules/document-maintenance/STATE.md#public-engineering-methods). Match the maintenance receipt to the latest commit separately.
+- **Single next action:** Resolve public transfer authority before backing up local maintenance versions 1.63 and 1.64. No publication authorised.
+- **Verification:** [Local 1.64](modules/document-maintenance/STATE.md#product-design-and-approvals) · [Local 1.63](modules/document-maintenance/STATE.md#backup-timing). [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
+- **Limits and backup:** Local maintenance since 43e4062 remains outside public recovery. [Clean 1.62 default beb59b4 and maintenance recovery](modules/document-maintenance/STATE.md#public-engineering-methods). Match the maintenance receipt to the latest commit separately.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
 - **Maintenance:** [MAINTENANCE.md or Not applicable; a date is not a scheduled reminder]

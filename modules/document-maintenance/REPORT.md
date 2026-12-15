@@ -1,5 +1,17 @@
 # Document maintenance — completed report
 
+## Product design and approvals
+
+15 December 2026 · Local 1.64 · [Decision DB-080](../../docs/decisions/DB-080-product-design.md) · [Checks and limits](STATE.md#product-design-and-approvals).
+
+Use [product-design](../../.agents/skills/product-design/SKILL.md) to check a journey against the owner's chosen references. The agent can handle equivalent engineering choices across modules with evidence. It must ask before materially changing the experience. Each new project supplies its own references.
+
+**How you can check this yourself**
+
+Ask for a read-only comparison of a one-tap action with a proposed extra confirmation. Expect a description of the extra work and a visual comparison when useful, with any approval separate from design advice. An equivalent internal reorganisation alone should not prompt you. A missing reference should be flagged, never invented.
+
+**Ready to try locally.** Skill validation, record and dashboard checks passed. The harness suite ran 97 tests with 95 passing and two Windows skips. Independent review led to corrections to the connection rule, setup inventory and reporting guidance. No service, software dependency, payment, live panel or device trial. Earlier public maintenance recovery through 43e4062 excludes fbac1b3 and this local change. No authority to transfer either now. Keep local Git recovery and resolve public backup and default-branch authority separately before publication.
+
 ## Engineering methods
 
 15 December 2026. Noob 1.62 with Auto Build 1.29. Ready to try locally from the [verified public starter](STATE.md#public-engineering-methods). The worker can now use concrete examples to distinguish causes, follow a value to its consumer, check a protection and compare the states of a user interaction. Routine work stays with its existing owner.

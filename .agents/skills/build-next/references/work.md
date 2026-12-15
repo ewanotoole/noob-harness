@@ -20,7 +20,10 @@ Apply [shared implementation checks](../../../../harness/09-completion.md#shared
 - Validate inputs and handle expected errors.
 - Add routine dependencies under section 10; non-routine dependencies require recorded approval
   before installation. List added dependencies and their purpose/licence in the report.
-- Keep user-facing behaviour aligned with approved requirements.
+- Keep user-facing behaviour aligned with approved requirements. For a new screen or changed
+  journey, use [product-design](../../product-design/SKILL.md) before implementation and compare
+  the result with the agreed reference at the existing review. Check [who decides](../../../../harness/10-autonomy.md#who-decides)
+  before adopting a departure.
 
 ### 6. Test continuously
 

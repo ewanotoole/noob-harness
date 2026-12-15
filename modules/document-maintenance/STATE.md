@@ -1,11 +1,26 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Product design and approvals](#product-design-and-approvals)
 - [Backup timing](#backup-timing)
 - [Engineering methods](#engineering-methods). Earlier checks and limitations remain below.
 - [Outcome delivery and publication](#outcome-delivery). Preserve prior checks and limits below.
 - [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
 - [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
+
+## Product design and approvals
+
+15 December 2026 · [Scope and checks](IMPLEMENTATION_PLAN.md#product-design-and-approvals) · [Change DB-080](../../docs/decisions/DB-080-product-design.md). Clean entry fbac1b3. Selective candidate 1.64. Local documentation and skill work only. No service, owner trial, model change or new dependency.
+
+**Baseline.** Isolated working copies of tracked harness, record and test inputs. Python 3.13 on Windows. First sandbox run denied creation of the test-only hard link in the application copy. Unchanged command `python -B -m unittest discover -s harness/tests -q` in both isolated copies with filesystem access ran 97 each, 95 passed and two skips. The initial dashboard probe passed a relative root and failed the existing absolute containment check. Repeating with `dashboard.render(dashboard.ROOT)` succeeded in memory. No code correction. Preparation detected an already merged visual prompt in the starter template. Checked identical templates before continuing without duplicate insertion.
+
+**Coverage and review.** The new skill and trigger use the current outcome and review process. Kept controls for trials, cost, data, compatibility, role changes, explicit exclusions, review, deadlines and recovery. Replaced duplicate module-count rules and linked the shared decision test. Verified the source-specific and installed versions retain their respective setup and backup rules. Project references are placeholders. The existing UI checks remain. The 1.62 default beb59b4 and the local 1.63 amendment remain separate. Keep development evidence on the maintenance branch. No reset, cleanup, export or publication.
+
+**Written scenarios.** A selected demo with a later one-control amendment keeps all unaffected steps. A new project with no chosen layout uses its own task and stated assumptions. A label alignment fix remains routine. A reversible two-module lookup with equivalent results and rejection behaviour is reported at the next checkpoint, including through connect-pieces. Requiring a new confirmation needs a decision, reusing exact approval for it needs no duplicate. A newly rejected supported input, a failed-open permission check or changed retention needs authority even if visually identical. A lost external result still stops repetition. A visual choice compares the same task. A single permission explains declining without a filler alternative. Direct and relayed prompts use the link, short question and named answers. Existing backup confirmations and Auto Build start prompts remain separate.
+
+**Independent review.** Fresh non-author design_review, inherited settings, no overrides or separate settings telemetry. No critical or high finding. One medium stale connection rule was corrected and rechecked by the reviewer. Corrected both low findings (setup counts and routine reporting). Reviewed the diff, including removals. Before and after: 97 harness tests per copy, 95 passed and two Windows skips. Skill creator quick_validate.py passed. Verified 17 skill names and nine entry routes. Scoped `python -B harness/validate_records.py --root .` on changed records passed after including the linked tracked files omitted from initial test copies. Dashboard rendered in memory. No application milestone exists. Static scenario checks cannot establish fresh automatic skill discovery, live panel behaviour or device results. No new software, cost or service. Return to change-feature. [Owner check](REPORT.md#product-design-and-approvals).
+
+**Recovery.** Earlier public maintenance recovery through 43e4062 excludes fbac1b3 and this local change. No authority to transfer either now. Keep local Git recovery and resolve public backup and default-branch authority separately before publication.
 
 ## Engineering methods
 

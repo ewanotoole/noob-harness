@@ -1,5 +1,13 @@
 # Document maintenance — implementation handoff
 
+## Product design and approvals
+
+Return to change-feature with [local results](STATE.md#product-design-and-approvals) and [owner checks](REPORT.md#product-design-and-approvals).
+
+15 December 2026. Single-session changed feature from change-feature to build-next and back under [approval DB-080](../../docs/decisions/DB-080-product-design.md). [Criteria and boundaries](SPEC.md#product-design-and-approvals). Local 1.64 from clean maintenance branch fbac1b3. Uninitialised source. Retain local 1.63 history and published 1.62 until separately authorised.
+
+Prepare an isolated candidate. Align core, change and decision policies, skill readers, template, design references, guidance and tests. Preserve explicit restrictions and old records. Check conflicting routes, regressions, links, dashboard, reference fidelity and independent review before applying selected paths against originals. No dependencies, new services, app implementation, launch, cleanup or publication. Recover locally from fbac1b3, preserving later work. [Results](STATE.md#product-design-and-approvals) · [Owner check](REPORT.md#product-design-and-approvals).
+
 ## Engineering methods
 
 Single-session changed feature. Return from build-next to change-feature and clean-harness under [DB-078](../../docs/decisions/DB-078-engineering-methods.md). [Four criteria](SPEC.md#engineering-methods). Separate candidates from maintenance ef8a67d and clean default 86e5770, version 1.61. Bare template, no operational application or data. Extend sections 13–15 and add one conditional interface reference. Link relevant steps, refresh version text, checks and current records. Leave delegation, executable controls, settings and the release path intact. No service, new dependency or product change.

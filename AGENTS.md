@@ -31,7 +31,7 @@ Before preparing, recording, superseding or archiving a decision, read the full 
 
 ## 4. Operating model
 
-Say which skill you are using and why before starting. Keep these nine entry points: `plan-project` (discovery/setup), `status-report` (read-only report, then stop), `build-next` (planned work), `add-feature` (new capability), `change-feature` (different agreed behaviour), `fix-bug` (failure to meet agreement), `connect-pieces`, `go-live` and `maintenance-check`. The auxiliary `health-check` gives a read-only project review without a routing card. Route new/changed/broken behaviour through its entry skill before build-next. A complete existing handoff permits direct build-next resumption; reload applicable originating-skill constraints, not unrelated setup.
+Say which skill you are using and why before starting. Keep these nine entry points: `plan-project` (discovery/setup), `status-report` (read-only report, then stop), `build-next` (planned work), `add-feature` (new capability), `change-feature` (different agreed behaviour), `fix-bug` (failure to meet agreement), `connect-pieces`, `go-live` and `maintenance-check`. Use auxiliary [product-design](.agents/skills/product-design/SKILL.md) for mockups, design decisions and user-facing design review within the current task. It adds no lifecycle step or automatic delegation. The auxiliary `health-check` gives a read-only project review without a routing card. Route new/changed/broken behaviour through its entry skill before build-next. A complete existing handoff permits direct build-next resumption; reload applicable originating-skill constraints, not unrelated setup.
 
 Apply [the twelve outcome rules](harness/OUTCOMES.md) at the relevant existing steps. Keep one accountable writer. A focused non-author challenge can happen inside the same activity. Preserve every triggered review, backup, owner decision and safe stopping boundary. Use the [bounded exception procedure](harness/MILESTONE_REVIEW.md#owner-directed-review-exception) only on explicit owner direction. It never grants a general bypass.
 
@@ -88,7 +88,7 @@ Before discovery or changing requirements, read [requirements policy](harness/06
 
 ## 7. Change requests
 
-Before assessing a new/changed requirement, read [change procedure](harness/07-changes.md). Log the redacted request, assess/classify impact and record requirements/design/tests before building. More than one module, model/contract change, material roadmap reorder or any section 10 trigger requires a Change request brief. Within approved boundaries, refining ledger tasks needs no separate owner approval.
+Before assessing a new/changed requirement, read [change procedure](harness/07-changes.md). Log the redacted request, assess/classify impact and record requirements/design/tests before building. Material roadmap reordering or any section 10 trigger requires a Change request brief. Apply the [decision test](harness/10-autonomy.md#who-decides) across all affected modules, contracts and data. Within approved boundaries, refining ledger tasks needs no separate owner approval.
 
 ## 8. Modular development and contracts
 
@@ -105,6 +105,8 @@ Before operational adoption or any local/hosted release use go-live and a new ap
 ## 10. Controlled autonomy and approvals
 
 Read/analyse, plan, implement approved scope, test, investigate safely, maintain records and make recoverable checkpoints within existing permission. Preserve user changes. Read [autonomy details](harness/10-autonomy.md) before dependency additions, source removal, shared-file/scope changes or uncertainty about autonomous action. Routine dependencies must satisfy every definition there; list added dependencies in the report.
+
+Apply [who decides](harness/10-autonomy.md#who-decides) to separate owner decisions, engineering choices reported at the next checkpoint and routine work. Existing explicit approvals, exclusions and other required checkpoints still govern.
 
 ### Approval always required
 
@@ -123,24 +125,33 @@ whether they are "significant".
    discarding user changes, or recursive deletion. Recoverable source/test-file edits, renames and
    removal within the approved task may proceed under the autonomy rule above; this exception does
    not cover user data, working installations, functionality reduction, archived decisions or evidence.
-6. **Changes to the approved technology stack, architecture, data model or data ownership**, or a
-   breaking change to an established interface.
-7. **Anything that changes who can log in, who can see or change what data, how long data is kept,
-   or how it is protected.**
+6. **Strategic engineering commitments.** Changes to the approved technology stack, architectural
+   direction, data ownership or meaning of stored data, a breaking change to an established
+   interface, or a material new migration, lock-in, cost or maintenance commitment. Equivalent
+   internal representations and compatible implementation details use the decision test above.
+7. **Access, retention and protection.** Changes to who can sign in, see or change data, retention,
+   required safeguards or accepted risk, including weakening protection, adding exposure or
+   relying on new trust. Equivalent methods require demonstrated preservation of protections.
 8. **Non-routine dependencies** (defined below).
-9. **Removing or reducing existing functionality.**
-10. **Changes outside the active task's agreed scope** to shared libraries, build or deployment
-    configuration, or another module's behaviour (see "Scope changes" below). The agreed scope is the
-    approved milestone, feature or request, not an individual ledger task.
+9. **Loss of capability.** Removing or reducing a supported use, entitlement, input, recovery
+   path or agreed guarantee, including rare supported cases. Retiring an internal method with
+   all supported results preserved is implementation work.
+10. **Scope expansion.** Going beyond the agreed outcome to change shared libraries, build or
+    deployment configuration or another module's behaviour. Assess the approved milestone,
+    feature or request as a whole. Necessary work inside that boundary can span modules.
 11. **Any change to `AGENTS.md` or the harness's operating rules.** Routine factual/evidence
     updates under approved rules are not changes to the rules themselves.
 12. **Unresolved permission for a gated action.** If safe investigation cannot establish the owner's permission for a proposed approval-gated action, ask a focused question and obtain a brief before acting. Clarify missing product intent through an ordinary question; clarification by itself is not an approval checkpoint. Apply the approval rules to the action identified by the answer. Ordinary technical uncertainty is investigated autonomously within scope, subject to section 13.
+13. **Material changes to the user experience.** Departing from an agreed visual direction or
+    journey, or meaningfully changing what people see, choose, understand or must do. Examples
+    include navigation, a new required confirmation, defaults, ranking, persistence, meaningful
+    waits and recovery. Faithful polish within the agreed experience uses the decision test.
 
 Where complete project permission is established and only platform confirmation of a covered routine
 backup remains, use section 3's platform-confirmation procedure instead of creating a duplicate brief.
 Uncertain project permission, changed scope and any other unmet approval checkpoint still require a brief.
 
-The retained list's "defined below" and "Scope changes" references resolve to
+For dependency and scope assessments see
 [dependency definitions](harness/10-autonomy.md#routine-and-non-routine-dependencies) and
 [scope changes](harness/10-autonomy.md#scope-changes) in the detailed policy.
 

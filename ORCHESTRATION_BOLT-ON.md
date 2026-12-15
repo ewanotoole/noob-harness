@@ -436,7 +436,7 @@ outside that summary. A worker's required report or reminder belongs in its own 
 Do not announce the next launch. Include a required planning transition as described above.
 
 Keep the parent's initial status report, card and confirmation visible. Surface necessary
-questions with their decision consequences, blockers, holds and final stop or restart instructions,
+questions with decision consequences in the linked brief when required, blockers, holds and final stop or restart instructions,
 including the distinct context termination card. These duties do not require reposting a worker card.
 
 Before completion, surface only a required planning transition, a required owner question/approval, an actionable

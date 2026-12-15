@@ -23,6 +23,16 @@ These examples add no routine product test or reporting step.
 
 ## Harness outcome checks
 
+For [product-design](.agents/skills/product-design/SKILL.md) and [approval routing](harness/10-autonomy.md#who-decides),
+compare a selected demo with a later approved change to one control. Preserve everything else.
+Try a second project without a reference. Expect no inherited layout. Compare a routine alignment
+fix, a compatible two-module lookup and a new required step. Only the last needs a fresh decision
+when otherwise covered. Repeat the same extra step with exact approval already recorded.
+No second prompt is due. Compare equivalent denial on failure with a protection that now fails
+open. Check that a reduced input limit, weakened protection and uncertain external result still stop. Compare a visual choice and a single permission in direct and relayed questions.
+Keep consequences in the linked page and immediate authority clear in the short prompt.
+
+
 Test [the operating rules](harness/OUTCOMES.md) against the assessment-to-brief route, demanding a reason for another worker and protecting all independent review gates. Exercise the [checkpoint summary](harness/RECORD_VALIDATION.md#local-checkpoint-summary) and [bounded exception cases](harness/MILESTONE_REVIEW.md#owner-directed-review-exception) with the harness suite. Test an attended pre-entry mistake and uncertain response using synthetic data, without launching a service. Confirm no change to real events, original deadlines or backup permission.
 
 ## Harness resumption checks

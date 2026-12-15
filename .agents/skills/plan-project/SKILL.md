@@ -57,6 +57,10 @@ Ask concise sequential questions; only follow up where the answer can materially
 - One-off and monthly cost limits; explain the zero default and usage-based billing risks.
 - Account ownership, backup/recovery expectations, exit and likely future needs.
 
+For a user-facing project, check supplied examples and [design references](../../../PROJECT_RULES.md#design-references)
+before asking. Record chosen references, constraints and later exceptions in their appropriate
+project records. Use [product-design](../product-design/SKILL.md) for design support.
+
 Draft `docs/requirements/REQUIREMENTS.md` from its template, with testable acceptance criteria and
 assumptions distinguished from confirmed needs. Recommend Lite or Standard under section 5.
 

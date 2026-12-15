@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.63** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.64** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -131,10 +131,16 @@ before reopening or transfer, and must be reconciled before any replacement acti
 - **Approval when new authority is needed**, after checking what you already approved. Coherent
   outcomes include their necessary engineering steps within explicit boundaries. A choice compares
   viable alternatives; a permission request can present one action without a filler Option B.
-  Both explain costs, consequences and recovery. Existing safety gates remain binding.
+  Open the linked brief for the impact on your experience, a realistic example, trade-offs,
+  costs and recovery. The panel shows a short question and concise answers. Existing safety gates remain binding.
   Reply naturally or name the decision, for example "Approve DB-004, Option A". The agent records
   what you approved, preserving your wording except labelled redactions of secrets or unnecessary
   sensitive information. Unclear replies or requests for changes are not approval.
+- **Design support.** Ask [product-design](.agents/skills/product-design/SKILL.md) to
+  compare a flow with your chosen demo or show how a change would feel. Expect a local visual
+  example when it helps. Material changes to the experience need your approval. The agent
+  reports consequential internal choices at the next checkpoint and handles routine details.
+  The number of modules alone does not decide. Privacy, spending and release controls still apply.
 - **A result you can try.** Each build report explains what works, what was tested, limitations,
   where to open it and what you should see. Technical evidence stays in engineering records.
 - **A clear distinction between built and live.** Local changes are not automatically released.

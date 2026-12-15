@@ -97,6 +97,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-15 | “All reusable changes, including the brief format, approval rules and design skill (recommended)” | [Product design and approvals](modules/document-maintenance/SPEC.md#product-design-and-approvals) for local maintenance only | Material, section 10(11) | [Approved DB-080](docs/decisions/DB-080-product-design.md) |
 | 2026-12-15 | "Proceed with implementation" | [Four techniques for the existing worker](modules/document-maintenance/SPEC.md#engineering-methods) | Material, sections 10(3), (4), (11) | [Approved DB-078 A](docs/decisions/DB-078-engineering-methods.md) |
 | 2026-12-15 | "Noob harness should be aligned with the later version in mealmind" | [Keep a worker responsible for one useful result](modules/document-maintenance/SPEC.md#outcome-delivery) and publish the clean 1.61 starter | Material, sections 10(3), (4), (11) | [Approved DB-077 A](docs/decisions/DB-077-outcome-delivery.md) |
 | 2026-12-14 | "Go ahead and bring public main up to version 1.60 using clean-harness, and make publishing the clean starter part of the normal harness amendment closeout going forward." | [Publish clean starter](modules/document-maintenance/STATE.md#starter-publication) | Section 10(4), (11) | [Approved DB-074](docs/decisions/DB-074-publish-starter.md) |

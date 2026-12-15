@@ -24,8 +24,9 @@ boundaries progressively; unrelated unfinished work need not be complete. This s
    configuration, compatibility and relevant retry/timeout behaviour. In Lite, require a short
    contract only where modules exchange data. Log mismatches rather than silently changing contracts.
 3. Prepare a connection plan with affected modules, shared files, acceptance criteria, boundary and
-   regression tests, risks and recovery. Obtain a brief for approval triggers in section 10,
-   including breaking contracts, data-model changes or destructive migrations. A connection within
+   regression tests, risks and recovery. Apply [who decides](../../../harness/10-autonomy.md#who-decides).
+   Obtain missing approval for breaking contracts, changes to data meaning or ownership,
+   destructive migrations or any other trigger. A connection within
    the approved plan is not automatically a new feature; a changed requirement uses the appropriate
    change entry skill.
 4. If code or configuration changes are needed, prepare the internal handoff in

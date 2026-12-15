@@ -85,6 +85,13 @@ The owner, interval, due date and reminder status are agreed at first release/lo
 maintained only in `MAINTENANCE.md`. If operational use is discovered earlier, record actual use
 and gaps there immediately during authorised work; do not imply that maintenance is already agreed.
 
+## Design references
+
+[For projects with a user interface, link the owner's selected mockups, walkthroughs, design system,
+requirements and approved changes. Identify fixed visual and interaction choices, exploratory
+material and gaps. Keep private assets in their approved locations. If no design was chosen, say so.
+Use the project's own references with [product-design](.agents/skills/product-design/SKILL.md).]
+
 ## Project conventions
 
 Outside the confirmed Auto Build progression exception in the bolt-on, the user selects AI models and reasoning levels. Advice is available on request, at substantial milestones and ledger-session ends, and at the end of every status report under AGENTS.md section 4; [selection guidance](harness/18-model-selection.md) governs the pinned session lookup, objective overrides and conditional availability. No new model-used, effort-used or account-option logging is required.
@@ -121,7 +128,7 @@ not that decision's project permissions.
 
 ## Installed optional orchestration template
 
-Auto Build 1.30 / harness 1.63 provides sequential fresh subagents with routing-card model/effort
+Auto Build 1.30 / harness 1.64 provides sequential fresh subagents with routing-card model/effort
 selection and bounded replanning, without a separate adoption brief. Every run still requires
 invocation, a fresh report and explicit confirmation. No product or maintenance approval is
 inherited from template history. See the bolt-on for the narrow automatic-settings exception.

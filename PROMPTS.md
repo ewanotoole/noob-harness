@@ -110,6 +110,12 @@ host instructions may require brief interim updates; client activity labels cann
 the harness. Old sidebar histories remain; archived unfinished work needs your explicit direction
 before reopening or transfer, and must be reconciled before any replacement activity.
 
+## Design advice and mockups
+
+> Use product-design to compare the current journey with my selected demo. Identify approved exceptions and show the most important gap. Do not redesign or implement it.
+
+> Show the proposed change in a local interactive mockup using the same example and layout as the original. Explain what would feel different and which parts are simulated.
+
 ## Adding, changing and fixing
 
 > Use add-feature. I'd like the application to: [new capability].

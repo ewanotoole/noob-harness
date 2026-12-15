@@ -6,6 +6,10 @@ Use this procedure for delivery work in manual sessions and Auto Build. The [rev
 
 At ordinary work selection and each review, compare the hardest open prerequisite with the proposed next step. Challenge easy-task selection, repeatedly postponed work, pressure to skip legitimate investigation, premature implementation and unresolved design risk. Trace the affected requirement, credible consequence, evidence and verification point. A time threshold invites review, never a target to beat. A difficult investigation may be the right next step even with no counted advance.
 
+For a user-facing journey covered by the review, use [product-design](../.agents/skills/product-design/SKILL.md)
+to compare the available screens and transitions together against the selected references.
+Reuse relevant evidence. Preserve read-only limits. No additional milestone event or approval step.
+
 At each existing full review identify the earliest approved result the owner can try. Compare the remaining steps, hardest prerequisite and owner interruptions with the previous assessment. Name what actually moved closer and explain any increased distance despite credited work. Use observed elapsed time where available and [section 8](08-modules.md#cumulative-effort-for-one-outcome) for estimates. A working helper can advance its own requirement without demonstrating the product journey. Keep genuine investigation and due safeguards. No new scoring or separate review.
 
 Apply [engineering judgement](08-modules.md#engineering-judgement-and-proportionality) and [evidence sufficiency](13-debugging.md#evidence-sufficiency) to the proposed route. Check against actual delivery evidence whether anything needs building or repairing, including [test support](13-debugging.md#automation-for-attended-tests). Compare remaining effort and risk with the simplest viable alternative. Challenge both missing and excessive checks, including repeated owner work. Retain uncertain protections while resolving gaps. Reuse the existing assessment and dispositions.

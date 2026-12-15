@@ -1,5 +1,12 @@
 # Harness revision history
 
+## 1.64 — Product design and approvals — 15 December 2026
+
+[Product design](../.agents/skills/product-design/SKILL.md) starts with the owner's selected
+experience. Use [visual briefs](03-approvals.md#visual-decisions) with compact questions.
+[Decision boundaries](10-autonomy.md#who-decides) protect material changes and allow verified
+equivalent internal choices within scope. Existing approvals and Auto Build controls remain.
+
 ## 1.63 — Backup frequency and Auto Build 1.30 — 15 December 2026
 
 [Local checkpoints and verified remote backups](12-recovery.md#backup-timing) at whole-piece completion, earlier gates or the configured delivery limit. Existing project schedules require explicit amendment.

@@ -76,7 +76,7 @@ section's required interventions, planning transitions, explicit owner status re
 host-required updates. Give one short sourced summary after the activity completes
 its required closeout. Keep the worker report and full routing card internal for validation
 and dispatch. Never repeat the card, its fields or extra completion details in routine parent
-updates. Preserve planning transitions, decisions and their consequences, the initial report
+updates. Preserve planning transitions, decisions with consequences in the linked brief when required, the initial report
 and confirmation, and required stop or restart guidance. Do not announce the next launch.
 
 Workers and reviewers apply Quiet activity reporting: no routine parent message stream. Deliver

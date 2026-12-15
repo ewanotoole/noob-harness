@@ -86,31 +86,24 @@ restart or platform-imposed turn completion.
 
 #### Decision consequences
 
-Make each decision question understandable on its own, including when another agent
-relays it in Auto Build. Use plain language, usually two or three short sentences plus
-the options. Check approved scope and any current brief first.
+For a Decision Brief, put the explanation in the [linked document](03-approvals.md#what-a-brief-contains).
+Keep the practical consequences of each response, risks, significant losses, reversal effort,
+examples and recommendation rationale there. Explain what carries forward to a trial,
+milestone or finished product, or what remains undecided.
 
-When a Decision Brief is required, link to the full brief. Show only the link, a concise,
-self-contained question and its options in chat, including when relaying a worker's
-request in Auto Build. If the question panel cannot show a link, put the link alone
-immediately before the panel. Do not paste or recap the brief section by section
-unless the owner asks to see it in chat.
+In chat show only a direct link to the completed brief, one short question naming the
+decision and concise response labels. Make the immediate permission clear in the question
+or labels. Identify the recommended choice. Use meaningful names for genuine alternatives.
+If the panel cannot show a link, put the link alone immediately before it. Apply this to
+native questions, ordinary chat fallback and Auto Build relays. Do not repeat the brief
+unless asked. Preserve exact scope and any separately required warnings or confirmations.
 
-- **What can happen now.** Say what the answer authorises and what still needs approval.
-- **What carries forward.** Say whether the choice ends with a test, lasts through a
-  milestone or sets the intended direction for the finished product. If its future use
-  is undecided, say so. “Planning only” leaves duration unclear.
+Example after linking the brief: “Approve the proposed checkout flow for the
+finished product?” Options: “Approve design only (recommended)”, “Request changes”,
+“Decline”.
 
-Describe the practical effect of each option, including any important loss or work
-involved in reversing it. For a single permission, explain what happens if declined.
-Keep this visible in the question and its choices even with the link to the full brief.
-Use the same approach for a product choice that grants no permission to act.
-
-For example, “This sets the intended design for the finished product. Today you’re
-approving the plan only. When a recipe is deleted, what should remain in past meals?”
-
-- **Meal facts only.** You can see what you ate, but history cannot restore the instructions.
-- **Full recipe.** You can recover the instructions from an old meal after deletion.
+For a product choice without a brief, keep the question self-contained. Explain its
+duration and practical effects, including material reversal costs, in the question and options.
 
 Skip this explanation for routine factual checks. Keep the fixed Auto Build start
 question and the existing platform-only backup confirmation procedure unchanged.
