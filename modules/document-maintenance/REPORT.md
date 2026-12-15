@@ -2,7 +2,7 @@
 
 ## Engineering methods
 
-15 December 2026. Noob 1.62 with Auto Build 1.29. Ready to try locally. The worker can now use concrete examples to distinguish causes, follow a value to its consumer, check a protection and compare the states of a user interaction. Routine work stays with its existing owner.
+15 December 2026. Noob 1.62 with Auto Build 1.29. Ready to try locally from the [verified public starter](STATE.md#public-engineering-methods). The worker can now use concrete examples to distinguish causes, follow a value to its consumer, check a protection and compare the states of a user interaction. Routine work stays with its existing owner.
 
 **How you can check this yourself**
 

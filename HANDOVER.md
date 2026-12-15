@@ -1,9 +1,5 @@
-# Engineering methods
+# Source amendment closeout
 
-15 December 2026. [Implementation plan](modules/document-maintenance/IMPLEMENTATION_PLAN.md#engineering-methods) for 1.62. Installed locally at 3b91a55. [Checks and coverage](modules/document-maintenance/STATE.md#engineering-methods). [Decision DB-078 A](docs/decisions/DB-078-engineering-methods.md) authorises the two public updates. Recheck tips and the export inventory before transfer. Verify by fresh downloads.
+15 December 2026. [Decision DB-078 A](docs/decisions/DB-078-engineering-methods.md) covers the four engineering methods in Noob 1.62 and the one-time public update. Auto Build remains 1.29. [Default beb59b4 and separate maintenance recovery](modules/document-maintenance/STATE.md#public-engineering-methods). The default passed fresh download checks. Compare the latest maintenance receipt against HEAD separately. STATUS owns the next action.
 
-## Previous source amendment closeout
-
-15 December 2026. [Decision DB-077 A](docs/decisions/DB-077-outcome-delivery.md) covers Noob 1.61 and Auto Build 1.29. The [clean default 86e5770](modules/document-maintenance/STATE.md#public-outcome-delivery) passed fresh verification. Compare the separate maintenance receipt with HEAD before relying on it. STATUS owns the next action.
-
-Preserve the [1.60.1 closeout and branch decision](modules/document-maintenance/STATE.md#public-source-recovery), [earlier publication](modules/document-maintenance/STATE.md#starter-publication), [original history mapping](docs/maintenance/DB-050-COMMIT_MAP.md), [recovery limitations](docs/maintenance/review-20261211.md), attempts and exclusions. Predecessor snapshots remain in Git. No operational app, inherited permissions, further publication, product work or Auto Build restart.
+Preserve [previous recovery](modules/document-maintenance/STATE.md#public-outcome-delivery), [earlier branch decision](modules/document-maintenance/STATE.md#public-source-recovery), [earlier publication](modules/document-maintenance/STATE.md#starter-publication), [original history mapping](docs/maintenance/DB-050-COMMIT_MAP.md), [recovery limitations](docs/maintenance/review-20261211.md), attempts and exclusions. Prior summaries are retained in Git. No operational app, project installation, inherited permissions, run activation or further publication.

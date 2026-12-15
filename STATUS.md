@@ -14,9 +14,9 @@
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None. [Engineering methods and public update DB-078 A](docs/decisions/DB-078-engineering-methods.md) approved.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** Publish and verify [the clean 1.62 update](modules/document-maintenance/STATE.md#engineering-methods) and the separate maintenance backup under decision DB-078 A.
+- **Single next action:** No publication pending. Before the next authorised amendment check both branch tips against the [current recovery evidence](modules/document-maintenance/STATE.md#public-engineering-methods).
 - **Verification:** [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
-- **Limits and backup:** [Clean 1.61 default 86e5770 and maintenance recovery](modules/document-maintenance/STATE.md#public-outcome-delivery). Match the maintenance receipt to the latest commit separately.
+- **Limits and backup:** [Clean 1.62 default beb59b4 and maintenance recovery](modules/document-maintenance/STATE.md#public-engineering-methods). Match the maintenance receipt to the latest commit separately.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
 - **Maintenance:** [MAINTENANCE.md or Not applicable; a date is not a scheduled reminder]
