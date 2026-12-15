@@ -1,5 +1,11 @@
 # Document maintenance — implementation handoff
 
+## Harness compatibility
+
+Returned to change-feature with [results and recovery limits](STATE.md#harness-compatibility).
+
+Single-session changed feature, change-feature to build-next and back, [criteria](SPEC.md#harness-compatibility). Start at maintenance/privacy-cleanup-20261203 d8db3bc with isolated tracked inputs, no operational app or real data. Use the existing methods and skills, compare both reviewed candidates with local Python, test drift and run existing suites, dashboard, links and independent review. Preserve Git originals, archive, alias and recovery boundaries. No new dependency, migration, deployment or publication. [Evidence](STATE.md#harness-compatibility).
+
 ## Milestone outcomes
 
 Return to change-feature with [results and recovery](STATE.md#milestone-outcomes) and [owner checks](REPORT.md#milestone-outcomes).

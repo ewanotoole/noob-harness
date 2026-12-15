@@ -13,6 +13,8 @@ Before changing harness rules, read [authority policy](harness/01-authority.md) 
 
 Before installing or updating a harness in an established project, apply [upgrade compatibility](harness/01-authority.md#updating-an-established-projects-harness). Merge approved project adaptations; new-template defaults never silently replace its backup scheme, exclusions, permissions or unresolved recovery work.
 
+At harness amendment closeout, [check compatibility](harness/COMPATIBILITY.md) against the reviewed baseline and any authorised peer. Use `check-harness` for requested consistency comparisons and `harness-audit` for requested model compatibility reviews. Both are auxiliary, read-only and grant no change authority.
+
 ## 2. Two audiences and two documentation layers
 
 Before a material proposal, read [documentation policy](harness/02-documentation.md). Explain the decision and trade-offs plainly; keep implementation-ready engineering detail separately. Preserve historical approvals and consistency between both layers.

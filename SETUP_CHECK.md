@@ -16,6 +16,8 @@ This is a setup procedure, not a skill. Use `plan-project` to initialise a new p
    Verify platform-specific advice using the environment's help or current official documentation;
    do not invent a discovery path. Configure a loader only within the user's authorised scope,
    preserve its existing content, and do not change harness rules just to make them discoverable.
+   For an installation or upgrade use the [compatibility check](harness/COMPATIBILITY.md) and verify approved adaptations.
+
 3. Enumerate `.agents/skills/`, open each `SKILL.md` and check its declared name against its folder.
    The current distribution contains **17 skills: nine core lifecycle skills and eight auxiliary skills**.
    The nine core skills are:

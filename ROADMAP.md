@@ -102,6 +102,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-15 | “Go ahead and implement your recommendations. Bring the missing procedures and skills into [application name withheld], align both harnesses at 1.68 and introduce the compatibility check for future amendments.” | Align local harnesses. Project name withheld. | Material 10(11) | [Approved DB-084](docs/decisions/DB-084-harness-compatibility.md) |
 | 2026-12-15 | “Implement your recommendations in both harnesses” | [Milestone outcomes](modules/document-maintenance/SPEC.md#milestone-outcomes), local maintenance | Material, section 10(11) | [Approved DB-083](docs/decisions/DB-083-milestone-outcomes.md) |
 | 2026-12-15 | “I approve Option A for both [application name withheld] and noob-harness. Please go ahead and implement the changes in both, including the migration of existing [application name withheld] records.” | Local reusable records, name withheld | Material 10(11) | [Option A](docs/decisions/DB-082-record-growth.md) |
 | 2026-12-15 | “Please implement your recommendations in [project name withheld] and noob-harness. We also need to deal with documentation growth after this, specifically finding a more sustainable solution.” | [Delivery review](modules/document-maintenance/SPEC.md#delivery-review), local maintenance only. Project name withheld. | Material, section 10(11) | [Approved DB-081](docs/decisions/DB-081-delivery-review.md) |

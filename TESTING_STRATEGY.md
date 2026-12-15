@@ -2,11 +2,15 @@
 
 ## Testing navigation
 
-- **Current checks by scope:** [Milestone outcomes](#milestone-outcome-checks) · [Delivery review](#delivery-review-checks) · [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
+- **Current checks by scope:** [Compatibility](#harness-compatibility) · [Milestone outcomes](#milestone-outcome-checks) · [Delivery review](#delivery-review-checks) · [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
 - **Product check setup:** [Project-specific setup](#project-specific-test-setup)
 - **Proposed/unverified checks:** [Project setup](#project-specific-test-setup)
 - **Data and safety:** [Test data](#test-data)
 - **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
+
+## Harness compatibility
+
+Run `python -B -m unittest discover -s harness/tests -q` on isolated copies. Check active labels, routes, missing or changed files, adaptations, unsafe inputs and clean comparisons without writes. Walk through competing explanations, a saved value never read back and a denied operation with an unintended effect. Review both auxiliary skills without running an audit or a live service.
 
 ## Milestone outcome checks
 

@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.68 — Harness compatibility — 15 December 2026
+
+Shared engineering methods for diagnosis, integration and protection checks. Both auxiliary review skills are available. [Verify compatibility](COMPATIBILITY.md) at each amendment. Auto Build remains 1.33. Prior version numbers retain their original local meanings.
+
 ## 1.67 — Milestone outcomes and Auto Build 1.33 — 15 December 2026
 
 [Choose outcomes before tasks](08-modules.md#choose-the-next-outcome), compare alternatives and

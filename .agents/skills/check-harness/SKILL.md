@@ -73,6 +73,8 @@ prove current remote recovery. No network or restore action is needed to disclos
 External URLs are not verified by local-link checks. Check relevant public destinations only when
 needed, using read-only browsing without project text or private URLs; label the remainder unchecked.
 
+When the scope includes version or installation comparison, use the [compatibility procedure](../../../harness/COMPATIBILITY.md) read-only after inspecting the checker. Compare only named authorised roots. Never refresh a baseline during a review.
+
 ## Report and stop
 
 Lead with a supported verdict: **Fit for purpose**, **Fit with corrections**, **Not fit for the

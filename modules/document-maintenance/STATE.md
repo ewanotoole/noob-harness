@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Compatibility](#harness-compatibility)
 - [Milestone outcomes](#milestone-outcomes)
 - [Sustainable records](#sustainable-records)
 - [Delivery review](#delivery-review)
@@ -10,6 +11,18 @@
 - [Outcome delivery and publication](#outcome-delivery). Preserve prior checks and limits below.
 - [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
 - [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
+
+## Harness compatibility
+
+Review follow-up 1. Repository selectors inherited from an outer Git process could redirect reads and synthetic setup. Isolate subprocesses and test with conflicting worktree and index settings.
+
+15 December 2026. [Scope and recovery](IMPLEMENTATION_PLAN.md#harness-compatibility). Clean entry maintenance/privacy-cleanup-20261203 d8db3bc, separate tracked candidate and immutable Git baseline. No product changes or run activation.
+
+**Result and review.** Local 1.68 / Auto Build 1.33. In separate tracked copies `python -B -m unittest discover -s harness/tests -q` on Windows Python 3.13.5 ran 113 baseline and 120 final tests per copy with two Windows symlink skips each. All others passed. Compared predictions for duplicate handling versus a calculation error, traced saved value through reload and checked a denial with unintended effects. All three method texts and build readers match. Both review skills match. Discovery and live audit untested. No new dependency or cost. The initial installation script matched a superseded pending-decision label. Reconciled against the real empty status before continuing.
+
+**Comparison.** `python -B harness/compatibility.py --peer OTHER_ROOT` matched in both directions. 82 shared baseline paths, 18 reviewed variants and one retained installation alias. Tested missing and changed files, independent version changes, malformed input, unsafe links, read-only operation, exact upstream pins and committed snapshots. Independent non-author compat_review, inherited settings without override, hidden values unverified. Resolved version-test and extension coverage and the inherited Git selector issue on first correction. Reviewer rechecked, no material blocker. Scoped record checks, dashboard and prior history checks found no new issues. [Owner checks](REPORT.md#harness-compatibility). Return to change-feature.
+
+**Source limits.** Preserve existing public 1.62. Maintenance after 43e4062 is local pending separate authority for public history and starter publication. No operational app or application milestone.
 
 ## Milestone outcomes
 

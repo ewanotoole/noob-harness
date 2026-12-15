@@ -2,7 +2,7 @@
 
 **Status:** No decision pending.
 
-**Last decision recorded:** [Milestone outcomes (DB-083)](docs/decisions/DB-083-milestone-outcomes.md). Approved and rejected briefs are archived in `docs/decisions/`.
+**Last decision recorded:** [Harness compatibility (DB-084)](docs/decisions/DB-084-harness-compatibility.md). Approved and rejected briefs are archived in `docs/decisions/`.
 
 The agent replaces this file with a new brief (from `templates/DECISION_BRIEF.md`) when it needs
 your approval. Approved or rejected briefs are archived and this text is restored. A request for

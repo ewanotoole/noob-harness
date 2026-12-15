@@ -1,5 +1,17 @@
 # Document maintenance — completed report
 
+## Harness compatibility
+
+**Ready to try locally** · 1.68 · Auto Build 1.33 · [Evidence](STATE.md#harness-compatibility)
+
+The shared build guidance compares likely causes, follows a result to its consumer and checks the actual effect of a denied action. Use `check-harness` to review workflow consistency or `harness-audit` with a supplied model reference to assess assumptions about that model. Neither applies repairs.
+
+### How you can check this yourself — compatibility
+
+From the repository root run `python -B harness/compatibility.py --committed`. For a paired comparison add `--peer` and the other trusted root. Expect 1.68, no drift and no unmatched paths. Inspect the [review procedure](../../harness/COMPATIBILITY.md) for local exceptions and how changes are checked before committing. A changed skill should report drift. A missing baseline should give an incomplete check.
+
+No new dependency or charge. Live discovery, an actual model audit and product behaviour were not tested. The public download remains at its last verified version pending separate permission.
+
 ## Milestone outcomes
 
 15 December 2026 · Local 1.67 / Auto Build 1.33 · **Ready to try locally** · [Checks and limitations](STATE.md#milestone-outcomes)
