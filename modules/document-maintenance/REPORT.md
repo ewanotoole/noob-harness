@@ -2,7 +2,7 @@
 
 ## Outcome delivery
 
-15 December 2026. Noob 1.61 and Auto Build 1.29. Ready to try locally with fictional data. [Publication and recovery evidence](STATE.md#outcome-delivery) distinguishes the previous 1.60.1 download from the verified update. No application release.
+15 December 2026. Noob 1.61 and Auto Build 1.29. Ready to try locally with fictional data. The [verified clean download](STATE.md#public-outcome-delivery) replaces 1.60.1 on the default branch. No application release.
 
 A worker can take an assessment through independent challenge and a proposal in one activity. A separate task still needs a reason. A narrowly postponed review remains due. For attended checks, the worker plans recovery from entry mistakes and uncertain replies.
 

@@ -7,7 +7,7 @@
 
 ## Outcome delivery
 
-15 December 2026. [Approved alignment and publication](../../docs/decisions/DB-077-outcome-delivery.md) from 79ae5b6 and clean b4b7ca0. Both remote tips and default matched at entry. All 157 maintenance blobs matched the previous recovery inventory. Windows Python 3.13.5 baseline `python -B -m unittest discover -s harness/tests -q` ran 84 tests in 2.767 seconds, 82 passed and two skipped. No operational application, live run, product milestone or real data in this distribution. Preserve earlier cumulative histories and unrelated worktrees. [Scope and checks](IMPLEMENTATION_PLAN.md#outcome-delivery). Publication pending.
+15 December 2026. [Approved alignment and publication](../../docs/decisions/DB-077-outcome-delivery.md) from 79ae5b6 and clean b4b7ca0. Both remote tips and default matched at entry. All 157 maintenance blobs matched the previous recovery inventory. Windows Python 3.13.5 baseline `python -B -m unittest discover -s harness/tests -q` ran 84 tests in 2.767 seconds, 82 passed and two skipped. No operational application, live run, product milestone or real data in this distribution. Preserve earlier cumulative histories and unrelated worktrees. [Scope and checks](IMPLEMENTATION_PLAN.md#outcome-delivery). [Publication and recovery](#public-outcome-delivery).
 
 **Compatibility.** Used two isolated exports, 2ca8e0a and b4b7ca0, and the reusable differences only at the pinned revision. Shared changes cover 29 paths including tests. Adapted the guide for README and refreshed PROJECT_RULES version labels. Compared every shared added line apart from the separately adapted test index and changelog. Retained the source upgrade, aligned recovery, clean export and default publication rules. No installed application settings, records, Git ancestry or project-specific restructuring imported. Both copies retained 16 skills and the 50% context setting. No new roles or automatic dispatch.
 
@@ -33,6 +33,14 @@
 **Installed source.** Checked all reviewed files against 59482a5. Installed suite passed 95 of 97 in 7.304 seconds with the same two skips. The in-memory dashboard rendered. All 136 records and 735 local references were inspected with the same two blank template findings.
 
 **Export preflight D77-2.** The local packaging script stopped before creating any index, manifest or branch change because a prefix check for main matched the maintenance branch. Branch inventory confirmed no checkout of main, main at b4b7ca0, clean maintenance at 59482a5. First correction compares complete branch lines. Verified the old false positive, the true main case and the actual worktree list. The stop protected all other worktrees. No change to shipped logic.
+
+## Public outcome delivery
+
+15 December 2026. The corrected worktree preflight passed on the first correction. The [export inventory](../../docs/maintenance/clean-starter-161.json) binds all 161 originals at 48f6789 to the starter tree. Retained 85, normalised three line endings, used six neutral variants and omitted 67 maintenance-only records from this export. Each original was checked in Git. Manifest stored on the preservation parent only. A separate export kept the working tree and existing records intact. Only intentional template blanks in the final navigation checks. Unrelated worktrees untouched.
+
+Under [decision DB-077 A](../../docs/decisions/DB-077-outcome-delivery.md), reviewed new commits and author identity and fast-forwarded both public refs together. Default [86e5770](https://github.com/ewanotoole/noob-harness/commit/86e5770f415ce39aacf49e583b300efbd3543dd1) has the previous clean b4b7ca0 and preservation 62f1072 as parents. Maintenance advanced from 79ae5b6 to 62f1072. Remote HEAD and both refs confirmed. At 02:18:20 UTC the fresh default clone passed strict full Git integrity, exact byte and inventory comparison for all 94 files and manifest recovery through the second parent. Confirmed neutral startup, 16 skills, 50% configured threshold, dashboard rendering, 72 Markdown files and 387 references. The downloaded suite passed 95 of 97 in 7.300 seconds with the same two Windows skips. These checks establish publication of the starter only. No live agent exercise or project adoption.
+
+The approved maintenance update includes these verification records. Compare the actual branch tip against the ignored local receipt at `.local/align-161/maintenance-<commit>.json` for the exact verified commit, UTC time, fresh strict integrity and file hashes. Missing or stale evidence leaves subsequent coverage unknown. Other refs, ignored inputs, private histories, application data and account recovery are separate. No standing upload authority.
 
 ## Delivery and records
 

@@ -14,7 +14,7 @@ Use the unchanged baseline, then isolated `python -B -m unittest discover -s har
 
 **Return.** [Implementation result](STATE.md#delivery-and-records) to change-feature. Verify publication through clean-harness, retaining the earlier private and ignored exclusions. A default checkout must match the preservation manifest before claiming recovery.
 
-**Return to change-feature.** [Candidate checks](STATE.md#outcome-delivery) and [owner report](REPORT.md#outcome-delivery). Verify the clean starter and maintenance branch separately under decision DB-077 A. Earlier publication recovery remains independently documented.
+**Return to change-feature.** [Candidate checks](STATE.md#outcome-delivery) and [owner report](REPORT.md#outcome-delivery). [Published starter and separate maintenance recovery](STATE.md#public-outcome-delivery) under decision DB-077 A. Earlier publication recovery remains independently documented.
 
 ## Starter publication
 
