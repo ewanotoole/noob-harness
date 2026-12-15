@@ -1,6 +1,6 @@
 # Engineering methods
 
-15 December 2026. [Implementation plan](modules/document-maintenance/IMPLEMENTATION_PLAN.md#engineering-methods) for 1.62. Installed locally at 3b91a55. [Checks and coverage](modules/document-maintenance/STATE.md#engineering-methods). Public branches remain at 1.61. Preserve the existing [publication choice DB-078](DECISION_BRIEF.md) and its pending question. No transfer until approved. Reconcile actual local tips and export inventory before any further action.
+15 December 2026. [Implementation plan](modules/document-maintenance/IMPLEMENTATION_PLAN.md#engineering-methods) for 1.62. Installed locally at 3b91a55. [Checks and coverage](modules/document-maintenance/STATE.md#engineering-methods). [Decision DB-078 A](docs/decisions/DB-078-engineering-methods.md) authorises the two public updates. Recheck tips and the export inventory before transfer. Verify by fresh downloads.
 
 ## Previous source amendment closeout
 

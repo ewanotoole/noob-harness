@@ -12,9 +12,9 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** [Publication choice DB-078](DECISION_BRIEF.md). The local amendment is authorised.
+- **Pending decision:** None. [Engineering methods and public update DB-078 A](docs/decisions/DB-078-engineering-methods.md) approved.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** Await [decision DB-078](DECISION_BRIEF.md) on public transfer. The [local 1.62 update](modules/document-maintenance/STATE.md#engineering-methods) is separate from the verified 1.61 GitHub copies.
+- **Single next action:** Publish and verify [the clean 1.62 update](modules/document-maintenance/STATE.md#engineering-methods) and the separate maintenance backup under decision DB-078 A.
 - **Verification:** [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
 - **Limits and backup:** [Clean 1.61 default 86e5770 and maintenance recovery](modules/document-maintenance/STATE.md#public-outcome-delivery). Match the maintenance receipt to the latest commit separately.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

@@ -14,7 +14,7 @@ Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10Decembe
 
 ## Engineering methods
 
-[Change request DB-078](../../DECISION_BRIEF.md). Strengthen the existing worker's methods in four situations.
+[Change request DB-078](../../docs/decisions/DB-078-engineering-methods.md). Strengthen the existing worker's methods in four situations.
 
 1. When causes compete, predict a distinguishing observation and use the smallest safe check. Preserve attempt and stop rules.
 2. Follow an affected journey from the real entry to a consumed result. Distinguish simulated, connected and observed behaviour.
