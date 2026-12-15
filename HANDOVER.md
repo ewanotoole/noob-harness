@@ -1,4 +1,8 @@
-# Source amendment closeout
+# Source alignment
+
+15 December 2026. [Decision DB-077 A](docs/decisions/DB-077-outcome-delivery.md) covers the 1.61 public update. [Entry and limits](modules/document-maintenance/STATE.md#outcome-delivery). No application work. Retain both branch histories and the earlier exclusions.
+
+## Earlier source amendment closeout
 
 14 December 2026. [Public branch choice DB-076 A](docs/decisions/DB-076-public-branches.md) resolved the earlier denial. [Clean default b4b7ca0](modules/document-maintenance/STATE.md#public-source-recovery) verified by fresh download. Confirm the maintenance receipt against HEAD separately before relying on it.
 

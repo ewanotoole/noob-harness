@@ -1,8 +1,13 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Outcome delivery and publication](#outcome-delivery). Preserve prior checks and limits below.
 - [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
 - [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
+
+## Outcome delivery
+
+15 December 2026. [Approved alignment and publication](../../docs/decisions/DB-077-outcome-delivery.md) from 79ae5b6 and clean b4b7ca0. Both remote tips and default matched at entry. All 157 maintenance blobs matched the previous recovery inventory. Windows Python 3.13.5 baseline `python -B -m unittest discover -s harness/tests -q` ran 84 tests in 2.767 seconds, 82 passed and two skipped. No operational application, live run, product milestone or real data in this distribution. Preserve earlier cumulative histories and unrelated worktrees. [Scope and checks](IMPLEMENTATION_PLAN.md#outcome-delivery). Publication pending.
 
 ## Delivery and records
 

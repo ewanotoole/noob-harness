@@ -3,7 +3,7 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Outcome delivery](#outcome-delivery) / [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
@@ -11,6 +11,10 @@
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Outcome delivery
+
+[Decision DB-077](../../docs/decisions/DB-077-outcome-delivery.md) sets twelve criteria for the reusable harness. One worker owns a coherent outcome and retains a focused independent challenge inside it where permitted. Preserve recovery timing, verifiable references, changes to affected records only and a read-only checkpoint summary. Require a reason for another activity and use observed effort. Design attended checks for recovery, account for owner effort, bound any continuation and preserve the original review and cutoff through a single owner-directed exception. Keep permissions, attempts and source-specific safeguards intact. [Verification plan](IMPLEMENTATION_PLAN.md#outcome-delivery). The owner can check a fresh download for a blank project, the new workflow and the option to obtain independent challenge without a second administrative closeout.
 
 ## Delivery and records
 
@@ -60,6 +64,8 @@ Policy semantics live in harness/05-records.md. Existing loader/session/build re
 Open MealMind STATUS/HANDOVER for current product work, then follow roadmap/plan/STATE navigation to gates/evidence. The installation record describes current harness provenance and adaptations without a rollout diary. No historical imperative is current merely because it was retained.
 
 ## Change history
+
+15 December 2026. [Outcome delivery](#outcome-delivery) applies to Noob 1.61 and Auto Build 1.29.
 
 14 December 2026. [DB-072](../../docs/decisions/DB-072-proportionality.md) consolidates proportionality without a new procedure.
 

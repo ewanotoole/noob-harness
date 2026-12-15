@@ -12,9 +12,9 @@
 - **Actual use:** Uninitialised template; verify actual use at entry
 - **Operational version, installation/data and handover:** [MAINTENANCE.md or None established / Unknown; labels do not establish isolation]
 - **Blockers / owner attention:** [Concise pointers or None]
-- **Pending decision:** None. [Both public branches, DB-076 A](docs/decisions/DB-076-public-branches.md) approved.
+- **Pending decision:** None. [Outcome delivery, DB-077 A](docs/decisions/DB-077-outcome-delivery.md) approved for both public branches.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** No starter publication pending. Check the [current recovery evidence](modules/document-maintenance/STATE.md#public-source-recovery) against both branch tips before the next authorised amendment.
+- **Single next action:** Verify and publish the [1.61 update](modules/document-maintenance/STATE.md#outcome-delivery) under decision DB-077 A. Preserve both prior public tips.
 - **Verification:** [Version 1.60.1 checks and remaining limits](modules/document-maintenance/STATE.md#delivery-and-records).
 - **Limits and backup:** [Clean 1.60.1 default b4b7ca0 and maintenance recovery](modules/document-maintenance/STATE.md#public-source-recovery). Match the maintenance receipt to the latest commit separately.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]

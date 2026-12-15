@@ -1,5 +1,11 @@
 # Document maintenance — implementation handoff
 
+## Outcome delivery
+
+Changed feature, single session. Return to change-feature via clean-harness for the two approved public refs. [Scope and authority](../../docs/decisions/DB-077-outcome-delivery.md) and [criteria](SPEC.md#outcome-delivery). Maintenance branch 79ae5b6 and starter b4b7ca0 preserve the earlier 1.60.1 release. Bare source only, no application, operational data or run. Stage from both trees separately. Apply only reusable differences from the pinned amendment, including its separate regression tests. Merge source-specific instructions, neutral guidance, versions and settings in place. Preserve upgrade checks, recovery, 16 skills and clean publication. No new roles or permissions.
+
+Use the existing harness suite before changes. Compare the new tests against old controls, then run the complete suite in both isolated copies. Check handoff, review and recovery boundaries, changed references, administration, one-use entry and ambiguous replies, expiry, interruptions, exhausted attempts, mandatory cleanup and refusal on incompatible targets. Verify links, protected files, dashboard and neutral startup, require fresh independent review and stop on drift. Preserve exact originals in Git and compare the full export manifest. Inspect outgoing history and verify both fast-forwards with fresh downloads and strict integrity. The owner can follow [the specification](SPEC.md#outcome-delivery) without launching a build. [Evidence](STATE.md#outcome-delivery).
+
 ## Delivery and records
 
 [DB-075](../../docs/decisions/DB-075-delivery-and-records.md). Single-session change-feature to build-next and clean-harness closeout. Start from public maintenance 0faf33e and clean main 69fbbc9. No operational application or working data. Prepare separate copies. Compare the reviewed shared diff with both previous trees, retain source-only upgrade, history, skills and publication rules, and exclude project records and settings from the port. Keep one active writer. Reconcile hashes before installing.
