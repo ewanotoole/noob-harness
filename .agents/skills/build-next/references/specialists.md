@@ -17,6 +17,8 @@ runtime starts/stops, private inputs, network, new services or external messages
 still needs complete existing permission and a specific authorised boundary; these roles never gain
 implementation/progression authority. They do not interpret approvals or mark tasks complete.
 
+Use [proportionate challenge](../../../../harness/OUTCOMES.md#2-challenge-the-smallest-sufficient-scope). A focused Verifier does not clear a milestone assessment. An internal full milestone assessment requires a distinct fresh non-author performing [the entire required procedure](../../../../harness/MILESTONE_REVIEW.md#independent-review-within-an-outcome), with no edits, execution authority, descendants or routing card. The same one-writer, inheritance, capacity, hold and return controls apply.
+
 ## One accountable worker
 
 The owning worker decides whether a precise bounded question benefits from delegation, does

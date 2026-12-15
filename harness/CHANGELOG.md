@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.61 — One worker per useful result — 15 December 2026
+
+[Outcome delivery](OUTCOMES.md) keeps related assessment, challenge and proposal together, checks the need for handovers and considers owner effort and recovery in attended tests. Auto Build 1.29 preserves [independent reviews and bounded exceptions](MILESTONE_REVIEW.md#independent-review-within-an-outcome). The optional [local checkpoint summary](RECORD_VALIDATION.md#local-checkpoint-summary) combines read-only checks. Existing permissions, recovery and stops apply. Source decision DB-077.
+
 ## 1.60.1 — Resuming work and preserving evidence — 14 December 2026
 
 [Current obligations and linked history](05-records.md#linked-module-history), per-ledger checks and dashboard coverage, common implementation baselines, traceable decisions, elapsed-time guidance and progress towards an owner-usable result. Auto Build 1.28.1 checks incomplete readings, protects interrupted reviews and applies interval changes prospectively. Existing backup cadence, approvals, safety gates and owner stops remain in force. Source decision DB-075.

@@ -41,6 +41,8 @@ For [linked module history](05-records.md#linked-module-history), start with cur
 
 **Legacy records:** missing reading maps or current-obligation indexes do not require conversion before use. Inspect headings and the relevant current entries, search for open/blocking/attempt/recovery/approval references, and read surrounding sections plus their source links. Header/search scanning is a discovery aid, not proof that no obligation exists. If completeness cannot be established, read the full relevant record. Resolve conflicts using approved decisions and actual state; ask only for authority or facts that safe inspection cannot establish.
 
+Use [verified handoff references](OUTCOMES.md#4-carry-verified-references-forward) to avoid reconstructing unchanged context. The same worker can reuse complete current readings. Fresh workers still establish authority and read required sections independently. Resolve the original source through historical links and check changed candidate, configuration and outstanding duties before reuse.
+
 ## 3. Read precisely and verify completeness
 
 - Use stable section headings or explicit anchors, not brittle stored line numbers. Include parent scope, qualifications and adjacent definitions needed to interpret the section. Linked decision annexes containing limits are part of the approval unit.

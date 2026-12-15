@@ -80,7 +80,7 @@ approach is proposed. A single proposed action is sufficient. Remove the unused 
 
 **Will do after approval:** [Complete bounded outcome, acceptance checks and necessary preparation;
 link engineering detail. Include explicit limits, conditions and recovery obligations.]
-**Not covered by this approval:** [What remains outside it.]
+**Not covered by this approval:** [What remains outside it. For attended trials, distinguish permitted corrections and bounded rechecks from pause, compulsory cleanup and fresh permission. Pin exact limits below.]
 
 ## 9. Technical annex (for the engineering record)
 

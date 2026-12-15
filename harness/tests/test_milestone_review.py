@@ -216,6 +216,72 @@ class MilestoneTests(unittest.TestCase):
         self.event("replace", "second", "first", "stopped")
         self.check("RECONCILE", reasons=["invalid review replacement"])
 
+    def suspend(self):
+        self.activity(advance="none")
+        self.event("signal", "change", "effort")
+        self.event("start", "review1", "review", "M0")
+        self.event("exception", "once", "review1", "stopped", "DB-201", "outcome1", "first-stop")
+
+    def test_owner_exception_keeps_prior_review_and_later_counts(self):
+        self.suspend()
+        self.check("REVIEW", exception_only="once", cutoff=3, total=1, reviews=0)
+        self.event("interim", "once", "build", "outcome1")
+        self.check("RECONCILE")
+        self.event("finish", "once", "done", "none", "-")
+        self.check("RECONCILE", total=2, since=2, without_advance=2, reviews=0)
+        self.event("replace", "review2", "review1", "stopped")
+        self.check("REVIEW", recovery_only="review2", cutoff=3)
+        self.event("review", "review2", 3, "independent", [])
+        self.check("ALLOW", total=2, since=1, without_advance=1, reviews=1)
+        self.assertEqual(guard.check(self.root,"M0",["review1","once","review2"])["decision"],"ALLOW")
+
+    def test_exception_refuses_wrong_scope_and_delivery(self):
+        self.suspend()
+        self.event("interim", "once", "build", "different")
+        self.check("RECONCILE", reasons=["exception scope mismatch"])
+
+    def test_owner_cannot_grant_credit_by_exception(self):
+        self.suspend()
+        self.event("interim", "once", "test", "outcome1")
+        self.event("finish", "once", "done", "increment", "AC1")
+        self.check("RECONCILE", reasons=["exception cannot grant credit"])
+
+    def test_exception_cannot_bypass_return(self):
+        self.suspend()
+        self.event("interim", "once", "test", "outcome1")
+        self.event("finish", "once", "failed", "none", "-")
+        self.event("start", "other", "plan", "outcome1")
+        self.check("RECONCILE", reasons=["review return required"])
+
+    def test_exception_cancellation_preserves_attempts(self):
+        self.suspend()
+        self.event("cancel", "once", "unused")
+        self.check("RECONCILE", total=1, reviews=0)
+        self.event("replace", "review2", "review1", "stopped")
+        self.event("review", "review2", 3, "independent", [])
+        self.check("ALLOW", since=0, total=1)
+
+    def test_interim_replan_survives_review_of_earlier_cutoff(self):
+        self.suspend()
+        self.event("interim", "once", "replan", "outcome1")
+        self.event("finish", "once", "blocked", "none", "-")
+        self.event("replace", "review2", "review1", "stopped")
+        self.event("review", "review2", 3, "independent", [])
+        self.activity("replan", "none", outcome="outcome1")
+        self.check("REVIEW", reasons=["replanning"], total=3, without_advance=2)
+
+    def test_interim_cannot_be_cancelled_after_entry(self):
+        self.suspend()
+        self.event("interim", "once", "test", "outcome1")
+        self.event("cancel", "once", "unused")
+        self.check("RECONCILE", reasons=["exception scope mismatch"])
+
+    def test_no_exception_without_decision_and_confirmed_stop(self):
+        self.event("signal", "urgent", "owner")
+        self.event("start", "first", "review", "M0")
+        self.event("exception", "once", "first", "unknown", "none", "task", "end")
+        self.check("RECONCILE", reasons=["invalid owner exception"])
+
     def test_intervals_apply_at_recorded_boundaries(self):
         for _ in range(5):
             self.activity()

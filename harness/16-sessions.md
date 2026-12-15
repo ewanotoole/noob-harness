@@ -19,15 +19,15 @@ task. Include the reminder for the next activity, then stop. Do not alter files 
 
 At the end of a meaningful session:
 
-These updates apply to sessions that changed the project, not a read-only status or review request.
+For sessions that changed the project, apply [record triggers](05-records.md#required-document-treatments) and [the recovery boundaries](OUTCOMES.md#3-protect-recoverability-at-the-right-boundary). Reconcile all affected records. Write only changed facts and mandatory checkpoint entries. An internal challenge alone does not create another session, handover, commit or backup. Read-only work still writes nothing.
 
 1. Update the module `STATE.md` with work completed, commands run and actual test outcomes,
    defects and blockers.
-2. Update `STATUS.md` (position, next action, one-line verification pointer).
+2. Update `STATUS.md` for changed position, next action, mandatory counters or verification and recovery pointers.
 3. Replace `HANDOVER.md` with the latest concise narrative and current resumption notes. Carry
    forward unresolved context only after checking that it remains true; move lasting facts to their
    authoritative records before removing them from the handover.
-4. Update `ROADMAP.md` accurately using [record preservation](05-records.md#preserving-records-during-updates).
+4. For changed milestone facts, gates or required scope history, update `ROADMAP.md` using [record preservation](05-records.md#preserving-records-during-updates).
    Check removed content and inbound evidence references as well as current status; do not replace
    an established plan with a fresh template or leave proof pointing only to an old handover.
 5. Apply [record reconciliation](09-completion.md#reconcile-current-records-with-delivered-work)

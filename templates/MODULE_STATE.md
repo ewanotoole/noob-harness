@@ -109,6 +109,8 @@ entry concise and redact secrets and personal data; do not paste full logs by de
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
+[At material growth or a full review, note available elapsed observations, waits, owner interruptions, repeated work, review value and any revised forecast. Carry forward older actuals and show unknowns. No per-action log.]
+
 - **Cumulative failed corrections per defect:** [Counts or Unknown, with evidence]
 - **Blocker classification:** [Diagnosis / access / environment / missing evidence / product decision]
 - **Blocked brief:** [Reference or Not applicable]
