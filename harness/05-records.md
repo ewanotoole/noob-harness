@@ -179,6 +179,8 @@ files, deleting history, imposing a size target or weakening required reading.
 
 ### Linked module history
 
+For adopted modules apply [automatic evidence rotation](VOLUMES.md). It permits verified closed milestone sections with their events to move together. All other exclusions remain. The following legacy separation method continues for unconverted records.
+
 Keep the current obligations first and group them by outstanding work, including blockers, cumulative attempts, original deadlines, prior evidence, recovery and review gates. Refresh this view as duties open, change or close. Keep completed navigation below it, grouped by subject or period. During normal reconciliation check the first current and previous evidence links, contradictory current directions, duplicated narratives and inspection headroom. Record the result once and link from elsewhere.
 
 The [record checker](RECORD_VALIDATION.md#navigation-checks) advises at 75% of its inspection limit. Assess earlier if competing directions or repeated reading obstruct resumption. Do not repeat an unchanged, assessed warning to the owner. File size alone never requires a move or task split.

@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.31 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.32 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -93,6 +93,8 @@ Run consent never expands product, service, spending, data or security authority
 attempt does not permit another. Assess safe follow-up separately against the confirmed run scope.
 
 ### Outcome and handoff boundary
+
+The sole writer handles [automatic record rotation](harness/VOLUMES.md#normal-closeout) at ordinary closeout. The parent verifies history integrity before dispatch. No new activity or consent for covered rotation.
 
 Use [one accountable worker](harness/OUTCOMES.md#1-one-accountable-worker). The parent tests the next proposed card against [four dispatch questions](harness/OUTCOMES.md#7-justify-a-new-activity) before closing the current invocation. Keep an ordinary assessment, associated challenge, decision preparation and reconciliation together where permitted. Do not start a worker only to relay a conclusion or repackage an unchanged plan. A returned final card still needs a fresh worker. An unfinished owner wait resumes only its original invocation. Preserve all stage, model, phase, safety and handoff gates.
 

@@ -1,5 +1,17 @@
 # Document maintenance — completed report
 
+## Sustainable records
+
+15 December 2026 · **Ready to try locally** · [Results and limits](STATE.md#sustainable-records) · [Reader and writer instructions](../../harness/VOLUMES.md)
+
+New projects use size-aware closeout. Existing projects can preview but require their own adoption decision. This local starter amendment leaves maintenance history and the public distribution in place.
+
+### How you can check this yourself
+
+Read the [closeout procedure](../../harness/VOLUMES.md#normal-closeout). A new project can start without any history files. An existing project keeps reading its original records until its owner opts in.
+
+The writer checks size at normal checkpoints. Only verified closed evidence moves. No background job, new dependency or fee. Damaged volumes stop the affected checks. 107 tests passed and two Windows symlink tests were skipped. Future live agent behaviour remains untested.
+
 ## Delivery review
 
 15 December 2026 · Local 1.65 / Auto Build 1.31 · [Decision DB-081](../../docs/decisions/DB-081-delivery-review.md) · [Verification](STATE.md#delivery-review)

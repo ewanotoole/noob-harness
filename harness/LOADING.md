@@ -37,6 +37,8 @@ historical instructions explain prior evidence and must not be replayed as curre
 
 Read current-obligation indexes in each affected module's `STATE.md` plus global STATUS/HANDOVER. Follow every applicable unresolved pointer, including blockers outside the task's primary feature. An index is navigation, not a new home for evidence. Before acting on a defect or retry, read its cumulative history; Unknown is never zero. Preserve unresolved items at checkpoints until evidence closes them.
 
+For adopted modules follow [sealed evidence](VOLUMES.md#reading-and-recovery). Follow Original evidence pointers to the result before relying on it. Never treat a forwarding heading as proof.
+
 For [linked module history](05-records.md#linked-module-history), start with current obligations and follow direct evidence links into the relevant volumes, including prior failures, original deadlines and unresolved duties. Inspect the current record alongside any reused history. A dated heading cannot make an outstanding check optional. Keep unrelated closed detail out of routine entry reads.
 
 **Legacy records:** missing reading maps or current-obligation indexes do not require conversion before use. Inspect headings and the relevant current entries, search for open/blocking/attempt/recovery/approval references, and read surrounding sections plus their source links. Header/search scanning is a discovery aid, not proof that no obligation exists. If completeness cannot be established, read the full relevant record. Resolve conflicts using approved decisions and actual state; ask only for authority or facts that safe inspection cannot establish.

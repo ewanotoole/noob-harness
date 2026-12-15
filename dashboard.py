@@ -7,6 +7,7 @@ import re
 import webbrowser
 
 from harness.validate_records import ledger_tables
+from harness import state_volumes
 
 ROOT = Path(__file__).resolve().parent
 COMPLETE = re.compile(r"^(?:done|complete[d]?|accepted|implemented)\b", re.I)
@@ -73,6 +74,10 @@ def para(text):
 
 
 def render(root):
+    try:
+        state_volumes.audit(root)
+    except (ValueError, OSError):
+        return "<h1>History verification incomplete</h1><p>Check the sealed module records before relying on progress.</p>"
     status = read(root, "STATUS.md")
     fields = {k.strip(":"): clean(v) for k,v in re.findall(r"^- \*\*(.+?)\*\*\s*(.*)$", status, re.M)}
     roadmap = milestones(read(root, "ROADMAP.md"))

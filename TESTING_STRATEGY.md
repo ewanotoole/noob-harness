@@ -8,6 +8,10 @@
 - **Data and safety:** [Test data](#test-data)
 - **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
 
+## Sustainable records
+
+Run `python -B -m unittest discover -s harness/tests -q` on isolated inputs. Exercise legacy, mixed, threshold, repeated, interrupted and corrupt layouts. Compare evidence bytes, citations, milestone outcomes and dashboard before and after. Require independent review before switching.
+
 ## Delivery review checks
 
 For harness maintenance, use fictional scenarios with the existing harness suite. These are checks on the procedure and tools. Live agent behaviour needs separate observation.

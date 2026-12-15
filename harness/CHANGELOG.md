@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.66 — Sustainable evidence and Auto Build 1.32 — 15 December 2026
+
+[Automatic rotation](VOLUMES.md) at authorised closeout, with compatible legacy reading, verified links, inventories and chronological milestone checks.
+
 ## 1.65 — Delivery review and Auto Build 1.31 — 15 December 2026
 
 [Challenge technical stops](MILESTONE_REVIEW.md#challenge-a-technical-stop) against the next usable

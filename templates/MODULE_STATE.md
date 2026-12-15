@@ -10,6 +10,8 @@ adjust this link for the saved module path. New run/session entries go below the
 
 ## Current obligations index
 
+Follow [sealed evidence rules](../harness/VOLUMES.md) for adopted modules. Preserve original anchors and keep active duties here.
+
 Link outstanding quality protections, original return triggers and the last assessment. Keep [milestone events](../harness/MILESTONE_REVIEW.md#one-source-of-evidence) beside evidence below this index. Adjust saved links.
 
 [Keep a short pointer-only index to still-applicable blockers, cumulative defect/recovery histories,

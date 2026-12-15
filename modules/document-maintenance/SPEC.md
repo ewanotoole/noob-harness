@@ -12,6 +12,10 @@
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
 
+## Sustainable records
+
+[Approval DB-082](../../docs/decisions/DB-082-record-growth.md) · [Required checks and boundaries](DB-082-record-growth.md). Preserve canonical event identity, legacy readers, evidence and deadlines. Auto-rotate only verified closed sections at authorised checkpoints. Check one old citation and a pending obligation by hand.
+
 ## Delivery review
 
 15 December 2026 · [Decision DB-081](../../docs/decisions/DB-081-delivery-review.md) · Local 1.65. Check the [seven scenarios](../../TESTING_STRATEGY.md#delivery-review-checks) against the existing procedures.

@@ -19,6 +19,8 @@ task. Include the reminder for the next activity, then stop. Do not alter files 
 
 At the end of a meaningful session:
 
+Apply [automatic rotation at authorised writer closeout](VOLUMES.md#normal-closeout) before appending module evidence. Read-only sessions never stage changes.
+
 For sessions that changed the project, apply [record triggers](05-records.md#required-document-treatments) and [the recovery boundaries](OUTCOMES.md#3-protect-recoverability-at-the-right-boundary). Reconcile all affected records. Write only changed facts and mandatory checkpoint entries. An internal challenge alone does not create another session, handover, commit or backup. Read-only work still writes nothing.
 
 1. Update the module `STATE.md` with work completed, commands run and actual test outcomes,

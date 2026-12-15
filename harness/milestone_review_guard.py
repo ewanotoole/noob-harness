@@ -6,6 +6,13 @@ import stat
 from collections import Counter
 from pathlib import Path
 
+if __package__:
+    from . import state_volumes as volumes
+elif __name__ == '__main__' or __name__ in ('milestone_review_guard', 'validate_records'):
+    import state_volumes as volumes
+else:
+    from harness import state_volumes as volumes
+
 TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9_./:-]{0,119}")
 MODULE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,99}")
 SETTINGS = ("ACTIVITY_INTERVAL", "NO_PROGRESS_INTERVAL", "FULL_INTERVAL")
@@ -79,8 +86,9 @@ def unique(pairs):
 def records(root, milestone):
     modules = root / "modules"
     plain(modules, True)
+    sealed = volumes.audit(root)
     for module in modules.iterdir():
-        if not MODULE.fullmatch(module.name):
+        if not volumes.public_module(module.name):
             continue
         # Enumerate only public, ordinary module directories. Never follow a link.
         if module.is_symlink() or module.is_junction():
@@ -96,7 +104,9 @@ def records(root, milestone):
         headings = Counter()
         entries = []
         fence = None
-        for line in read(path).splitlines():
+        content = (sealed[module.name][0].decode("utf-8-sig")
+                   if module.name in sealed else read(path))
+        for line in content.splitlines():
             line = line.strip()
             if fence:
                 if re.fullmatch(re.escape(fence[0]) + "{%d,}" % len(fence), line):
@@ -346,6 +356,8 @@ def check(root, milestone, known=()):
         return derive(root, milestone, known)
     except LinkedRecord as exc:
         return dict(decision="RECONCILE", reasons=[str(exc)], record=exc.record)
+    except volumes.Invalid as exc:
+        return dict(decision="RECONCILE", reasons=[str(exc)])
     except Gap as exc:
         return dict(decision="RECONCILE", reasons=[str(exc)])
     except (ValueError, OSError, TypeError, RecursionError, OverflowError):

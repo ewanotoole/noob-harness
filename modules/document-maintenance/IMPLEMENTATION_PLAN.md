@@ -1,5 +1,11 @@
 # Document maintenance — implementation handoff
 
+## Sustainable records
+
+Return to change-feature with [evidence](STATE.md#sustainable-records) and [manual checks](REPORT.md#sustainable-records).
+
+Changed feature from change-feature to build-next and back. [Criteria](SPEC.md#sustainable-records), baseline 5479f6b, no operational app or working data. Isolated tracked copy, separate reader and writer, mixed layouts, synthetic damage and restore, regression suite, dashboard, link and history comparison and independent review. Preserve local Git originals and existing recovery rules. No local maintenance migration or publication.
+
 ## Delivery review
 
 Returned to change-feature with [local evidence and outstanding recovery](STATE.md#delivery-review).

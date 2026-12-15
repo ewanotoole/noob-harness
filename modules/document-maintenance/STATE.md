@@ -1,6 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Sustainable records](#sustainable-records)
 - [Delivery review](#delivery-review)
 - [Product design and approvals](#product-design-and-approvals)
 - [Backup timing](#backup-timing)
@@ -8,6 +9,22 @@
 - [Outcome delivery and publication](#outcome-delivery). Preserve prior checks and limits below.
 - [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
 - [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
+
+## Sustainable records
+
+Review pass 1 identified reserved directory handling, ordering across volumes and unnecessary forwarders. Test reserved modules without reading, swapped pointers and future uncited evidence with compact slots. Preserve every legacy anchor.
+
+The first extended suite expected any current narrative edit to block. The active writing area must remain editable. Preserved both edit cases as positive tests and added negative checks for a missing marker and changed pointer. Sealed corruption still blocks.
+
+Separate link preflight rejected sections with independent fingerprint lines. First adjustment checks the actual fingerprint lines for edits. Verify every fingerprint byte.
+
+Pilot preflight skipped a hyphenated heading before writing. First correction allows ASCII hyphens in both heading checks. Retain exact links and compare restored bytes.
+
+15 December 2026. [Plan](IMPLEMENTATION_PLAN.md#sustainable-records) · [Approval DB-082](../../docs/decisions/DB-082-record-growth.md). Isolated copy from 5479f6b, annex SHA-256 matched. No operational application, trial or release.
+
+**Verification and return.** Windows Python 3.13.5, isolated copies, `python -B -m unittest discover -s harness/tests -q`. Baseline 102 passes plus two skips. Final 107 passes plus two Windows symlink skips. Synthetic hard links, edits, missing and duplicate volumes, malformed inventory, ordering, thresholds, safety stops, interrupted staging, repeated and second rotation passed. Scoped validator, dashboard milestone and active task totals checked. Fresh non-author migration_review with inherited settings, hidden values unverified, confirmed first corrections for all three findings and exact pilot reconstruction. No remaining material blocker. No product changes, external service changes, owner exercise or live Auto Build test. Return to change-feature. [Owner report](REPORT.md#sustainable-records).
+
+**Source boundaries.** Synthetic mixed and legacy cases only. No real migration in the maintenance repository. Local 1.66 and Auto Build 1.32 on the maintenance branch. Public release and recovery of unpublished work remain separately gated. Original project defaults, previous publication limits and unresolved duties retained.
 
 ## Delivery review
 

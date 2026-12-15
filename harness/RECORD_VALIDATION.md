@@ -26,9 +26,7 @@ python -B harness/validate_records.py --root . STATUS.md ROADMAP.md modules/exam
 python -B harness/validate_records.py --root . --json modules/example/IMPLEMENTATION_PLAN.md
 ```
 
-Replace example paths with actual affected records. The tool reads only explicit Markdown records
-and their local link targets or explicit fingerprint inputs; no recursive scan, network, shell,
-application command, repair or file writes. Private directories, escaping paths and symlinks/junctions
+Replace example paths with actual affected records. The tool checks selected Markdown records, their local targets and fingerprint inputs. It also checks public module layout, sealed evidence and local Git tree membership under [volume rules](VOLUMES.md). Selecting STATE includes its numbered volumes. No network, shell scripts, application command, repair or file writes. Private directories, escaping paths and symlinks/junctions
 are excluded. Do not pass private inputs. Records/inputs over 2 MiB require separate scoped review.
 No output should be uploaded automatically. If Python is unavailable, perform equivalent checks
 manually and disclose the mechanical coverage gap; no new dependency approval is implied.

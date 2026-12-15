@@ -9,6 +9,13 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+if __package__:
+    from . import state_volumes as volumes
+elif __name__ == '__main__' or __name__ in ('milestone_review_guard', 'validate_records'):
+    import state_volumes as volumes
+else:
+    from harness import state_volumes as volumes
+
 LIMIT = 2 * 1024 * 1024
 PRIVATE = {'.git', '.local', '.codex', '.aws', 'secrets', 'node_modules', 'credentials'}
 
@@ -308,7 +315,18 @@ def inspect(root, records):
             'Preserve all links. Verify an isolated source revision or reconcile ownership before retrying.',
             'incomplete')
 
-    for relative in dict.fromkeys(records):
+    selected_files = list(dict.fromkeys(records))
+    try:
+        sealed = volumes.audit(root)
+    except (volumes.Invalid, OSError, UnicodeError) as exc:
+        add("modules", 1, "volume-integrity", str(exc) if isinstance(exc, volumes.Invalid)
+            else "Cannot inspect sealed volumes.", "Reconcile against verified history.", "incomplete")
+        sealed = {}
+    for module, (_, names, _) in sealed.items():
+        if any(Path(p).as_posix() == f"modules/{module}/STATE.md" for p in selected_files):
+            selected_files.extend(f"modules/{module}/{n}" for n in names)
+
+    for relative in dict.fromkeys(selected_files):
         file = str(relative).replace('\\', '/')
         try:
             path = safe_path(root, relative)

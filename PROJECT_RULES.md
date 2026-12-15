@@ -126,9 +126,13 @@ telemetry blocks dispatch. Keep this setting in one place; synthetic low-thresho
 change it. Adopted for this harness under DB-047; new projects inherit the procedure/default,
 not that decision's project permissions.
 
+## Module evidence storage
+
+[Automatic rotation](harness/VOLUMES.md) for all new project modules at setup. Existing projects retain legacy records until separate approval. Bare maintenance records excluded.
+
 ## Installed optional orchestration template
 
-Auto Build 1.31 / harness 1.65 provides sequential fresh subagents with routing-card model/effort
+Auto Build 1.32 / harness 1.66 provides sequential fresh subagents with routing-card model/effort
 selection and bounded replanning, without a separate adoption brief. Every run still requires
 invocation, a fresh report and explicit confirmation. No product or maintenance approval is
 inherited from template history. See the bolt-on for the narrow automatic-settings exception.
