@@ -38,7 +38,7 @@ single-session work without a ledger. Missing legacy navigation does not block a
 - **Approval evidence:** [Complete approval units and boundaries; or explicit reason no trigger applies]
 - **Approval assessment:** [For new work, covered outcome and authority; for a needed brief, exact trigger,
   new authority and why existing approval is insufficient. Tasks/sessions alone are not triggers.]
-- **Starting branch / commit:** [Actual inspected state, including pre-existing changes]
+- **Starting branch / commit:** [Actual inspected state and prior edits. Pin reusable references, affected dependencies and next unresolved check. Explain any distinct worker boundary.]
 - **Actual operational use / working installation and data:** [MAINTENANCE pointer, or Preview only / Unknown; local use counts]
 - **Existing live version / environment:** [Pointer to `MAINTENANCE.md`, or None / Unknown]
 - **Candidate isolation:** [Separate workspace/runtime/data from operational use and real owner data; a branch alone is insufficient]
@@ -56,6 +56,8 @@ single-session work without a ledger. Missing legacy navigation does not block a
 [Ledger work: list only changes that span tasks, such as shared files; per-task files go in the task cards.]
 
 ## Trial allowance (bounded trials only)
+
+[Compare owner steps, repeated entry, precision, failure recognition and recovery. Test a valid input, a correctable pre-consumption mistake, interruption and an uncertain effect. Give target, actor, diagnostic and recheck limits, unchanged evidence, expiry and stop/cleanup conditions. Link the approved limits. No automatic replay.]
 
 [Link one allocation covering every named check, setup/preflight and downstream calls,
 owner-assisted/device steps, repeated prerequisite checks across sessions, interruption/recovery,

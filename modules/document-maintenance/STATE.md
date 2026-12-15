@@ -9,6 +9,27 @@
 
 15 December 2026. [Approved alignment and publication](../../docs/decisions/DB-077-outcome-delivery.md) from 79ae5b6 and clean b4b7ca0. Both remote tips and default matched at entry. All 157 maintenance blobs matched the previous recovery inventory. Windows Python 3.13.5 baseline `python -B -m unittest discover -s harness/tests -q` ran 84 tests in 2.767 seconds, 82 passed and two skipped. No operational application, live run, product milestone or real data in this distribution. Preserve earlier cumulative histories and unrelated worktrees. [Scope and checks](IMPLEMENTATION_PLAN.md#outcome-delivery). Publication pending.
 
+**Compatibility.** Used two isolated exports, 2ca8e0a and b4b7ca0, and the reusable differences only at the pinned revision. Shared changes cover 29 paths including tests. Adapted the guide for README and refreshed PROJECT_RULES version labels. Compared every shared added line apart from the separately adapted test index and changelog. Retained the source upgrade, aligned recovery, clean export and default publication rules. No installed application settings, records, Git ancestry or project-specific restructuring imported. Both copies retained 16 skills and the 50% context setting. No new roles or automatic dispatch.
+
+**Checks against the twelve criteria.** The author ran `python -B -m unittest discover -s harness/tests -v` on isolated copies. The new suite on unchanged logic failed as expected for the missing helper and exception support (10 failures, 7 subtest or test errors). Source and clean candidates each passed 95 of 97 in 7.253 and 7.219 seconds. Only the Windows real directory and file symlink checks skipped because links were unavailable. The scopes below distinguish guided walkthroughs from executed code.
+
+1. A fictional proposal stays with one writer through challenge and the brief. A separate implementation remains a new activity.
+2. A focused non-author check leaves review counts alone. A due assessment at entry needs the dedicated route. An internal full review requires the complete independent assessment and preserves blocks.
+3. Internal advice creates no new closeout. An earlier mandatory backup before attendance still wins.
+4. Changed inputs invalidate the affected reference only. Reusing a prior check never implies a fresh run.
+5. A new attempt changes STATE immediately. Unchanged milestone facts need no rewrite.
+6. Checkpoint tests cover clean and dirty Git, protected paths, changed evidence, no writes and a due review. A matching commit conveys no authority.
+7. Reformatting the same plan cannot justify another worker. A real task boundary survives.
+8. A growing effort includes earlier work, waits and owner interruptions once. No invented timing or telemetry.
+9. A fictional mistyped input before submission can be corrected under its explicit allowance. Losing the reply after submission stops replay.
+10. A one-off comparison counts repeated entry and recovery effort before choosing a helper.
+11. Expiry, exhausted attempts or changed targets stop continuation. Existing cleanup and approval duties remain.
+12. Executed exception fixtures reject wrong scope, credit, bypass and late cancellation, preserve replan counts and return to the original cutoff. Owner direction, expiry and actual inactivity still require human-readable evidence.
+
+**Review.** Fresh independent non-author /root/review_noob161 compared both candidates against the two baselines and the reviewed change. Inherited settings, no override, effective telemetry unavailable. No blocking finding. Context wording issue D77-1 (low, pre-existing). First correction removed the stale initial value in both Auto Build guides while retaining the range, illustrative example, helper and 50% configuration. No failed correction. Focused independent recheck confirmed the wording. After correction, in-memory dashboard rendering and record inspection covered 136 maintenance documents with 729 references and 72 starter documents with 387 references. Only the two intentional blank task fields in templates/IMPLEMENTATION_PLAN.md were flagged in each copy.
+
+**Recovery boundary.** No in-place cleanup. An unknown project, missing Git, failed original comparison, stale source, interruption or unresolved ownership blocks replacement. Preserve the development workspace and both original histories. Verify each original from the manifest's source commit with Git, then compare the separate default tree. The manifest itself stays only in maintenance and the preservation parent. Real permissions, elapsed savings, cancellation, live dispatch and owner trials were not tested. Existing exclusions remain. [Owner report](REPORT.md#outcome-delivery).
+
 ## Delivery and records
 
 14 December 2026. [DB-075](../../docs/decisions/DB-075-delivery-and-records.md) authorises the reviewed reusable changes and current GitHub closeout. Clean maintenance 0faf33e, main 69fbbc9 and remote maintenance 3f942a6. Existing 1.60 starter publication and earlier access limits preserved below. This is a bare distribution. No operational app, real working data, new provider, active run or credentials in the candidates. Pre-existing worktrees preserved. No change to the backup schedule, loss window, thresholds or application authority.

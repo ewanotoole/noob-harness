@@ -20,7 +20,7 @@ a task session uses 10A.
 
 ### 10. Record and checkpoint
 
-- Update the module `STATE.md`, then `ROADMAP.md` and `STATUS.md` (including the single next action).
+- Update module `STATE.md`. Reconcile `ROADMAP.md` and `STATUS.md` under the [record triggers](../../../../harness/05-records.md#required-document-treatments), including the single next action. Do not rewrite unchanged milestone facts.
 - Update contracts, ADRs and architecture documents where required.
 - Replace `HANDOVER.md` with the latest resumption snapshot; update `OWNER_GUIDE.md` where operation
   or owner checks changed.

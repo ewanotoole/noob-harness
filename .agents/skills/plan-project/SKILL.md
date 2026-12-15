@@ -67,6 +67,8 @@ and relevant regulation flags. Link technical detail. Obtain approval and archiv
 record approved limits only in `PROJECT_RULES.md`. If changes are requested, revise and keep the
 decision pending. No application implementation follows this first decision alone.
 
+For an assessed proposal, keep [one writer](../../../harness/OUTCOMES.md#1-one-accountable-worker) through related challenge and briefing. Before proposing an attended test compare [recoverability](../../../harness/OUTCOMES.md#9-design-attended-tests-for-recovery), [owner involvement](../../../harness/OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded alternatives](../../../harness/OUTCOMES.md#11-define-a-finite-continuation-envelope) using the existing plan. Keep the consent and attendance gates independent.
+
 ## 5. Technology and delivery options
 
 Throughout setup, apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) before extending a route or treating a missing dependency as a milestone blocker. Name the useful result and the evidence needed to return.

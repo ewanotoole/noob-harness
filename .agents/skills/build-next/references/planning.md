@@ -1,5 +1,7 @@
 # Planning
 
+Apply the [activity decision](../../../../harness/OUTCOMES.md#7-justify-a-new-activity) before adding a planning pass. A focused challenge stays with the same accountable writer. A structural replan still needs step 3B and a fresh implementation activity.
+
 ### 3. Plan
 
 Work without a ledger and with one coherent outcome uses this step. Multiple coherent increments use 3A, and in a later task session the active card is the plan.

@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.28.1 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.29 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -92,13 +92,23 @@ Stop/cancellation, context termination and uncertain continuity retain their exi
 Run consent never expands product, service, spending, data or security authority; a single provider
 attempt does not permit another. Assess safe follow-up separately against the confirmed run scope.
 
+### Outcome and handoff boundary
+
+Use [one accountable worker](harness/OUTCOMES.md#1-one-accountable-worker). The parent tests the next proposed card against [four dispatch questions](harness/OUTCOMES.md#7-justify-a-new-activity) before closing the current invocation. Keep an ordinary assessment, associated challenge, decision preparation and reconciliation together where permitted. Do not start a worker only to relay a conclusion or repackage an unchanged plan. A returned final card still needs a fresh worker. An unfinished owner wait resumes only its original invocation. Preserve all stage, model, phase, safety and handoff gates.
+
+At material growth and existing full reviews use [observed effort](harness/OUTCOMES.md#8-measure-administrative-effort-proportionately), including owner interruptions, from current evidence. Reuse scoped references. Check the [record update and recovery boundaries](harness/OUTCOMES.md#3-protect-recoverability-at-the-right-boundary) once per outcome plus every earlier mandatory checkpoint. Never defer required recovery or restart a rejected transfer under a different label.
+
 ### Milestone review routing
 
 Apply [the local check](harness/MILESTONE_REVIEW.md#checkpoints-and-routing) at initial report, closeout, resumption and before dispatch. Compare known IDs, scope and due protections. Only use a result for unchanged inputs. The worker finalises its event once and derives the display before returning a card. The parent checks the inline claim against cited evidence during closeout. Resolve missing proof with the current writer before accepting the card. Keep one writer, no new orchestration signals and no repeated reviewer for unchanged evidence.
 
-RECONCILE blocks new dispatch pending evidence reconciliation. REVIEW takes precedence over further delivery. The next eligible card names [milestone-review](.agents/skills/milestone-review/SKILL.md) under the decide/design/review row. Require a corrected card if inconsistent. Use the normal fresh progression worker after closeout, recovery, consent, model and context gates. That worker records its own review start and result, never a delivery count. No nested delegates, even specialists. Do not dispatch a reviewer merely for run end. Carry due work in STATUS and HANDOVER before further delivery. Run stops, holds, required human gates and context termination always prevail. No automatic restart or milestone crossing. Summarise material changes and end findings under normal reporting rules.
+RECONCILE blocks new dispatch pending evidence reconciliation. REVIEW takes precedence over ordinary delivery. For a dedicated review the next eligible card names [milestone-review](.agents/skills/milestone-review/SKILL.md) under the decide/design/review row. Require a corrected card if inconsistent. Use the normal fresh progression worker after closeout, recovery, consent, model and context gates. That worker records its own review start and result, never a delivery count. No nested delegates, even specialists. Do not dispatch a reviewer merely for run end. Carry due work in STATUS and HANDOVER before further delivery. Run stops, holds, required human gates and context termination always prevail. No automatic restart or milestone crossing. Summarise material changes and end findings under normal reporting rules.
 
 On an interrupted review apply [same-review recovery](harness/MILESTONE_REVIEW.md#interrupted-review-replacement). RECONCILE never permits dispatch. Only a reconciled REVIEW for an unused `recovery_only` reservation permits that exact replacement, with normal fresh consent where required, holds, launch inventory, reviewer independence, backup, model, capacity and context checks intact. Never start delivery or a second review over it. Record actual worker identities against both launch IDs. The replacement closes the original cutoff once.
+
+**Inside an unfinished proposal.** When the [internal review conditions](harness/MILESTONE_REVIEW.md#independent-review-within-an-outcome) hold, the parent confirms the route and the worker pauses to obtain one fresh, independent read-only assessment. This is a control handoff, exempt from quiet-progress suppression. Use the existing specialist safety and capacity checks. Inherit settings, require suitable review capability, and use the dedicated route if an explicit review pair or fresh non-author cannot be established. The reviewer never delegates, writes shared files or dispatches. The writer records the full judgement once. The parent checks the attributed outcome and all mandatory gates before accepting closeout. A binding review result cannot be downgraded by the writer or parent.
+
+**Owner-directed exception.** Only a [verified, unexpired reservation](harness/MILESTONE_REVIEW.md#owner-directed-review-exception) with REVIEW and `exception_only` may displace the next review card for the exact named outcome. Verify the decision, stated owner direction, cutoff and unused launch against primary records and actual process state. All normal launch controls, including current run consent, context, identity, model, backup and holds, remain mandatory. No dispatch on uncertainty, stale display or RECONCILE. Stop on the first boundary, record the intervening work once and require the independent return before further activity. An exception cannot change the run boundary, confer permission on another chat or release any hold.
 
 ### Backup scope in the run confirmation
 
@@ -202,8 +212,8 @@ holds, routing validity, completed delegates and required backup/recovery. Unfin
 execution requires reconciliation, never a claim of a safe finished boundary. This gate neither
 interrupts workers nor triggers task planning/decomposition. It checks the parent only.
 
-Read the single AUTO_BUILD_PARENT_CONTEXT_STOP_PERCENT setting in PROJECT_RULES.md (initially
-75; integer 1–99). Do not substitute a fixed window or cumulative/worker totals. Use the local
+Read the single AUTO_BUILD_PARENT_CONTEXT_STOP_PERCENT setting in PROJECT_RULES.md
+(integer 1–99). Do not substitute a fixed window or cumulative/worker totals. Use the local
 read-only helper in two separate tool round trips, from the project root:
 
 1. After receiving the report/card or initial confirmation, run `python -B harness/context_guard.py mark`.

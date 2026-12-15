@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.60.1** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.61** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -148,6 +148,10 @@ before reopening or transfer, and must be reconciled before any replacement acti
 - **Recoverable work.** Verified checkpoints and an approved backup, with any gaps disclosed.
 
 ## How the harness keeps work manageable
+
+- **One worker per useful result.** The worker can seek an independent check while preparing a proposal and explain what would justify another handover. A reviewer can still block the work. Separate build, completion and release checks still apply.
+- **Recoverable tests.** Before a test that needs your help, expect clear instructions about what can be corrected safely and when to stop. A missing reply after submission is a reason to check what happened before any further action.
+- **Reviews stay visible.** Only your explicit direction can reserve one bounded task during a paused review. The original review remains due and the intervening task earns no progress credit. See [the twelve operating rules](harness/OUTCOMES.md).
 
 - **Progress you can try.** Each full milestone review explains the earliest usable result, what still prevents it and whether you are closer. The agent gives a basis for elapsed-time forecasts, reports waits and your involvement separately, and says when timing is unknown.
 - **Current work first.** Open STATUS for the next step. Module indexes lead to open duties and earlier evidence. Completed checks may move to linked history after a preservation trial. Original citations still work. The agent checks growth at normal checkpoints and leaves mixed or unresolved records in place.

@@ -2,11 +2,15 @@
 
 ## Testing navigation
 
-- **Current checks by scope:** [Harness checks](#harness-checks) · [Resumption](#harness-resumption-checks)
+- **Current checks by scope:** [Harness checks](#harness-checks) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
 - **Product check setup:** [Project-specific setup](#project-specific-test-setup)
 - **Proposed/unverified checks:** [Project setup](#project-specific-test-setup)
 - **Data and safety:** [Test data](#test-data)
 - **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
+
+## Harness outcome checks
+
+Test [the operating rules](harness/OUTCOMES.md) against the assessment-to-brief route, demanding a reason for another worker and protecting all independent review gates. Exercise the [checkpoint summary](harness/RECORD_VALIDATION.md#local-checkpoint-summary) and [bounded exception cases](harness/MILESTONE_REVIEW.md#owner-directed-review-exception) with the harness suite. Test an attended pre-entry mistake and uncertain response using synthetic data, without launching a service. Confirm no change to real events, original deadlines or backup permission.
 
 ## Harness resumption checks
 

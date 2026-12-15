@@ -83,6 +83,14 @@ During affected checkpoints and health-check reviews, include the relevant proje
 
 The validator checks the roadmap, testing strategy, requirements, module specifications, obligations and plans with recognised Task or ID columns alongside Status. It flags missing, displaced, duplicate and empty indexes and some suspect current pointers into historical work. It recognises compact subject rows. Inspect other formats and legacy cases manually. Review the actual destination, subject coverage, active versus historical meaning, previous evidence, STATUS, handover and current approvals even on a clean result. Treat a warning as a request for review. Preserve archived decisions and existing legacy adoption rules. Report gaps without edits during read-only reviews.
 
+## Local checkpoint summary
+
+When the same checkpoint needs Git, record and milestone checks, use the read-only pilot from the repository root with Python 3.12+ and Git. For example, `python -B harness/checkpoint.py M0 STATUS.md modules/example/STATE.md`. Substitute the current milestone and explicit public Markdown paths including applicable history volumes. Pass each known completed launch as `--known ID`. Optionally add `--base FULL_COMMIT` for intervening commit and selected-path counts or `--recovered FULL_COMMIT` from an independently checked local receipt. Both must be full ancestor commit IDs.
+
+The JSON summarises branch, commit, change counts, selected file hashes, navigation, input drift, growth, gate and prior coverage. The per-path count excludes merges. Status uses normal Git untracked grouping and ignores submodules. Unknown receipt coverage stays unknown. No private inputs, remote call, transcript, installation, repair, approval or dispatch. A matching commit does not cover dirty files or prove remote recovery. Recheck if records change.
+
+Exit 0 means no detected mechanical concern, 1 means inspect findings, changed work or due review, and 2 means incomplete or reconciliation required. Inspect the nested decision, not just the exit code. Use the original focused commands for details, unsupported records or uncertain results. Verify permissions, attempts, recovery and semantic coverage separately. No new tool requirement or automatic gate.
+
 ## Tool regression checks
 
 ```text

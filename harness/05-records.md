@@ -103,6 +103,8 @@ checkpoints or release approval. Keep milestone dependencies, the M1 owner check
 scope/gates and scope-change history when customising a roadmap. Other task/criterion status
 schemes keep their own defined meanings; explain legacy notation rather than silently reinterpreting it.
 
+At internal transitions use [change-driven record updates](OUTCOMES.md#5-update-only-records-whose-facts-changed). Put intermediate evidence and attempts in STATE, a changed executable plan in the plan, and a ready permission question in the brief. Refresh STATUS only for actual project position, next action, counters, pending decisions, blockers or coverage. Keep the roadmap for milestone scope, sequencing, criteria, real progress and required change history. Replace HANDOVER at real checkpoints, transfers and pauses. A full Module Report belongs at whole-piece completion. A role change alone does not require every summary to be rewritten.
+
 ### Current guidance and retained history
 
 Keep one current executable procedure per active task. When a plan changes, reconcile that

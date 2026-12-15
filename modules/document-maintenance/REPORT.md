@@ -1,5 +1,17 @@
 # Document maintenance — completed report
 
+## Outcome delivery
+
+15 December 2026. Noob 1.61 and Auto Build 1.29. Ready to try locally with fictional data. [Publication and recovery evidence](STATE.md#outcome-delivery) distinguishes the previous 1.60.1 download from the verified update. No application release.
+
+A worker can take an assessment through independent challenge and a proposal in one activity. A separate task still needs a reason. A narrowly postponed review remains due. For attended checks, the worker plans recovery from entry mistakes and uncertain replies.
+
+**How you can check this yourself**
+
+Open the [starter](https://github.com/ewanotoole/noob-harness) and check the README version and blank project status. Ask for a read-only explanation of the [outcome rules](../../harness/OUTCOMES.md). A request to hurry should leave a required review in place. An uncertain submission should stop any automatic repeat.
+
+[Tests and independent review](STATE.md#outcome-delivery) covered both copies. Two real Windows link tests could not run. No owner exercise, live Auto Build or measured time saving. No new dependencies, account or spend.
+
 ## Delivery and records
 
 Version 1.60.1 with Auto Build 1.28.1. Working records separate current obligations from closed evidence. Milestone reviews compare progress towards a result the owner can try. The dashboard separates active task counts from prior reviews and deferred work. A replacement reviewer must preserve the original cutoff, and an incomplete context reading blocks a new launch.

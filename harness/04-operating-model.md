@@ -22,9 +22,13 @@ found there goes through `fix-bug` before the release checks are repeated.
 
 Use the auxiliary [health-check](../.agents/skills/health-check/SKILL.md) when the owner asks whether the project is on track, aligned and documented. It ends with one next action and no routing card. A short status report still uses status-report and its reminder. Operational security, updates and renewals use maintenance-check.
 
+Keep [one accountable worker](OUTCOMES.md#1-one-accountable-worker) for a coherent result. Apply the [new-activity test](OUTCOMES.md#7-justify-a-new-activity) before another dispatch. Internal skill transitions keep the same scope and responsibility. Use [proportionate challenge](OUTCOMES.md#2-challenge-the-smallest-sufficient-scope) with a fresh non-author when independence is required. Preserve planning and ledger boundaries.
+
 ### Internal handoffs
 
 At handoff, carry the original outcome and bound, cumulative assessment and any blocked return condition under [cumulative effort](08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](08-modules.md#progress-around-an-unresolved-dependency). A new handoff never resets effort or authorises a restart.
+
+Use [verified references](OUTCOMES.md#4-carry-verified-references-forward). Name the source revision, relevant changes, evidence still applicable and first unresolved check. Update only affected material.
 
 The agent prepares the handoff in the implementation plan (`templates/IMPLEMENTATION_PLAN.md`),
 linking to authoritative records rather than copying them. Include the originating skill and request

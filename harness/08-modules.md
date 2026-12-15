@@ -10,6 +10,8 @@ Among approaches meeting the criteria, safeguards and owner preferences, prefer 
 
 **Check sufficiency at existing reviews.** Challenge whether the solution is needed and whether the evidence covers intended use. Stop discretionary work when it does. For bounded routine changes with understood consequences use existing criteria, checks and records. Explain consequential choices there. No separate write-up, classification or review is required. All mandatory protections apply regardless of size.
 
+At route selection compare [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice). Before a separate planning activity, apply [the dispatch test](OUTCOMES.md#7-justify-a-new-activity). Keep routine questions inside the current boundary and do not create a planning pass solely for a change of skill.
+
 ### Planning working increments
 
 - Break work into coherent user-facing capabilities or vertical slices where practical. A slice may
@@ -128,6 +130,8 @@ Apply [engineering judgement](#engineering-judgement-and-proportionality) when c
 For work spanning tasks or repeated attempts, name the smallest observable result that makes the work useful, the milestone it serves, and the evidence that ends it. Include development, supporting tools, testing, repair, documentation, review, maintenance and owner interruptions. Include material token use or cost when available. Leave missing usage unknown without adding instrumentation. Follow the result across task splits, replacement approaches, reopens, chats and runs. Distinguish newly approved functionality and independently usable results. Do not pool the entire project or charge shared work twice.
 
 When estimating, use the smallest useful forecast in the existing plan or reply. Give a rough elapsed range to the result including checks, flag likely waits and uncertainty, and separate time awaiting replies from execution. Show the owner’s active time and number of interruptions separately. Include relevant measurable resource use, cost or limits, the outcome and the evidence that ends the work. Use comparable observations when available. Name the basis for an elapsed range. If no defensible forecast is available, say unknown and give observed timing at the next existing checkpoint. Give human-equivalent hours only for an explicitly requested comparison.
+
+When comparable work finishes, revise the remaining estimate using its actual elapsed time and [observed administrative effort](OUTCOMES.md#8-measure-administrative-effort-proportionately). Explain why an earlier forecast still fits if carrying it forward. Do not extrapolate a complete trial from the duration of a command or a safety cutoff.
 
 At existing reviews, extensions, reopens and unresolved handoffs, keep the original scope and baseline beside observed use plus remaining forecast for each relevant measure. Count owner demands across the whole outcome. Replace superseded forecasts, avoid double-counting overlapping time and distinguish waits from slower work. Compare like units only. Keep legacy estimates and binding limits in their original units. Never convert them by assumption or reset a trigger. Use a labelled planning proxy or unknown for missing actuals. No combined score, timesheets or new tracker.
 

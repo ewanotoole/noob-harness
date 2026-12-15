@@ -136,6 +136,10 @@ permissions and limits remain mandatory until changed through existing authority
 not establish quality or permission. Manual recovery must be practical, attended and authorised;
 it does not establish automated recovery reliability.
 
+#### Attended test design
+
+Before preparing or repairing a helper, apply [recoverable test design](OUTCOMES.md#9-design-attended-tests-for-recovery), [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded continuation](OUTCOMES.md#11-define-a-finite-continuation-envelope). Investigate a recurring operator difficulty as evidence about the chosen method. Compare a simpler route before building another helper. If a valid result already exists, rerun only for changed inputs, a credible uncovered failure or a mandatory fresh-execution requirement.
+
 #### Automation for attended tests
 
 Before budgeting, designing, building or repairing test support, separate the behaviour under test, the apparatus needed for trustworthy evidence and administration such as setup and cleanup. Compare existing tools, manual steps and combinations under [engineering judgement](08-modules.md#engineering-judgement-and-proportionality). A failed helper alone does not block the test. Reconsider the failed step before repairing it.

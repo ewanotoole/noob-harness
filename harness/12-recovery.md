@@ -97,6 +97,8 @@ and key-custody changes retain their approval gates. Do not activate a proposed 
 because a new harness version recommends alignment. Apply
 [upgrade compatibility](01-authority.md#updating-an-established-projects-harness) to every installation.
 
+Apply [interim, outcome and mandatory recovery](OUTCOMES.md#3-protect-recoverability-at-the-right-boundary). A local save inside one unfinished activity protects progress. It cannot postpone an existing verified remote checkpoint. Every applicable substantial session, completed result, earlier prerequisite and project-specific cadence remains binding.
+
 ### Backup
 
 Commits stored only on one machine are lost if that machine is lost. During initialisation, a decision

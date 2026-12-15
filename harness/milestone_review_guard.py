@@ -155,9 +155,18 @@ def derive(root, milestone, known):
     inline_due = False
     interrupted = set()
     recovery = {}
+    exception = None
+    after_cutoff = 0
+    replan_after_cutoff = None
+    return_due = False
     for index, (seq, kind, identity, evidence, args) in enumerate(rows):
         require(seq == index, "sequence gap or duplicate")
-        if kind in {"baseline", "start", "signal", "inline", "replace", "intervals"}:
+        if return_due:
+            require(kind == "replace", "review return required")
+        if exception:
+            require(kind in ({"finish"} if exception["started"] else {"interim", "cancel"}),
+                    "exception scope mismatch")
+        if kind in {"baseline", "start", "signal", "inline", "replace", "intervals", "exception"}:
             require(identity not in ids, "repeated identity")
             ids.add(identity)
         if kind != "review":
@@ -192,6 +201,42 @@ def derive(root, milestone, known):
             active = (identity, evidence.split("#")[0], index)
             if category == "review":
                 review_start = evidence
+        elif kind == "exception":
+            # An explicit, single-use reservation, never a normal delivery permission.
+            require(active and category == "review" and not interrupted and not after_cutoff
+                    and len(args) == 5 and args[:2] == [active[0], "stopped"]
+                    and re.fullmatch(r"DB-[0-9]+", args[2])
+                    and all(x.lower() not in ("unknown", "none", "tbd") for x in args[3:])
+                    and evidence.split("#")[0] == active[1] and evidence != review_start
+                    and evidence not in review_evidence, "invalid owner exception")
+            exception = dict(launch=identity, decision=args[2], outcome=args[3],
+                             expiry=args[4], started=False)
+            review_evidence.add(evidence)
+        elif exception:
+            require(identity == exception["launch"] and evidence.split("#")[0] == active[1],
+                    "exception scope mismatch")
+            if kind == "interim":
+                require(len(args) == 2 and args[0] in CATEGORIES and args[1] == exception["outcome"],
+                        "exception scope mismatch")
+                exception["started"] = True
+                if args[0] == "replan":
+                    replan_after_cutoff = args[1]
+            else:
+                if kind == "finish":
+                    require(len(args) == 3 and args[0] in {"done", "blocked", "failed", "abandoned"}
+                            and args[1:] == ["none", "-"], "exception cannot grant credit")
+                    finished.add(identity)
+                    total += 1
+                    since += 1
+                    streak += 1
+                    after_cutoff = 1
+                else:
+                    require(args == ["unused"], "invalid cancellation")
+                review_evidence.add(evidence)
+                return_due = True
+                exception = None
+        elif kind in {"interim", "cancel"}:
+            raise Gap("missing owner exception")
         elif kind == "replace":
             require(active and category == "review" and args == [active[0], "stopped"]
                     and evidence.split("#")[0] == active[1] and evidence != review_start
@@ -199,6 +244,7 @@ def derive(root, milestone, known):
             interrupted.add(active[0])
             review_evidence.update((review_start, evidence))
             active = (identity, active[1], active[2])
+            return_due = False
         elif kind == "inline":
             require(not active and not args and not reasons and inline_due, "invalid inline check")
             inline_due = False
@@ -216,11 +262,18 @@ def derive(root, milestone, known):
                 require(evidence not in review_evidence, "stale review evidence")
                 review_evidence.add(evidence)
                 last_review = evidence
-                since = streak = 0
-                inline_due = False
+                # The replacement reviews through the original cutoff only.
+                since = streak = after_cutoff
+                after_cutoff = 0
+                inline_due = bool(since and since % step == 0)
                 reviews += 1
-                previous_replan = None
+                previous_replan = replan_after_cutoff
+                replan_after_cutoff = None
                 reasons.clear()
+                if streak >= limit:
+                    reasons.add("no-progress")
+                if since >= full:
+                    reasons.add("interval")
             elif category in EXCLUSIONS:
                 require(args == ["excluded", "none", "-"], "bad exclusion")
             else:
@@ -253,7 +306,14 @@ def derive(root, milestone, known):
         else:
             raise Gap("unknown event")
     require([step, limit, full] == current, "intervals disagree with project settings")
-    if active:
+    if exception:
+        require(not exception["started"], "unfinished exception activity")
+        recovery = dict(exception_only=exception["launch"], cutoff=active[2]-1,
+                        authority=exception["decision"], outcome=exception["outcome"],
+                        expiry=exception["expiry"])
+    elif return_due:
+        recovery = dict(stopped_review=active[0], cutoff=active[2]-1)
+    elif active:
         require(interrupted, "unfinished activity or review")
         # A reserved replacement can only finish the same outstanding review.
         recovery = dict(recovery_only=active[0], cutoff=active[2] - 1)
@@ -262,8 +322,9 @@ def derive(root, milestone, known):
     displayed = [s.strip() for s in read(root / "STATUS.md").splitlines()
                  if s.strip().startswith("MR-POS ")]
     stale = displayed != [position]
-    return dict(decision="RECONCILE" if stale else "REVIEW" if reasons else "ALLOW",
-                reasons=(["stale display"] if stale else []) + sorted(reasons),
+    return dict(decision="RECONCILE" if stale or return_due else "REVIEW" if reasons else "ALLOW",
+                reasons=(["stale display"] if stale else []) +
+                        (["review return required"] if return_due else []) + sorted(reasons),
                 position=position, last_review=last_review, total=total, since=since,
                 without_advance=streak, reviews=reviews, next_seq=index + 1,
                 inline=inline_due and not reasons, **recovery)

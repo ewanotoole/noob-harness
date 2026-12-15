@@ -10,7 +10,7 @@ The root `AGENTS.md` rules and [loading protocol](../../../harness/LOADING.md) a
 
 ## Route the request
 
-Apply [milestone checks](../../../harness/MILESTONE_REVIEW.md) at entry and closeout. Verify due protections before dependent tasks. Never start a delivery task over a due assessment.
+Apply [milestone checks](../../../harness/MILESTONE_REVIEW.md) at entry and closeout. Verify due protections before dependent tasks. Never start ordinary delivery over a due assessment. Only the matching [one-use exception](../../../harness/MILESTONE_REVIEW.md#owner-directed-review-exception) permits the exact intervening task. Keep every other gate.
 
 At entry and before routing an extension, reopen or blocked handoff, apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency). Apply [evidence sufficiency](../../../harness/13-debugging.md#evidence-sufficiency) before new checks or owner exercises. Preserve existing gates and use the matching entry skill for the selected result.
 
@@ -43,6 +43,8 @@ Use the [task naming policy](../../../harness/08-modules.md#task-identifiers) fo
 [descriptive identifier guidance](../../../harness/17-communication.md#descriptive-names-and-identifiers-in-summaries)
 for each standalone owner-facing summary. Preserve existing identifiers and distinguish task status
 from acceptance-check results.
+
+Before handing off, apply [one accountable worker](../../../harness/OUTCOMES.md#1-one-accountable-worker), [verified references](../../../harness/OUTCOMES.md#4-carry-verified-references-forward) and [the new-activity test](../../../harness/OUTCOMES.md#7-justify-a-new-activity). Keep ordinary investigation and correction in scope. Use the existing outcome closeout for internal advice. Planning-only, ledger and mandatory review boundaries still apply.
 
 ## Task reading map
 
