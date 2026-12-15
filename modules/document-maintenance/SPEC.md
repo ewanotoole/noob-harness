@@ -3,7 +3,7 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Outcome delivery](#outcome-delivery) / [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Engineering methods](#engineering-methods) / [Outcome delivery](#outcome-delivery) / [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
@@ -11,6 +11,17 @@
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Engineering methods
+
+[Change request DB-078](../../DECISION_BRIEF.md). Strengthen the existing worker's methods in four situations.
+
+1. When causes compete, predict a distinguishing observation and use the smallest safe check. Preserve attempt and stop rules.
+2. Follow an affected journey from the real entry to a consumed result. Distinguish simulated, connected and observed behaviour.
+3. Relate a credible risk to enforcement on the actual path and evidence of its effect, including relevant denial cases. Preserve privacy and test authority.
+4. Load interface guidance only for relevant work. Compare supported states, recovery, accessibility and clarity to the agreed design and distinguish inspection from observation.
+
+Keep routine checks proportionate and preserve the 1.61 worker, specialist, approval, recovery and review boundaries. No additional agent, reporting format, universal reading or review stage. Owner check and scenarios in the [handoff](IMPLEMENTATION_PLAN.md#engineering-methods).
 
 ## Outcome delivery
 
@@ -64,6 +75,8 @@ Policy semantics live in harness/05-records.md. Existing loader/session/build re
 Open MealMind STATUS/HANDOVER for current product work, then follow roadmap/plan/STATE navigation to gates/evidence. The installation record describes current harness provenance and adaptations without a rollout diary. No historical imperative is current merely because it was retained.
 
 ## Change history
+
+15 December 2026. [Engineering methods](#engineering-methods) for 1.62. Auto Build remains 1.29.
 
 15 December 2026. [Outcome delivery](#outcome-delivery) applies to Noob 1.61 and Auto Build 1.29.
 

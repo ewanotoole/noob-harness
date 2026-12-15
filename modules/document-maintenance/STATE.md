@@ -1,9 +1,14 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+- [Engineering methods](#engineering-methods). Earlier checks and limitations remain below.
 - [Outcome delivery and publication](#outcome-delivery). Preserve prior checks and limits below.
 - [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
 - [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
+
+## Engineering methods
+
+15 December 2026. [Plan](IMPLEMENTATION_PLAN.md#engineering-methods). Clean entry at maintenance ef8a67d and main 86e5770. Both public tips matched the previous strict recovery receipt. No operational app, real data, active product task or milestone history in the reusable source. On Windows with Python 3.13.5, `python -B -m unittest discover -s harness/tests -q` ran 97 in 7.371 seconds with 95 passes and two skips. Preserve earlier evidence, existing user settings and unrelated worktrees.
 
 ## Outcome delivery
 

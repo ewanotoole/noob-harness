@@ -1,5 +1,11 @@
 # Document maintenance — implementation handoff
 
+## Engineering methods
+
+Single-session changed feature. Return from build-next to change-feature and clean-harness under [DB-078](../../DECISION_BRIEF.md). [Four criteria](SPEC.md#engineering-methods). Separate candidates from maintenance ef8a67d and clean default 86e5770, version 1.61. Bare template, no operational application or data. Extend sections 13–15 and add one conditional interface reference. Link relevant steps, refresh version text, checks and current records. Leave delegation, executable controls, settings and the release path intact. No service, new dependency or product change.
+
+Run the harness baseline and isolated suites. Try a fictional stale result with two causes, an ignored response, a supposed denial with an unintended effect, an empty list after timeout and a routine internal edit. Check the relevant choice and evidence limit on each. No diagnostic retry after exhaustion, automatic resend or unearned independent review. Check links, dashboard, conditional reading paths, 16 skills, unchanged controls and startup neutrality. Require a fresh non-author review. Preserve full originals and verify the export inventory against Git. Stop on drift or unknown ownership. Publication and remote verification depend on the recorded choice. For a manual check ask how the same worker would handle an interrupted save and a copy-only edit. [Evidence](STATE.md#engineering-methods).
+
 ## Outcome delivery
 
 Changed feature, single session. Return to change-feature via clean-harness for the two approved public refs. [Scope and authority](../../docs/decisions/DB-077-outcome-delivery.md) and [criteria](SPEC.md#outcome-delivery). Maintenance branch 79ae5b6 and starter b4b7ca0 preserve the earlier 1.60.1 release. Bare source only, no application, operational data or run. Stage from both trees separately. Apply only reusable differences from the pinned amendment, including its separate regression tests. Merge source-specific instructions, neutral guidance, versions and settings in place. Preserve upgrade checks, recovery, 16 skills and clean publication. No new roles or permissions.

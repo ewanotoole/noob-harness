@@ -97,6 +97,7 @@ The change-request log (`AGENTS.md` section 7).
 
 | Date | Request (user's words) | Change and impact | Class (Contained / Material) | Brief / approval |
 |---|---|---|---|---|
+| 2026-12-15 | "Proceed with implementation" | [Four techniques for the existing worker](modules/document-maintenance/SPEC.md#engineering-methods) | Material, section 10(11) | [Implementation approved, publication separate (DB-078)](DECISION_BRIEF.md) |
 | 2026-12-15 | "Noob harness should be aligned with the later version in mealmind" | [Keep a worker responsible for one useful result](modules/document-maintenance/SPEC.md#outcome-delivery) and publish the clean 1.61 starter | Material, sections 10(3), (4), (11) | [Approved DB-077 A](docs/decisions/DB-077-outcome-delivery.md) |
 | 2026-12-14 | "Go ahead and bring public main up to version 1.60 using clean-harness, and make publishing the clean starter part of the normal harness amendment closeout going forward." | [Publish clean starter](modules/document-maintenance/STATE.md#starter-publication) | Section 10(4), (11) | [Approved DB-074](docs/decisions/DB-074-publish-starter.md) |
 | 2026-12-14 | "Upload both 1.60 revisions including the 50% edit" | [1.60 backup](modules/document-maintenance/STATE.md#version-160-backup) | Section 10(4), (11) | [Approved DB-073](docs/decisions/DB-073-upload-160.md) |

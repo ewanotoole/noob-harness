@@ -1,4 +1,8 @@
-# Source amendment closeout
+# Engineering methods
+
+15 December 2026. [Implementation plan](modules/document-maintenance/IMPLEMENTATION_PLAN.md#engineering-methods) for 1.62. Separate [publication choice DB-078](DECISION_BRIEF.md). No transfer until approved.
+
+## Previous source amendment closeout
 
 15 December 2026. [Decision DB-077 A](docs/decisions/DB-077-outcome-delivery.md) covers Noob 1.61 and Auto Build 1.29. The [clean default 86e5770](modules/document-maintenance/STATE.md#public-outcome-delivery) passed fresh verification. Compare the separate maintenance receipt with HEAD before relying on it. STATUS owns the next action.
 
