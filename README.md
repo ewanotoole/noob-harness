@@ -1,6 +1,6 @@
 # N.O.O.B Harness
 
-Harness revision: **1.68** — [change record](harness/CHANGELOG.md).
+Harness revision: **1.69** — [change record](harness/CHANGELOG.md).
 
 A development framework for an AI coding agent, designed so a non-developer can supervise the
 work through plain-English decisions, working examples and checks they can try themselves.
@@ -171,7 +171,7 @@ before reopening or transfer, and must be reconciled before any replacement acti
 - **Recoverable tests.** Before a test that needs your help, expect clear instructions about what can be corrected safely and when to stop. A missing reply after submission is a reason to check what happened before any further action.
 - **Reviews stay visible.** Only your explicit direction can reserve one bounded task during a paused review. The original review remains due and the intervening task earns no progress credit. See [the twelve operating rules](harness/OUTCOMES.md).
 
-- **Progress you can try.** Each full milestone review explains the earliest usable result, what still prevents it and whether you are closer. The agent gives a basis for elapsed-time forecasts, reports waits and your involvement separately, and says when timing is unknown.
+- **Progress you can try.** Each full milestone review explains the earliest usable result, what still prevents it and whether you are closer. Expect concrete steps instead of routine time estimates. Ordinary questions can wait. The agent flags obligations that continue during a pause and rehearses timed exercises against real limits.
 - **Current work first.** Open STATUS for the next step. Module indexes lead to open duties and earlier evidence. Completed checks may move to linked history after a preservation trial. Original citations still work. The agent checks growth at normal checkpoints and leaves mixed or unresolved records in place.
 - **Evidence you can trace.** The dashboard counts marked active work separately from historical ledgers and reviews. Partial coverage is visible. Small fixes and longer builds share the same minimum verification. A required check still has to pass.
 - **Decisions that keep their meaning.** Material annexes are tied to the version reviewed. An urgent choice can only take over after explicit resolution or owner-directed suspension of the current one. No unanswered question grants permission.

@@ -27,6 +27,8 @@ Apply [shared implementation checks](../../../../harness/09-completion.md#shared
 
 ### 6. Test continuously
 
+For attendance subject to a binding time limit include the [complete fictional walkthrough](../../../../harness/OUTCOMES.md#9-design-attended-tests-for-recovery) in the existing checks. Verify timing evidence before handing off for live use.
+
 After each meaningful change, run the smallest relevant checks (commands in `TESTING_STRATEGY.md`):
 unit tests, lint and static checks, contract tests where they exist, relevant integration and regression
 tests. Record exact commands and actual outcomes in the module `STATE.md`. If a test cannot run, state

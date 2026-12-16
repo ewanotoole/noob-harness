@@ -28,6 +28,21 @@ class RecordChecks(unittest.TestCase):
         self.put(name, text)
         return {f['code'] for f in validator.inspect(self.root, [name])['findings']}
 
+    def test_navigation_bytes_distinguish_growth_from_history(self):
+        name = 'modules/sample/STATE.md'
+        self.put(name, '')
+        index = '## Current obligations\r\n[Résumé](#open)\r\n```\r\n## Example\r\n```\r\n'
+        def read(block, tail):
+            data = ('# State\r\n' + block + '## Open\n' + tail).encode('utf-8-sig')
+            (self.root / name).write_bytes(data)
+            return validator.inspect(self.root, [name])['coverage'][0]
+        first = read(index, 'First')
+        self.assertEqual(first['index_bytes'], len(index.encode('utf-8')))
+        self.assertEqual(first['index_links'], 1)
+        self.assertEqual(read(index, 'More history')['index_bytes'], first['index_bytes'])
+        self.assertGreater(read(index + 'Repeated detail\n', '')['index_bytes'], first['index_bytes'])
+        self.assertIsNone(read('', 'Missing index')['index_bytes'])
+
     def test_resumption_drift_is_scoped_to_current_records(self):
         action = "- **Single next action:** Follow the approved plan.\n"
         self.assertIn('duplicate-next-action', self.codes(action * 2, 'STATUS.md'))

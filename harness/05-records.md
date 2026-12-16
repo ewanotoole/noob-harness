@@ -147,6 +147,10 @@ only within its eligibility rules. If protected material prevents safe separatio
 remaining headroom and propose a reader-compatible change before reaching the limit. No automatic
 archive, new quota, parallel register or permission based on file size. Read-only work reports only.
 
+At each write, retain the changed fact and its evidence once. For example, a task result belongs in STATE, the ledger links to it and STATUS changes only for a changed position or required counter. HANDOVER points back to the resumption hazard. Avoid repeating successful guard checks, unchanged exclusions or earlier chronology in each narrative. Keep mandatory evidence, exact approvals and readable words with normal spacing.
+
+Keep a finished result under its own stable heading, separate from continuing duties and dispatch notes. Link both ways where the dependency matters. Never detach an event from its evidence or reclassify mixed work as closed. At the existing checkpoint compare the [navigation measures](RECORD_VALIDATION.md#navigation-checks) and actual reading path with the last version. Consolidate redundant pointers under [preservation](#preserving-records-during-updates). Protect every unique fact, current and previous result, link, attempt and deadline. Use only the [authorised history method](#linked-module-history) for eligible evidence.
+
 ### Plan navigation
 
 Plans with task ledgers keep a compact navigation section near the top. Link to the active

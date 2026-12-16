@@ -2,6 +2,16 @@
 
 For delivery, apply [milestone recording and checks](MILESTONE_REVIEW.md) before work and at closeout. Reconcile known identities, due obligations and interrupted work. Record entry before delivery and finish once at the safe boundary. Check triggers before selecting the next action. Read-only requests never write markers.
 
+### Time-sensitive duties
+
+At entry, when a duty arises, before a wait, long step or handoff and on return, check what continues during a pause. Ordinary planning can wait for the owner. Give no countdown or warning for a response that can safely wait. Keep one pending question and never infer consent from silence.
+
+For a real continuing obligation, identify the trigger, time zone, cutoff or uncertainty, responsible actor, necessary authority and closure evidence in the existing record. Before starting the exposure explain what must happen even if contact is lost. Alert the owner while action is still possible if authority is missing, the cutoff is uncertain or waiting could leave insufficient time to act and verify. State what continues, the consequence and who can do what now. Preserve the original limit on resumption. Report material changes including overdue or unverified closure. Never assume a fresh window.
+
+Prioritise authorised safety actions. Apply [decision interruption rules](03-approvals.md#scope-and-interruptions), respect refusals and hold dependent work. Unrelated safe work may continue. This grants no file access, scheduling or monitoring outside an active session. Read-only sessions report only.
+
+### Session checks
+
 At session start (including when going straight to an action skill):
 
 1. Read this file, `PROJECT_RULES.md` and the root status/roadmap records.

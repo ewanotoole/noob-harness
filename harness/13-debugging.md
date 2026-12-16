@@ -193,8 +193,7 @@ using TESTING_STRATEGY for methods/commands and STATE for results. For each veri
 identify its criterion/invariant, credible failure consequence, why existing evidence or simpler
 representative checks are insufficient, minimum evidence needed now and before later use,
 valid/invalid classes, boundaries/transitions and justified interactions. State method and evidence
-limits, generated case count or bounded formula, batches/upper bounds, separate construction/review
-and local execution estimates [in comparable units](08-modules.md#cumulative-effort-for-one-outcome) with uncertainty, completion condition, revisit trigger and authority.
+limits, generated case count or bounded formula, batch bounds and [remaining work](08-modules.md#cumulative-effort-for-one-outcome) for construction, review and execution. Preserve uncertainty, completion condition, revisit trigger and authority.
 Small routine work uses only applicable fields; do not create a second tracking system.
 
 Justify dimensions of large Cartesian fault matrices rather than multiplying every fault by every

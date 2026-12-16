@@ -69,7 +69,7 @@ approach is proposed. A single proposed action is sufficient. Remove the unused 
 
 ## 5. What it means for you
 
-- **Delivery and your involvement:** [Use the elapsed-time rule in section 8. State the basis or unknown, separate waits, owner time and interruptions. No inferred human hours.]
+- **Delivery and your involvement:** [Steps you must take, what can wait, any real cutoff and what continues if paused. Omit routine time estimates.]
 - **Your ongoing responsibilities:**
 - **Costs to run and maintain** (within your limits in `PROJECT_RULES.md`?):
 - **Privacy and security:**

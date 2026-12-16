@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.33 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.34 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -468,6 +468,8 @@ and grants no permission. Recheck holds and all normal dispatch gates before pro
 
 ## Parent monitoring and reporting
 
+The parent checks [time-sensitive duties](harness/16-sessions.md#time-sensitive-duties) before dispatch, at monitoring boundaries and before waiting for a reply. Bound controllable waits by the earliest safe intervention. Warn before an unbounded wait only for obligations that continue during the pause. Verify [timed rehearsal evidence](harness/OUTCOMES.md#9-design-attended-tests-for-recovery) before relaying a live readiness request.
+
 **Keep routine progress quiet.** The planning transitions above are a required exception throughout this section. While an activity is unfinished, do not report
 subagent progress to the owner. Omit launch announcements, running/waiting notices,
 "no blocker/no decision/no new result" messages, partial review or test findings,
@@ -605,7 +607,7 @@ against retained run records rather than assuming dates alone are unique. Launch
 identify dispatches within a run; worker IDs identify the actual subagents. Keep their mapping in
 the existing run entry. Do not introduce a second run log or infer consent from an ID.
 
-Keep launch details below the current obligations index. Record shared run scope and unchanged
+Keep launch details below the current obligations index in a dedicated run section, apart from the worker’s evidence. Use normal spacing and short labels. Record shared run scope and unchanged
 controls once. Keep each launch's request, acknowledgement, return and evidence together in the
 existing run entry, using a compact line or row with references to shared facts. Update at each
 required transition, retaining earlier states, identifiers, exceptional events and approvals.

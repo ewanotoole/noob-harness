@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.69 — Delivery controls and Auto Build 1.34 — 16 December 2026
+
+[Rehearse timed exercises](OUTCOMES.md#9-design-attended-tests-for-recovery), [keep one planning writer](OUTCOMES.md#7-justify-a-new-activity), [limit repeated records](05-records.md#keep-the-reading-path-short) and [raise deadlines before waits](16-sessions.md#time-sensitive-duties). Drop routine work and owner-time estimates. Timing checks apply to real limits. Keep existing approvals, independent checks and safety limits.
+
 ## 1.68 — Harness compatibility — 15 December 2026
 
 Shared engineering methods for diagnosis, integration and protection checks. Both auxiliary review skills are available. [Verify compatibility](COMPATIBILITY.md) at each amendment. Auto Build remains 1.33. Prior version numbers retain their original local meanings.

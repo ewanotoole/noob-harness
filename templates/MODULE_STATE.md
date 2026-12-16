@@ -6,13 +6,13 @@
 > criteria/test/review evidence or erase existing defects, approval links or debugging history.
 
 Apply the [required document treatments](../harness/05-records.md#required-document-treatments);
-adjust this link for the saved module path. New run/session entries go below the obligations index.
+adjust this link for the saved module path. Separate [run metadata](../ORCHESTRATION_BOLT-ON.md#launch-tracking-and-progress-guard) from completed results below the index.
 
 ## Current obligations index
 
 Follow [sealed evidence rules](../harness/VOLUMES.md) for adopted modules. Preserve original anchors and keep active duties here.
 
-Link outstanding quality protections, original return triggers and the last assessment. Keep [milestone events](../harness/MILESTONE_REVIEW.md#one-source-of-evidence) beside evidence below this index. Adjust saved links.
+Link [time-sensitive duties](../harness/16-sessions.md#time-sensitive-duties), outstanding quality protections, original return triggers and the last assessment. Keep [milestone events](../harness/MILESTONE_REVIEW.md#one-source-of-evidence) beside evidence below this index. Adjust saved links.
 
 [Keep a short pointer-only index to still-applicable blockers, cumulative defect/recovery histories,
 pending decisions, accepted review gates, resource/accounting or cleanup duties and dependencies.
@@ -115,7 +115,7 @@ entry concise and redact secrets and personal data; do not paste full logs by de
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-[At material growth or a full review, note available elapsed observations, waits, owner interruptions, repeated work, review value and any revised forecast. Carry forward older actuals and show unknowns. No per-action log.]
+[At material growth or a full review, compare progress, interruptions, repeated work and review value with earlier evidence. Link any change to the remaining steps. No per-action log.]
 
 - **Cumulative failed corrections per defect:** [Counts or Unknown, with evidence]
 - **Blocker classification:** [Diagnosis / access / environment / missing evidence / product decision]

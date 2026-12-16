@@ -26,7 +26,7 @@ single-session work without a ledger. Missing legacy navigation does not block a
 
 - **Milestone:** [Lead STATE, original obligations and due checks, stable activity and outcome IDs, latest assessment and return triggers.] Apply [quality safeguards](../harness/MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) before changing work. Adjust saved links.
 
-- **Across tasks or extensions:** [For the parent below, retain original scope and forecast, observed and remaining effort, waits, owner interruptions, support costs, resource limits and unknowns. Link the assessment and return condition.] Apply [cumulative effort](../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../harness/08-modules.md#progress-around-an-unresolved-dependency). Adjust saved-plan links.
+- **Across tasks or extensions:** [For the parent below, retain original scope and bounds, observed progress, remaining steps, owner interruptions, support costs and resource limits. Link the assessment and return condition.] Apply [cumulative effort](../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../harness/08-modules.md#progress-around-an-unresolved-dependency). Adjust saved-plan links.
 
 - **Date:**
 - **Request type:** Planned milestone work / New feature / Changed feature / Bug fix / Connection / Maintenance update
@@ -185,7 +185,7 @@ Ledger work keeps the applicable fields in each current card; do not duplicate s
 - **Coverage and method:** [Criterion/invariant, credible failure, decision the result affects, why existing/simpler evidence is insufficient; classes/boundaries/interactions and evidence limits]
 - **Now versus later:** [Required current checks; any authorised deferral, consequence, owner, use trigger and gate]
 - **Bounded inventory:** [Groups/cases or formula, batches/upper bounds; source-dependent inventory checkpoint]
-- **Effort:** [Construction/review and execution estimated separately, uncertainty and justified trigger overrides]
+- **Effort:** [Scope of construction, review and execution, applicable limits and justified trigger overrides.]
 - **Progress and completion:** [Candidate/environment binding, local progress location, deadlines/health inspection, acceptance/stopping condition]
 
 Small routine tasks use applicable fields only. Record actual results and growth assessments in STATE.

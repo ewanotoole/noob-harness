@@ -2,11 +2,15 @@
 
 ## Testing navigation
 
-- **Current checks by scope:** [Compatibility](#harness-compatibility) · [Milestone outcomes](#milestone-outcome-checks) · [Delivery review](#delivery-review-checks) · [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
+- **Current checks by scope:** [Delivery controls](#delivery-controls) · [Compatibility](#harness-compatibility) · [Milestone outcomes](#milestone-outcome-checks) · [Delivery review](#delivery-review-checks) · [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
 - **Product check setup:** [Project-specific setup](#project-specific-test-setup)
 - **Proposed/unverified checks:** [Project setup](#project-specific-test-setup)
 - **Data and safety:** [Test data](#test-data)
 - **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
+
+## Delivery controls
+
+Walk through an exercise with a 12-minute opening, a 48-minute ordinary cutoff and a protected 12-minute exit. Distinguish a 16-minute setup against a flexible allocation from a binding opening limit. Reject the latter, unsupported critical timing and a 13-minute emergency exit. Ordinary approval waits require no time forecast or alert. Check a feasible repeat with a correction and preserve separate readiness. Keep related design and costing together, but stop at a required independent review. Check a deadline during another decision, an uncertain start and a late restart under refusal. Compare current reading, links, duties and milestone events before and after consolidation. Run [compatibility regressions](#harness-compatibility).
 
 ## Harness compatibility
 
@@ -201,7 +205,7 @@ Apply [bounded edge-case reviews](harness/13-debugging.md#bounded-edge-case-revi
 ## Verification scope, effort and progress
 
 Apply [verification proportionality](harness/13-debugging.md#verification-proportionality) per affected
-behaviour. Put bounded inventories, separate construction/execution estimates and stopping conditions
+behaviour. Put bounded inventories, the scope of construction, review and execution, and stopping conditions
 in the existing task card using the [verification contract](harness/13-debugging.md#verification-contract).
 Record growth assessments in STATE under the [effort checkpoint](harness/08-modules.md#verification-effort-checkpoint).
 Use [long batch progress and execution health](harness/13-debugging.md#long-batch-progress-and-execution-health)

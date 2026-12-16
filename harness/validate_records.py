@@ -133,7 +133,7 @@ def check_resumption(file, lines, add):
                         'Check the receipt and activity history. Link to the current recovery position.')
 
 
-def check_navigation(file, lines, add):
+def check_navigation(file, lines, add, *, metrics=None, text=None):
     """Check selected project records only. Flag possible drift for semantic review."""
     name = Path(file).name
     expected = {'ROADMAP.md': 'Roadmap navigation',
@@ -175,6 +175,9 @@ def check_navigation(file, lines, add):
     block = '\n'.join(lines[start + 1:end])
     if not links(block) and not re.search(r'\b(None|Unknown)\b', block, re.I):
         add(file, start + 1, 'empty-navigation', 'No pointers or explicit disposition found.', action)
+    if metrics is not None and text is not None:
+        # Line offsets match visible_lines, but count original Markdown including examples.
+        metrics['index_bytes'] = len(''.join(text.splitlines(True)[start:end]).encode('utf-8'))
     index_links = len(links(block))
     if name != 'IMPLEMENTATION_PLAN.md':
         return index_links
@@ -346,7 +349,8 @@ def inspect(root, records):
         lines = visible_lines(text)
         selected = path.relative_to(root).as_posix()
         check_resumption(selected, lines, add)
-        index_links = check_navigation(selected, lines, add)
+        metrics = dict(index_bytes=None)
+        index_links = check_navigation(selected, lines, add, metrics=metrics, text=text)
         refs = {}
         for line in lines:
             m = re.match(r'^\s*\[([^\]]+)\]:\s*(<[^>]+>|\S+)', line)
@@ -422,7 +426,7 @@ def inspect(root, records):
             except (KeyError, TypeError, ValueError, OSError):
                 add(file, number, 'invalid-evidence', 'Fingerprint evidence is malformed or cannot be inspected safely.',
                     'Review the evidence source; do not claim candidate freshness.', 'incomplete')
-        coverage.append(dict(file=file, bytes=size, index_links=index_links, local_links=checked_links,
+        coverage.append(dict(file=file, bytes=size, **metrics, index_links=index_links, local_links=checked_links,
                              task_rows=task_rows, fingerprints=fingerprints))
     return dict(findings=findings, coverage=coverage, advisories=advisories,
                 limitations=['Selected files only; no recursive scan or automatic fixes.',

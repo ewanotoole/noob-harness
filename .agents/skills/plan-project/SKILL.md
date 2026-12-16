@@ -6,7 +6,7 @@ description: Guide discovery, agree requirements, technology, budget and backup 
 # Plan Project
 
 Before each new planning topic, apply [planning transitions](../../../harness/17-communication.md#planning-transitions),
-including moves between questions with different objectives inside one setup step.
+including moves between questions with different objectives inside one setup step. [Keep related planning together](../../../harness/OUTCOMES.md#7-justify-a-new-activity) through the decision.
 
 The rules in `AGENTS.md` apply. Discover the owner's needs before choosing a stack. The owner
 approves outcomes and meaningful trade-offs; the agent manages technical setup and records.

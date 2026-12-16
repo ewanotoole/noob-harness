@@ -1,7 +1,7 @@
 # Document maintenance — evidence
 
 ## Current obligations index
-- [Compatibility](#harness-compatibility)
+- [Delivery controls](#delivery-controls) · [Compatibility](#harness-compatibility)
 - [Milestone outcomes](#milestone-outcomes)
 - [Sustainable records](#sustainable-records)
 - [Delivery review](#delivery-review)
@@ -11,6 +11,18 @@
 - [Outcome delivery and publication](#outcome-delivery). Preserve prior checks and limits below.
 - [Verified default and maintenance recovery](#public-source-recovery) · [Delivery and documentation checks](#delivery-and-records).
 - [Earlier maintenance evidence and limitations](#previous-installations). Original histories, ignored material, application data and account recovery remain separate.
+
+## Delivery controls
+
+Review follow-up 1. TESTING_STRATEGY still requested construction and execution estimates. Aligned it with the verification contract. Retain cost checks, prior bounds, reassessment triggers and execution-health requirements.
+
+16 December 2026. [Scope and original](IMPLEMENTATION_PLAN.md#delivery-controls). Isolated copies matched tracked Git inputs at maintenance/privacy-cleanup-20261203 7730c67 allowing checkout line endings. Baseline `python -B -m unittest discover -s harness/tests -q` ran 120 tests, two Windows symlink skips, no failures. Paired committed 1.68 comparison clean. No trial or application activity.
+
+**Verification.** Independent non-author delivery_review inspected both isolated changes with inherited settings, effective settings unverified. Reviewed the follow-up above. The new navigation test first failed on missing index_bytes. Focused test passed with CRLF, accented text, fenced examples, changed guidance, unchanged historical growth and missing navigation. Full baseline command repeated for 121 tests, 119 passed and two Windows symlink skips. No existing test weakened. Scoped record, dashboard and link checks showed no new findings. Two pre-existing example ledger warnings remain. Reviewed 21 changed public files and compared both directions with `python -B harness/compatibility.py --peer OTHER_ROOT`. Same 82-path baseline, 18 declared differences and one installation alias.
+
+[Scenario checks](../../TESTING_STRATEGY.md#delivery-controls), by inspection. A 16-minute setup misses a binding 12-minute limit. A flexible split can change if the whole path fits, for example 16 including correction plus 30 leaves two minutes before 48. A 13-minute closure exceeds a 12-minute reserve. Unsupported critical timing holds readiness. Planning and costing stay together until distinct review. An ordinary overnight wait has no alert. Continuing exposure with uncertain expiry calls for warning before waiting, preserving one decision, refusal and original deadline on return. No live timing, owner usability or automated orchestration tested. [Report](REPORT.md#delivery-controls).
+
+Local maintenance through 1.69 is outside verified public recovery. Public backup and clean starter publication await explicit authority for this payload. Keep default 1.62, previous receipts and exclusions. [Resumption](../../STATUS.md).
 
 ## Harness compatibility
 

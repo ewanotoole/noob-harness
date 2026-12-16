@@ -3,7 +3,7 @@
 ## Subject navigation
 
 - **Outcome and scope:** [Design and scope](#design-and-scope)
-- **Criteria:** [Compatibility](#harness-compatibility) · [Milestone outcomes](#milestone-outcomes) · [Delivery review](#delivery-review) · [Product design and approvals](#product-design-and-approvals) · [Engineering methods](#engineering-methods) / [Outcome delivery](#outcome-delivery) / [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
+- **Criteria:** [Delivery controls](#delivery-controls) · [Compatibility](#harness-compatibility) · [Milestone outcomes](#milestone-outcomes) · [Delivery review](#delivery-review) · [Product design and approvals](#product-design-and-approvals) · [Engineering methods](#engineering-methods) / [Outcome delivery](#outcome-delivery) / [Delivery and records](#delivery-and-records) / [Proportionate engineering](#proportionate-engineering) / [Proportionate verification](#proportionate-verification) / [Milestone review](#selective-milestone-review) / [Outcome review](#cumulative-effort-and-independent-work) / [Concise approvals](#concise-approvals) / [Health and navigation](#health-and-navigation) · [Acceptance criteria](#acceptance-criteria)
 - **Design and contracts:** [Design and scope](#design-and-scope)
 - **Verification and owner checks:** [Acceptance checks](#acceptance-criteria), [Owner check](#owner-check)
 - **Risks and open questions:** [Boundaries and open work](IMPLEMENTATION_PLAN.md#boundaries-and-recovery)
@@ -11,6 +11,10 @@
 
 
 Approved [DB-049](../../docs/decisions/DB-049-document-maintenance.md),10December2026. Existing [plan navigation](../plan-navigation/SPEC.md) remains part of the combined delivery. This changes documentation organisation, not product requirements or task execution authority.
+
+## Delivery controls
+
+[DB-085](../../docs/decisions/DB-085-delivery-controls.md) · 1.69 / Auto Build 1.34. Omit routine work and owner-time estimates. Only binding time limits require timing a fictional journey, including protected cleanup. Keep one planning writer until a genuine boundary. At closeout retain one readable account of changed facts with reachable evidence. Warn only for obligations that continue during a pause, carry unresolved deadlines through handoffs and leave permissions unchanged. [Examples to check](../../TESTING_STRATEGY.md#delivery-controls).
 
 ## Harness compatibility
 

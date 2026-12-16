@@ -59,7 +59,7 @@ those boundaries under sections 7, 8 and 10; obtain approval for an uncovered tr
 This is not unlimited implementation authority, a standing approval, permission to relax acceptance
 criteria or a reset of debugging attempts. Existing narrow approvals stay narrow until explicitly amended.
 
-For an attended or limited trial use the [bounded continuation rules](OUTCOMES.md#11-define-a-finite-continuation-envelope) in the original outcome and its pinned annex. Cover foreseeable variations explicitly and explain where fresh permission is required. A diagnostic allowance cannot expand the target, budget, credentials, data handling, deadline, correction allowance or cleanup authority.
+For attendance subject to a binding time limit, [check the proposed schedule and include rehearsal](OUTCOMES.md#9-design-attended-tests-for-recovery). For an attended or limited trial use the [bounded continuation rules](OUTCOMES.md#11-define-a-finite-continuation-envelope) in the original outcome and its pinned annex. Cover foreseeable variations explicitly and explain where fresh permission is required. A diagnostic allowance cannot expand the target, budget, credentials, data handling, deadline, correction allowance or cleanup authority.
 
 Before drafting a permission request, work backwards from the smallest observable result.
 Include foreseeable preparation, binding, packaging, rehearsal, correction within limits, review

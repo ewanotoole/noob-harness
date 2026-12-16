@@ -1,5 +1,15 @@
 # Document maintenance — completed report
 
+## Delivery controls
+
+**Ready to try locally** · 1.69 / Auto Build 1.34 · [Checks and coverage](STATE.md#delivery-controls)
+
+Ordinary decisions can wait without a time estimate. Before a timed trial, expect the agent to check the actual limit, including emergency closure, and say what keeps running during a pause. Related planning stays together. Current guidance points to the original evidence.
+
+### How you can check this yourself — delivery controls
+
+Ask what happens if you leave a planning question overnight. Compare it with a live trial where access must close before you leave. Look for a concrete closure action only in the second case. Follow a task from the current summary to its evidence. A rehearsal cannot prove a live outcome. No new service, dependency, cost or automatic reminder. Public release remains pending.
+
 ## Harness compatibility
 
 **Ready to try locally** · 1.68 · Auto Build 1.33 · [Evidence](STATE.md#harness-compatibility)

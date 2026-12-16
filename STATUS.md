@@ -4,7 +4,7 @@
 > Owns the single next action and concise owner-facing position. Detailed evidence stays linked.
 
 - **Project and purpose:** [Name and one plain-English sentence]
-- **Updated:** 15 December 2026. Bare distribution maintenance only.
+- **Updated:** 16 December 2026. Bare distribution maintenance only.
 - **Stage / overall status:** Initialisation; Not started
 - **Active milestone / task:** None
 - **Availability:** [Not yet runnable / Ready to try locally / Awaiting release approval / Approved for release, not deployed / Deployed, verification pending / Live and verified / Release failed / rolled back]
@@ -14,8 +14,8 @@
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** Resolve public transfer authority before backing up local maintenance versions 1.63 through 1.68. No publication authorised.
-- **Verification:** [Local 1.68](modules/document-maintenance/STATE.md#harness-compatibility) · [Local 1.67](modules/document-maintenance/STATE.md#milestone-outcomes) · [Local 1.66](modules/document-maintenance/STATE.md#sustainable-records) · [Local 1.65](modules/document-maintenance/STATE.md#delivery-review) · [Local 1.64](modules/document-maintenance/STATE.md#product-design-and-approvals) · [Local 1.63](modules/document-maintenance/STATE.md#backup-timing). [Version 1.62 checks and remaining limits](modules/document-maintenance/STATE.md#engineering-methods).
+- **Single next action:** Resolve public transfer authority before backing up local maintenance versions 1.63 through 1.69. No publication authorised.
+- **Verification:** [Local 1.69](modules/document-maintenance/STATE.md#delivery-controls) · [Earlier checks and limits](modules/document-maintenance/STATE.md#current-obligations-index).
 - **Limits and backup:** Local maintenance since 43e4062 remains outside public recovery. [Clean 1.62 default beb59b4 and maintenance recovery](modules/document-maintenance/STATE.md#public-engineering-methods). Match the maintenance receipt to the latest commit separately.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]

@@ -85,8 +85,8 @@ For selected root summaries the checker flags repeated `Single next action` labe
 a copy of that label in HANDOVER and repeated delivery-finish counts in HANDOVER. These are
 review prompts for common wording. Compare the latest approval, actual receipt, event history
 and first current and previous pointers even if none match. It cannot interpret arbitrary prose.
-JSON coverage includes bytes and the number of inline links in a recognised navigation section
-(`index_links`, null when unavailable). Compare active navigation separately from whole-file growth.
+Compare whole-file `bytes` with `index_bytes` and `index_links` for the first recognised navigation block.
+Count UTF-8 bytes from its heading up to the next recognised level 2–6 heading or end, including original line endings, fenced examples and inline code. Link counts exclude code. Both are null without a recognised block. These measures help [spot repeated guidance](05-records.md#keep-the-reading-path-short). They are neither context usage nor grounds to drop a duty.
 
 ## Local checkpoint summary
 

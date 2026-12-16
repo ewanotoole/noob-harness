@@ -1,5 +1,11 @@
 # Document maintenance — implementation handoff
 
+## Delivery controls
+
+Returned to change-feature with [checks](STATE.md#delivery-controls) and [owner guide](REPORT.md#delivery-controls).
+
+Single-session change-feature → build-next → change-feature from maintenance/privacy-cleanup-20261203 7730c67. [Approved criteria](SPEC.md#delivery-controls) and [checks](../../TESTING_STRATEGY.md#delivery-controls). No operational application or working data identified. Isolate tracked copies. Amend existing policies, planning, session and dispatch routes together. Preserve action limits, attempts, histories, settings, public and private recovery boundaries. Verify existing readers, focused examples, both comparisons and independent review. No dependencies or product work.
+
 ## Harness compatibility
 
 Returned to change-feature with [results and recovery limits](STATE.md#harness-compatibility).
