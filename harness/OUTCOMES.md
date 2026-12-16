@@ -46,6 +46,8 @@ When effort grows or at an existing full review, compare available observations 
 
 ## 9. Design attended tests for recovery
 
+For unfamiliar or error-prone attended work across all phases, rehearse the [actual directions](17-communication.md#guiding-attended-operations) as a first-time user before requesting participation. Use safe fictional substitutes. Can someone find the right screen and current file, distinguish similar values, correct an ordinary error, recognise success and stop safely on a mismatch? Check the guide against what the tool accepts. Include this in existing independent reviews when due. Reuse valid evidence and identify unverified steps. No extra owner rehearsal or review stage follows.
+
 First [test whether the observation distinguishes success from failure](13-debugging.md#design-the-decisive-observation-first). Before committing to the method, walk through a correct entry, an ordinary mistake, interruption and an uncertain external result. Prefer existing controls. Check syntax, format, correct target, authority, window and editor readiness before consuming a one-use opportunity wherever possible. Make required fields, readiness, submission, wait, failure and the next safe action observable. Preserve safe diagnostic categories and evidence of the last confirmed step without recording secrets or raw responses. Test the chosen boundaries with fictional inputs. Do not promise resumption if the actual client cannot support it.
 
 **Time a rehearsal only for a real limit** such as open public access, an expiring permission or a reserved cleanup period. Check the proposed sequence against prior evidence before seeking authority. Before requesting live readiness, time a complete fictional walkthrough in isolation with the actual guide and reviewed tools. Include field discovery, permitted correction, handoffs, representative waits and closure. Check interruption and emergency closure from the last safe stop. Use safe substitutes for private or external steps. Never spend the live attempt, assume owner participation or claim an owner test from an agent walkthrough.
@@ -54,7 +56,7 @@ Record observed durations, simulated waits, relevant earlier difficulties and ma
 
 ## 10. Include owner effort in the engineering choice
 
-Compare viable routes on manual steps, repeated entry, precision and familiarity required, recognition of success, recovery after mistakes, interruptions and avoidable steps. Prefer the least burdensome reliable option. Justify avoidable owner work the simpler route eliminates before building support tooling. Reuse authorised, still-valid non-secret facts. Do not silently reuse private inputs, assume ability or transfer diagnosis to the owner. Combine compatible observations while preserving separate consents, attendance and immediate safety actions.
+Apply [attended guidance](17-communication.md#guiding-attended-operations) when comparing manual entry with alternatives. Compare viable routes on manual steps, repeated entry, precision and familiarity required, recognition of success, recovery after mistakes, interruptions and avoidable steps. Prefer the least burdensome reliable option. Justify avoidable owner work the simpler route eliminates before building support tooling. Reuse authorised, still-valid non-secret facts. Do not silently reuse private inputs, assume ability or transfer diagnosis to the owner. Combine compatible observations while preserving separate consents, attendance and immediate safety actions.
 
 ## 11. Define a finite continuation envelope
 

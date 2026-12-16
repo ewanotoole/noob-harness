@@ -164,7 +164,7 @@ existing plan or verification contract, with no extra form.
 
 #### Attended test design
 
-Before preparing or repairing a helper, apply [recoverable test design](OUTCOMES.md#9-design-attended-tests-for-recovery), [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded continuation](OUTCOMES.md#11-define-a-finite-continuation-envelope). Investigate a recurring operator difficulty as evidence about the chosen method. Compare a simpler route before building another helper. If a valid result already exists, rerun only for changed inputs, a credible uncovered failure or a mandatory fresh-execution requirement.
+Before preparing or repairing a helper, apply [recoverable test design](OUTCOMES.md#9-design-attended-tests-for-recovery), [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded continuation](OUTCOMES.md#11-define-a-finite-continuation-envelope). At the first difficulty, check instructions, interface and method before attributing error to the operator. Preserve confirmed progress where permitted. Fix the cause within authority and explain what changed before requesting any permitted repeat. Never repeat unclear directions unchanged. On recurrence reassess the method and record the difficulty and remedy or unresolved limit in existing evidence without private values. Compare a simpler route before building another helper. If a valid result already exists, rerun only for changed inputs, a credible uncovered failure or a mandatory fresh-execution requirement.
 
 #### Automation for attended tests
 

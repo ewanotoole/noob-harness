@@ -1,6 +1,8 @@
 # Document maintenance — evidence
 
 ## Current obligations index
+
+[Attended guidance](#attended-guidance)
 - [Delivery controls](#delivery-controls) · [Compatibility](#harness-compatibility)
 - [Milestone outcomes](#milestone-outcomes)
 - [Sustainable records](#sustainable-records)
@@ -429,3 +431,13 @@ Selective timing change only. Retain existing branch, privacy, consent, recovery
 
 **Policy walkthrough, no live transfer.** Nine ordinary delivery finishes stay local across runs, an excluded review adds zero, and the tenth finish triggers recovery even if blocked. An earlier whole-piece completion and milestone at the same revision require one verified backup. A denial keeps the obligation open. Later receipt notes alone stay local. The interval does not replace an earlier risk gate. These are agent instructions, without background automation.
 Prior maintenance receipt names 43e4062 and the default remains beb59b4 locally. Public maintenance backup and starter publication require separate authority. Keep prior release evidence and exclusions.
+
+## Attended guidance
+
+16 December 2026 · [Decision DB-086](../../docs/decisions/DB-086-attended-guidance.md) · 1.70 / Auto Build 1.34. Six owner-assistance rules in sections 13, 15, 17 and outcomes 9–10, linked from the core. Both isolated candidates passed compatibility both ways. Python 3.13 unittest discovery under harness/tests ran 121 per copy, 2 skipped in each, after sandbox link restrictions were resolved outside the sandbox. Separate non-author review (review, inherited settings, effective settings unverified) checked both candidates and neutral export, including navigation and scope. Installation evidence target supplied here.
+
+Scenario walkthrough, no live trial. Missing control stops guessing. Disambiguate current file from examples, show the source field, report malformed input by label without revealing values. Correct only before consumption within permission. On lost reply freeze, preserve progress and emergency instructions. Recurrence requires reconsidering the method. No added confirmation, trial, retry, timing estimate or owner acceptance. Checks establish guidance coverage only.
+
+Source d957bcf and clean main beb59b4 preserved. Separate export only. [Manifest](../../docs/maintenance/clean-starter-170.json) records source and export SHA-256 for each path except itself. Null means omit from starter only. Recover any original with git show at the commit containing this manifest. Active tasks, unknown ownership, unresolved attempts, failed recovery, established installations, stale hashes or a partial reset preclude in-place cleanup. Retain all source evidence. Recheck tip and recovery before relying on publication. Only main approved.
+
+Independent review caught nine historical links to omitted decisions. Retain their identifiers as plain text in source and starter as on the previous default. Keep the installed changelog separate. Updated only the reviewed digest and upstream pin for this correction.

@@ -191,6 +191,8 @@ Before a meaningful checkpoint/end read [session-end policy](harness/16-sessions
 
 ## 17. Communication standard
 
+Before requesting hands-on owner participation, apply [attended guidance](harness/17-communication.md#guiding-attended-operations) and [rehearsal](harness/OUTCOMES.md#9-design-attended-tests-for-recovery).
+
 Before switching planning topics, follow [planning transitions](harness/17-communication.md#planning-transitions)
 across all skills and handoffs, including Auto Build. Explain the change before starting that work or asking its first question.
 

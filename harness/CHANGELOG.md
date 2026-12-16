@@ -1,5 +1,9 @@
 # Harness revision history
 
+## 1.70 — Guidance for attended operations — 16 December 2026
+
+[Prepare and guide owner actions](17-communication.md#guiding-attended-operations), verify navigation, simplify private entry, rehearse unfamiliar steps and address confusion before any permitted repeat. Auto Build stays at 1.34.
+
 ## 1.69 — Delivery controls and Auto Build 1.34 — 16 December 2026
 
 [Rehearse timed exercises](OUTCOMES.md#9-design-attended-tests-for-recovery), [keep one planning writer](OUTCOMES.md#7-justify-a-new-activity), [limit repeated records](05-records.md#keep-the-reading-path-short) and [raise deadlines before waits](16-sessions.md#time-sensitive-duties). Drop routine work and owner-time estimates. Timing checks apply to real limits. Keep existing approvals, independent checks and safety limits.
@@ -58,35 +62,35 @@ attempt limits and independent reviews are unchanged. Source decision DB-078.
 
 Source amendment closeout now includes [clean default-branch publication](../.agents/skills/clean-harness/SKILL.md#publish-the-clean-starter) and verification, subject to approval. Source decision DB-074.
 
-[Choose the approach once](08-modules.md#engineering-judgement-and-proportionality) and [compare manual and automated methods](13-debugging.md#automation-for-attended-tests). Existing safeguards and Auto Build 1.28 remain. [Decision DB-072](../docs/decisions/DB-072-proportionality.md).
+[Choose the approach once](08-modules.md#engineering-judgement-and-proportionality) and [compare manual and automated methods](13-debugging.md#automation-for-attended-tests). Existing safeguards and Auto Build 1.28 remain. Decision DB-072.
 
 ## 1.59 - Engineering judgement - 14 December 2026
 
-Consider existing options, owner capability and equivalent methods early. Test feasibility cheaply, challenge necessity in review and weigh total effort without letting sunk costs dictate the next step. Auto Build remains 1.28. [Decision DB-070](../docs/decisions/DB-070-engineering-judgement.md).
+Consider existing options, owner capability and equivalent methods early. Test feasibility cheaply, challenge necessity in review and weigh total effort without letting sunk costs dictate the next step. Auto Build remains 1.28. Decision DB-070.
 
 ## 1.58 - Attended test automation - 14 December 2026
 
-Compare manual support before building or repairing test helpers. Keep required safeguards and evidence. Auto Build stays at 1.28. [Decision DB-068](../docs/decisions/DB-068-attended-automation.md).
+Compare manual support before building or repairing test helpers. Keep required safeguards and evidence. Auto Build stays at 1.28. Decision DB-068.
 
 ## 1.57.1 - Fresh review evidence - 14 December 2026
 
-Reject reuse of any earlier review location in the milestone. Auto Build stays at 1.28. [Decision DB-067](../docs/decisions/DB-067-review-evidence.md).
+Reject reuse of any earlier review location in the milestone. Auto Build stays at 1.28. Decision DB-067.
 
 ## 1.57 — Proportionate verification — 14 December 2026
 
-Auto Build 1.28. [Delivery estimates](08-modules.md#cumulative-effort-for-one-outcome), [evidence reuse and owner time](13-debugging.md#evidence-sufficiency) and balanced review. [Decision DB-066](../docs/decisions/DB-066-proportionate-verification.md).
+Auto Build 1.28. [Delivery estimates](08-modules.md#cumulative-effort-for-one-outcome), [evidence reuse and owner time](13-debugging.md#evidence-sufficiency) and balanced review. Decision DB-066.
 
 ## 1.56 — Milestone review — 13 December 2026
 
-Auto Build 1.27 adds [local counting, selective review and quality safeguards](MILESTONE_REVIEW.md). [Decision DB-065](../docs/decisions/DB-065-milestone-review.md).
+Auto Build 1.27 adds [local counting, selective review and quality safeguards](MILESTONE_REVIEW.md). Decision DB-065.
 
 ## 1.55 — Cumulative effort and independent work — 13 December 2026
 
-Auto Build 1.26 checks the [outcome and eligible alternatives](08-modules.md#cumulative-effort-for-one-outcome) across related tasks before progression. Holds and existing gates remain binding. [Decision DB-064](../docs/decisions/DB-064-cumulative-effort.md).
+Auto Build 1.26 checks the [outcome and eligible alternatives](08-modules.md#cumulative-effort-for-one-outcome) across related tasks before progression. Holds and existing gates remain binding. Decision DB-064.
 
 ## 1.54 - Concise approvals - 13 December 2026
 
-Link the full brief and ask one self-contained question with options, including in Auto Build. Show the full text in chat only on request. [Decision DB-063](../docs/decisions/DB-063-concise-approvals.md).
+Link the full brief and ask one self-contained question with options, including in Auto Build. Show the full text in chat only on request. Decision DB-063.
 
 ## 1.53 — Health and navigation — 13 December 2026
 
@@ -106,7 +110,7 @@ Ordinary planning and Auto Build 1.24 explain each change of planning objective 
 
 ## 1.49 — Build routing — 12 December 2026
 
-[DB-058](../docs/decisions/DB-058-build-routing.md) assigns ordinary builds to GPT-6.3 Astra Low and recommends GPT-6.1 Sol Medium for parent orchestration. Other activity recommendations and run controls remain unchanged.
+DB-058 assigns ordinary builds to GPT-6.3 Astra Low and recommends GPT-6.1 Sol Medium for parent orchestration. Other activity recommendations and run controls remain unchanged.
 
 ## 1.48 — Astra model pin — 12 December 2026
 

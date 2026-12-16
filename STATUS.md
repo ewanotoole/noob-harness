@@ -14,9 +14,9 @@
 - **Blockers / owner attention:** [Concise pointers or None]
 - **Pending decision:** None.
 - **Milestone counts:** No application baseline. At setup add the [derived display and last review](harness/MILESTONE_REVIEW.md#checkpoints-and-routing).
-- **Single next action:** Resolve public transfer authority before backing up local maintenance versions 1.63 through 1.69. No publication authorised.
-- **Verification:** [Local 1.69](modules/document-maintenance/STATE.md#delivery-controls) · [Earlier checks and limits](modules/document-maintenance/STATE.md#current-obligations-index).
-- **Limits and backup:** Local maintenance since 43e4062 remains outside public recovery. [Clean 1.62 default beb59b4 and maintenance recovery](modules/document-maintenance/STATE.md#public-engineering-methods). Match the maintenance receipt to the latest commit separately.
+- **Single next action:** Verify the [1.70 clean release](modules/document-maintenance/STATE.md#attended-guidance) against GitHub main before relying on it.
+- **Verification:** [Local 1.70](modules/document-maintenance/STATE.md#attended-guidance) · [Local 1.69](modules/document-maintenance/STATE.md#delivery-controls) · [Earlier checks and limits](modules/document-maintenance/STATE.md#current-obligations-index).
+- **Limits and backup:** Check main ancestry for recovery after 43e4062. The maintenance ref is separate. [Clean 1.62 default beb59b4 and maintenance recovery](modules/document-maintenance/STATE.md#public-engineering-methods). Match the maintenance receipt to the latest commit separately.
 - **Plan and gates:** [ROADMAP.md, including M1 acceptance; module STATE for accepted review checkpoints]
 - **Resumption:** [HANDOVER.md]
 - **Maintenance:** [MAINTENANCE.md or Not applicable; a date is not a scheduled reminder]

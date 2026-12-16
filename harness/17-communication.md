@@ -16,6 +16,18 @@ At release, agree who initiates `maintenance-check` and where reminders, if any,
 document is not a scheduled task. Create reminders only when the user requests them and report
 whether they were actually configured. Maintenance dates and reminder status live in `MAINTENANCE.md`.
 
+### Guiding attended operations
+
+Before asking for hands-on help in setup, testing, release or maintenance, apply [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice). Complete authorised preparation yourself. Derive reliable values where permitted, preserving independent observations. Explain why the remaining actions need the owner.
+
+**Find the right place.** Assume a first visit unless familiarity with this operation is established. Verify the route against an authorised current view or current official guidance. Give a safe direct link where useful, the starting screen, account or project checks and visible control names. Distinguish documented steps from what you observed. If uncertain, say where verification ends. Never guess a menu path. If a label differs, pause the affected action and investigate using safe information such as a missing control name.
+
+**Make entry easy.** First eliminate entry, then consider authorised automatic retrieval, an existing suitable interface or simple labelled fields. Use a text file when it is the simplest reliable permitted option. Prepare the actual destination where authorised. Give its exact location and a descriptive name or purpose. Avoid template copying, renaming, hidden extensions, positional lines, fragile whitespace and hand-built syntax. Map each field to its visible source. Say what to include and exclude, with a fictional example where useful. Check the actual saved input locally before consuming an attempt wherever possible. Identify the field and safe correction without echoing values. Keep [private inputs protected](15-security.md#how-secrets-reach-the-project). Preserve binding methods and seek approval before changing one.
+
+**Guide one manageable group at a time.** Give a short overview, then the purpose, location, action, expected result and safe fallback. State what to report without private details. Combine routine steps without extra acknowledgements. Give time-critical sequences and emergency actions in full before starting. Never insert a chat wait inside them. Keep separate consent and readiness checks.
+
+**If someone gets stuck**, follow [attended test design](13-debugging.md#attended-test-design) before asking them to repeat work. Apply the same principle outside tests. Preserve immediate safety duties and all retry limits.
+
 ### Planning transitions
 
 Before starting a different planning step or asking its first question, whichever comes first,
