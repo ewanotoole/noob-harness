@@ -71,8 +71,9 @@ requirements below.
 5. **Repairing existing data.** If the bug has damaged data that is already stored, repairing it is a
    destructive or hard-to-reverse action. Check that a backup exists, and prepare a brief (`AGENTS.md`
    section 10, item 5) before touching it.
-6. **If the fix needs a gated change** (a breaking contract change, a non-routine dependency, a change to
-   the data model), prepare a brief before proceeding.
+6. **If the fix needs a gated change** (a breaking contract change, a non-routine dependency or changed
+   data ownership), apply [who decides](../../../harness/10-autonomy.md#who-decides) and obtain
+   missing approval before proceeding. Restoring agreed behaviour is distinct from changing it.
 7. **Stuck?** After two materially different failed attempts, stop the modification loop and use
    `AGENTS.md` section 13's Blocked brief and bounded diagnostic escalation. Preserve cumulative
    attempts and do not restart speculative retries.

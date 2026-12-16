@@ -1,6 +1,6 @@
 # Auto Build — orchestration bolt-on
 
-Version 1.29 — standard capability, optional to use. Installation does not activate or release it.
+Version 1.34 — standard capability, optional to use. Installation does not activate or release it.
 
 ## Current limitations
 
@@ -94,9 +94,55 @@ attempt does not permit another. Assess safe follow-up separately against the co
 
 ### Outcome and handoff boundary
 
+Before the first delivery launch and each Continue, verify the [selected outcome](harness/08-modules.md#choose-the-next-outcome)
+against the current plan and evidence. Require a reason to prioritise it, the dependency or decision
+this activity will change, cumulative effort and the observation that ends the work. Reuse a still-valid
+comparison. If only a helper is named, resolve the gap within the unfinished activity or use the
+existing handoff rules. Never invent a new card or dispatch merely to fill a form. Honour required
+reviews and immediate safety work first. Carry the same parent link through existing launch records.
+Apply [milestone reconsideration](harness/MILESTONE_REVIEW.md#reconsider-the-milestone) at the existing review.
+In the usual short completion summary distinguish the finished work from what is now possible and
+what remains gated. No extra message, review, backup delay or authority follows.
+
+The sole writer handles [automatic record rotation](harness/VOLUMES.md#normal-closeout) at ordinary closeout. The parent verifies history integrity before dispatch. No new activity or consent for covered rotation.
+
 Use [one accountable worker](harness/OUTCOMES.md#1-one-accountable-worker). The parent tests the next proposed card against [four dispatch questions](harness/OUTCOMES.md#7-justify-a-new-activity) before closing the current invocation. Keep an ordinary assessment, associated challenge, decision preparation and reconciliation together where permitted. Do not start a worker only to relay a conclusion or repackage an unchanged plan. A returned final card still needs a fresh worker. An unfinished owner wait resumes only its original invocation. Preserve all stage, model, phase, safety and handoff gates.
 
 At material growth and existing full reviews use [observed effort](harness/OUTCOMES.md#8-measure-administrative-effort-proportionately), including owner interruptions, from current evidence. Reuse scoped references. Check the [record update and recovery boundaries](harness/OUTCOMES.md#3-protect-recoverability-at-the-right-boundary) once per outcome plus every earlier mandatory checkpoint. Never defer required recovery or restart a rejected transfer under a different label.
+
+### Recover a premature handoff
+
+Before returning a final card the worker checks the proposed next activity. Finish ordinary
+follow-ups in the current invocation. If the parent spots a gap while it is still unfinished,
+return it to that writer. A missing or contradictory card suspends dispatch.
+
+If the writer has already completed, the parent may correct a purely internal routing error
+without asking the owner to manage the handoff. This narrow exception to sourcing a card from
+the preceding worker applies only during the same confirmed, continuing run.
+
+1. Confirm the worker and every delegate and command have finished. Compare the actual return,
+   Git changes, STATUS, approved plan, prior card and event history. Require an unambiguous
+   unfinished obligation from that scope and a known safe checkpoint. Do not infer missing facts.
+2. Preserve the original result, attempts and all holds. Reconcile record discrepancies first.
+   If a complete result merely omitted a routing field, restore only a uniquely evidenced
+   continuation. For premature closure, the reason for a fresh worker is the confirmed loss
+   of the original writer. Identify the missing work, existing authority, decisive check and
+   end condition. No fresh survey, duplicate credit, repeat effect or expansion of scope.
+3. Record one corrected standard card with the origin, outcome and reason in the existing run
+   entry. Use the underlying skill and exact supported pair for the remaining work. Check prior
+   recoveries across changed IDs. At most one such repair per outcome. Recheck consent, deadlines,
+   milestones, reviews, recovery, context, capacity, settings and every ordinary dispatch gate.
+   Only then dispatch a fresh worker. Count any real new delivery once under its own identity.
+   Never reuse a completed worker. A metadata correction alone earns no delivery event.
+4. If uncertain, repeated or unsuccessful, preserve the pause and state the concrete return
+   condition. No repair over a hold, pending answer, missing permission, review block, uncertain
+   external effect, interrupted review, exhausted attempts, platform denial or terminal boundary.
+   Never convert Finished, cancellation or a context stop into consent to restart.
+
+Before accepting a technical Finished, verify the [independent challenge](harness/MILESTONE_REVIEW.md#challenge-a-technical-stop)
+and release condition against the affected requirement. Check this while the recommendation is
+still open. Use the existing milestone routing, including mandatory review before further delivery.
+Keep unsafe work stopped even if review is incomplete. This is no new reviewer or routing signal.
 
 ### Milestone review routing
 
@@ -139,6 +185,11 @@ reconfirm them because this wording changed. Manual work and required recovery g
 
 ## Parent-owned routine backups
 
+Worker and parent check [backup timing](harness/12-recovery.md#backup-timing) before handoff
+and dispatch. Below the limit with no earlier trigger, accept verified local commits and recorded
+local-only coverage without a transfer request. Carry the count across launches. Use the following
+handoff only when due. A due or uncertain mandatory recovery still blocks progression.
+
 For a run explicitly confirmed with backup scope, workers prepare the required checkpoint under
 the existing project review/privacy/recovery procedure, then request backup from the parent
 before attempting a transfer. This is a required control handoff, exempt from quiet-progress
@@ -159,9 +210,10 @@ sealing, transfer or recovery.
 The parent submits the concrete action through the normal platform approval route, identifying
 direct run consent and exact payload/destination/exclusions. It performs the existing backup and
 recovery checks and relays observed results to the same unfinished worker. Mandatory recovery
-must pass before task completion or another activity. Factual closeout additions follow the same
-process within explicit consent. An already-verified identical checkpoint requires no duplicate
-transfer unless the existing procedure requires it; changed files or expired checks still do.
+must pass before task completion or another activity. Include known closeout records before sealing. Later factual notes follow
+the same timing rules and require coverage by explicit consent before transfer. An already-verified identical checkpoint requires no duplicate
+transfer unless the existing procedure requires it. Changed files or expired checks require fresh
+verification when backup is due.
 
 Platform denial binds the transfer across all agents. Never move a denied action to another agent,
 wrapper, command, account or route to evade it. Apply section 3's short-confirmation fallback where
@@ -367,7 +419,8 @@ Use this template, replacing placeholders with verified values:
 
 Include necessary exceptional owner instructions/holds; never omit them for brevity. The source is
 the fresh initial report, then the preceding activity's card. A missing, ambiguous or self-routing
-auto-build card requires correction before dispatch. ACTIVITY can label the worker; it must not
+auto-build card requires correction before dispatch. Only the [bounded parent repair](#recover-a-premature-handoff)
+can supply a corrected card after premature closeout. ACTIVITY can label the worker; it must not
 become a copied task plan. Model/effort are spawn arguments, not merely text requesting a change.
 
 On entry the worker:
@@ -415,6 +468,8 @@ and grants no permission. Recheck holds and all normal dispatch gates before pro
 
 ## Parent monitoring and reporting
 
+The parent checks [time-sensitive duties](harness/16-sessions.md#time-sensitive-duties) before dispatch, at monitoring boundaries and before waiting for a reply. Bound controllable waits by the earliest safe intervention. Warn before an unbounded wait only for obligations that continue during the pause. Verify [timed rehearsal evidence](harness/OUTCOMES.md#9-design-attended-tests-for-recovery) before relaying a live readiness request.
+
 **Keep routine progress quiet.** The planning transitions above are a required exception throughout this section. While an activity is unfinished, do not report
 subagent progress to the owner. Omit launch announcements, running/waiting notices,
 "no blocker/no decision/no new result" messages, partial review or test findings,
@@ -429,8 +484,8 @@ progression, never repeat the card, list its fields in prose or relay other comp
 outside that summary. A worker's required report or reminder belongs in its own return.
 Do not announce the next launch. Include a required planning transition as described above.
 
-Keep the parent's initial status report, card and confirmation visible. Surface necessary
-questions with their decision consequences, blockers, holds and final stop or restart instructions,
+Use [blockers and waits](harness/17-communication.md#blockers-and-waits) for interventions and status replies. Keep the parent's initial status report, card and confirmation visible. Surface necessary
+questions with decision consequences in the linked brief when required, blockers, holds and final stop or restart instructions,
 including the distinct context termination card. These duties do not require reposting a worker card.
 
 Before completion, surface only a required planning transition, a required owner question/approval, an actionable
@@ -551,6 +606,14 @@ convention is `AB-YYYYMMDD-<boundary label>-<sequence>`; retain existing IDs and
 against retained run records rather than assuming dates alone are unique. Launch IDs such as L01
 identify dispatches within a run; worker IDs identify the actual subagents. Keep their mapping in
 the existing run entry. Do not introduce a second run log or infer consent from an ID.
+
+Keep launch details below the current obligations index in a dedicated run section, apart from the worker’s evidence. Use normal spacing and short labels. Record shared run scope and unchanged
+controls once. Keep each launch's request, acknowledgement, return and evidence together in the
+existing run entry, using a compact line or row with references to shared facts. Update at each
+required transition, retaining earlier states, identifiers, exceptional events and approvals.
+Link the worker's result instead of repeating it in a parent narrative. Preserve the actual
+context check, pair, obligations and any differences for each launch. Never coalesce distinct
+milestone events, attempts, deadlines, consents or recovery receipts.
 
 Before dispatch record requested; after acknowledgement record running; on return record the observed
 completed/waiting/failed/interrupted state. Reconcile uncertain state with supported agent inventory and

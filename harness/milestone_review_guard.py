@@ -6,6 +6,13 @@ import stat
 from collections import Counter
 from pathlib import Path
 
+if __package__:
+    from . import state_volumes as volumes
+elif __name__ == '__main__' or __name__ in ('milestone_review_guard', 'validate_records'):
+    import state_volumes as volumes
+else:
+    from harness import state_volumes as volumes
+
 TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9_./:-]{0,119}")
 MODULE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]{0,99}")
 SETTINGS = ("ACTIVITY_INTERVAL", "NO_PROGRESS_INTERVAL", "FULL_INTERVAL")
@@ -26,6 +33,14 @@ class Gap(ValueError):
     pass
 
 
+class LinkedRecord(Gap):
+    def __init__(self, path):
+        super().__init__("multiple hard links")
+        # Called only on the two fixed root files or a validated public module name.
+        self.record = (f"modules/{path.parent.name}/STATE.md"
+                       if path.name == "STATE.md" else path.name)
+
+
 def require(condition, reason):
     if not condition:
         raise Gap(reason)
@@ -38,7 +53,10 @@ def plain(path, directory=False):
     if directory:
         require(stat.S_ISDIR(info.st_mode), "unsafe directory")
     else:
-        require(stat.S_ISREG(info.st_mode) and info.st_nlink == 1, "unsafe record")
+        require(stat.S_ISREG(info.st_mode), "unsafe record")
+        if info.st_nlink > 1:
+            raise LinkedRecord(path)
+        require(info.st_nlink == 1, "unsafe record")
 
 
 def read(path):
@@ -68,8 +86,9 @@ def unique(pairs):
 def records(root, milestone):
     modules = root / "modules"
     plain(modules, True)
+    sealed = volumes.audit(root)
     for module in modules.iterdir():
-        if not MODULE.fullmatch(module.name):
+        if not volumes.public_module(module.name):
             continue
         # Enumerate only public, ordinary module directories. Never follow a link.
         if module.is_symlink() or module.is_junction():
@@ -85,7 +104,9 @@ def records(root, milestone):
         headings = Counter()
         entries = []
         fence = None
-        for line in read(path).splitlines():
+        content = (sealed[module.name][0].decode("utf-8-sig")
+                   if module.name in sealed else read(path))
+        for line in content.splitlines():
             line = line.strip()
             if fence:
                 if re.fullmatch(re.escape(fence[0]) + "{%d,}" % len(fence), line):
@@ -140,7 +161,27 @@ def interval_set(fields):
     return values
 
 
-def derive(root, milestone, known):
+def outcome_activity(rows, outcomes):
+    """Summarise exact keys from the already validated stream, without inferring value."""
+    wanted = {outcomes} if isinstance(outcomes, str) else set(outcomes)
+    if not wanted:
+        return {}
+    starts = {identity: args for _, kind, identity, _, args in rows
+              if kind in {"start", "interim"} and args[0] in CATEGORIES and args[1] in wanted}
+    missing = wanted.difference(args[1] for args in starts.values())
+    if missing:
+        # Avoid a misleading partial total or echoing unrecognised user input.
+        return dict(unmatched_keys=len(missing))
+
+    finishes = [(seq, starts[identity][0], args[0], args[1])
+                for seq, kind, identity, _, args in rows if kind == "finish" and identity in starts]
+    return dict(finishes=len(finishes), first_finish=finishes[0][0], last_finish=finishes[-1][0],
+                categories=Counter(row[1] for row in finishes),
+                results=Counter(row[2] for row in finishes),
+                advances=Counter(row[3] for row in finishes))
+
+
+def derive(root, milestone, known, *, outcomes=()):
     require(TOKEN.fullmatch(milestone), "invalid milestone")
     current = intervals(root)
     rows = sorted(records(root, milestone), key=lambda r: r[0])
@@ -322,17 +363,24 @@ def derive(root, milestone, known):
     displayed = [s.strip() for s in read(root / "STATUS.md").splitlines()
                  if s.strip().startswith("MR-POS ")]
     stale = displayed != [position]
-    return dict(decision="RECONCILE" if stale or return_due else "REVIEW" if reasons else "ALLOW",
-                reasons=(["stale display"] if stale else []) +
-                        (["review return required"] if return_due else []) + sorted(reasons),
-                position=position, last_review=last_review, total=total, since=since,
-                without_advance=streak, reviews=reviews, next_seq=index + 1,
-                inline=inline_due and not reasons, **recovery)
+    result = dict(decision="RECONCILE" if stale or return_due else "REVIEW" if reasons else "ALLOW",
+                  reasons=(["stale display"] if stale else []) +
+                          (["review return required"] if return_due else []) + sorted(reasons),
+                  position=position, last_review=last_review, total=total, since=since,
+                  without_advance=streak, reviews=reviews, next_seq=index + 1,
+                  inline=inline_due and not reasons, **recovery)
+    if outcomes and result["decision"] != "RECONCILE":
+        result["outcome_activity"] = outcome_activity(rows, outcomes)
+    return result
 
 
-def check(root, milestone, known=()):
+def check(root, milestone, known=(), *, outcomes=()):
     try:
-        return derive(root, milestone, known)
+        return derive(root, milestone, known, outcomes=outcomes)
+    except LinkedRecord as exc:
+        return dict(decision="RECONCILE", reasons=[str(exc)], record=exc.record)
+    except volumes.Invalid as exc:
+        return dict(decision="RECONCILE", reasons=[str(exc)])
     except Gap as exc:
         return dict(decision="RECONCILE", reasons=[str(exc)])
     except (ValueError, OSError, TypeError, RecursionError, OverflowError):
@@ -343,7 +391,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("milestone")
     parser.add_argument("--known", action="append", default=[])
+    parser.add_argument("--outcome", action="append", default=[], metavar="KEY",
+                        help="summarise delivery finishes for one outcome, repeat for verified aliases")
     options = parser.parse_args()
-    result = check(Path.cwd(), options.milestone, options.known)
+    result = check(Path.cwd(), options.milestone, options.known, outcomes=options.outcome)
     print(json.dumps(result))
     raise SystemExit({"ALLOW": 0, "REVIEW": 10, "RECONCILE": 20}[result["decision"]])

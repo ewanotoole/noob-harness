@@ -4,7 +4,7 @@ Use these twelve rules at existing decision points. The active record holds the 
 
 ## 1. One accountable worker
 
-Name the smallest useful result, its exit evidence, existing authority and real stopping conditions. Keep the same writer through related assessment, challenge, reconciliation, proposal and normal closeout. Within an approved build task include necessary wiring, packaging and checks. A change of skill alone needs an internal handoff, not another worker. End the activity before a separately planned implementation, another ledger task, whole-piece completion or other mandatory boundary. Waiting for an owner answer preserves the same unfinished invocation. Never reuse a finished one.
+[Choose the outcome](08-modules.md#choose-the-next-outcome) before allocating tasks. Name the smallest useful result, its exit evidence, existing authority and real stopping conditions. Keep the same writer through related assessment, challenge, reconciliation, proposal and normal closeout. Within an approved build task include necessary wiring, packaging and checks. A change of skill alone needs an internal handoff, not another worker. End the activity before a separately planned implementation, another ledger task, whole-piece completion or other mandatory boundary. Waiting for an owner answer preserves the same unfinished invocation. Never reuse a finished one.
 
 ## 2. Challenge the smallest sufficient scope
 
@@ -17,10 +17,10 @@ A triggered milestone review still requires its full procedure. Use the [interna
 | Boundary | Required action |
 |---|---|
 | Interim work within an unfinished activity | Preserve meaningful, reviewed progress locally in Git. A local save does not establish off-machine protection. Reconcile interruption before resuming. |
-| Completed outcome or substantial session | Complete the existing verified checkpoint and covered remote recovery. Internal advice alone has no separate writer closeout. |
+| Substantial session or completed outcome | Commit reviewed changes locally. Apply [backup timing](12-recovery.md#backup-timing) for remote recovery. Internal advice alone has no separate writer closeout. |
 | Earlier mandatory recovery | Verify recovery before any step that already requires it, including an applicable trial, attendance, consequential action, handoff or release gate. Stop that path on a gap. |
 
-The earliest applicable requirement wins. Keep approved cadence, loss window, exact payload, platform consent and parent-owned backups. No grouping completed activities, postponing recovery or omitting evidence to reduce prompts.
+The earliest applicable requirement wins. Keep approved cadence, loss window, exact payload, platform consent and parent-owned backups. Group intermediate commits until the first trigger. Never delay due recovery or omit evidence.
 
 ## 4. Carry verified references forward
 
@@ -28,7 +28,7 @@ In the existing handoff link the outcome and criteria, authority including amend
 
 ## 5. Update only records whose facts changed
 
-Use the [record matrix](05-records.md#required-document-treatments). Record intermediate findings and decisions once in their proper home. Keep a proposal provisional until reviewed. Reconcile the resulting direction once at a meaningful boundary. Check unchanged records for consistency without rewriting them. Record required approval, safety, cleanup, review, failure, attempt, milestone and recovery facts immediately. A pause must leave a resumable state.
+Use the [record matrix](05-records.md#required-document-treatments). Record intermediate findings and decisions once in their proper home. [Refresh active pointers](05-records.md#keep-the-reading-path-short) without accumulating old directions. Keep a proposal provisional until reviewed. Reconcile the resulting direction once at a meaningful boundary. Check unchanged records for consistency without rewriting them. Record required approval, safety, cleanup, review, failure, attempt, milestone and recovery facts immediately. A pause must leave a resumable state.
 
 ## 6. Reuse local mechanical checks
 
@@ -36,19 +36,27 @@ Use the optional [checkpoint summary](RECORD_VALIDATION.md#local-checkpoint-summ
 
 ## 7. Justify a new activity
 
-Before dispatch, establish the distinct result, why this worker cannot finish it, what new evidence, authority, expertise or independence is needed, and what ends the activity. Use the existing card or evidence. If nothing distinguishes the next activity, finish within scope or state the blocker. A new task ID, updated estimate, extra example, repeated assessment or desire to change models does not justify a worker. Keep the [structural replanning test](08-modules.md#structural-readiness-and-build-progression) and all genuine boundaries.
+Before returning a continuation and again before dispatch, check which parent result this work serves and why it takes priority over the strongest eligible alternative. Establish the distinct result, why this worker cannot finish it, what new evidence, authority, expertise or independence is needed, and what ends the activity. Use the existing card or evidence. If nothing distinguishes the next activity, finish within scope or state the blocker. For a confirmed premature closeout only, follow [Auto Build handoff recovery](../ORCHESTRATION_BOLT-ON.md#recover-a-premature-handoff). A new task ID, updated estimate, extra example, repeated assessment or desire to change models does not justify a worker. Keep the [structural replanning test](08-modules.md#structural-readiness-and-build-progression) and all genuine boundaries.
+
+For one planning decision, keep feasibility, design, cost, fallback and the resulting brief with the same writer. Resolve adjacent questions before returning a final card. If a split is necessary, name the specific boundary in the existing handoff, such as a different approved objective, required independent judgement or a missing prerequisite that cannot be resolved here. A new topic still needs a [transition](17-communication.md#planning-transitions). Use the [existing review routes](MILESTONE_REVIEW.md#independent-review-within-an-outcome) and preserve separate implementation, ledger, recovery and stop boundaries. Never combine unrelated owner decisions.
 
 ## 8. Measure administrative effort proportionately
 
-When effort grows or at an existing full review, compare available observations for the same outcome. Count activities, closeouts, repeated record changes, backup prompts, other owner interruptions and reviews that changed a decision. Where timestamps exist, compare time to substantive work, commit to recovery, worker transitions and time to the first useful result. Report overlapping intervals once. Record costs or tokens only if observed. Waiting, owner time and tool duration differ from elapsed delivery. A post-commit interval includes necessary work. Never count it all as waste. Compare the next forecast with the latest comparable observation, retain the original baseline and explain deviations. No performance quota, background monitoring or timesheet.
+When effort grows or at an existing full review, compare available observations for the same outcome. Include all supporting activities even when another worker or module delivered them. The [optional activity summary](MILESTONE_REVIEW.md#activity-by-outcome) can help reconcile counts. Count activities, closeouts, repeated record changes, backup prompts, other owner interruptions and reviews that changed a decision. Use observed timings only when relevant to a decision or required check. Report overlapping intervals once. Record costs or tokens only if observed. Waiting, owner time and tool duration differ from elapsed delivery. A post-commit interval includes necessary work. Never count it all as waste. Retain the original baseline and explain material changes. No performance quota, background monitoring or timesheet.
 
 ## 9. Design attended tests for recovery
 
-Before committing to the method, walk through a correct entry, an ordinary mistake, interruption and an uncertain external result. Prefer existing controls. Check syntax, format, correct target, authority, window and editor readiness before consuming a one-use opportunity wherever possible. Make required fields, readiness, submission, wait, failure and the next safe action observable. Preserve safe diagnostic categories and evidence of the last confirmed step without recording secrets or raw responses. Test the chosen boundaries with fictional inputs. Do not promise resumption if the actual client cannot support it.
+For unfamiliar or error-prone attended work across all phases, rehearse the [actual directions](17-communication.md#guiding-attended-operations) as a first-time user before requesting participation. Use safe fictional substitutes. Can someone find the right screen and current file, distinguish similar values, correct an ordinary error, recognise success and stop safely on a mismatch? Check the guide against what the tool accepts. Include this in existing independent reviews when due. Reuse valid evidence and identify unverified steps. No extra owner rehearsal or review stage follows.
+
+First [test whether the observation distinguishes success from failure](13-debugging.md#design-the-decisive-observation-first). Before committing to the method, walk through a correct entry, an ordinary mistake, interruption and an uncertain external result. Prefer existing controls. Check syntax, format, correct target, authority, window and editor readiness before consuming a one-use opportunity wherever possible. Make required fields, readiness, submission, wait, failure and the next safe action observable. Preserve safe diagnostic categories and evidence of the last confirmed step without recording secrets or raw responses. Test the chosen boundaries with fictional inputs. Do not promise resumption if the actual client cannot support it.
+
+**Time a rehearsal only for a real limit** such as open public access, an expiring permission or a reserved cleanup period. Check the proposed sequence against prior evidence before seeking authority. Before requesting live readiness, time a complete fictional walkthrough in isolation with the actual guide and reviewed tools. Include field discovery, permitted correction, handoffs, representative waits and closure. Check interruption and emergency closure from the last safe stop. Use safe substitutes for private or external steps. Never spend the live attempt, assume owner participation or claim an owner test from an agent walkthrough.
+
+Record observed durations, simulated waits, relevant earlier difficulties and margin once in the test result. Check each binding window and total fit, counting overlap once. A missed planning allocation can be rebalanced within existing permission. Never borrow protected cleanup time. If critical timing lacks support or a real limit would be exceeded, hold the live step. Simplify and recheck within authority or seek a changed plan. Keep existing rehearsals, immediate confirmation, stop rules and emergency actions even when no timing check applies.
 
 ## 10. Include owner effort in the engineering choice
 
-Compare viable routes on manual steps, repeated entry, precision and familiarity required, recognition of success, recovery after mistakes, interruptions, active time and total effort. Prefer the least burdensome reliable option. Justify avoidable owner work the simpler route eliminates before building support tooling. Reuse authorised, still-valid non-secret facts. Do not silently reuse private inputs, assume ability or transfer diagnosis to the owner. Combine compatible observations while preserving separate consents, attendance and immediate safety actions.
+Apply [attended guidance](17-communication.md#guiding-attended-operations) when comparing manual entry with alternatives. Compare viable routes on manual steps, repeated entry, precision and familiarity required, recognition of success, recovery after mistakes, interruptions and avoidable steps. Prefer the least burdensome reliable option. Justify avoidable owner work the simpler route eliminates before building support tooling. Reuse authorised, still-valid non-secret facts. Do not silently reuse private inputs, assume ability or transfer diagnosis to the owner. Combine compatible observations while preserving separate consents, attendance and immediate safety actions.
 
 ## 11. Define a finite continuation envelope
 

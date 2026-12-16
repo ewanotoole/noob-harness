@@ -75,11 +75,10 @@ Follow `AGENTS.md` section 7. In particular check:
 First apply the [brief necessity test](../../../harness/03-approvals.md#before-creating-a-brief).
 Record and apply explicit approval of an already-reviewed change without requesting it again.
 
-- **Contained change:** one module, nothing on the approval list in `AGENTS.md` section 10. Tell the user
-  the effect on effort and cost in a sentence or two, and continue.
-- **Material change:** anything on the approval list, more than one module, a data-model or contract
-  change, or a material reordering of the roadmap. Prepare a *Change request* brief and wait. Record and
-  archive it as described in `AGENTS.md` section 3.
+Apply [change classification](../../../harness/07-changes.md) and [who decides](../../../harness/10-autonomy.md#who-decides).
+Check every affected consumer. Use [product-design](../product-design/SKILL.md) for changed user journeys.
+Explain effort and cost for a contained change. For a material change, obtain any missing approval
+and record it under section 3. Preserve explicit checkpoints and existing restrictions.
 
 ### 6. Record before building
 

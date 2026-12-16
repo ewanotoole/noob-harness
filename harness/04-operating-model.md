@@ -20,6 +20,10 @@ to `build-next`, the shared build procedure. `connect-pieces` and `maintenance-c
 when code or dependencies need changing. `go-live` checks and deploys the approved result; a defect
 found there goes through `fix-bug` before the release checks are repeated.
 
+The auxiliary [product-design](../.agents/skills/product-design/SKILL.md) supports the existing
+worker during design, implementation and review. It can also answer a standalone design request.
+It does not initiate a build, extra review cycle, automatic specialist launch or workflow change.
+
 Use the auxiliary [health-check](../.agents/skills/health-check/SKILL.md) when the owner asks whether the project is on track, aligned and documented. It ends with one next action and no routing card. A short status report still uses status-report and its reminder. Operational security, updates and renewals use maintenance-check.
 
 Keep [one accountable worker](OUTCOMES.md#1-one-accountable-worker) for a coherent result. Apply the [new-activity test](OUTCOMES.md#7-justify-a-new-activity) before another dispatch. Internal skill transitions keep the same scope and responsibility. Use [proportionate challenge](OUTCOMES.md#2-challenge-the-smallest-sufficient-scope) with a fresh non-author when independence is required. Preserve planning and ledger boundaries.

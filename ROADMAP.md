@@ -22,6 +22,9 @@ checks to durable evidence rather than a replaceable handover.
 
 ### M0 — Discovery and project setup
 
+[Identify the setup decisions that unlock the first usable result. Give each a short name,
+dependency and decisive evidence. Include what would rule a route out. Use the existing checklist below.]
+
 - [ ] Requirements documented, prioritised and approved.
 - [ ] Project tier, spending limits and regulation flags recorded in `PROJECT_RULES.md`.
 - [ ] Architecture, technology and delivery plan approved.
@@ -36,6 +39,8 @@ checks to durable evidence rather than a replaceable handover.
 
 - **Outcome:** The smallest end-to-end version of the most important workflow, running for real
   (it may be rough), so the owner can see and try it.
+- **Intermediate outcomes:** [In dependency order, name each capability or decision, the first result the owner can try and the evidence needed to stop.] Apply [outcome selection](harness/08-modules.md#choose-the-next-outcome) here and in later milestones.
+
 - **Dependencies:** M0.
 - **Module:** [module-name]
 - **Acceptance criteria:**

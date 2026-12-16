@@ -2,6 +2,16 @@
 
 For delivery, apply [milestone recording and checks](MILESTONE_REVIEW.md) before work and at closeout. Reconcile known identities, due obligations and interrupted work. Record entry before delivery and finish once at the safe boundary. Check triggers before selecting the next action. Read-only requests never write markers.
 
+### Time-sensitive duties
+
+At entry, when a duty arises, before a wait, long step or handoff and on return, check what continues during a pause. Ordinary planning can wait for the owner. Give no countdown or warning for a response that can safely wait. Keep one pending question and never infer consent from silence.
+
+For a real continuing obligation, identify the trigger, time zone, cutoff or uncertainty, responsible actor, necessary authority and closure evidence in the existing record. Before starting the exposure explain what must happen even if contact is lost. Alert the owner while action is still possible if authority is missing, the cutoff is uncertain or waiting could leave insufficient time to act and verify. State what continues, the consequence and who can do what now. Preserve the original limit on resumption. Report material changes including overdue or unverified closure. Never assume a fresh window.
+
+Prioritise authorised safety actions. Apply [decision interruption rules](03-approvals.md#scope-and-interruptions), respect refusals and hold dependent work. Unrelated safe work may continue. This grants no file access, scheduling or monitoring outside an active session. Read-only sessions report only.
+
+### Session checks
+
 At session start (including when going straight to an action skill):
 
 1. Read this file, `PROJECT_RULES.md` and the root status/roadmap records.
@@ -18,6 +28,8 @@ For `status-report`, these checks, the summary and section 4's filled-in reminde
 task. Include the reminder for the next activity, then stop. Do not alter files or proceed to work. Describe stale or conflicting records and recommend a correction without making it.
 
 At the end of a meaningful session:
+
+Apply [automatic rotation at authorised writer closeout](VOLUMES.md#normal-closeout) before appending module evidence. Read-only sessions never stage changes.
 
 For sessions that changed the project, apply [record triggers](05-records.md#required-document-treatments) and [the recovery boundaries](OUTCOMES.md#3-protect-recoverability-at-the-right-boundary). Reconcile all affected records. Write only changed facts and mandatory checkpoint entries. An internal challenge alone does not create another session, handover, commit or backup. Read-only work still writes nothing.
 
@@ -42,7 +54,7 @@ For sessions that changed the project, apply [record triggers](05-records.md#req
    Follow [record validation](RECORD_VALIDATION.md): run focused supported mechanical checks where
    available, disclose missing coverage and review prose/authority/evidence semantically. Read-only
    requests only report; authorised factual corrections preserve scope, history and concurrent edits.
-6. Leave the repository in a clear, recoverable state. Apply [session-closeout backup verification](12-recovery.md#session-closeout-verification): verify a covered remote checkpoint or explicitly record local-only coverage and the next recovery action. Do not imply ignored evidence or working data is backed up by a code push.
+6. For a harness amendment, run the [compatibility check](COMPATIBILITY.md) and record drift or coverage gaps before closeout. Leave the repository in a clear, recoverable state. Check [backup timing](12-recovery.md#backup-timing) and distinguish planned local accumulation from overdue recovery. Apply [session-closeout backup verification](12-recovery.md#session-closeout-verification): verify a covered remote checkpoint or explicitly record local-only coverage and the next recovery action. Do not imply ignored evidence or working data is backed up by a code push.
 
 Check the [required document treatments](05-records.md#required-document-treatments) for affected
 records at closeout. Keep obligations before history, refresh links and current applicability, and

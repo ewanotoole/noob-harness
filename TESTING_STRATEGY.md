@@ -2,11 +2,41 @@
 
 ## Testing navigation
 
-- **Current checks by scope:** [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
+- **Current checks by scope:** [Delivery controls](#delivery-controls) · [Compatibility](#harness-compatibility) · [Milestone outcomes](#milestone-outcome-checks) · [Delivery review](#delivery-review-checks) · [Harness checks](#harness-checks) · [Engineering methods](#engineering-method-examples) · [Outcome checks](#harness-outcome-checks) · [Resumption](#harness-resumption-checks)
 - **Product check setup:** [Project-specific setup](#project-specific-test-setup)
 - **Proposed/unverified checks:** [Project setup](#project-specific-test-setup)
 - **Data and safety:** [Test data](#test-data)
 - **Historical procedures:** None in this starter; existing projects retain applicable historical evidence.
+
+## Delivery controls
+
+Walk through an exercise with a 12-minute opening, a 48-minute ordinary cutoff and a protected 12-minute exit. Distinguish a 16-minute setup against a flexible allocation from a binding opening limit. Reject the latter, unsupported critical timing and a 13-minute emergency exit. Ordinary approval waits require no time forecast or alert. Check a feasible repeat with a correction and preserve separate readiness. Keep related design and costing together, but stop at a required independent review. Check a deadline during another decision, an uncertain start and a late restart under refusal. Compare current reading, links, duties and milestone events before and after consolidation. Run [compatibility regressions](#harness-compatibility).
+
+## Harness compatibility
+
+Run `python -B -m unittest discover -s harness/tests -q` on isolated copies. Check active labels, routes, missing or changed files, adaptations, unsafe inputs and clean comparisons without writes. Walk through competing explanations, a saved value never read back and a denied operation with an unintended effect. Review both auxiliary skills without running an audit or a live service.
+
+## Milestone outcome checks
+
+Use fictional decisions and the existing harness suite. At an ordinary planning choice compare a repeated simulation with an authorised check that distinguishes two causes. Repeat with the check gated. Expect a permitted prerequisite or a justified pause, never an assumed grant. Trace one outcome through investigation, two tasks, a helper and review. Verify distinct delivery counts across modules, restarts and aliases, excluding reviews and administration. Report unknown coverage for missing identifiers. Compare ordinary and filtered guard decisions, including an exception and unsafe history. Check that a negative observation can eliminate one route, ambiguity leaves it open and repeated lack of movement prompts structural reconsideration even with credited tasks. Retain the original acceptance and owner checkpoints.
+
+## Sustainable records
+
+Run `python -B -m unittest discover -s harness/tests -q` on isolated inputs. Exercise legacy, mixed, threshold, repeated, interrupted and corrupt layouts. Compare evidence bytes, citations, milestone outcomes and dashboard before and after. Require independent review before switching.
+
+## Delivery review checks
+
+For harness maintenance, use fictional scenarios with the existing harness suite. These are checks on the procedure and tools. Live agent behaviour needs separate observation.
+
+| Changed condition | Expected result |
+|---|---|
+| One service is required, one revision is merely proposed | Challenge the extra condition. Retain an explicit revision requirement or request an amendment. |
+| A local package needs a rehearsal and a later public trial | Include predictable local steps together. Require explicit coverage of exposure, costs and cleanup. |
+| A running handler and a retired route can give the same refusal | Reject that success test before building. Seek an independent observation or report uncertainty. |
+| Helpers pass twice while the same user step remains blocked | Compare with the previous route and redirect to discriminating evidence or explain why the investigation remains essential. |
+| A worker returns early with an invalid continuation | Reconcile before one fresh recovery if eligible. Refuse duplicate recovery, missing identity, unknown effects, active holds and expired consent. |
+| Two summaries disagree or a file has a second link | Reconcile current pointers with primary evidence. Diagnose failed checks safely and preserve the original records and gates. |
+| Waiting for a choice versus investigating versus stopped | Identify the actor and next event without reissuing an answerable question or claiming work is running. |
 
 ## Engineering method examples
 
@@ -22,6 +52,16 @@ These examples add no routine product test or reporting step.
 | An internal comment changes | No new specialist, interface reading, report or extra test from these methods. Existing checks and stops still apply. |
 
 ## Harness outcome checks
+
+For [product-design](.agents/skills/product-design/SKILL.md) and [approval routing](harness/10-autonomy.md#who-decides),
+compare a selected demo with a later approved change to one control. Preserve everything else.
+Try a second project without a reference. Expect no inherited layout. Compare a routine alignment
+fix, a compatible two-module lookup and a new required step. Only the last needs a fresh decision
+when otherwise covered. Repeat the same extra step with exact approval already recorded.
+No second prompt is due. Compare equivalent denial on failure with a protection that now fails
+open. Check that a reduced input limit, weakened protection and uncertain external result still stop. Compare a visual choice and a single permission in direct and relayed questions.
+Keep consequences in the linked page and immediate authority clear in the short prompt.
+
 
 Test [the operating rules](harness/OUTCOMES.md) against the assessment-to-brief route, demanding a reason for another worker and protecting all independent review gates. Exercise the [checkpoint summary](harness/RECORD_VALIDATION.md#local-checkpoint-summary) and [bounded exception cases](harness/MILESTONE_REVIEW.md#owner-directed-review-exception) with the harness suite. Test an attended pre-entry mistake and uncertain response using synthetic data, without launching a service. Confirm no change to real events, original deadlines or backup permission.
 
@@ -165,7 +205,7 @@ Apply [bounded edge-case reviews](harness/13-debugging.md#bounded-edge-case-revi
 ## Verification scope, effort and progress
 
 Apply [verification proportionality](harness/13-debugging.md#verification-proportionality) per affected
-behaviour. Put bounded inventories, separate construction/execution estimates and stopping conditions
+behaviour. Put bounded inventories, the scope of construction, review and execution, and stopping conditions
 in the existing task card using the [verification contract](harness/13-debugging.md#verification-contract).
 Record growth assessments in STATE under the [effort checkpoint](harness/08-modules.md#verification-effort-checkpoint).
 Use [long batch progress and execution health](harness/13-debugging.md#long-batch-progress-and-execution-health)

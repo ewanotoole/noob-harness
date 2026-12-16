@@ -43,7 +43,9 @@ Enforce [milestone review routing](../../../ORCHESTRATION_BOLT-ON.md#milestone-r
 
 Apply the [outcome boundary](../../../ORCHESTRATION_BOLT-ON.md#outcome-and-handoff-boundary) before a new card. For a challenge inside an unfinished proposal apply the [review routes](../../../harness/MILESTONE_REVIEW.md#independent-review-within-an-outcome). The accountable writer records the fresh non-author's judgement. No nested reviewer delegation or duplicate full closeout. A [review exception](../../../harness/MILESTONE_REVIEW.md#owner-directed-review-exception) is a single explicit reservation for the named launch only. All other gates remain binding.
 
-Before accepting Continue or a milestone blocker, check the worker’s disposition under [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) and the [progression boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary). Only the parent may dispatch sequentially after closeout. An alternative cannot bypass a stop, hold, required review, backup or Waiting for human.
+Check the [technical stop challenge](../../../harness/MILESTONE_REVIEW.md#challenge-a-technical-stop) before accepting a technical Finished. Apply [bounded handoff recovery](../../../ORCHESTRATION_BOLT-ON.md#recover-a-premature-handoff) only for a verified internal error in a still-confirmed run. Use the corrected card as the prior card only under that procedure. No restart, new permission or extra attempt. Use [plain-language waits](../../../harness/17-communication.md#blockers-and-waits) at material changes.
+
+Before the first launch and each Continue, verify the [outcome choice and parent evidence](../../../ORCHESTRATION_BOLT-ON.md#outcome-and-handoff-boundary). Before accepting Continue or a milestone blocker, check the worker’s disposition under [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) and the [progression boundary](../../../ORCHESTRATION_BOLT-ON.md#milestone-progression-boundary). Only the parent may dispatch sequentially after closeout. An alternative cannot bypass a stop, hold, required review, backup or Waiting for human.
 
 Spawn one new worker for each next routing-card invocation, with the short project/run/launch/record
 entry from the bolt-on; end with Use <exact SKILL from the valid prior card>. Never hard-code
@@ -68,7 +70,7 @@ Apply [planning transitions](../../../ORCHESTRATION_BOLT-ON.md#planning-transiti
 for a new planning topic and at any such switch within an activity. This is a required exception
 to quiet reporting for parent and worker.
 
-Read and apply Parent monitoring and reporting before monitoring. Default to no
+Apply [parent monitoring](../../../ORCHESTRATION_BOLT-ON.md#parent-monitoring-and-reporting) before monitoring, including deadline warnings and timed readiness checks. Default to no
 owner-facing commentary while a subagent activity is unfinished: no progress relays,
 keep-alives, "no change" notices or routine diagnostic/test/backup updates. Monitor
 through supported bounded waits/inventory and available cursors. Surface only the
@@ -76,7 +78,7 @@ section's required interventions, planning transitions, explicit owner status re
 host-required updates. Give one short sourced summary after the activity completes
 its required closeout. Keep the worker report and full routing card internal for validation
 and dispatch. Never repeat the card, its fields or extra completion details in routine parent
-updates. Preserve planning transitions, decisions and their consequences, the initial report
+updates. Preserve planning transitions, decisions with consequences in the linked brief when required, the initial report
 and confirmation, and required stop or restart guidance. Do not announce the next launch.
 
 Workers and reviewers apply Quiet activity reporting: no routine parent message stream. Deliver
@@ -91,7 +93,7 @@ activates a run. Report unavailable controls and unverified interruption honestl
 ## Covered backup control handoff
 
 Follow the bolt-on's [Parent-owned routine backups](../../../ORCHESTRATION_BOLT-ON.md#parent-owned-routine-backups)
-when the run explicitly includes backup scope. Workers prepare/review and freeze checkpoints;
+when the run explicitly includes backup scope and [backup is due](../../../harness/12-recovery.md#backup-timing). Workers prepare/review and freeze checkpoints;
 the parent verifies and executes covered transfers and recovery in the consenting conversation.
 Required backup requests/results are control messages, exempt from quiet-progress suppression.
 No new activity or completion before mandatory recovery passes. Denials bind every agent;

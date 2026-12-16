@@ -26,12 +26,13 @@ single-session work without a ledger. Missing legacy navigation does not block a
 
 - **Milestone:** [Lead STATE, original obligations and due checks, stable activity and outcome IDs, latest assessment and return triggers.] Apply [quality safeguards](../harness/MILESTONE_REVIEW.md#preserve-quality-before-claiming-progress) before changing work. Adjust saved links.
 
-- **Across tasks or extensions:** [Observable outcome, milestone, completion evidence, original scope and current versus original elapsed range, waits, owner time and interruptions, relevant resource limits and uncertainty. Link the existing assessment, independent alternative and return condition where relevant.] Apply [cumulative effort](../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../harness/08-modules.md#progress-around-an-unresolved-dependency). Adjust saved-plan links.
+- **Across tasks or extensions:** [For the parent below, retain original scope and bounds, observed progress, remaining steps, owner interruptions, support costs and resource limits. Link the assessment and return condition.] Apply [cumulative effort](../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../harness/08-modules.md#progress-around-an-unresolved-dependency). Adjust saved-plan links.
 
 - **Date:**
 - **Request type:** Planned milestone work / New feature / Changed feature / Bug fix / Connection / Maintenance update
 - **Originating skill and user request:** [Skill; request reference or ROADMAP change entry]
-- **Intended outcome:** [Observable result]
+- **Parent outcome:** [Stable public key and roadmap link. What becomes possible or which decision changes? State the decisive evidence, negative result and inconclusive case here if absent from the roadmap.]
+- **Why now:** [Best eligible alternative, consequence of deferring each, remaining effort and reason for choosing this result. Link an existing comparison or state the binding constraint.] Apply [outcome selection](../harness/08-modules.md#choose-the-next-outcome). Adjust saved links.
 - **Requirements and acceptance criteria:** [IDs and SPEC/requirements/roadmap links]
 - **Affected modules, boundaries and relevant contracts:** [Links]
 - **Scope and approved limits:** [Links to approved plan and `PROJECT_RULES.md`]
@@ -75,8 +76,7 @@ below instead; delete this section.]
 ## Work shape (multiple coherent increments)
 
 - **Increments:** [Ledger of N tasks, and why separate working increments are needed]
-- **Coverage check:** [Every criterion in scope is advanced by a task with a named check; every task traces to a
-  criterion or says why it is enabling work. Result and date]
+- **Coverage check:** [Each criterion has a task and named check. Each task inherits the shared outcome or names its own roadmap outcome in the existing Outcome cell. Explain the need for enabling work and its exit. Count shared work once.]
 - **Size check:** [Task count; the task that gives the first owner-checkable result; or the thinner slice proposed]
 
 ## Refinement handoff (only when needed)
@@ -120,7 +120,7 @@ records and this card alone. Keep file lists and checks here rather than repeati
 
 ### T1 — [title]
 
-- **Objective:** [One sentence]
+- **Objective:** [Tested increment and how it advances the parent outcome. Preserve the link and earlier effort on splits.]
 - **Criteria / requirement IDs:**
 - **Checks, named before any code:** [Criterion → verified command/method → expected result → failure it detects; follow harness/RECORD_VALIDATION.md]
 - **In scope (files, modules):**
@@ -165,7 +165,7 @@ per-task checks live in the task cards; list here the regression and owner check
 
 [Ledger work: completed in the completion session; per-task results are in the ledger and `STATE.md`.]
 
-- **Outcome and availability:** [Use the states in `AGENTS.md` section 9]
+- **Outcome and availability:** [Task proof, capability or decision reached, remaining milestone checks. Use the states in `AGENTS.md` section 9.]
 - **Evidence:** [Module `STATE.md`, review and `REPORT.md` links]
 - **Unresolved issues:**
 - **Attempt/diagnostic history preserved:** [STATE evidence pointer; no reset after this handoff]
@@ -185,7 +185,7 @@ Ledger work keeps the applicable fields in each current card; do not duplicate s
 - **Coverage and method:** [Criterion/invariant, credible failure, decision the result affects, why existing/simpler evidence is insufficient; classes/boundaries/interactions and evidence limits]
 - **Now versus later:** [Required current checks; any authorised deferral, consequence, owner, use trigger and gate]
 - **Bounded inventory:** [Groups/cases or formula, batches/upper bounds; source-dependent inventory checkpoint]
-- **Effort:** [Construction/review and execution estimated separately, uncertainty and justified trigger overrides]
+- **Effort:** [Scope of construction, review and execution, applicable limits and justified trigger overrides.]
 - **Progress and completion:** [Candidate/environment binding, local progress location, deadlines/health inspection, acceptance/stopping condition]
 
 Small routine tasks use applicable fields only. Record actual results and growth assessments in STATE.

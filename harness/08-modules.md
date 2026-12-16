@@ -12,6 +12,60 @@ Among approaches meeting the criteria, safeguards and owner preferences, prefer 
 
 At route selection compare [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice). Before a separate planning activity, apply [the dispatch test](OUTCOMES.md#7-justify-a-new-activity). Keep routine questions inside the current boundary and do not create a planning pass solely for a change of skill.
 
+### Choose the next outcome
+
+Apply before dividing a milestone into tasks, including discovery and setup without a ledger,
+and whenever choosing between routes or committing to more supporting work. Do this within
+the existing planning, handoff or review. For one clear result use the existing objective and
+evidence. Reuse a current comparison until its facts, alternatives or effort change.
+
+| Level | What to establish | Where |
+|---|---|---|
+| Milestone | Capability or setup result, acceptance conditions and first thing the owner can try | Existing roadmap |
+| Intermediate outcome | What becomes possible or which consequential uncertainty is settled, dependencies and the evidence to stop | Short entries under that milestone, linked from the plan |
+| Task | A tested increment and its contribution to the selected outcome | Existing handoff or ledger and card |
+| Activity | The particular investigation, preparation, build or verification performed | Existing evidence and activity identity |
+
+**Work backwards.** Identify the earliest useful result and the hardest remaining prerequisite.
+Before detailing tasks, name the few outcomes needed to reach it, in dependency order. For each
+state what observable fact would let someone act differently. For a decision, identify what a
+positive result enables, what a negative result rules out and what would remain inconclusive.
+An outcome may be a single task or span modules and runs. A helper earns a separate outcome
+only if it independently enables use or resolves a consequential decision. Otherwise name the
+parent result and why the helper is necessary. Avoid outcome hierarchies within outcomes.
+
+**Compare before committing.** First protect urgent duties, binding order, holds and due gates.
+For a real choice, compare the proposed outcome with the strongest permitted alternative
+(including deferring optional work) against the same current facts.
+
+- What can the owner do sooner, which dependency clears, or which result would change the route?
+- What fails if each waits? Consider deadlines, risk, avoidable rework and the value of a
+  well-supported negative finding. Separate essential protection from a preferred method.
+- Compare remaining work including helpers, review, recovery, cost, owner interruptions and
+  uncertainty. Prefer the smallest reliable step with the greatest useful effect on that route.
+  If options deliver the same benefit, prefer lower total burden. Ignore sunk effort.
+
+Explain the choice and when to revisit the alternative in a sentence in the existing handoff or
+assessment. If only one option is viable, give the constraint. If none qualifies, apply
+[blocked work selection](#progress-around-an-unresolved-dependency) and the [technical stop challenge](MILESTONE_REVIEW.md#challenge-a-technical-stop). No invented alternatives, numerical
+score, new tracker, approval round or extra planning session. A material change to milestone
+scope, sequencing, safeguards or the owner experience still requires the applicable decision.
+
+**Keep the parent visible.** Use a stable name and link, with the same public outcome key in
+new delivery starts for its enabling work. Identify the immediate task or experiment separately.
+Carry the original exit evidence and [cumulative effort](#cumulative-effort-for-one-outcome)
+through splits, failed approaches, renewed permissions and changes of worker. Attribute shared
+work once and link other beneficiaries. Preserve existing keys, exceptions and histories.
+For earlier labels, record their relationship once in the existing plan when verified. Include
+only the relevant activities if a label served several purposes. Never relabel to reset a limit.
+A common outcome cannot merge independent reviews, authorisations, backup triggers or task boundaries.
+
+**Example.** Someone needs to reopen a saved draft after a restart. A second in-memory demo and
+a permitted restart check both exercise saving. Only the restart check can settle persistence,
+so choose it first. If the draft disappears, that observation can eliminate a storage approach.
+The draft journey remains unproved. If restarting is unsafe, preserve the restriction and assess
+a safe prerequisite or independent alternative.
+
 ### Planning working increments
 
 - Break work into coherent user-facing capabilities or vertical slices where practical. A slice may
@@ -98,10 +152,10 @@ Functional scope can remain fixed while verification effort grows. Independently
 decomposition, reassess proportionality when any of these default triggers occurs (explicit task
 contract adjustments must be justified before use):
 
-- Forecast construction/review effort or local execution exceeds twice its upper estimate.
+- Observed or evidenced projected construction, review or local execution exceeds twice an existing upper estimate.
 - Generated cases exceed the declared upper bound by 50 percent.
 - An unplanned verification framework, recovery protocol, native helper or durable journal is needed.
-- Without an initial estimate, a planned batch is forecast above 30 minutes, or verification
+- Without an initial estimate, a batch exceeds or is expected from available evidence to exceed 30 minutes, or verification
   construction reaches 60 minutes of observed work without a bounded remaining inventory.
 
 Apply [evidence sufficiency](13-debugging.md#evidence-sufficiency) before adding discretionary verification or owner work, even below these thresholds.
@@ -109,7 +163,7 @@ Apply [evidence sufficiency](13-debugging.md#evidence-sufficiency) before adding
 These are engineering signals, not permission limits, token measurements or cancellation deadlines.
 Use available evidence; disclose uncertainty instead of inventing unavailable active-time data.
 Preserve in-flight work and let safe bounded commands reach a safe boundary. Before adding verification
-infrastructure or dispatching further expensive batches, record baseline versus actual/forecast,
+infrastructure or dispatching further expensive batches, record baseline versus actual use and remaining scope,
 cause, additional value, alternative and disposition in existing STATE. Choose continued work with
 a finite revised bound, narrower equivalent evidence, attended recovery, deferral with a revisit
 condition, or structural replanning when readiness actually failed. Preserve all existing mandatory
@@ -127,15 +181,13 @@ progress/blocker rules; it does not authorise endless planning or expanded verif
 
 Apply [engineering judgement](#engineering-judgement-and-proportionality) when choosing or revisiting the route.
 
-For work spanning tasks or repeated attempts, name the smallest observable result that makes the work useful, the milestone it serves, and the evidence that ends it. Include development, supporting tools, testing, repair, documentation, review, maintenance and owner interruptions. Include material token use or cost when available. Leave missing usage unknown without adding instrumentation. Follow the result across task splits, replacement approaches, reopens, chats and runs. Distinguish newly approved functionality and independently usable results. Do not pool the entire project or charge shared work twice.
+For work spanning tasks or repeated attempts, use the [selected parent outcome](#choose-the-next-outcome). Include related discovery and supporting work even without a ledger. Name the smallest observable result that makes the work useful, the milestone it serves, and the evidence that ends it. Include development, supporting tools, testing, repair, documentation, review, maintenance and owner interruptions. Include material token use or cost when available. Leave missing usage unknown without adding instrumentation. Follow the result across task splits, replacement approaches, reopens, chats and runs. Distinguish newly approved functionality and independently usable results. Do not pool the entire project or charge shared work twice.
 
-When estimating, use the smallest useful forecast in the existing plan or reply. Give a rough elapsed range to the result including checks, flag likely waits and uncertainty, and separate time awaiting replies from execution. Show the owner’s active time and number of interruptions separately. Include relevant measurable resource use, cost or limits, the outcome and the evidence that ends the work. Use comparable observations when available. Name the basis for an elapsed range. If no defensible forecast is available, say unknown and give observed timing at the next existing checkpoint. Give human-equivalent hours only for an explicitly requested comparison.
+Describe remaining steps, blockers and required owner actions. Omit routine estimates for work duration and owner time in plans, briefs, reports and handoffs. Do not replace them with “time unknown”. If explicitly asked, give a supported range or explain the uncertainty. Separate waiting from execution. Never infer human hours from agent time.
 
-When comparable work finishes, revise the remaining estimate using its actual elapsed time and [observed administrative effort](OUTCOMES.md#8-measure-administrative-effort-proportionately). Explain why an earlier forecast still fits if carrying it forward. Do not extrapolate a complete trial from the duration of a command or a safety cutoff.
+At reviews, extensions and unresolved handoffs compare the original scope and bounds with actual progress, owner interruptions, remaining work and [administrative effort](OUTCOMES.md#8-measure-administrative-effort-proportionately). Use comparable units and count overlapping work once. Preserve historical estimates, explicit commitments, cost disclosures, verification growth triggers, execution health, approved resource limits and safety windows. Report actual timing where it affects a decision or required evidence.
 
-At existing reviews, extensions, reopens and unresolved handoffs, keep the original scope and baseline beside observed use plus remaining forecast for each relevant measure. Count owner demands across the whole outcome. Replace superseded forecasts, avoid double-counting overlapping time and distinguish waits from slower work. Compare like units only. Keep legacy estimates and binding limits in their original units. Never convert them by assumption or reset a trigger. Use a labelled planning proxy or unknown for missing actuals. No combined score, timesheets or new tracker.
-
-Reassess at the earliest existing trigger, when a comparable cumulative upper forecast exceeds twice its original upper estimate in any bounded dimension (including unplanned owner work against an explicit zero), or on a second unplanned extension for the same unresolved result, even without a reliable estimate. Count extensions of effort or new enabling work, not planned increments or administrative handoffs. A further breach of a revised bound or changed consequence reopens assessment. An unchanged threshold crossing does not repeatedly trigger the same review. Retain all earlier task limits and debugging counts.
+Reassess at the earliest existing trigger, when comparable cumulative use or an available forecast exceeds twice its original upper estimate in any bounded dimension (including unplanned owner work against an explicit zero), or on a second unplanned extension for the same unresolved result, even without a reliable estimate. Count extensions of effort or new enabling work, not planned increments or administrative handoffs. A further breach of a revised bound or changed consequence reopens assessment. An unchanged threshold crossing does not repeatedly trigger the same review. Retain all earlier task limits and debugging counts.
 
 At the next safe boundary before committing more effort, record briefly in existing module STATE or the current planning assessment:
 

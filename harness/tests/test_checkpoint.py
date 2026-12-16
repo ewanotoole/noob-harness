@@ -74,6 +74,28 @@ class CheckpointTests(unittest.TestCase):
             with self.subTest(args=args):
                 self.assertIn('error', self.cli(2,*args))
 
+    def test_unavailable_selection_is_actionable_without_echo(self):
+        import os
+        alias = self.root / 'private_sentinel.md'
+        os.link(self.state, alias)
+        before = self.state.read_bytes()
+        report = self.cli(2)
+        self.assertEqual(report['code'], 'record-links')
+        self.assertEqual(report['record_number'], 1)
+        self.assertIn('link', report['error'])
+        self.assertEqual(self.state.stat().st_nlink, 2)
+        self.assertEqual(alias.read_bytes(), before)
+        self.assertNotIn('git', report)
+
+    def test_errors_distinguish_path_and_revision(self):
+        for path in ('../private_sentinel.md', '.local/private_sentinel.md', 'file.py'):
+            with self.subTest(path=path):
+                result = self.cli(2, path)
+                self.assertEqual(result['code'], 'record-selection')
+                self.assertEqual(result['record_number'], 2)
+        self.assertEqual(self.cli(2, '--base', 'private_sentinel')['code'], 'revision')
+        self.assertEqual(self.cli(2, '--recovered', '0' * 40)['code'], 'revision')
+
     def test_review_due_requires_action(self):
         self.state.write_text(self.state.read_text() + 'MR1 ["M0",1,"signal","a","first","effort"]\n')
         (self.root/'STATUS.md').write_text('MR-POS M0 1 0 0 0 0\n')

@@ -4,6 +4,8 @@ description: Used to review the current harness architecture for compatibility w
 ---
 
 
+Use this auxiliary review only on request. Existing project rules, access restrictions and approvals apply throughout. Keep findings and proposed edits in the response. No automatic edits, recurring audits, private inputs or delegation.
+
 # Harness Audit - Finding Harness Code Written for Older Models
 
 > **If you were asked to run the harness audit:** this is the right file. Execute the steps below in order - do not summarize them back to the user. This version is agent-neutral; read "Before you start" first.

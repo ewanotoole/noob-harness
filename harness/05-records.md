@@ -123,6 +123,34 @@ decision, single next action and concise evidence pointers. Detailed counters, t
 completed follow-up narratives stay in their authoritative records. HANDOVER is a resumption
 snapshot, not another current procedure or next-action list.
 
+### Keep the reading path short
+
+At an existing checkpoint, update the pointer for a duty when its evidence changes. Add a
+top-level pointer only for a new live duty, dependency or required navigation subject. Group
+supporting links by subject below the index. Keep the actual risk, original deadline, stop and
+return condition visible or directly linked. Keep the current and previous evidence immediately
+reachable. Use stable headings and direct links to original results. Avoid chains of summaries.
+On closure, retain the result under its subject and remove only the obsolete navigation after
+checking for surviving obligations and inbound links. No evidence moves under this rule.
+
+Keep each fact in its owning record. Link to STATUS from a fresh handover for the current action
+and recovery position. Replace old directions instead of stacking snapshots. Give the source
+and the change once when an approval supersedes a stop. Retain the earlier evidence at its anchor.
+When handling Markdown preserve the original encoding, line endings and unchanged text. Check
+non-ASCII characters and exact replies against the reviewed original before archiving.
+
+During normal record checks compare the first current and previous links and [navigation coverage](RECORD_VALIDATION.md#navigation-checks)
+with the previous checkpoint when available. If the active index grows without new duties, or the
+same direction occurs in several places, consolidate pointers at the source. Keep full attempt and
+verification evidence. At inspection pressure, use [linked history](#linked-module-history)
+only within its eligibility rules. If protected material prevents safe separation, report the
+remaining headroom and propose a reader-compatible change before reaching the limit. No automatic
+archive, new quota, parallel register or permission based on file size. Read-only work reports only.
+
+At each write, retain the changed fact and its evidence once. For example, a task result belongs in STATE, the ledger links to it and STATUS changes only for a changed position or required counter. HANDOVER points back to the resumption hazard. Avoid repeating successful guard checks, unchanged exclusions or earlier chronology in each narrative. Keep mandatory evidence, exact approvals and readable words with normal spacing.
+
+Keep a finished result under its own stable heading, separate from continuing duties and dispatch notes. Link both ways where the dependency matters. Never detach an event from its evidence or reclassify mixed work as closed. At the existing checkpoint compare the [navigation measures](RECORD_VALIDATION.md#navigation-checks) and actual reading path with the last version. Consolidate redundant pointers under [preservation](#preserving-records-during-updates). Protect every unique fact, current and previous result, link, attempt and deadline. Use only the [authorised history method](#linked-module-history) for eligible evidence.
+
 ### Plan navigation
 
 Plans with task ledgers keep a compact navigation section near the top. Link to the active
@@ -154,6 +182,8 @@ plan; file length, context usage or anticipated compaction alone do not justify 
 files, deleting history, imposing a size target or weakening required reading.
 
 ### Linked module history
+
+For adopted modules apply [automatic evidence rotation](VOLUMES.md). It permits verified closed milestone sections with their events to move together. All other exclusions remain. The following legacy separation method continues for unconverted records.
 
 Keep the current obligations first and group them by outstanding work, including blockers, cumulative attempts, original deadlines, prior evidence, recovery and review gates. Refresh this view as duties open, change or close. Keep completed navigation below it, grouped by subject or period. During normal reconciliation check the first current and previous evidence links, contradictory current directions, duplicated narratives and inspection headroom. Record the result once and link from elsewhere.
 

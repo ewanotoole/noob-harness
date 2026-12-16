@@ -150,9 +150,21 @@ permissions and limits remain mandatory until changed through existing authority
 not establish quality or permission. Manual recovery must be practical, attended and authorised;
 it does not establish automated recovery reliability.
 
+#### Design the decisive observation first
+
+Before proposing or building a helper, simulation or rehearsal, walk one success and one plausible
+failure through the intended observation. What would each return, and what independent evidence
+would tell them apart? Include interruption or an uncertain external effect when applicable.
+If the observations could be identical, change the test before investing in tooling. For example,
+a running service and a removed one might both return an empty refusal. Check authenticated
+inventory and an independent route observation. If still ambiguous, report unknown.
+A simulated response tests local handling only. Do not require the real result before proposing
+an authorised way to observe it. Establish safety, authority and cleanup before acting. Use the
+existing plan or verification contract, with no extra form.
+
 #### Attended test design
 
-Before preparing or repairing a helper, apply [recoverable test design](OUTCOMES.md#9-design-attended-tests-for-recovery), [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded continuation](OUTCOMES.md#11-define-a-finite-continuation-envelope). Investigate a recurring operator difficulty as evidence about the chosen method. Compare a simpler route before building another helper. If a valid result already exists, rerun only for changed inputs, a credible uncovered failure or a mandatory fresh-execution requirement.
+Before preparing or repairing a helper, apply [recoverable test design](OUTCOMES.md#9-design-attended-tests-for-recovery), [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded continuation](OUTCOMES.md#11-define-a-finite-continuation-envelope). At the first difficulty, check instructions, interface and method before attributing error to the operator. Preserve confirmed progress where permitted. Fix the cause within authority and explain what changed before requesting any permitted repeat. Never repeat unclear directions unchanged. On recurrence reassess the method and record the difficulty and remedy or unresolved limit in existing evidence without private values. Compare a simpler route before building another helper. If a valid result already exists, rerun only for changed inputs, a credible uncovered failure or a mandatory fresh-execution requirement.
 
 #### Automation for attended tests
 
@@ -181,8 +193,7 @@ using TESTING_STRATEGY for methods/commands and STATE for results. For each veri
 identify its criterion/invariant, credible failure consequence, why existing evidence or simpler
 representative checks are insufficient, minimum evidence needed now and before later use,
 valid/invalid classes, boundaries/transitions and justified interactions. State method and evidence
-limits, generated case count or bounded formula, batches/upper bounds, separate construction/review
-and local execution estimates [in comparable units](08-modules.md#cumulative-effort-for-one-outcome) with uncertainty, completion condition, revisit trigger and authority.
+limits, generated case count or bounded formula, batch bounds and [remaining work](08-modules.md#cumulative-effort-for-one-outcome) for construction, review and execution. Preserve uncertainty, completion condition, revisit trigger and authority.
 Small routine work uses only applicable fields; do not create a second tracking system.
 
 Justify dimensions of large Cartesian fault matrices rather than multiplying every fault by every

@@ -62,6 +62,70 @@ class MilestoneTests(unittest.TestCase):
             self.assertEqual(result[key], value)
         return result
 
+    def outcome_view(self, *keys, known=()):
+        # The reporting option must preserve every field of the unfiltered decision.
+        ordinary = guard.check(self.root, "M0", known)
+        report = guard.check(self.root, "M0", known, outcomes=keys)
+        self.assertNotIn("outcome_activity", ordinary)
+        view = report.pop("outcome_activity", None)
+        self.assertEqual(report, ordinary)
+        return view
+
+    def test_outcome_groups_across_workers_modules_and_reviews(self):
+        self.activity("plan", "decision", outcome="access", identity="manual-1")
+        self.activity("build", "increment", outcome="package", module="second")
+        self.event("start", "b", "backup", "access")
+        self.event("finish", "b", "excluded", "none", "-")
+        self.event("signal", "ask", "owner")
+        self.review()
+        self.activity("investigate", "none", "blocked", outcome="access", identity="run-2/L1")
+        self.activity(outcome="access-other")
+        self.check("ALLOW", total=4, reviews=1)
+        view = self.outcome_view("access", "package", "access")
+        self.assertEqual(view, dict(finishes=3, first_finish=2, last_finish=11,
+                                    categories={"plan":1,"build":1,"investigate":1},
+                                    results={"done":2,"blocked":1},
+                                    advances={"decision":1,"increment":1,"none":1}))
+        self.assertEqual(self.outcome_view("access")["finishes"], 2)
+        self.assertEqual(self.outcome_view("access", "private_sentinel"),
+                         {"unmatched_keys":1})
+        self.assertIsNone(self.outcome_view("access", known=["unrecorded"]))
+        self.status.write_text("MR-POS M0 0 0 0 0 0\n")
+        self.assertIsNone(self.outcome_view("access"))
+
+    def test_outcome_counts_interim_only_after_reconciliation(self):
+        self.suspend()
+        self.check("REVIEW", exception_only="once")
+        self.assertEqual(self.outcome_view("outcome1"), {"unmatched_keys":1})
+        self.event("interim", "once", "build", "outcome1")
+        self.event("finish", "once", "failed", "none", "-")
+        self.check("RECONCILE")
+        self.assertIsNone(self.outcome_view("outcome1"))
+        self.event("replace", "review2", "review1", "stopped")
+        self.event("review", "review2", 3, "independent", [])
+        self.check("ALLOW")
+        view = self.outcome_view("outcome1")
+        self.assertEqual(view["finishes"], 1)
+        self.assertEqual(view["results"], {"failed":1})
+        self.assertEqual(view["advances"], {"none":1})
+
+    def test_outcome_cli_never_hides_review_or_echoes_unknown_key(self):
+        self.activity("replan", "none")
+        self.activity("replan", "none")
+        self.check("REVIEW", reasons=["replanning"])
+        before = {p:p.read_bytes() for p in self.root.rglob("*") if p.is_file()}
+        for keys, expected in [(["save","save"], {"finishes":2}),
+                               (["private_sentinel"], {"unmatched_keys":1})]:
+            args = [s for key in keys for s in ("--outcome", key)]
+            run = subprocess.run([sys.executable, "-B", str(FILE), "M0", *args],
+                                 cwd=self.root, capture_output=True)
+            self.assertEqual(run.returncode, 10, run.stderr)
+            self.assertNotIn(b"private_sentinel", run.stdout+run.stderr)
+            result = json.loads(run.stdout)
+            self.assertEqual(result["reasons"], ["replanning"])
+            self.assertLessEqual(expected.items(), result["outcome_activity"].items())
+        self.assertEqual(before, {p:p.read_bytes() for p in self.root.rglob("*") if p.is_file()})
+
     def test_periodic_and_reuse(self):
         self.check("ALLOW", total=0)
         for i in range(1, 25):
@@ -342,6 +406,18 @@ class MilestoneTests(unittest.TestCase):
         self.check("ALLOW")
         os.link(self.rules, self.root / "other")
         self.check("RECONCILE")
+        result = guard.check(self.root, "M0")
+        self.assertEqual(result["reasons"], ["multiple hard links"])
+        self.assertEqual(result["record"], "PROJECT_RULES.md")
+        self.assertNotIn("other", json.dumps(result))
+
+    def test_module_link_is_identified_without_exposing_alias(self):
+        record = self.root / "modules/lead/STATE.md"
+        os.link(record, self.root / "sensitive_alias")
+        result = guard.check(self.root, "M0")
+        self.assertEqual(result["decision"], "RECONCILE")
+        self.assertEqual(result["record"], "modules/lead/STATE.md")
+        self.assertNotIn("sensitive_alias", json.dumps(result))
 
     def test_reparse_rejected_even_without_symlink_privilege(self):
         from types import SimpleNamespace

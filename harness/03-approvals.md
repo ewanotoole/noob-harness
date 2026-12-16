@@ -17,14 +17,14 @@ Investigate technical uncertainty within existing scope and permissions; do not 
 
 ### Before creating a brief
 
-Use this test for every proposed checkpoint, across all projects and entry skills:
+Apply [who decides](10-autonomy.md#who-decides) and use this test for every proposed checkpoint, across all projects and entry skills:
 
 1. Identify the exact section 10 trigger or other explicit checkpoint and the proposed action.
 2. Read the complete existing approval unit, including its annexes, exclusions, conditions and
    later amendments. State what new authority is needed and why existing authority does not cover it.
 3. If the action is covered, proceed within that authority and record the reference in the existing
-   plan or STATE. If no trigger/checkpoint applies, make the scoped engineering choice and report it;
-   do not create a brief. Missing product intent uses an ordinary clarification question.
+   plan or STATE. If no trigger/checkpoint applies, use the [appropriate reporting level](10-autonomy.md#who-decides)
+   without a brief. Missing product intent uses an ordinary clarification question.
 4. For an uncovered gated action, state the trigger, authority gap and requested permission in the
    brief's first two sections. Investigate technical uncertainty safely before asking the owner.
 
@@ -59,7 +59,17 @@ those boundaries under sections 7, 8 and 10; obtain approval for an uncovered tr
 This is not unlimited implementation authority, a standing approval, permission to relax acceptance
 criteria or a reset of debugging attempts. Existing narrow approvals stay narrow until explicitly amended.
 
-For an attended or limited trial use the [bounded continuation rules](OUTCOMES.md#11-define-a-finite-continuation-envelope) in the original outcome and its pinned annex. Cover foreseeable variations explicitly and explain where fresh permission is required. A diagnostic allowance cannot expand the target, budget, credentials, data handling, deadline, correction allowance or cleanup authority.
+For attendance subject to a binding time limit, [check the proposed schedule and include rehearsal](OUTCOMES.md#9-design-attended-tests-for-recovery). For an attended or limited trial use the [bounded continuation rules](OUTCOMES.md#11-define-a-finite-continuation-envelope) in the original outcome and its pinned annex. Cover foreseeable variations explicitly and explain where fresh permission is required. A diagnostic allowance cannot expand the target, budget, credentials, data handling, deadline, correction allowance or cleanup authority.
+
+Before drafting a permission request, work backwards from the smallest observable result.
+Include foreseeable preparation, binding, packaging, rehearsal, correction within limits, review
+and recovery needed for that result. Combine compatible steps with the same purpose and exposure.
+Give a reason for any separate permission, such as a distinct user choice or an external action
+whose terms cannot yet be bounded. A local simulation and its request checks can share one
+approval while a public trial waits for an exact target and safeguards. Check all triggers across
+the combined scope. Preserve explicit exclusions, separate decisions where needed, immediate
+attendance, independent review, task boundaries and the earliest applicable backup. Never redefine
+a completed piece to postpone recovery.
 
 ### Scope and interruptions
 
@@ -114,16 +124,30 @@ A denial binds all agents and the short-confirmation fallback still applies; nev
 
 ### What a brief contains
 
-1. Decision required. Distinguish immediate permission from the intended duration and
-   practical consequences of the choice. Carry that distinction into the question itself
-   under [decision consequences](17-communication.md#decision-consequences).
+1. Lead with **Impact on your experience**. Explain what changes on screen or in use,
+   who is affected and when. Say explicitly when there is no direct app impact, then
+   explain what is at stake. Distinguish uncertain effects from established behaviour.
+   State the decision, immediate permission and intended duration. Use a realistic example
+   to show the consequences. Label illustrative messages or screens as examples.
 2. Why it is needed now.
 3. Recommended option and rationale.
-4. Viable alternatives and practical trade-offs for a choice; for a permission request, the consequence of declining and why no competing approach is proposed when relevant.
+4. For a choice, show how each viable option plays out in the same example, including
+   benefits and drawbacks. For a permission request, show what approval, changes or
+   declining mean in practice and why no competing approach is proposed when relevant.
 5. Costs and ongoing responsibilities, with assumptions.
 6. Risks and reversibility, including **"If this recommendation turns out to be wrong"**.
 7. **"How you'll know it worked"**, in observable terms.
 8. What approval will authorise, and what it does not.
+
+### Visual decisions
+
+When seeing or trying the difference would help the owner decide, use
+[product-design](../.agents/skills/product-design/SKILL.md). Place a clearly labelled local preview
+or comparison beside the recommendation. Start from the agreed reference and show the same
+task and state for each genuine choice. Use a short interactive example for timing or navigation
+when useful. Keep trade-offs and an accessible text equivalent in the brief. State what is simulated
+or unverified. Pin any artifact defining scope under [scope and interruptions](#scope-and-interruptions).
+Keep the linked brief as the single decision. An illustration cannot expand approval.
 
 ### Rules for briefs
 

@@ -30,14 +30,14 @@
 - **Status:** Awaiting approval / Approved / Rejected / Request changes / Superseded
 - **Related milestone/module:** [ID/name]
 
-## 1. Decision required
+## 1. What changes for you?
 
-[State the choice or permission and exact trigger. What may happen now? How far will
-the choice carry, or is that undecided? Include this and each option’s practical effect
-and significant reversal costs in the question itself. Follow
-[decision consequences](../harness/17-communication.md#decision-consequences).
-Adjust the link for the saved location. Link to the completed brief when asking for
-approval. Show its full text in chat only on request.]
+**Impact on your experience** — [What would someone see or do differently? Who, when
+and how much? If there is no direct app impact, say so and name the actual consequence.
+Flag uncertainty.]
+
+[Give a realistic example. Label illustrative wording. State the decision, exact trigger,
+what is permitted now and how long the choice applies, including any uncertainty.]
 
 ## 2. Why this is needed now
 
@@ -45,22 +45,31 @@ approval. Show its full text in chat only on request.]
 
 ## 3. Recommendation
 
-[The recommended action or preferred option, plainly.]
+[Lead with the recommended action and its main drawback in the example.
+For [visual decisions](../harness/03-approvals.md#visual-decisions), link the agreed reference
+and a labelled comparison or interactive preview here. Describe the changed step in words,
+including what remains untested. Pin scope-defining artifacts in section 9.]
 
 **Why this is the best fit:** [Practical reasoning tied to the user's requirements.]
 
 ## 4. Alternatives or consequence of declining
 
-[Choice: compare genuinely viable approaches, each with its benefits, drawbacks, effort and cost.
+[Choice: use the same example for every viable option. Compare side by side when useful.
+
+| Option | What happens in the example | Trade-offs, effort and cost |
+|---|---|---|
+| [Recommended approach] | [What you see or can do] | [Benefit and downside] |
+| [Alternative] | [What differs] | [Benefit and downside] |
+
 Use option labels only when useful; recommend one. Include deferral only for a concrete benefit,
 dependency or revisit condition. Never invent an inferior alternative to fill this section.]
 
-[Permission request: explain the consequence of declining and, when relevant, why no competing
+[Permission request: show what approval, requesting changes and declining mean in practice. Explain when relevant why no competing
 approach is proposed. A single proposed action is sufficient. Remove the unused guidance.]
 
 ## 5. What it means for you
 
-- **Delivery and your involvement:** [Use the elapsed-time rule in section 8. State the basis or unknown, separate waits, owner time and interruptions. No inferred human hours.]
+- **Delivery and your involvement:** [Steps you must take, what can wait, any real cutoff and what continues if paused. Omit routine time estimates.]
 - **Your ongoing responsibilities:**
 - **Costs to run and maintain** (within your limits in `PROJECT_RULES.md`?):
 - **Privacy and security:**
@@ -89,9 +98,10 @@ link engineering detail. Include explicit limits, conditions and recovery obliga
 
 ## 10. Your response
 
-**Requested response:** Reply naming this decision, for example "Approve DB-###" (or name an option
-when there is a genuine choice), or
-"Reject DB-###", or "Request changes to DB-###: [what you'd like changed]".
+[Link the brief, then ask one short question with concise response labels under
+[decision consequences](../harness/17-communication.md#decision-consequences).
+Keep the immediate permission clear. Mark the recommendation. Leave the comparison
+in the document. Adjust links for the saved location and remove author instructions.]
 
 **User response history (dated; wording preserved except labelled redactions under AGENTS.md section 3):**
 [Leave blank until the user responds.]

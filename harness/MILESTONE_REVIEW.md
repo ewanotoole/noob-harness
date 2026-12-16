@@ -6,7 +6,11 @@ Use this procedure for delivery work in manual sessions and Auto Build. The [rev
 
 At ordinary work selection and each review, compare the hardest open prerequisite with the proposed next step. Challenge easy-task selection, repeatedly postponed work, pressure to skip legitimate investigation, premature implementation and unresolved design risk. Trace the affected requirement, credible consequence, evidence and verification point. A time threshold invites review, never a target to beat. A difficult investigation may be the right next step even with no counted advance.
 
-At each existing full review identify the earliest approved result the owner can try. Compare the remaining steps, hardest prerequisite and owner interruptions with the previous assessment. Name what actually moved closer and explain any increased distance despite credited work. Use observed elapsed time where available and [section 8](08-modules.md#cumulative-effort-for-one-outcome) for estimates. A working helper can advance its own requirement without demonstrating the product journey. Keep genuine investigation and due safeguards. No new scoring or separate review.
+For a user-facing journey covered by the review, use [product-design](../.agents/skills/product-design/SKILL.md)
+to compare the available screens and transitions together against the selected references.
+Reuse relevant evidence. Preserve read-only limits. No additional milestone event or approval step.
+
+At each existing full review identify the earliest approved result the owner can try. Compare the remaining steps, hardest prerequisite and owner interruptions with the previous assessment. Name what actually moved closer and explain any increased distance despite credited work. Apply [section 8](08-modules.md#cumulative-effort-for-one-outcome) using observed progress and outstanding duties. A working helper can advance its own requirement without demonstrating the product journey. Keep genuine investigation and due safeguards. No new scoring or separate review.
 
 Apply [engineering judgement](08-modules.md#engineering-judgement-and-proportionality) and [evidence sufficiency](13-debugging.md#evidence-sufficiency) to the proposed route. Check against actual delivery evidence whether anything needs building or repairing, including [test support](13-debugging.md#automation-for-attended-tests). Compare remaining effort and risk with the simplest viable alternative. Challenge both missing and excessive checks, including repeated owner work. Retain uncertain protections while resolving gaps. Reuse the existing assessment and dispositions.
 
@@ -23,9 +27,66 @@ For **each** recommendation to omit, simplify or postpone work, identify the ori
 
 At entry and before dependent implementation, use, acceptance or release, check due obligations against the proposed action. Missing proof blocks the affected action. Repeated deferrals require explicit challenge against the **original** trigger. Cite the original assessment for unchanged open items. Only a separately authorised change can supersede a binding condition. Even an approved change does not rewrite the earlier history. Never remove, weaken or silently delay mandatory checks, security, privacy, data integrity, financial controls, regression, independent reviews, owner acceptance or release gates. Never credit deferral alone as delivery.
 
+### Reconsider the milestone
+
+At each existing full review compare the parent outcome and the earliest owner-checkable
+result with the previous review. Identify the task evidence, the decision or capability that
+changed and the milestone conditions still outstanding. Include cumulative effort and owner
+interruptions across related activities. A conclusive negative result can eliminate an option.
+An inconclusive result leaves the question open. Neither demonstrates the desired behaviour.
+
+When successive reviews leave the same usable result distant or further away, reassess the
+milestone structure in this review, even if helpers received advancement credit. Trace the
+blocking dependency to its source. Compare keeping the route with a thinner end-to-end
+demonstration, a different order of permitted outcomes and deferring optional preparation.
+Consider whether a prerequisite belongs at a later gate. Apply the [selection comparison](08-modules.md#choose-the-next-outcome)
+and the quality dispositions above. Explain why an option is unavailable if no alternative fits.
+
+Record the conclusion with the existing review and return one next action. Retain the route
+only with a specific remaining question, useful evidence and a stopping condition. Otherwise
+redirect within authority, propose a material change under [section 7](07-changes.md) or stop
+with the precise release condition. Preserve all original criteria, owners, deadlines, attempts,
+M0 exit, M1 owner acceptance and release gates. Do not move work across a binding boundary by
+renaming it. No new review signal, arbitrary time or activity cap, automatic split or reset.
+
+### Challenge a technical stop
+
+At each full review, finish the comparison with the last review in plain language. What can the
+user now do or what necessary uncertainty was resolved? Which dependency still prevents the next
+usable result? Count decisions and helper checks at their true scope. If the same step still cannot
+be tried, redirect effort to the smallest observation that changes the route. Continue a difficult
+investigation only with a distinct question, credible way to settle it and stopping condition.
+Preserve useful independent work and [all deferral conditions](#preserve-quality-before-claiming-progress).
+
+Before treating a technical difficulty as terminal, the writer and existing independent milestone
+reviewer must challenge it against primary evidence. The reviewer independently tries to disprove
+the proposed stop. Cover these questions once in the existing assessment.
+
+1. Which exact approved behaviour or safeguard is at risk, and at what point is proof required?
+2. Which source makes the condition binding? Distinguish owner choice, approved contract,
+   observed platform limit and an agent's proposed method. Trace inherited restrictions to their origin.
+3. Under the actual exposure, how could omission hurt someone? State the credible consequence
+   and uncertainty. Missing documentation alone cannot establish impossibility.
+4. What simpler equivalent evidence or bounded trial could distinguish the outcomes? Compare
+   with the existing route. Separate prerequisites to proposing a test from facts only it can establish.
+5. What safe investigation is still available, who can perform it and what result changes the decision?
+
+For example, requiring one trusted service need not imply a database must identify each release.
+Test whether all permitted versions enforce the same protections. A newly accepted risk or an
+explicit single-version rule still needs the owner's decision before departure.
+
+Finish permitted investigation within the existing activity where possible. Otherwise route one
+distinct justified next result, an approval for a concrete change or an evidenced stop with a
+release condition. Never infer consent, grant access or ask the owner to research an engineering gap.
+Stop unsafe work immediately. Owner stops, actual holds, time limits, uncertain execution and exhausted
+attempts take precedence. This challenge gives no extra diagnostic attempt. Use the existing blocked
+signal for a newly blocked mandatory dependency with no alternative. Reuse a still-valid independent
+challenge for unchanged evidence. If necessary review evidence is unavailable, keep progression paused
+and explain the gap. Do not launch a review merely because a run ends.
+
 ## One source of evidence
 
-Use Python 3.12+ from the project root. Run `python -B harness/milestone_review_guard.py M0` with the actual milestone. Pass each current known completed launch, manual entry or completed ledger activity as `--known ID` when reconciling. Compare with run and ledger evidence since adoption, including interruptions. The helper reads only PROJECT_RULES.md, STATUS.md and ordinary modules/<name>/STATE.md files. Reserve these for public project records inside the checkout. Never use private inputs, links or execution from records. It cannot discover a wholly unrecorded session, prove the truth of a claim or adjudicate permissions.
+Use Python 3.12+ from the project root. Run `python -B harness/milestone_review_guard.py M0` with the actual milestone. Pass each current known completed launch, manual entry or completed ledger activity as `--known ID` when reconciling. Compare with run and ledger evidence since adoption, including interruptions. The helper reads PROJECT_RULES.md, STATUS.md and ordinary module STATE files with [verified sealed volumes](VOLUMES.md#reading-and-recovery), checking local Git membership where available. Reserve these for public project records inside the checkout. Never use private inputs, links or execution from records. It cannot discover a wholly unrecorded session, prove the truth of a claim or adjudicate permissions.
 
 Each milestone has one lead module and a single chronological sequence **across modules**. Use existing STATE records below their obligations indexes. One writer only. Place a line beginning MR1 followed by one JSON array outside code fences beside the evidence it cites. Use one unique simple ASCII Markdown heading per evidence section in that same file. Anchor tokens are lowercase, spaces replaced by hyphens, no leading hash. Use only stable non-sensitive identifiers (ASCII letters, digits, slash, period, underscore, hyphen or colon, starting alphanumeric, at most 120 characters). No transcript. Adjust example identifiers to the actual work.
 
@@ -44,8 +105,28 @@ MR1 ["M0",5,"review","run1/L02","review-one",3,"independent",[{"class":"prematur
 - Record start at entry using run/launch ID or a stable manual ID. An authorised interim entry uses its reserved ID and the special format below. Name category and stable outcome. A verified executable next step is the exit for replan. Categories are plan, replan, design, investigate, build, test, fix, integrate and completion. Count one delivery invocation, even with administration, failure, blockage or abandonment. Do not count commands, individual checks or support agents separately. If recorded separately, pure administration, backup, status, waiting and support use those exact categories and finish with "excluded","none","-". Read-only skills write nothing. No product count for the milestone review itself.
 - Finish once at safe closeout with done, failed, blocked or abandoned, then advancement and obligation ID (or "none","-"). Count only a newly satisfied criterion, required output meeting exit conditions, accepted decision removing a blocker, verified dependency removed, working increment, newly executable step or authorised elimination of unnecessary work. Codes in that order are criterion, output, decision, dependency, increment, executable, removed. A proposal, document volume, new criteria, task split or repeated check alone is none. Check the meaning against the existing obligation and original evidence. Reject unsupported or repeated credit even under new IDs.
 - Waiting, interrupted activities and partial reviews retain the original open start. Reconcile execution, ownership and evidence before resuming that work, never duplicate the count or start ordinary delivery over it. Only the explicit [owner-directed review exception](#owner-directed-review-exception) supports one named intervening activity. A failed review never resets counts. Reconcile a replacement reviewer explicitly to the same review event and record the actual new invocation and identity, never reuse a completed worker.
-- Record a signal once per distinct reason and evidence at a safe boundary outside any start/finish pair. Codes: effort when section 8 growth changes a required output forecast, adds a prerequisite to the shortest route or invalidates the next result; blocked for a newly blocked mandatory dependency with no eligible alternative; exit before recommending milestone completion with unreviewed evidence; owner for each explicit fresh review request. If an active worker discovers a signal, retain it in its evidence and record it immediately after finishing. Coalesce concurrent reasons. Never resignal an unchanged reviewed circumstance. Preserve mandatory holds first.
+- Record a signal once per distinct reason and evidence at a safe boundary outside any start/finish pair. Codes: effort when section 8 growth changes the work needed for a required output or an existing forecast, adds a prerequisite to the shortest route or invalidates the next result; blocked for a newly blocked mandatory dependency with no eligible alternative; exit before recommending milestone completion with unreviewed evidence; owner for each explicit fresh review request. If an active worker discovers a signal, retain it in its evidence and record it immediately after finishing. Coalesce concurrent reasons. Never resignal an unchanged reviewed circumstance. Preserve mandatory holds first.
 - Review result fields are the exact sequence **immediately before its start**, self or independent, and a list of quality dispositions. Each object has class, obligation and exactly the fields named in the quality table (proof, why, owner, due, alternative or brief as applicable). Use [] only when recommending no omissions, simplifications or postponements. Require a new evidence heading. Record the decision rationale and open duties in prose, not in the counter. Only a completed supported review resets interval and streak through its cutoff. Cumulative effort, lifetime count, attempts, unresolved risks and holds survive.
+
+### Activity by outcome
+
+Use the existing final field of a delivery start for the [parent outcome](08-modules.md#choose-the-next-outcome).
+Retain the exact approved identity on a reserved interim activity and the original key on
+replans. Preserve past rows and the meaning of every advance. For a scoped read-only summary
+add `--outcome save` to the usual guard command. Repeat the flag only for verified aliases of the
+same result. Pass the same known IDs. Keys are exact, public and scoped to one milestone.
+
+The optional `outcome_activity` groups closed delivery invocations across workers, review intervals
+and modules, including failed, blocked, abandoned and authorised interim finishes. Duplicate keys
+count once. It omits review and administrative entries. First and last finish numbers delimit
+observations, not elapsed work. Any unmatched key gives `unmatched_keys` instead of partial totals.
+A RECONCILE decision withholds the summary. The ordinary decision, cutoffs, inline duties,
+exceptions, counters and exit codes are unchanged.
+
+Check the actual activities and cost evidence. A reused or broad key cannot establish attribution.
+A key match cannot prove complete history, time spent, owner effort, task completion, outcome
+value or readiness. Keep those judgements with the writer and reviewer. No retroactive credit.
+Apply existing advancement rules at the original closeout.
 
 ### Independent review within an outcome
 

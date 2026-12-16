@@ -32,6 +32,8 @@ external testing or permission to retain sensitive evidence.
 
 ### How secrets reach the project
 
+Use [attended guidance](17-communication.md#guiding-attended-operations) for private entry. Provide a safe status-only reply such as “field missing”. Never require a private screenshot, raw response or value to diagnose confusion.
+
 1. Never ask the user to paste a secret into chat, code or documents.
 2. Before anything else, confirm the ignore file excludes the local secrets file (for example `.env`).
 3. Create an example file listing the names of the values needed, without the values.

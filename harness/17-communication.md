@@ -16,6 +16,18 @@ At release, agree who initiates `maintenance-check` and where reminders, if any,
 document is not a scheduled task. Create reminders only when the user requests them and report
 whether they were actually configured. Maintenance dates and reminder status live in `MAINTENANCE.md`.
 
+### Guiding attended operations
+
+Before asking for hands-on help in setup, testing, release or maintenance, apply [owner effort](OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice). Complete authorised preparation yourself. Derive reliable values where permitted, preserving independent observations. Explain why the remaining actions need the owner.
+
+**Find the right place.** Assume a first visit unless familiarity with this operation is established. Verify the route against an authorised current view or current official guidance. Give a safe direct link where useful, the starting screen, account or project checks and visible control names. Distinguish documented steps from what you observed. If uncertain, say where verification ends. Never guess a menu path. If a label differs, pause the affected action and investigate using safe information such as a missing control name.
+
+**Make entry easy.** First eliminate entry, then consider authorised automatic retrieval, an existing suitable interface or simple labelled fields. Use a text file when it is the simplest reliable permitted option. Prepare the actual destination where authorised. Give its exact location and a descriptive name or purpose. Avoid template copying, renaming, hidden extensions, positional lines, fragile whitespace and hand-built syntax. Map each field to its visible source. Say what to include and exclude, with a fictional example where useful. Check the actual saved input locally before consuming an attempt wherever possible. Identify the field and safe correction without echoing values. Keep [private inputs protected](15-security.md#how-secrets-reach-the-project). Preserve binding methods and seek approval before changing one.
+
+**Guide one manageable group at a time.** Give a short overview, then the purpose, location, action, expected result and safe fallback. State what to report without private details. Combine routine steps without extra acknowledgements. Give time-critical sequences and emergency actions in full before starting. Never insert a chat wait inside them. Keep separate consent and readiness checks.
+
+**If someone gets stuck**, follow [attended test design](13-debugging.md#attended-test-design) before asking them to repeat work. Apply the same principle outside tests. Preserve immediate safety duties and all retry limits.
+
 ### Planning transitions
 
 Before starting a different planning step or asking its first question, whichever comes first,
@@ -43,6 +55,20 @@ Example for a booking project
 > Calendar syncing awaits the integration test, but we can plan cancellations independently
 > because the reservation already has a start time. I'll draft the cancellation choices next.
 > You'll choose the cutoff before we finish the booking rules.
+
+### Blockers and waits
+
+At a material change or when asked for status, lead with what works for the user and what
+still cannot be done. Say whether work is continuing, waiting or stopped, who acts next and
+what event allows progress. If the agent owns the investigation, give its next check and say
+whether the owner needs to act. If stopped, explain the smallest safe route back without
+promising an automatic restart. Link technical evidence instead of repeating it.
+
+For example, “The local check passed. The online test is paused because the same reply can mean
+two things. I’m checking whether the service records distinguish them. No action is needed from you.”
+Only say this when that work is active. For a pending question identify the existing prompt on
+request. Keep the [brief format](#decision-consequences), urgent safety messages, native question
+rules and fixed start and backup confirmations. No additional updates for unchanged waits.
 
 ### Question presentation
 
@@ -86,31 +112,24 @@ restart or platform-imposed turn completion.
 
 #### Decision consequences
 
-Make each decision question understandable on its own, including when another agent
-relays it in Auto Build. Use plain language, usually two or three short sentences plus
-the options. Check approved scope and any current brief first.
+For a Decision Brief, put the explanation in the [linked document](03-approvals.md#what-a-brief-contains).
+Keep the practical consequences of each response, risks, significant losses, reversal effort,
+examples and recommendation rationale there. Explain what carries forward to a trial,
+milestone or finished product, or what remains undecided.
 
-When a Decision Brief is required, link to the full brief. Show only the link, a concise,
-self-contained question and its options in chat, including when relaying a worker's
-request in Auto Build. If the question panel cannot show a link, put the link alone
-immediately before the panel. Do not paste or recap the brief section by section
-unless the owner asks to see it in chat.
+In chat show only a direct link to the completed brief, one short question naming the
+decision and concise response labels. Make the immediate permission clear in the question
+or labels. Identify the recommended choice. Use meaningful names for genuine alternatives.
+If the panel cannot show a link, put the link alone immediately before it. Apply this to
+native questions, ordinary chat fallback and Auto Build relays. Do not repeat the brief
+unless asked. Preserve exact scope and any separately required warnings or confirmations.
 
-- **What can happen now.** Say what the answer authorises and what still needs approval.
-- **What carries forward.** Say whether the choice ends with a test, lasts through a
-  milestone or sets the intended direction for the finished product. If its future use
-  is undecided, say so. “Planning only” leaves duration unclear.
+Example after linking the brief: “Approve the proposed checkout flow for the
+finished product?” Options: “Approve design only (recommended)”, “Request changes”,
+“Decline”.
 
-Describe the practical effect of each option, including any important loss or work
-involved in reversing it. For a single permission, explain what happens if declined.
-Keep this visible in the question and its choices even with the link to the full brief.
-Use the same approach for a product choice that grants no permission to act.
-
-For example, “This sets the intended design for the finished product. Today you’re
-approving the plan only. When a recipe is deleted, what should remain in past meals?”
-
-- **Meal facts only.** You can see what you ate, but history cannot restore the instructions.
-- **Full recipe.** You can recover the instructions from an old meal after deletion.
+For a product choice without a brief, keep the question self-contained. Explain its
+duration and practical effects, including material reversal costs, in the question and options.
 
 Skip this explanation for routine factual checks. Keep the fixed Auto Build start
 question and the existing platform-only backup confirmation procedure unchanged.
@@ -125,6 +144,12 @@ Decision Briefs, Module Reports and current STATUS/HANDOVER summaries. Explain o
 references in the same way when used; never invent an expansion for an undocumented identifier.
 Later references within that summary may be shorter when unambiguous. Qualify references with
 the module or plan name when the same identifier could refer to different work.
+
+At existing reports and handoffs, distinguish three facts briefly. Say what the task demonstrated
+and where, what the parent outcome now enables or rules out, and what still prevents milestone
+acceptance. If nothing is newly usable, say so. A decision to abandon a route can be useful even
+when the capability remains unavailable. Give one next action and link the evidence. Avoid
+completion percentages derived from activity counts or extra progress messages.
 
 Keep task progress separate from acceptance-check results: one task may advance several checks,
 and one check may need several tasks. Task completion alone does not establish that all checks

@@ -55,6 +55,8 @@ Project adaptations cannot weaken mandatory core safeguards. If a genuine confli
 report it and hold the conflicting part for resolution; do not silently weaken either protection
 or declare the whole project upgraded. Unaffected compatible work may proceed within approval.
 
+For every harness amendment follow the [compatibility check](COMPATIBILITY.md) before claiming alignment. Preserve local controls and obtain the existing approval for any change outside scope.
+
 Record an application installation through the [single installation record](05-records.md#harness-installation-records-in-application-projects),
 linking existing approval/settings/evidence rather than appending the same update to product summaries.
 

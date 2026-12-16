@@ -1,5 +1,47 @@
 # Harness revision history
 
+## 1.70 — Guidance for attended operations — 16 December 2026
+
+[Prepare and guide owner actions](17-communication.md#guiding-attended-operations), verify navigation, simplify private entry, rehearse unfamiliar steps and address confusion before any permitted repeat. Auto Build stays at 1.34.
+
+## 1.69 — Delivery controls and Auto Build 1.34 — 16 December 2026
+
+[Rehearse timed exercises](OUTCOMES.md#9-design-attended-tests-for-recovery), [keep one planning writer](OUTCOMES.md#7-justify-a-new-activity), [limit repeated records](05-records.md#keep-the-reading-path-short) and [raise deadlines before waits](16-sessions.md#time-sensitive-duties). Drop routine work and owner-time estimates. Timing checks apply to real limits. Keep existing approvals, independent checks and safety limits.
+
+## 1.68 — Harness compatibility — 15 December 2026
+
+Shared engineering methods for diagnosis, integration and protection checks. Both auxiliary review skills are available. [Verify compatibility](COMPATIBILITY.md) at each amendment. Auto Build remains 1.33. Prior version numbers retain their original local meanings.
+
+## 1.67 — Milestone outcomes and Auto Build 1.33 — 15 December 2026
+
+[Choose outcomes before tasks](08-modules.md#choose-the-next-outcome), compare alternatives and
+follow [supporting work across activities](MILESTONE_REVIEW.md#activity-by-outcome). Separate
+task proof, outcome evidence and remaining acceptance. [Revisit the milestone](MILESTONE_REVIEW.md#reconsider-the-milestone)
+at existing reviews when the first useful result stays distant. No new gate or change to event history.
+
+## 1.66 — Sustainable evidence and Auto Build 1.32 — 15 December 2026
+
+[Automatic rotation](VOLUMES.md) at authorised closeout, with compatible legacy reading, verified links, inventories and chronological milestone checks.
+
+## 1.65 — Delivery review and Auto Build 1.31 — 15 December 2026
+
+[Challenge technical stops](MILESTONE_REVIEW.md#challenge-a-technical-stop) against the next usable
+result. [Scope complete outcomes](03-approvals.md#approve-a-coherent-outcome) and [design decisive checks](13-debugging.md#design-the-decisive-observation-first).
+[Recover a premature handoff](../ORCHESTRATION_BOLT-ON.md#recover-a-premature-handoff) only within
+the confirmed run. [Explain waits](17-communication.md#blockers-and-waits) and [check current records](RECORD_VALIDATION.md#navigation-checks)
+with safer diagnostics. Existing approvals, safeguards and backup timing continue.
+
+## 1.64 — Product design and approvals — 15 December 2026
+
+[Product design](../.agents/skills/product-design/SKILL.md) starts with the owner's selected
+experience. Use [visual briefs](03-approvals.md#visual-decisions) with compact questions.
+[Decision boundaries](10-autonomy.md#who-decides) protect material changes and allow verified
+equivalent internal choices within scope. Existing approvals and Auto Build controls remain.
+
+## 1.63 — Backup frequency and Auto Build 1.30 — 15 December 2026
+
+[Local checkpoints and verified remote backups](12-recovery.md#backup-timing) at whole-piece completion, earlier gates or the configured delivery limit. Existing project schedules require explicit amendment.
+
 ## 1.62 — Focused engineering methods — 15 December 2026
 
 The existing worker can [compare causes](13-debugging.md#when-more-than-one-cause-fits),

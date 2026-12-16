@@ -9,6 +9,13 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+if __package__:
+    from . import state_volumes as volumes
+elif __name__ == '__main__' or __name__ in ('milestone_review_guard', 'validate_records'):
+    import state_volumes as volumes
+else:
+    from harness import state_volumes as volumes
+
 LIMIT = 2 * 1024 * 1024
 PRIVATE = {'.git', '.local', '.codex', '.aws', 'secrets', 'node_modules', 'credentials'}
 
@@ -34,13 +41,24 @@ def safe_path(root, relative):
     return p
 
 
+class RecordLinks(ValueError):
+    """A regular input is unsafe to read through more than one name."""
+
+
+def check_file(info):
+    if not stat.S_ISREG(info.st_mode):
+        raise ValueError('not a regular file')
+    if info.st_nlink != 1:
+        raise RecordLinks
+
+
 def read_bytes(path):
     if not path.is_file():
         raise ValueError('not a regular file')
+    check_file(path.lstat())
     flags = os.O_RDONLY | getattr(os, 'O_BINARY', 0) | getattr(os, 'O_NONBLOCK', 0) | getattr(os, 'O_NOFOLLOW', 0)
     with os.fdopen(os.open(path, flags), 'rb') as source:
-        if not stat.S_ISREG(os.fstat(source.fileno()).st_mode):
-            raise ValueError('not a regular file')
+        check_file(os.fstat(source.fileno()))
         data = source.read(LIMIT + 1)
     if len(data) > LIMIT:
         raise ValueError('input exceeds 2 MiB inspection limit; review separately')
@@ -91,7 +109,31 @@ def links(line):
     return re.findall(r'(?<!!)\[[^\]]*\]\(\s*(<[^>]+>|[^\s)]+)(?:\s+"[^"]*")?\s*\)', line)
 
 
-def check_navigation(file, lines, add):
+def check_resumption(file, lines, add):
+    """Flag competing current summaries without inferring which one is authoritative."""
+    if file not in ('STATUS.md', 'HANDOVER.md'):
+        return
+    action = re.compile(r'^\s*(?:[-*+]\s+)?(?:\*\*)?single next action(?:\*\*)?:', re.I)
+    count = re.compile(r'\b(?:\d+|zero|one|two|three|four|five|six|seven|eight|nine|ten)'
+                       r'\s+(?:later\s+)?delivery\s+finish(?:es)?\b', re.I)
+    seen_action = False
+    count_mentions = 0
+    for number, line in enumerate(lines, 1):
+        if action.match(line):
+            if file == 'HANDOVER.md' or seen_action:
+                code = 'copied-next-action' if file == 'HANDOVER.md' else 'duplicate-next-action'
+                add(file, number, code, 'Possible competing next actions.',
+                    'Keep one verified direction in STATUS and link to it from HANDOVER.')
+            seen_action = True
+        if file == 'HANDOVER.md':
+            for _ in count.finditer(line):
+                count_mentions += 1
+                if count_mentions == 2:
+                    add(file, number, 'review-recovery-count', 'Repeated delivery counts in HANDOVER.',
+                        'Check the receipt and activity history. Link to the current recovery position.')
+
+
+def check_navigation(file, lines, add, *, metrics=None, text=None):
     """Check selected project records only. Flag possible drift for semantic review."""
     name = Path(file).name
     expected = {'ROADMAP.md': 'Roadmap navigation',
@@ -133,8 +175,12 @@ def check_navigation(file, lines, add):
     block = '\n'.join(lines[start + 1:end])
     if not links(block) and not re.search(r'\b(None|Unknown)\b', block, re.I):
         add(file, start + 1, 'empty-navigation', 'No pointers or explicit disposition found.', action)
+    if metrics is not None and text is not None:
+        # Line offsets match visible_lines, but count original Markdown including examples.
+        metrics['index_bytes'] = len(''.join(text.splitlines(True)[start:end]).encode('utf-8'))
+    index_links = len(links(block))
     if name != 'IMPLEMENTATION_PLAN.md':
-        return
+        return index_links
     retired = re.search(r'\b(?:handoffs?|cards?|directions)\b[^\n.]*\b(?:historical|retired|superseded)\b',
                         '\n'.join(lines[:first]), re.I)
     for i in range(start + 1, end):
@@ -148,6 +194,7 @@ def check_navigation(file, lines, add):
                         or retired and targets[0].startswith('#')):
             add(file, i + 1, 'review-current-pointer',
                 'Current pointer may select retired work. Compare with STATUS, the ledger and STATE.', action)
+    return index_links
 
 
 
@@ -266,7 +313,23 @@ def inspect(root, records):
         findings.append(dict(file=file, line=line, code=code, detail=detail,
                              correction=action, level=level))
 
-    for relative in dict.fromkeys(records):
+    def linked(file, number):
+        add(file, number, 'record-links', 'A record or referenced input has an unexpected hard link count.',
+            'Preserve all links. Verify an isolated source revision or reconcile ownership before retrying.',
+            'incomplete')
+
+    selected_files = list(dict.fromkeys(records))
+    try:
+        sealed = volumes.audit(root)
+    except (volumes.Invalid, OSError, UnicodeError) as exc:
+        add("modules", 1, "volume-integrity", str(exc) if isinstance(exc, volumes.Invalid)
+            else "Cannot inspect sealed volumes.", "Reconcile against verified history.", "incomplete")
+        sealed = {}
+    for module, (_, names, _) in sealed.items():
+        if any(Path(p).as_posix() == f"modules/{module}/STATE.md" for p in selected_files):
+            selected_files.extend(f"modules/{module}/{n}" for n in names)
+
+    for relative in dict.fromkeys(selected_files):
         file = str(relative).replace('\\', '/')
         try:
             path = safe_path(root, relative)
@@ -276,12 +339,18 @@ def inspect(root, records):
             size = path.stat().st_size
             if size * 4 >= LIMIT * 3:
                 advisories.append(dict(file=file, bytes=size, limit=LIMIT, code='record-growth'))
+        except RecordLinks:
+            linked(file, 1)
+            continue
         except (OSError, ValueError, UnicodeError):
             add(file, 1, 'unreadable-record', 'Selected record is missing, unsafe, oversized or unreadable.',
                 'Inspect the selected path safely; do not treat this as a clean check.', 'incomplete')
             continue
         lines = visible_lines(text)
-        check_navigation(path.relative_to(root).as_posix(), lines, add)
+        selected = path.relative_to(root).as_posix()
+        check_resumption(selected, lines, add)
+        metrics = dict(index_bytes=None)
+        index_links = check_navigation(selected, lines, add, metrics=metrics, text=text)
         refs = {}
         for line in lines:
             m = re.match(r'^\s*\[([^\]]+)\]:\s*(<[^>]+>|\S+)', line)
@@ -321,6 +390,8 @@ def inspect(root, records):
                         if unquote(u.fragment) not in anchor_cache[dest]:
                             add(file, number, 'missing-anchor', 'Heading/anchor was not found by the supported parser.',
                                 'Verify the heading manually, then correct the link if broken.')
+                except RecordLinks:
+                    linked(file, number)
                 except (OSError, ValueError, UnicodeError):
                     add(file, number, 'excluded-link', 'Local target could not be safely inspected.',
                         'Classify private/outside/unsupported evidence manually; do not copy it into records.', 'incomplete')
@@ -350,10 +421,13 @@ def inspect(root, records):
                     if observed != digest:
                         add(file, number, 'changed-candidate', 'A fingerprinted verification input has changed.',
                             'Assess relevance and rerun affected checks; preserve the historical result.')
+            except RecordLinks:
+                linked(file, number)
             except (KeyError, TypeError, ValueError, OSError):
                 add(file, number, 'invalid-evidence', 'Fingerprint evidence is malformed or cannot be inspected safely.',
                     'Review the evidence source; do not claim candidate freshness.', 'incomplete')
-        coverage.append(dict(file=file, local_links=checked_links, task_rows=task_rows, fingerprints=fingerprints))
+        coverage.append(dict(file=file, bytes=size, **metrics, index_links=index_links, local_links=checked_links,
+                             task_rows=task_rows, fingerprints=fingerprints))
     return dict(findings=findings, coverage=coverage, advisories=advisories,
                 limitations=['Selected files only; no recursive scan or automatic fixes.',
                              'Common Markdown subset; complex links/tables and prose require review.',

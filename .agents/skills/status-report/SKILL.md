@@ -39,7 +39,7 @@ Check the [milestone position](../../../harness/MILESTONE_REVIEW.md#checkpoints-
 5. Give a short plain-English report: what works and where to open it (pointer to `OWNER_GUIDE.md`),
    what is built versus live, what was last verified, backup status, blockers or decisions, and one
    recommended next action naming the skill. If a task ledger exists, add one line of task progress (done, active
-   and next task). If `STATUS.md` is stale, explain the proposed correction.
+   and next task). Show [progress by level](../../../harness/17-communication.md#descriptive-names-and-identifiers-in-summaries) in the same short report, including setup decisions without a ledger. If `STATUS.md` is stale, explain the proposed correction.
    End every owner-facing status report with the existing four-part reminder in section 4,
    including when the owner asked only for status or the report is short. Read the selection guidance
    in `harness/18-model-selection.md`. Recommend the model, reasoning level and skill for the next

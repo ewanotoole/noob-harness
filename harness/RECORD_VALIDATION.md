@@ -26,9 +26,7 @@ python -B harness/validate_records.py --root . STATUS.md ROADMAP.md modules/exam
 python -B harness/validate_records.py --root . --json modules/example/IMPLEMENTATION_PLAN.md
 ```
 
-Replace example paths with actual affected records. The tool reads only explicit Markdown records
-and their local link targets or explicit fingerprint inputs; no recursive scan, network, shell,
-application command, repair or file writes. Private directories, escaping paths and symlinks/junctions
+Replace example paths with actual affected records. The tool checks selected Markdown records, their local targets and fingerprint inputs. It also checks public module layout, sealed evidence and local Git tree membership under [volume rules](VOLUMES.md). Selecting STATE includes its numbered volumes. No network, shell scripts, application command, repair or file writes. Private directories, escaping paths and symlinks/junctions
 are excluded. Do not pass private inputs. Records/inputs over 2 MiB require separate scoped review.
 No output should be uploaded automatically. If Python is unavailable, perform equivalent checks
 manually and disclose the mechanical coverage gap; no new dependency approval is implied.
@@ -83,6 +81,13 @@ During affected checkpoints and health-check reviews, include the relevant proje
 
 The validator checks the roadmap, testing strategy, requirements, module specifications, obligations and plans with recognised Task or ID columns alongside Status. It flags missing, displaced, duplicate and empty indexes and some suspect current pointers into historical work. It recognises compact subject rows. Inspect other formats and legacy cases manually. Review the actual destination, subject coverage, active versus historical meaning, previous evidence, STATUS, handover and current approvals even on a clean result. Treat a warning as a request for review. Preserve archived decisions and existing legacy adoption rules. Report gaps without edits during read-only reviews.
 
+For selected root summaries the checker flags repeated `Single next action` labels in STATUS,
+a copy of that label in HANDOVER and repeated delivery-finish counts in HANDOVER. These are
+review prompts for common wording. Compare the latest approval, actual receipt, event history
+and first current and previous pointers even if none match. It cannot interpret arbitrary prose.
+Compare whole-file `bytes` with `index_bytes` and `index_links` for the first recognised navigation block.
+Count UTF-8 bytes from its heading up to the next recognised level 2–6 heading or end, including original line endings, fenced examples and inline code. Link counts exclude code. Both are null without a recognised block. These measures help [spot repeated guidance](05-records.md#keep-the-reading-path-short). They are neither context usage nor grounds to drop a duty.
+
 ## Local checkpoint summary
 
 When the same checkpoint needs Git, record and milestone checks, use the read-only pilot from the repository root with Python 3.12+ and Git. For example, `python -B harness/checkpoint.py M0 STATUS.md modules/example/STATE.md`. Substitute the current milestone and explicit public Markdown paths including applicable history volumes. Pass each known completed launch as `--known ID`. Optionally add `--base FULL_COMMIT` for intervening commit and selected-path counts or `--recovered FULL_COMMIT` from an independently checked local receipt. Both must be full ancestor commit IDs.
@@ -90,6 +95,21 @@ When the same checkpoint needs Git, record and milestone checks, use the read-on
 The JSON summarises branch, commit, change counts, selected file hashes, navigation, input drift, growth, gate and prior coverage. The per-path count excludes merges. Status uses normal Git untracked grouping and ignores submodules. Unknown receipt coverage stays unknown. No private inputs, remote call, transcript, installation, repair, approval or dispatch. A matching commit does not cover dirty files or prove remote recovery. Recheck if records change.
 
 Exit 0 means no detected mechanical concern, 1 means inspect findings, changed work or due review, and 2 means incomplete or reconciliation required. Inspect the nested decision, not just the exit code. Use the original focused commands for details, unsupported records or uncertain results. Verify permissions, attempts, recovery and semantic coverage separately. No new tool requirement or automatic gate.
+
+On failure, `code` distinguishes record selection, record read, hard links, revision, Git root,
+access, invalid input and changing inputs. `record_number` is the one-based position in the original
+Markdown list, including duplicates. No private argument or Git error text is needed. For an unsafe
+milestone hard link, check the reported public `record`. A link is a reason to reconcile, never
+permission to edit through it, delete an alias, change sync settings or bypass the guard. Preserve
+the original and verify ownership, concurrent changes and authority before any repair. Rerun
+the unchanged checks on the intended inputs. A successful subset cannot clear an omitted failure.
+
+The validator checks link count before opening and again on the opened file, including anchor
+and fingerprint inputs. `record-links` means that coverage is incomplete. For a synchronised
+checkout, test the full selection on a separately verified single-link candidate from a known
+local Git revision and any independently reviewed changes. Compare paths and hashes and report
+exactly which candidate was verified. Do not copy an unknown alias to work around a block.
+This cannot clear an unsafe working-tree check, prove uncommitted inputs or permit dispatch.
 
 ## Tool regression checks
 

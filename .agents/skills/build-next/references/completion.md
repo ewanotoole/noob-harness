@@ -36,7 +36,7 @@ If Git is unavailable, record that limitation and the recovery approach.
 
 Single-session work and the completion session use this step.
 
-Write a **Module Report** from `templates/MODULE_REPORT.md`. It must include "How you can check this
+Explain what the tested work enables, any decision it settles and what the milestone still needs. Write a **Module Report** from `templates/MODULE_REPORT.md`. It must include "How you can check this
 yourself" in plain steps, what passed, failed, was not run or blocked, what is not done, and any routine
 dependencies added or costs incurred.
 
@@ -56,8 +56,8 @@ For an internal handoff (for ledger work, in the completion session), record the
 implementation plan, then return to the calling skill for its remaining checks. Do not recursively
 start the same task or treat a return as deployment approval. Keep the single next action in `STATUS.md`.
 
-After saving the report and return result, complete the verified checkpoint and push to the approved
-remote if configured (never force). Record the actual recovery/backup result before the final response.
+After saving the report and return result, commit locally and apply the [whole-piece backup](../../../../harness/12-recovery.md#backup-timing)
+under the approved recovery arrangement. Record the actual recovery/backup result before the final response.
 
 Present the next skill. At completion of a substantial milestone, and at the end of the planning and
 completion sessions of a task ledger, finish the message shown to the owner in the chat window with the

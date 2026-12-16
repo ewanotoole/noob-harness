@@ -67,7 +67,7 @@ applicable; a successful clone is not proof of a functioning app or complete mac
 
 ### Session-closeout verification
 
-After each substantial authorised work session, checkpoint safe in-scope work and perform the
+At substantial session closeout checkpoint safe in-scope work. When [due](#backup-timing), perform the
 backup covered by existing approval, including its scope, refs, exclusions and privacy conditions.
 Verify the remote result; do not infer success from a configured remote or a local tracking ref.
 If approval, review, access or verification prevents it, preserve local recovery and record the
@@ -97,7 +97,43 @@ and key-custody changes retain their approval gates. Do not activate a proposed 
 because a new harness version recommends alignment. Apply
 [upgrade compatibility](01-authority.md#updating-an-established-projects-harness) to every installation.
 
-Apply [interim, outcome and mandatory recovery](OUTCOMES.md#3-protect-recoverability-at-the-right-boundary). A local save inside one unfinished activity protects progress. It cannot postpone an existing verified remote checkpoint. Every applicable substantial session, completed result, earlier prerequisite and project-specific cadence remains binding.
+### Backup timing
+
+Keep reviewed local Git commits at meaningful checkpoints, including substantial session closeout.
+At entry, before a gated action and at closeout, check the earliest applicable trigger for a
+covered remote backup. Read-only work only reports. Preserve tighter approved requirements and
+any already-due recovery. Existing projects retain their own schedule until explicitly amended.
+
+- Back up at whole-piece completion (including final review TC with report and return records),
+  substantial standalone delivery without a ledger, milestone completion or explicit owner request.
+- Back up before a destructive or hard-to-reverse action that puts project work at risk and before
+  release or deployment. Preserve earlier trial, attendance, handoff, initial setup and other mandatory
+  recovery gates. Protect working data separately. A source backup grants no action permission.
+- Otherwise back up when the count reaches BACKUP_ACTIVITY_INTERVAL in PROJECT_RULES.
+  Intermediate tasks and splits, routine planning, documentation, approvals, corrections,
+  independent task reviews, chat changes and run ends alone do not trigger transfers.
+
+**Count once across the project.** From the last verified source revision in the recovery receipt
+(or equivalent evidence), compare [milestone records](MILESTONE_REVIEW.md) with current records.
+Count distinct delivery finishes by milestone and activity identity, including the current closeout
+once and failed, blocked or abandoned delivery. Include planning and investigation. Exclude open
+starts, pure administration, backup, waiting, status, support and milestone reviews. Outside a
+milestone use equivalent distinct delivery closeouts in existing STATE evidence. Carry the baseline,
+count and local-only coverage in existing recovery notes through handoffs. Review resets, new runs,
+task splits, local commits and attempted pushes never reset this count. Reconcile missing or
+conflicting evidence or an invalid setting before deferring. If still uncertain, treat backup as due.
+
+**When due**, combine overlapping triggers for the same revision. Review every outgoing commit,
+including intermediate history, against the approved scope, refs, privacy and exclusions. Preserve
+individual commits. Use the authorised procedure and verify fresh recovery and integrity. Reuse
+current verified coverage of the identical revision only if it satisfies every applicable check.
+Reset only through the verified revision. Later edits remain local until covered. Recording a
+receipt alone does not trigger another backup. Never defer a due checkpoint to a later boundary.
+
+If pending, denied or unverified, retain the obligation, identify the uncovered revision and next
+recovery action in STATE and STATUS, and hold dependent work. Keep existing consent, retry,
+declined-backup and [parent controls](../ORCHESTRATION_BOLT-ON.md#parent-owned-routine-backups).
+No new transfer authority, timer or permission to publish follows from a trigger.
 
 ### Backup
 

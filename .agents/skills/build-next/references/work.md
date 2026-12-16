@@ -20,9 +20,14 @@ Apply [shared implementation checks](../../../../harness/09-completion.md#shared
 - Validate inputs and handle expected errors.
 - Add routine dependencies under section 10; non-routine dependencies require recorded approval
   before installation. List added dependencies and their purpose/licence in the report.
-- Keep user-facing behaviour aligned with approved requirements.
+- Keep user-facing behaviour aligned with approved requirements. For a new screen or changed
+  journey, use [product-design](../../product-design/SKILL.md) before implementation and compare
+  the result with the agreed reference at the existing review. Check [who decides](../../../../harness/10-autonomy.md#who-decides)
+  before adopting a departure.
 
 ### 6. Test continuously
+
+For attendance subject to a binding time limit include the [complete fictional walkthrough](../../../../harness/OUTCOMES.md#9-design-attended-tests-for-recovery) in the existing checks. Verify timing evidence before handing off for live use.
 
 After each meaningful change, run the smallest relevant checks (commands in `TESTING_STRATEGY.md`):
 unit tests, lint and static checks, contract tests where they exist, relevant integration and regression

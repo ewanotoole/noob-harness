@@ -6,7 +6,7 @@ description: Guide discovery, agree requirements, technology, budget and backup 
 # Plan Project
 
 Before each new planning topic, apply [planning transitions](../../../harness/17-communication.md#planning-transitions),
-including moves between questions with different objectives inside one setup step.
+including moves between questions with different objectives inside one setup step. [Keep related planning together](../../../harness/OUTCOMES.md#7-justify-a-new-activity) through the decision.
 
 The rules in `AGENTS.md` apply. Discover the owner's needs before choosing a stack. The owner
 approves outcomes and meaningful trade-offs; the agent manages technical setup and records.
@@ -57,6 +57,10 @@ Ask concise sequential questions; only follow up where the answer can materially
 - One-off and monthly cost limits; explain the zero default and usage-based billing risks.
 - Account ownership, backup/recovery expectations, exit and likely future needs.
 
+For a user-facing project, check supplied examples and [design references](../../../PROJECT_RULES.md#design-references)
+before asking. Record chosen references, constraints and later exceptions in their appropriate
+project records. Use [product-design](../product-design/SKILL.md) for design support.
+
 Draft `docs/requirements/REQUIREMENTS.md` from its template, with testable acceptance criteria and
 assumptions distinguished from confirmed needs. Recommend Lite or Standard under section 5.
 
@@ -67,11 +71,13 @@ and relevant regulation flags. Link technical detail. Obtain approval and archiv
 record approved limits only in `PROJECT_RULES.md`. If changes are requested, revise and keep the
 decision pending. No application implementation follows this first decision alone.
 
-For an assessed proposal, keep [one writer](../../../harness/OUTCOMES.md#1-one-accountable-worker) through related challenge and briefing. Before proposing an attended test compare [recoverability](../../../harness/OUTCOMES.md#9-design-attended-tests-for-recovery), [owner involvement](../../../harness/OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded alternatives](../../../harness/OUTCOMES.md#11-define-a-finite-continuation-envelope) using the existing plan. Keep the consent and attendance gates independent.
+For an assessed proposal, keep [one writer](../../../harness/OUTCOMES.md#1-one-accountable-worker) through related challenge and briefing. Before proposing test support, [distinguish the expected observations](../../../harness/13-debugging.md#design-the-decisive-observation-first) and [scope the complete outcome](../../../harness/03-approvals.md#approve-a-coherent-outcome). Before proposing an attended test compare [recoverability](../../../harness/OUTCOMES.md#9-design-attended-tests-for-recovery), [owner involvement](../../../harness/OUTCOMES.md#10-include-owner-effort-in-the-engineering-choice) and [bounded alternatives](../../../harness/OUTCOMES.md#11-define-a-finite-continuation-envelope) using the existing plan. Keep the consent and attendance gates independent.
 
 ## 5. Technology and delivery options
 
-Throughout setup, apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) before extending a route or treating a missing dependency as a milestone blocker. Name the useful result and the evidence needed to return.
+Throughout setup, [choose the next outcome](../../../harness/08-modules.md#choose-the-next-outcome) before commissioning an investigation or a helper, even without a build ledger. In the roadmap name the intermediate capabilities or decisions, what depends on each and how each ends. Use short entries under the existing milestone. Include the first owner-checkable result and flag an unnecessarily distant one.
+
+Apply [cumulative effort](../../../harness/08-modules.md#cumulative-effort-for-one-outcome) and [independent work selection](../../../harness/08-modules.md#progress-around-an-unresolved-dependency) before extending a route or treating a missing dependency as a milestone blocker. Name the useful result and the evidence needed to return.
 
 Before moving from discovery/planning into a substantial build, recommend whether a fresh chat would
 help and why. Prepare the agreed handover during authorised setup; changing chats is optional and

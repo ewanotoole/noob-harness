@@ -16,7 +16,7 @@
 
 ## 1. What now works
 
-[In plain English: what you can now do that you could not before.]
+[What was tested, what the parent outcome now enables or rules out and which milestone conditions remain. If nothing new is usable, explain why.]
 
 ## 2. How you can check this yourself
 
@@ -58,7 +58,7 @@ For release work, link the optional whole-release review choice/evidence in the 
 
 - **Verified intended use and evidence limits:** [Actual exposure; no operational claim from a preview]
 - **Deferred checks and promotion conditions:** [STATE links with consequence, owner and required-use trigger]
-- **Material effort change:** [Estimated versus actual construction/execution, disposition or None]
+- **Material effort change:** [Added work or owner actions, evidence and disposition, or None.]
 
 Apply [assurance before broader use](../harness/09-completion.md#assurance-before-broader-use);
 adjust links for the saved report. Mandatory criteria and release gates remain binding.
